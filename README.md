@@ -14,3 +14,10 @@ The look shared by all DAMSoft games (developer: Reg From The Abyss), starting w
 - Off-white `#F4F7FF` for the mark and the name, soft blue `#9FB4E0` for secondary text and outlines.
 - One accent, the block's teal `#2DE1C2`, used sparingly.
 - Bahnschrift: SemiBold for the name, Regular with wide letter spacing for small caps lines.
+
+## Website
+
+`docs/` is the DAMSoft website, served by GitHub Pages from that folder: a home page with every game, and each
+game's own pages (`docs/<game>/privacy/` for its privacy policy). One page holds both languages; `lang.js` shows the
+one chosen, the browser's, or the one in the link (`?lang=es`). Game icons in `docs/assets/` are copies of each
+game's 512 px store icon: copy them again when a game's icon changes.

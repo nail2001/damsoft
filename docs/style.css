@@ -1,0 +1,60 @@
+/* DAMSoft site: the brand's abyss blue, off-white text, one teal accent. */
+:root {
+  --top: #14254F; --mid: #0A1430; --deep: #03060D;
+  --text: #F4F7FF; --soft: #9FB4E0; --accent: #2DE1C2; --card: rgba(159, 180, 224, 0.07); --line: rgba(159, 180, 224, 0.18);
+}
+* { box-sizing: border-box; }
+html { background: var(--deep); }
+body {
+  margin: 0; min-height: 100vh; color: var(--text); line-height: 1.6;
+  font-family: Bahnschrift, "DIN Alternate", "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(180deg, var(--top) 0, var(--mid) 520px, var(--deep) 100%) no-repeat;
+}
+a { color: var(--accent); }
+.wrap { max-width: 56rem; margin: 0 auto; padding: 0 1.25rem; }
+
+/* header: the mark and the name */
+.brand { display: flex; align-items: center; gap: 1rem; padding: 2.5rem 0 1rem; text-decoration: none; color: var(--text); }
+.brand img { width: 2.6rem; height: auto; }
+.brand b { font-size: 1.9rem; font-weight: 600; letter-spacing: 0.02em; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.langs button {
+  background: none; border: 1px solid var(--line); color: var(--soft); border-radius: 999px;
+  padding: 0.25rem 0.8rem; font: inherit; font-size: 0.85rem; cursor: pointer;
+}
+.langs button[aria-pressed="true"] { border-color: var(--accent); color: var(--text); }
+
+/* home */
+.hero { padding: 3.5rem 0 3rem; }
+.hero h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); font-weight: 600; line-height: 1.05; margin: 0; }
+.hero .rule { width: 4.5rem; height: 0.3rem; border-radius: 1rem; background: var(--accent); margin: 1.4rem 0; }
+.hero p { color: var(--soft); font-size: 1.15rem; max-width: 34rem; margin: 0; }
+.kicker { color: var(--soft); letter-spacing: 0.2em; font-size: 0.85rem; text-transform: uppercase; margin-bottom: 1rem; }
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+.game { background: var(--card); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.4rem; display: flex; flex-direction: column; gap: 0.9rem; }
+.game header { display: flex; gap: 1rem; align-items: center; }
+.game img { width: 4.5rem; height: 4.5rem; border-radius: 1rem; }
+.game h2 { font-size: 1.25rem; font-weight: 600; margin: 0; line-height: 1.25; }
+.game p { color: var(--soft); margin: 0; flex: 1; }
+.tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.links { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; font-size: 0.95rem; }
+.button {
+  display: inline-block; background: var(--accent); color: #03201B; text-decoration: none; font-weight: 600;
+  padding: 0.5rem 1rem; border-radius: 0.6rem;
+}
+.soon { color: var(--soft); font-style: italic; }
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.85rem; padding: 1.5rem 0 2.5rem; }
+
+/* documents such as privacy policies */
+.doc { max-width: 42rem; padding-bottom: 3rem; }
+.doc h1 { font-size: 1.7rem; font-weight: 600; line-height: 1.25; }
+.doc h2 { font-size: 1.15rem; font-weight: 600; margin-top: 2rem; }
+.doc p, .doc li { color: #D9E2F5; }
+.doc code { color: var(--soft); }
+.doc .date { color: var(--soft); }
+
+/* the language switch shows one language; without script, both show */
+html.js [data-l] { display: none; }
+html.en [data-l="en"], html.es [data-l="es"] { display: revert; }
+html.js hr.split { display: none; }
+hr.split { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }
