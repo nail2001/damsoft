@@ -1,0 +1,3 @@
+/* Shared by every DAMSoft image: the page is exactly the image, nothing else. */
+html, body { margin: 0; padding: 0; background: #050914; overflow: hidden; }
+svg { display: block; }
