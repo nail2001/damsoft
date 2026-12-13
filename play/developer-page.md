@@ -6,7 +6,7 @@ cover this page: everything here is entered by hand.
 | Field | Value |
 |---|---|
 | Developer name | Reg From The Abyss |
-| Header image (4096x2304) | `header-image-4096x2304.png` |
+| Header image (4096x2304, 2 MB at most) | `header-image-4096x2304.jpg` |
 | Developer icon (512x512) | `developer-icon-512.png` |
 | Featured app | Odd Blocks Reborn (Remastered) |
 | Website | (optional) |
