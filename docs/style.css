@@ -10,6 +10,13 @@ body {
   font-family: Bahnschrift, "DIN Alternate", "Segoe UI", system-ui, sans-serif;
   background: linear-gradient(180deg, var(--top) 0, var(--mid) 520px, var(--deep) 100%) no-repeat;
 }
+/* the home page: light falling into the abyss behind its top, fading into the page's own gradient */
+body.home {
+  background:
+    linear-gradient(180deg, rgba(3, 6, 13, 0.15) 0, rgba(10, 20, 48, 0.55) 420px, var(--mid) 760px, var(--deep) 100%) no-repeat,
+    url("assets/abyss.jpg") center top / max(100%, 1100px) auto no-repeat,
+    var(--deep);
+}
 a { color: var(--accent); }
 .wrap { max-width: 56rem; margin: 0 auto; padding: 0 1.25rem; }
 
