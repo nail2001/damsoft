@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <!--
   DAMSoft developer page header, 4096x2304. Play crops it differently on phones, tablets and the web, so all that
-  matters sits in the middle. Behind it, abyss.jpg: light falling from the surface into the abyss, made with an image
-  generator (Qwen-Image), darkened behind the name so it reads.
+  matters sits in the middle. Behind it, abyss.png: light falling from the surface into the abyss, made with an image
+  generator (Qwen-Image) at 2048x1152, darkened behind the name so it reads. It is lossless because the header
+  enlarges it twice, which would show a JPEG's blocks.
 -->
 <html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
 <svg xmlns="http://www.w3.org/2000/svg" width="4096" height="2304" viewBox="0 0 4096 2304">
@@ -12,7 +13,7 @@
       <stop offset="1" stop-color="#03060D" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <image href="abyss.jpg" width="4096" height="2304" preserveAspectRatio="xMidYMid slice"/>
+  <image href="abyss.png" width="4096" height="2304" preserveAspectRatio="xMidYMid slice"/>
   <ellipse cx="2048" cy="1150" rx="1700" ry="800" fill="url(#scrim)"/>
 
   <!-- the mark, as in the icon, then the name and the developer -->

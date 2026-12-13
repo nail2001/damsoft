@@ -1,6 +1,7 @@
 # Renders the images in src/ to play/, with headless Edge: nothing shows on screen.
 # Needs Windows (Edge, and the Bahnschrift font that comes with it).
-# The header is a photo-like picture, so it is saved as JPEG: as PNG it is over Play Console's 2 MB limit.
+# The header is a photo-like picture, so it is saved as JPEG at quality 98: as PNG it is over Play Console's 2 MB
+# limit, and lower qualities show blocks in its dark parts.
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 $edge = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
@@ -11,7 +12,7 @@ $images = @(
 )
 $jpeg = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object { $_.MimeType -eq 'image/jpeg' }
 $quality = New-Object Drawing.Imaging.EncoderParameters 1
-$quality.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality), 92L
+$quality.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality), 98L
 foreach ($image in $images) {
     $source = ([Uri](Join-Path $root "src\$($image.Source)")).AbsoluteUri
     $out = Join-Path $root "play\$($image.Out)"
@@ -29,4 +30,5 @@ foreach ($image in $images) {
     "{0}: {1}x{2}, {3:N0} KB" -f $image.Out, $png.Width, $png.Height, ((Get-Item $out).Length / 1KB)
     $png.Dispose()
     if ($shot -ne $out -and $shot -like '*damsoft-render-*.png') { Remove-Item -Force $shot }
+    if ((Get-Item $out).Length -gt 2MB) { throw "$($image.Out) is over Play Console's 2 MB limit" }
 }
