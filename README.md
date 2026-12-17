@@ -18,6 +18,6 @@ The look shared by all DAMSoft games (developer: Reg From The Abyss), starting w
 ## Website
 
 `docs/` is the DAMSoft website, served by GitHub Pages from that folder: a home page with every game, and each
-game's own pages (`docs/<game>/privacy/` for its privacy policy). One page holds both languages; `lang.js` shows the
-one chosen, the browser's, or the one in the link (`?lang=es`). Game icons in `docs/assets/` are copies of each
+game's own pages (`docs/<game>/privacy/` for its privacy policy). One page holds all its languages (English, Spanish and, on the privacy pages, Catalan); `lang.js` shows the
+one chosen, the browser's, or the one in the link (`?lang=es`), falling back from Catalan to Spanish on pages without it. Game icons in `docs/assets/` are copies of each
 game's 512 px store icon: copy them again when a game's icon changes.
