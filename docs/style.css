@@ -62,6 +62,6 @@ footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.85r
 
 /* the language switch shows one language; without script, both show */
 html.js [data-l] { display: none; }
-html.en [data-l="en"], html.es [data-l="es"] { display: revert; }
+html.en [data-l="en"], html.es [data-l="es"], html.ca [data-l="ca"] { display: revert; }
 html.js hr.split { display: none; }
 hr.split { border: 0; border-top: 1px solid var(--line); margin: 3rem 0; }

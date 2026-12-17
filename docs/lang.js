@@ -1,14 +1,19 @@
-// Shows the page in one language: the one in the link (?lang=es), else the one chosen before, else the browser's
-// (Spanish or English), else English.
-// Elements marked data-l="en" or data-l="es" belong to a language; without script, both show.
+// Shows the page in one language: the one in the link (?lang=ca), else the one chosen before, else the browser's
+// (Catalan, Spanish or English), else English. A page offers the languages it has a data-title-<lang> for; one it
+// lacks falls back to Spanish for Catalan, else to English.
+// Elements marked data-l="en", "es" or "ca" belong to a language; without script, all show.
 (function () {
   var root = document.documentElement;
   var saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
-  var browser = (navigator.language || 'en').slice(0, 2) === 'es' ? 'es' : 'en';
+  var code = (navigator.language || 'en').slice(0, 2);
+  var browser = code === 'ca' || code === 'es' ? code : 'en';
+
+  function offers(lang) { return root.hasAttribute('data-title-' + lang); }
 
   function show(lang) {
-    root.classList.remove('en', 'es');
+    if (!offers(lang)) lang = lang === 'ca' && offers('es') ? 'es' : 'en';
+    root.classList.remove('en', 'es', 'ca');
     root.classList.add('js', lang);
     root.lang = lang;
     var title = root.getAttribute('data-title-' + lang);
@@ -17,7 +22,7 @@
     for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-set') === lang));
   }
 
-  var linked = (location.search.match(/[?&]lang=(en|es)/) || [])[1];
+  var linked = (location.search.match(/[?&]lang=(en|es|ca)/) || [])[1];
   show(linked || saved || browser);
   document.addEventListener('DOMContentLoaded', function () {
     show(root.lang);
