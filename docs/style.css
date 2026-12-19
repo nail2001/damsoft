@@ -40,17 +40,22 @@ a { color: var(--accent); }
 .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
 .game { background: var(--card); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.4rem; display: flex; flex-direction: column; gap: 0.9rem; }
 .game header { display: flex; gap: 1rem; align-items: center; }
-.game img { width: 4.5rem; height: 4.5rem; border-radius: 1rem; }
+.game header img { width: 4.5rem; height: 4.5rem; border-radius: 1rem; }
 .game h2 { font-size: 1.25rem; font-weight: 600; margin: 0; line-height: 1.25; }
 .game p { color: var(--soft); margin: 0; flex: 1; }
 .tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
 .links { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; font-size: 0.95rem; }
-.button {
-  display: inline-block; background: var(--accent); color: #03201B; text-decoration: none; font-weight: 600;
-  padding: 0.5rem 1rem; border-radius: 0.6rem;
-}
+/* the stores' badges: 44 px tall, and the gap leaves the clear space Google asks for, a quarter of the height */
+.badge { line-height: 0; }
+.badge img { height: 44px; width: auto; }
 .soon { color: var(--soft); font-style: italic; }
 footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.85rem; padding: 1.5rem 0 2.5rem; }
+footer p { margin: 0.4rem 0 0; }
+.game footer { padding: 0.9rem 0 0; }
+/* cards side by side share their rows, so their badges and footers line up */
+@supports (grid-template-rows: subgrid) {
+  .game { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+}
 
 /* documents such as privacy policies */
 .doc { max-width: 42rem; padding-bottom: 3rem; }
