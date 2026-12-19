@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!--
+  The background of the itch.io profile, 2048x1152: abyss.png darkened and fading into the deep colour, as on the
+  website's home page, so that the profile's text reads on it and the page can go on below it in that colour.
+-->
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1152" viewBox="0 0 2048 1152">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03060D" stop-opacity="0.4"/>
+      <stop offset="0.36" stop-color="#0A1430" stop-opacity="0.6"/>
+      <stop offset="0.66" stop-color="#0A1430" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#03060D"/>
+    </linearGradient>
+  </defs>
+  <image href="abyss.png" width="2048" height="1152"/>
+  <rect width="2048" height="1152" fill="url(#fade)"/>
+</svg>
+</body></html>
