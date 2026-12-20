@@ -68,6 +68,8 @@ a { color: var(--accent); }
 .steps p { margin: 0.3rem 0 0.7rem; }
 footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.85rem; padding: 1.5rem 0 2.5rem; }
 footer p { margin: 0.4rem 0 0; }
+/* the trademarks line: there, but quiet */
+footer .legal { color: #7C869C; font-size: 0.72rem; }
 .game footer { padding: 0.9rem 0 0; }
 /* cards side by side share their rows, so their badges and footers line up */
 @supports (grid-template-rows: subgrid) {
