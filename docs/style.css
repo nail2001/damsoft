@@ -44,11 +44,22 @@ a { color: var(--accent); }
 .game h2 { font-size: 1.25rem; font-weight: 600; margin: 0; line-height: 1.25; }
 .game p { color: var(--soft); margin: 0; flex: 1; }
 .tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
-.links { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; font-size: 0.95rem; }
+/* one store on each line, always in the same order: Google Play, Microsoft, itch.io */
+.links { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; font-size: 0.95rem; }
+.row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
 /* the stores' badges: 44 px tall, and the gap leaves the clear space Google asks for, a quarter of the height */
 .badge { line-height: 0; }
 .badge img { height: 44px; width: auto; }
-.soon { color: var(--soft); font-style: italic; }
+/* stands where the Google Play badge will go: our own grey button, since Google's badge can't be recoloured */
+.unavailable { display: inline-flex; align-items: center; justify-content: center; width: 148px; height: 44px; border: 1px solid var(--line); border-radius: 0.4rem; background: rgba(160, 165, 175, 0.16); color: #9AA0AC; font-size: 1.1rem; line-height: 1.1; cursor: not-allowed; }
+.unavailable small { display: block; font-size: 0.7rem; }
+/* the site's own button, as tall as the badges */
+.button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.2rem; border-radius: 0.4rem; background: var(--accent); color: var(--deep); font-weight: 600; text-decoration: none; }
+.button:hover { background: var(--text); }
+.doc .button { color: var(--deep); }
+.steps > li { margin-bottom: 1.4rem; }
+.steps > li::marker { color: var(--accent); font-weight: 600; }
+.steps p { margin: 0.3rem 0 0.7rem; }
 footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.85rem; padding: 1.5rem 0 2.5rem; }
 footer p { margin: 0.4rem 0 0; }
 .game footer { padding: 0.9rem 0 0; }
