@@ -23,10 +23,11 @@ Games: Odd Blocks Reborn (../oddblocksreborn) and Powder Monkey (../powdermonkey
   one in the link (`?lang=es`); Catalan falls back to Spanish on a page without it. Add new text in all three.
 - Keep `docs/google0c0b8105a28638be.html`: Google uses it to check who owns the site.
 - Powder Monkey's testers page (`docs/powdermonkey/testers/`) goes away when the game is public on Google Play, and the
-  official badge takes the place of its buttons.
+  official badge takes the place of the home page's "Coming soon to Google Play / Join as a tester!" button.
 - Game icons in `docs/assets/` are copies of each game's 512 px store icon: copy them again when an icon changes.
-- When a game comes out on a new store, update the home page (official store badges, one store per line, always in
-  this order: Google Play, Microsoft Store, Snap Store, itch.io; a grey "Coming soon" button until the game is public there) and that game's privacy policy so it covers the new version.
+- When a game comes out on a new store, update the home page (official store badges in two columns with a line
+  between: Google Play over Microsoft Store, then Snap Store over itch.io; a grey "Coming soon" button until the game
+  is public there) and that game's privacy policy so it covers the new version.
 
 ## Working style
 - Branch per change (`feature/<name>`, `fix/<name>`), merged into `master` with a message summarising it.

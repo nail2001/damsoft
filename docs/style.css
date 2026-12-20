@@ -44,17 +44,23 @@ a { color: var(--accent); }
 .game h2 { font-size: 1.25rem; font-weight: 600; margin: 0; line-height: 1.25; }
 .game p { color: var(--soft); margin: 0; flex: 1; }
 .tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
-/* one store on each line, always in the same order: Google Play, Microsoft, Snap Store, itch.io */
-.links { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; font-size: 0.95rem; }
-.row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
-/* the stores' badges: 44 px tall, and the gap leaves the clear space Google asks for, a quarter of the height */
+/* the stores in two columns with a line between: Google Play over Microsoft, Snap Store over itch.io */
+.links { display: flex; container-type: inline-size; }
+.stores { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.stores + .stores { border-left: 1px solid var(--line); margin-left: 12px; padding-left: 12px; }
+/* the stores' badges: 44 px tall, or less on a phone so both columns fit (the widest badge is 3.66 times its height);
+   the gaps leave the clear space Google asks for, a quarter of the height */
+.stores > * { --tall: min(44px, calc((100cqw - 25px) / 7.35)); }
 .badge { line-height: 0; }
-.badge img { height: 44px; width: auto; }
+.badge img { height: var(--tall); width: auto; }
 /* stands where a store's badge will go: our own grey button, since the official badges can't be recoloured */
-.unavailable { display: inline-flex; align-items: center; justify-content: center; width: 148px; height: 44px; border: 1px solid var(--line); border-radius: 0.4rem; background: rgba(160, 165, 175, 0.16); color: #9AA0AC; font-size: 1.1rem; line-height: 1.1; cursor: not-allowed; }
-.unavailable small { display: block; font-size: 0.7rem; }
+.unavailable { display: inline-flex; align-items: center; justify-content: center; width: calc(var(--tall) * 3.25); height: var(--tall); border: 1px solid var(--line); border-radius: 0.4rem; background: rgba(160, 165, 175, 0.16); color: #9AA0AC; font-size: calc(var(--tall) * 0.4); line-height: 1.1; cursor: not-allowed; }
+.unavailable small { display: block; font-size: 0.64em; }
 /* the site's own button, as tall as the badges */
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.2rem; border-radius: 0.4rem; background: var(--accent); color: var(--deep); font-weight: 600; text-decoration: none; }
+/* the same button in a badge's place, as wide as the Microsoft badge under it */
+.join { justify-content: center; width: calc(var(--tall) * 3.66); height: var(--tall); min-height: 0; padding: 0; font-size: calc(var(--tall) * 0.34); line-height: 1.15; text-align: center; white-space: nowrap; }
+.join small { display: block; font-size: 0.75em; font-weight: 400; }
 .button:hover { background: var(--text); }
 .doc .button { color: var(--deep); }
 .steps > li { margin-bottom: 1.4rem; }
