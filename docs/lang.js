@@ -20,6 +20,9 @@
     if (title) document.title = title;
     var buttons = document.querySelectorAll('.langs button');
     for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-set') === lang));
+    // the games played in the browser start in the page's language
+    var plays = document.querySelectorAll('a[data-play]');
+    for (var j = 0; j < plays.length; j++) plays[j].setAttribute('href', plays[j].getAttribute('data-play') + '?lang=' + lang);
   }
 
   var linked = (location.search.match(/[?&]lang=(en|es|ca)/) || [])[1];

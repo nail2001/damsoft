@@ -1,0 +1,80 @@
+{
+    com.badlogic.gdx.graphics.g2d.BitmapFont: {
+        default-font: { file: fonts/font-default.fnt, useIntegerPositions: false },
+        title-font: { file: fonts/font-title.fnt, useIntegerPositions: false },
+        button-font: { file: fonts/font-button.fnt, useIntegerPositions: false }
+    },
+    com.badlogic.gdx.graphics.Color: {
+        default: { hex: 1d50b0ff },
+        background: { hex: cde5fbff },
+        frame-color: { hex: 3a78c8ff },
+        highlight: { hex: b82d1cff },
+        highlight2: { hex: 0e7340ff },
+        bonus: { hex: 8a5a00ff },
+        bomb: { hex: a3157aff },
+        slow: { hex: 6b34c9ff },
+        column: { hex: 007c8aff },
+        gravity: { hex: e0144cff },
+        lucky: { hex: 243447ff },
+        crystal: { hex: 0093b0ff },
+        piece-0: { hex: a87800ff },
+        piece-1: { hex: c62828ff },
+        piece-2: { hex: 6b34c9ff },
+        piece-3: { hex: 00897bff },
+        piece-4: { hex: 0277bdff },
+        piece-5: { hex: d9600bff },
+        piece-6: { hex: 546e7aff },
+        piece-7: { hex: 5f8a00ff },
+        piece-8: { hex: 2a4fd6ff },
+        piece-9: { hex: 1e8e3eff },
+        piece-10: { hex: 9c27b0ff },
+        piece-11: { hex: c2185bff },
+        accent: { hex: b82d1cff },
+        grey: { hex: 718aa4ff },
+        locked: { hex: 5b7189ff },
+        pressed: { hex: b0b0b0ff }
+    },
+    com.badlogic.gdx.scenes.scene2d.ui.Skin$TintedDrawable: {
+        btn-play-pressed: { name: btn-play, color: pressed },
+        btn-theme-pressed: { name: btn-theme, color: pressed },
+        btn-help-pressed: { name: btn-help, color: pressed },
+        btn-settings-pressed: { name: btn-settings, color: pressed },
+        btn-back-pressed: { name: btn-back, color: pressed },
+        btn-pause-pressed: { name: btn-pause, color: pressed },
+        btn-leader-board-pressed: { name: btn-leader-board, color: pressed },
+        btn-achievements-pressed: { name: btn-achievements, color: pressed },
+        btn-stats-pressed: { name: btn-stats, color: pressed }
+    },
+    com.badlogic.gdx.scenes.scene2d.ui.Label$LabelStyle: {
+        default: { font: default-font, fontColor: default },
+        default-highlight: { font: default-font, fontColor: highlight },
+        default-bonus: { font: default-font, fontColor: bonus },
+        default-slow: { font: default-font, fontColor: slow },
+        default-crystal: { font: default-font, fontColor: crystal },
+        title: { font: title-font, fontColor: default },
+        title-highlight: { font: title-font, fontColor: accent }
+    },
+    com.badlogic.gdx.scenes.scene2d.ui.TextButton$TextButtonStyle: {
+        default: { up: panel-frame, down: panel-line, disabled: panel-off, font: button-font, fontColor: default, disabledFontColor: grey }
+    },
+    com.badlogic.gdx.scenes.scene2d.ui.ImageButton$ImageButtonStyle: {
+        play: { imageUp: btn-play, imageDown: btn-play-pressed },
+        theme: { imageUp: btn-theme, imageDown: btn-theme-pressed },
+        help: { imageUp: btn-help, imageDown: btn-help-pressed },
+        settings: { imageUp: btn-settings, imageDown: btn-settings-pressed },
+        language: { imageUp: btn-language },
+        keys: { imageUp: btn-keys },
+        stats: { imageUp: btn-stats, imageDown: btn-stats-pressed },
+        back: { imageUp: btn-back, imageDown: btn-back-pressed },
+        pause: { imageUp: btn-pause, imageDown: btn-pause-pressed },
+        sound: { imageUp: btn-sound-off, imageChecked: btn-sound-on },
+        music: { imageUp: btn-music-off, imageChecked: btn-music-on },
+        vibrate: { imageUp: btn-vibrate-off, imageChecked: btn-vibrate-on },
+        leader-board: { imageUp: btn-leader-board, imageDown: btn-leader-board-pressed },
+        achievements: { imageUp: btn-achievements, imageDown: btn-achievements-pressed }
+    },
+    com.badlogic.gdx.scenes.scene2d.ui.Button$ButtonStyle: {
+        game-p: { up: panel-piece, down: panel-piece, disabled: panel-off },
+        game-l: { up: panel-line, down: panel-line, disabled: panel-off }
+    }
+}
