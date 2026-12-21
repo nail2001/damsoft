@@ -58,9 +58,6 @@ a { color: var(--accent); }
 .unavailable small { display: block; font-size: 0.64em; }
 /* the site's own button, as tall as the badges */
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.2rem; border-radius: 0.4rem; background: var(--accent); color: var(--deep); font-weight: 600; text-decoration: none; }
-/* the same button in a badge's place, as wide as the Microsoft badge under it */
-.join { justify-content: center; width: calc(var(--tall) * 3.66); height: var(--tall); min-height: 0; padding: 0; font-size: calc(var(--tall) * 0.34); line-height: 1.15; text-align: center; white-space: nowrap; }
-.join small { display: block; font-size: 0.75em; font-weight: 400; }
 .button:hover { background: var(--text); }
 .doc .button { color: var(--deep); }
 .steps > li { margin-bottom: 1.4rem; }

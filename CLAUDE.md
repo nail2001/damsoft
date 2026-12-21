@@ -22,8 +22,8 @@ Games: Odd Blocks Reborn (../oddblocksreborn) and Powder Monkey (../powdermonkey
 - Every page holds all three languages: English, Spanish and Catalan. `lang.js` picks the browser's language or the
   one in the link (`?lang=es`); Catalan falls back to Spanish on a page without it. Add new text in all three.
 - Keep `docs/google0c0b8105a28638be.html`: Google uses it to check who owns the site.
-- Powder Monkey's testers page (`docs/powdermonkey/testers/`) goes away when the game is public on Google Play, and the
-  official badge takes the place of the home page's "Coming soon to Google Play / Join as a tester!" button.
+- Powder Monkey on Google Play (`com.damsoft.seabattle`): keep the grey "Coming soon" button until the app is in
+  DAMSoft's developer account, even if it is already public; then the official badge takes its place.
 - Game icons in `docs/assets/` are copies of each game's 512 px store icon: copy them again when an icon changes.
 - When a game comes out on a new store, update the home page (official store badges in two columns with a line
   between: Google Play over Microsoft Store, then Snap Store over itch.io; a grey "Coming soon" button until the game
