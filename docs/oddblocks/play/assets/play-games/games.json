@@ -1,0 +1,347 @@
+{
+  "_comment": [
+    "The game's Play Games achievements and leaderboards: gradlew android:syncPlayGames makes Play match this file,",
+    "and artwork:generatePlayGamesIcons draws their icons into icons/ from the icon field.",
+    "Keys are the game's names for them (Achievement and Leaderboard in core): never rename one that is in Play.",
+    "steps: an incremental achievement, its progress shown in Play. Order is Play's order.",
+    "icon.art is drawn by the generator; icon.text, if any, is written under it."
+  ],
+  "achievements": [
+    {
+      "key": "FIRST_LINE", "points": 5,
+      "name": { "en-US": "First Line", "es-ES": "Primera línea", "ca": "Primera línia" },
+      "description": { "en-US": "Clear your first line.", "es-ES": "Completa tu primera línea.", "ca": "Completa la teva primera línia." },
+      "icon": { "group": "classic", "art": "lines-1" }
+    },
+    {
+      "key": "TEN_LINES", "points": 10,
+      "name": { "en-US": "Ten Lines", "es-ES": "Diez líneas", "ca": "Deu línies" },
+      "description": { "en-US": "Clear 10 lines in one classic game.", "es-ES": "Completa 10 líneas en una partida clásica.", "ca": "Completa 10 línies en una partida clàssica." },
+      "icon": { "group": "classic", "art": "lines-1", "text": "10" }
+    },
+    {
+      "key": "DOUBLE", "points": 5,
+      "name": { "en-US": "Double", "es-ES": "Doble", "ca": "Doble" },
+      "description": { "en-US": "Clear 2 lines with one piece.", "es-ES": "Completa 2 líneas con una sola pieza.", "ca": "Completa 2 línies amb una sola peça." },
+      "icon": { "group": "classic", "art": "lines-2" }
+    },
+    {
+      "key": "TRIPLE", "points": 10,
+      "name": { "en-US": "Triple", "es-ES": "Triple", "ca": "Triple" },
+      "description": { "en-US": "Clear 3 lines with one piece.", "es-ES": "Completa 3 líneas con una sola pieza.", "ca": "Completa 3 línies amb una sola peça." },
+      "icon": { "group": "classic", "art": "lines-3" }
+    },
+    {
+      "key": "QUAD", "points": 20,
+      "name": { "en-US": "Quad", "es-ES": "Cuádruple", "ca": "Quàdruple" },
+      "description": { "en-US": "Clear 4 lines with one piece.", "es-ES": "Completa 4 líneas con una sola pieza.", "ca": "Completa 4 línies amb una sola peça." },
+      "icon": { "group": "classic", "art": "lines-4" }
+    },
+    {
+      "key": "FULL_HAND", "points": 30, "hidden": true,
+      "name": { "en-US": "Full Hand", "es-ES": "Mano completa", "ca": "Mà plena" },
+      "description": { "en-US": "Clear 5 lines with one piece.", "es-ES": "Completa 5 líneas con una sola pieza.", "ca": "Completa 5 línies amb una sola peça." },
+      "icon": { "group": "classic", "art": "lines-5" }
+    },
+    {
+      "key": "GOOD_PLAYER", "points": 15,
+      "name": { "en-US": "Good Player", "es-ES": "Buena partida", "ca": "Bona partida" },
+      "description": { "en-US": "Score 10,000 points in one classic game.", "es-ES": "Consigue 10.000 puntos en una partida clásica.", "ca": "Aconsegueix 10.000 punts en una partida clàssica." },
+      "icon": { "group": "classic", "art": "score", "text": "10K" }
+    },
+    {
+      "key": "HIGH_SCORER", "points": 30,
+      "name": { "en-US": "High Scorer", "es-ES": "Gran puntuación", "ca": "Gran puntuació" },
+      "description": { "en-US": "Score 50,000 points in one classic game.", "es-ES": "Consigue 50.000 puntos en una partida clásica.", "ca": "Aconsegueix 50.000 punts en una partida clàssica." },
+      "icon": { "group": "classic", "art": "score", "text": "50K" }
+    },
+    {
+      "key": "LEGEND", "points": 50,
+      "name": { "en-US": "Legend", "es-ES": "Leyenda", "ca": "Llegenda" },
+      "description": { "en-US": "Score 150,000 points in one classic game.", "es-ES": "Consigue 150.000 puntos en una partida clásica.", "ca": "Aconsegueix 150.000 punts en una partida clàssica." },
+      "icon": { "group": "classic", "art": "score", "text": "150K" }
+    },
+    {
+      "key": "WARMING_UP", "points": 15,
+      "name": { "en-US": "Warming Up", "es-ES": "Calentando", "ca": "Escalfament" },
+      "description": { "en-US": "Reach level 5 in classic mode.", "es-ES": "Llega al nivel 5 en el modo clásico.", "ca": "Arriba al nivell 5 en el mode clàssic." },
+      "icon": { "group": "classic", "art": "level", "text": "5" }
+    },
+    {
+      "key": "EXPERT_PLAYER", "points": 30,
+      "name": { "en-US": "Expert Player", "es-ES": "Nivel experto", "ca": "Nivell expert" },
+      "description": { "en-US": "Reach level 10 in classic mode.", "es-ES": "Llega al nivel 10 en el modo clásico.", "ca": "Arriba al nivell 10 en el mode clàssic." },
+      "icon": { "group": "classic", "art": "level", "text": "10" }
+    },
+    {
+      "key": "AWESOME_PLAYER", "points": 60,
+      "name": { "en-US": "Awesome Player", "es-ES": "Nivel asombroso", "ca": "Nivell increïble" },
+      "description": { "en-US": "Reach level 15 in classic mode.", "es-ES": "Llega al nivel 15 en el modo clásico.", "ca": "Arriba al nivell 15 en el mode clàssic." },
+      "icon": { "group": "classic", "art": "level", "text": "15" }
+    },
+    {
+      "key": "LINE_COLLECTOR", "points": 25, "steps": 1000,
+      "name": { "en-US": "Line Collector", "es-ES": "Coleccionista de líneas", "ca": "Col·leccionista de línies" },
+      "description": { "en-US": "Clear 1,000 lines in all.", "es-ES": "Completa 1.000 líneas en total.", "ca": "Completa 1.000 línies en total." },
+      "icon": { "group": "classic", "art": "lines-3", "text": "1000" }
+    },
+
+    {
+      "key": "FIRST_CRACK", "points": 5,
+      "name": { "en-US": "First Crack", "es-ES": "Primera grieta", "ca": "Primera esquerda" },
+      "description": { "en-US": "Break your first crystal.", "es-ES": "Rompe tu primer cristal.", "ca": "Trenca el teu primer cristall." },
+      "icon": { "group": "crystal", "art": "crystal-1" }
+    },
+    {
+      "key": "CRYSTAL_CLEAR", "points": 10,
+      "name": { "en-US": "Crystal Clear", "es-ES": "Cristalino", "ca": "Cristal·lí" },
+      "description": { "en-US": "Clear the first level of crystal mode.", "es-ES": "Supera el primer nivel del modo cristal.", "ca": "Supera el primer nivell del mode cristall." },
+      "icon": { "group": "crystal", "art": "level", "text": "1" }
+    },
+    {
+      "key": "DIGGING_DEEPER", "points": 15,
+      "name": { "en-US": "Digging Deeper", "es-ES": "Cavando hondo", "ca": "Cavant fondo" },
+      "description": { "en-US": "Reach level 5 in crystal mode.", "es-ES": "Llega al nivel 5 en el modo cristal.", "ca": "Arriba al nivell 5 en el mode cristall." },
+      "icon": { "group": "crystal", "art": "level", "text": "5" }
+    },
+    {
+      "key": "DEEP_DOWN", "points": 30,
+      "name": { "en-US": "Deep Down", "es-ES": "En lo más hondo", "ca": "Al més profund" },
+      "description": { "en-US": "Reach level 10 in crystal mode.", "es-ES": "Llega al nivel 10 en el modo cristal.", "ca": "Arriba al nivell 10 en el mode cristall." },
+      "icon": { "group": "crystal", "art": "level", "text": "10" }
+    },
+    {
+      "key": "BEDROCK", "points": 40,
+      "name": { "en-US": "Bedrock", "es-ES": "Roca madre", "ca": "Roca mare" },
+      "description": { "en-US": "Reach level 20 in crystal mode.", "es-ES": "Llega al nivel 20 en el modo cristal.", "ca": "Arriba al nivell 20 en el mode cristall." },
+      "icon": { "group": "crystal", "art": "level", "text": "20" }
+    },
+    {
+      "key": "NEAT_WORK", "points": 20,
+      "name": { "en-US": "Neat Work", "es-ES": "Trabajo limpio", "ca": "Feina neta" },
+      "description": { "en-US": "Clear a crystal level with 10 pieces or fewer.", "es-ES": "Supera un nivel del modo cristal con 10 piezas o menos.", "ca": "Supera un nivell del mode cristall amb 10 peces o menys." },
+      "icon": { "group": "crystal", "art": "piece", "text": "10" }
+    },
+    {
+      "key": "SHATTER", "points": 15,
+      "name": { "en-US": "Shatter", "es-ES": "Añicos", "ca": "Miques" },
+      "description": { "en-US": "Break 3 crystals at once.", "es-ES": "Rompe 3 cristales a la vez.", "ca": "Trenca 3 cristalls alhora." },
+      "icon": { "group": "crystal", "art": "crystal-3" }
+    },
+    {
+      "key": "BLASTING_THROUGH", "points": 10, "hidden": true,
+      "name": { "en-US": "Blasting Through", "es-ES": "A lo bruto", "ca": "A les braves" },
+      "description": { "en-US": "Break a crystal with a bomb.", "es-ES": "Rompe un cristal con una bomba.", "ca": "Trenca un cristall amb una bomba." },
+      "icon": { "group": "crystal", "art": "crystal-bomb" }
+    },
+    {
+      "key": "CRYSTAL_MINER", "points": 15, "steps": 100,
+      "name": { "en-US": "Crystal Miner", "es-ES": "Minería de cristal", "ca": "Mineria de cristall" },
+      "description": { "en-US": "Break 100 crystals in all.", "es-ES": "Rompe 100 cristales en total.", "ca": "Trenca 100 cristalls en total." },
+      "icon": { "group": "crystal", "art": "crystal-1", "text": "100" }
+    },
+    {
+      "key": "CRYSTAL_HOARD", "points": 30, "steps": 1000,
+      "name": { "en-US": "Crystal Hoard", "es-ES": "Tesoro de cristal", "ca": "Tresor de cristall" },
+      "description": { "en-US": "Break 1,000 crystals in all.", "es-ES": "Rompe 1.000 cristales en total.", "ca": "Trenca 1.000 cristalls en total." },
+      "icon": { "group": "crystal", "art": "crystal-3", "text": "1000" }
+    },
+    {
+      "key": "SHINING", "points": 20,
+      "name": { "en-US": "Shining", "es-ES": "Brillante", "ca": "Brillant" },
+      "description": { "en-US": "Score 25,000 points in one crystal game.", "es-ES": "Consigue 25.000 puntos en una partida del modo cristal.", "ca": "Aconsegueix 25.000 punts en una partida del mode cristall." },
+      "icon": { "group": "crystal", "art": "score", "text": "25K" }
+    },
+    {
+      "key": "DAZZLING", "points": 35,
+      "name": { "en-US": "Dazzling", "es-ES": "Deslumbrante", "ca": "Enlluernador" },
+      "description": { "en-US": "Score 100,000 points in one crystal game.", "es-ES": "Consigue 100.000 puntos en una partida del modo cristal.", "ca": "Aconsegueix 100.000 punts en una partida del mode cristall." },
+      "icon": { "group": "crystal", "art": "score", "text": "100K" }
+    },
+
+    {
+      "key": "FIRST_FIT", "points": 5,
+      "name": { "en-US": "First Fit", "es-ES": "Encaja", "ca": "Encaixa" },
+      "description": { "en-US": "Solve your first puzzle.", "es-ES": "Resuelve tu primer puzle.", "ca": "Resol el teu primer puzle." },
+      "icon": { "group": "puzzle", "art": "puzzle" }
+    },
+    {
+      "key": "GETTING_SERIOUS", "points": 10,
+      "name": { "en-US": "Getting Serious", "es-ES": "Esto va en serio", "ca": "Va de debò" },
+      "description": { "en-US": "Solve a Normal puzzle.", "es-ES": "Resuelve un puzle normal.", "ca": "Resol un puzle normal." },
+      "icon": { "group": "puzzle", "art": "puzzle", "text": "NORMAL" }
+    },
+    {
+      "key": "HARD_CASE", "points": 20,
+      "name": { "en-US": "Hard Case", "es-ES": "Hueso duro", "ca": "Os dur" },
+      "description": { "en-US": "Solve a Hard puzzle.", "es-ES": "Resuelve un puzle difícil.", "ca": "Resol un puzle difícil." },
+      "icon": { "group": "puzzle", "art": "puzzle", "text": "HARD" }
+    },
+    {
+      "key": "EASY_STARS", "points": 10,
+      "name": { "en-US": "Easy Stars", "es-ES": "Estrellas fáciles", "ca": "Estrelles fàcils" },
+      "description": { "en-US": "Get 3 stars on an Easy puzzle.", "es-ES": "Consigue 3 estrellas en un puzle fácil.", "ca": "Aconsegueix 3 estrelles en un puzle fàcil." },
+      "icon": { "group": "puzzle", "art": "stars", "text": "EASY" }
+    },
+    {
+      "key": "NORMAL_STARS", "points": 20,
+      "name": { "en-US": "Normal Stars", "es-ES": "Estrellas normales", "ca": "Estrelles normals" },
+      "description": { "en-US": "Get 3 stars on a Normal puzzle.", "es-ES": "Consigue 3 estrellas en un puzle normal.", "ca": "Aconsegueix 3 estrelles en un puzle normal." },
+      "icon": { "group": "puzzle", "art": "stars", "text": "NORMAL" }
+    },
+    {
+      "key": "HARD_STARS", "points": 40,
+      "name": { "en-US": "Hard Stars", "es-ES": "Estrellas difíciles", "ca": "Estrelles difícils" },
+      "description": { "en-US": "Get 3 stars on a Hard puzzle.", "es-ES": "Consigue 3 estrellas en un puzle difícil.", "ca": "Aconsegueix 3 estrelles en un puzle difícil." },
+      "icon": { "group": "puzzle", "art": "stars", "text": "HARD" }
+    },
+    {
+      "key": "BEAT_THE_CLOCK", "points": 10,
+      "name": { "en-US": "Beat the Clock", "es-ES": "Gana al reloj", "ca": "Guanya el rellotge" },
+      "description": { "en-US": "Solve a timed puzzle.", "es-ES": "Resuelve un puzle contrarreloj.", "ca": "Resol un puzle a contrarellotge." },
+      "icon": { "group": "puzzle", "art": "clock" }
+    },
+    {
+      "key": "AGAINST_THE_CLOCK", "points": 30,
+      "name": { "en-US": "Against the Clock", "es-ES": "Contrarreloj", "ca": "Contrarellotge" },
+      "description": { "en-US": "Solve a timed Hard puzzle.", "es-ES": "Resuelve un puzle difícil contrarreloj.", "ca": "Resol un puzle difícil a contrarellotge." },
+      "icon": { "group": "puzzle", "art": "clock", "text": "HARD" }
+    },
+    {
+      "key": "NO_HELP_NEEDED", "points": 15,
+      "name": { "en-US": "No Help Needed", "es-ES": "Sin ayuda", "ca": "Sense ajuda" },
+      "description": { "en-US": "Solve a Normal or Hard puzzle without hints.", "es-ES": "Resuelve un puzle normal o difícil sin pistas.", "ca": "Resol un puzle normal o difícil sense pistes." },
+      "icon": { "group": "puzzle", "art": "no-hint" }
+    },
+    {
+      "key": "PUZZLER", "points": 10, "steps": 10,
+      "name": { "en-US": "Puzzler", "es-ES": "Rompecabezas", "ca": "Trencaclosques" },
+      "description": { "en-US": "Solve 10 puzzles.", "es-ES": "Resuelve 10 puzles.", "ca": "Resol 10 puzles." },
+      "icon": { "group": "puzzle", "art": "puzzle", "text": "10" }
+    },
+    {
+      "key": "PUZZLE_FAN", "points": 25, "steps": 50,
+      "name": { "en-US": "Puzzle Fan", "es-ES": "Fan de los puzles", "ca": "Fan dels puzles" },
+      "description": { "en-US": "Solve 50 puzzles.", "es-ES": "Resuelve 50 puzles.", "ca": "Resol 50 puzles." },
+      "icon": { "group": "puzzle", "art": "puzzle", "text": "50" }
+    },
+    {
+      "key": "PUZZLE_MASTER", "points": 50, "steps": 200,
+      "name": { "en-US": "Puzzle Master", "es-ES": "Maestría en puzles", "ca": "Mestratge en puzles" },
+      "description": { "en-US": "Solve 200 puzzles.", "es-ES": "Resuelve 200 puzles.", "ca": "Resol 200 puzles." },
+      "icon": { "group": "puzzle", "art": "puzzle", "text": "200" }
+    },
+    {
+      "key": "CLOSE_CALL", "points": 15, "hidden": true,
+      "name": { "en-US": "Close Call", "es-ES": "Por los pelos", "ca": "Pels pèls" },
+      "description": { "en-US": "Solve a timed puzzle with less than 5 seconds left.", "es-ES": "Resuelve un puzle contrarreloj cuando quedan menos de 5 segundos.", "ca": "Resol un puzle a contrarellotge quan queden menys de 5 segons." },
+      "icon": { "group": "puzzle", "art": "clock", "text": "0:05" }
+    },
+    {
+      "key": "LIGHTNING", "points": 15, "hidden": true,
+      "name": { "en-US": "Lightning", "es-ES": "Relámpago", "ca": "Llampec" },
+      "description": { "en-US": "Solve an Easy puzzle in less than 15 seconds.", "es-ES": "Resuelve un puzle fácil en menos de 15 segundos.", "ca": "Resol un puzle fàcil en menys de 15 segons." },
+      "icon": { "group": "puzzle", "art": "lightning" }
+    },
+
+    {
+      "key": "BOOM", "points": 5,
+      "name": { "en-US": "Boom", "es-ES": "¡Bum!", "ca": "Bum!" },
+      "description": { "en-US": "Set off a bomb.", "es-ES": "Haz estallar una bomba.", "ca": "Fes esclatar una bomba." },
+      "icon": { "group": "special", "art": "special-BOMB" }
+    },
+    {
+      "key": "DEMOLITION", "points": 20, "steps": 100,
+      "name": { "en-US": "Demolition", "es-ES": "Demolición", "ca": "Demolició" },
+      "description": { "en-US": "Set off 100 bombs in all.", "es-ES": "Haz estallar 100 bombas en total.", "ca": "Fes esclatar 100 bombes en total." },
+      "icon": { "group": "special", "art": "special-BOMB", "text": "100" }
+    },
+    {
+      "key": "FEELING_LUCKY", "points": 5,
+      "name": { "en-US": "Feeling Lucky", "es-ES": "Día de suerte", "ca": "Dia de sort" },
+      "description": { "en-US": "Set off a lucky block.", "es-ES": "Activa un bloque de la suerte.", "ca": "Activa un bloc de la sort." },
+      "icon": { "group": "special", "art": "special-LUCKY" }
+    },
+    {
+      "key": "CHAIN_REACTION", "points": 20, "hidden": true,
+      "name": { "en-US": "Chain Reaction", "es-ES": "Reacción en cadena", "ca": "Reacció en cadena" },
+      "description": { "en-US": "Let a blast set off another special block.", "es-ES": "Haz que una explosión active otro bloque especial.", "ca": "Fes que una explosió activi un altre bloc especial." },
+      "icon": { "group": "special", "art": "chain" }
+    },
+    {
+      "key": "RESCUE", "points": 5,
+      "name": { "en-US": "Rescue", "es-ES": "Rescate", "ca": "Rescat" },
+      "description": { "en-US": "Use a piece remover or a line remover.", "es-ES": "Usa un quitapiezas o un quitalíneas.", "ca": "Fes servir un treupeces o un treulínies." },
+      "icon": { "group": "special", "art": "removers" }
+    },
+    {
+      "key": "TRIPLE_TIME", "points": 15,
+      "name": { "en-US": "Triple Time", "es-ES": "Tiempo triple", "ca": "Temps triple" },
+      "description": { "en-US": "Score 5,000 points during one score bonus.", "es-ES": "Consigue 5.000 puntos durante un mismo bonus de puntos.", "ca": "Aconsegueix 5.000 punts durant una mateixa bonificació de punts." },
+      "icon": { "group": "special", "art": "special-SCORE_BONUS", "text": "x3" }
+    },
+    {
+      "key": "COLLECTOR", "points": 25, "steps": 8,
+      "name": { "en-US": "Collector", "es-ES": "Coleccionista", "ca": "Col·leccionista" },
+      "description": { "en-US": "Set off every kind of special block.", "es-ES": "Activa todos los tipos de bloque especial.", "ca": "Activa tots els tipus de bloc especial." },
+      "icon": { "group": "special", "art": "specials" }
+    },
+
+    {
+      "key": "CURIOUS", "points": 5, "hidden": true,
+      "name": { "en-US": "Curious", "es-ES": "Curiosidad", "ca": "Curiositat" },
+      "description": { "en-US": "Open the help screen.", "es-ES": "Abre la pantalla de ayuda.", "ca": "Obre la pantalla d'ajuda." },
+      "icon": { "group": "game", "art": "help" }
+    },
+    {
+      "key": "EXPLORER", "points": 5,
+      "name": { "en-US": "Explorer", "es-ES": "De todo un poco", "ca": "Una mica de tot" },
+      "description": { "en-US": "Play every mode.", "es-ES": "Juega a todos los modos.", "ca": "Juga a tots els modes." },
+      "icon": { "group": "game", "art": "modes" }
+    },
+    {
+      "key": "OOPS", "points": 5, "hidden": true,
+      "name": { "en-US": "Oops", "es-ES": "¡Uy!", "ca": "Ui!" },
+      "description": { "en-US": "Lose a classic game with fewer than 100 points.", "es-ES": "Pierde una partida clásica con menos de 100 puntos.", "ca": "Perd una partida clàssica amb menys de 100 punts." },
+      "icon": { "group": "game", "art": "oops" }
+    },
+    {
+      "key": "DEDICATED", "points": 15, "steps": 100,
+      "name": { "en-US": "Dedicated", "es-ES": "Constancia", "ca": "Constància" },
+      "description": { "en-US": "Play 100 games.", "es-ES": "Juega 100 partidas.", "ca": "Juga 100 partides." },
+      "icon": { "group": "game", "art": "play", "text": "100" }
+    }
+  ],
+  "leaderboards": [
+    {
+      "key": "CLASSIC",
+      "name": { "en-US": "Classic", "es-ES": "Clásico", "ca": "Clàssic" },
+      "icon": { "group": "classic", "art": "leaderboard", "text": "CLASSIC" }
+    },
+    {
+      "key": "CRYSTAL",
+      "name": { "en-US": "Crystal", "es-ES": "Cristal", "ca": "Cristall" },
+      "icon": { "group": "crystal", "art": "leaderboard", "text": "CRYSTAL" }
+    },
+    {
+      "key": "PUZZLE_EASY",
+      "name": { "en-US": "Puzzle: Easy", "es-ES": "Puzle: fácil", "ca": "Puzle: fàcil" },
+      "icon": { "group": "puzzle", "art": "leaderboard", "text": "EASY" }
+    },
+    {
+      "key": "PUZZLE_NORMAL",
+      "name": { "en-US": "Puzzle: Normal", "es-ES": "Puzle: normal", "ca": "Puzle: normal" },
+      "icon": { "group": "puzzle", "art": "leaderboard", "text": "NORMAL" }
+    },
+    {
+      "key": "PUZZLE_HARD",
+      "name": { "en-US": "Puzzle: Hard", "es-ES": "Puzle: difícil", "ca": "Puzle: difícil" },
+      "icon": { "group": "puzzle", "art": "leaderboard", "text": "HARD" }
+    },
+    {
+      "key": "PUZZLES_SOLVED",
+      "name": { "en-US": "Puzzles Solved", "es-ES": "Puzles resueltos", "ca": "Puzles resolts" },
+      "icon": { "group": "puzzle", "art": "leaderboard", "text": "SOLVED" }
+    }
+  ]
+}

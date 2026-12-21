@@ -8,6 +8,8 @@ Games: Odd Blocks Reborn (../oddblocksreborn) and Powder Monkey (../powdermonkey
 - `render.ps1` - renders `src/` into `play/` and `itch/` with headless Edge (Windows only, uses the Bahnschrift font).
 - `play/` - Google Play developer page: rendered images and `developer-page.md` (texts entered by hand).
 - `itch/` - itch.io profile: rendered images and `profile-page.md`.
+- `web/` - rendered images for the games' web versions: `loading-logo.png`, shown while a game loads (each game keeps
+  a copy as `web/damsoft-logo.png`: copy it again when it changes).
 - `docs/` - the website, served by GitHub Pages from this folder. Home page with every game and app, and each game's
   pages under `docs/<game>/` (privacy policy in `docs/<game>/privacy/`).
 
@@ -25,6 +27,9 @@ Games: Odd Blocks Reborn (../oddblocksreborn) and Powder Monkey (../powdermonkey
 - Powder Monkey on Google Play (`com.damsoft.seabattle`): keep the grey "Coming soon" button until the app is in
   DAMSoft's developer account, even if it is already public; then the official badge takes its place.
 - Game icons in `docs/assets/` are copies of each game's 512 px store icon: copy them again when an icon changes.
+- `docs/<game>/play/` is the game's web version, a copy of the game's `web/build/web-dist` (`gradlew :web:webDist` in
+  the game's repo): replace the whole folder with each new version, the same build that goes to itch.io. The home
+  page's "Play in your browser" button opens it in the page's language (`lang.js` adds `?lang=`).
 - When a game comes out on a new store, update the home page (official store badges in two columns with a line
   between: Google Play over Microsoft Store, then Snap Store over itch.io; a grey "Coming soon" button until the game
   is public there) and that game's privacy policy so it covers the new version.

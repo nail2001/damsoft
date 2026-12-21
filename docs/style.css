@@ -60,6 +60,8 @@ a { color: var(--accent); }
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.2rem; border-radius: 0.4rem; background: var(--accent); color: var(--deep); font-weight: 600; text-decoration: none; }
 .button:hover { background: var(--text); }
 .doc .button { color: var(--deep); }
+/* the game in the browser, above its stores */
+.play { display: flex; }
 .steps > li { margin-bottom: 1.4rem; }
 .steps > li::marker { color: var(--accent); font-weight: 600; }
 .steps p { margin: 0.3rem 0 0.7rem; }
@@ -70,7 +72,7 @@ footer .legal { color: #7C869C; font-size: 0.72rem; }
 .game footer { padding: 0.9rem 0 0; }
 /* cards side by side share their rows, so their badges and footers line up */
 @supports (grid-template-rows: subgrid) {
-  .game { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+  .game { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
 }
 
 /* documents such as privacy policies */

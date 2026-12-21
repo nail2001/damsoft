@@ -1,0 +1,1874 @@
+
+light.png
+size: 4096, 2048
+format: RGBA8888
+filter: MipMapLinearLinear, Linear
+repeat: none
+block
+  rotate: false
+  xy: 1805, 625
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-crystal
+  rotate: false
+  xy: 1873, 873
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-gravity
+  rotate: false
+  xy: 1385, 629
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p0
+  rotate: false
+  xy: 1873, 749
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p1
+  rotate: false
+  xy: 2885, 824
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p10
+  rotate: false
+  xy: 1006, 6
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p11
+  rotate: false
+  xy: 1446, 481
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p2
+  rotate: false
+  xy: 1570, 481
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p3
+  rotate: false
+  xy: 1694, 481
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p4
+  rotate: false
+  xy: 1446, 357
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p5
+  rotate: false
+  xy: 1570, 357
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p6
+  rotate: false
+  xy: 1694, 357
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p7
+  rotate: false
+  xy: 1398, 233
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p8
+  rotate: false
+  xy: 1522, 233
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-p9
+  rotate: false
+  xy: 1646, 233
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-plain
+  rotate: false
+  xy: 1398, 109
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-shadow
+  rotate: false
+  xy: 1522, 109
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+block-special
+  rotate: false
+  xy: 1646, 109
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+board-tile
+  rotate: false
+  xy: 1818, 501
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+box
+  rotate: false
+  xy: 2986, 948
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+btn-achievements
+  rotate: false
+  xy: 3010, 1795
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-back
+  rotate: false
+  xy: 1006, 374
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-help
+  rotate: false
+  xy: 1385, 753
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-keys
+  rotate: false
+  xy: 3010, 1551
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-language
+  rotate: false
+  xy: 3254, 1795
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-leader-board
+  rotate: false
+  xy: 1006, 130
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-music-off
+  rotate: false
+  xy: 1629, 753
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-music-on
+  rotate: false
+  xy: 3010, 1307
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-pause
+  rotate: false
+  xy: 3254, 1551
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-play
+  rotate: false
+  xy: 1006, 618
+  size: 375, 375
+  orig: 375, 375
+  offset: 0, 0
+  index: -1
+btn-settings
+  rotate: false
+  xy: 3498, 1795
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-sound-off
+  rotate: false
+  xy: 3254, 1307
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-sound-on
+  rotate: false
+  xy: 3498, 1551
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-stats
+  rotate: false
+  xy: 3742, 1795
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-theme
+  rotate: false
+  xy: 3498, 1307
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-vibrate-off
+  rotate: false
+  xy: 3742, 1551
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-vibrate-on
+  rotate: false
+  xy: 3742, 1307
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+core-bomb
+  rotate: false
+  xy: 1818, 377
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+core-bonus
+  rotate: false
+  xy: 1929, 625
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+core-column
+  rotate: false
+  xy: 1942, 501
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+core-gravity
+  rotate: false
+  xy: 1942, 377
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+core-line
+  rotate: false
+  xy: 3254, 987
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+core-lucky
+  rotate: false
+  xy: 3378, 987
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+core-piece
+  rotate: false
+  xy: 3502, 987
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+core-slow
+  rotate: false
+  xy: 3626, 987
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+font-button
+  rotate: false
+  xy: 2006, 1144
+  size: 1000, 891
+  orig: 1000, 891
+  offset: 0, 0
+  index: -1
+font-default
+  rotate: false
+  xy: 2, 55
+  size: 1000, 938
+  orig: 1000, 938
+  offset: 0, 0
+  index: -1
+font-title
+  rotate: false
+  xy: 2, 997
+  size: 2000, 1038
+  orig: 2000, 1038
+  offset: 0, 0
+  index: -1
+frame
+  rotate: false
+  xy: 1894, 5
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-bomb
+  rotate: false
+  xy: 3750, 987
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-bonus
+  rotate: false
+  xy: 3874, 987
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-column
+  rotate: false
+  xy: 1770, 233
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-crystal
+  rotate: false
+  xy: 1770, 109
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-default
+  rotate: false
+  xy: 1894, 253
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-gravity
+  rotate: false
+  xy: 1894, 129
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-line
+  rotate: false
+  xy: 2018, 253
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-lucky
+  rotate: false
+  xy: 2018, 129
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-piece
+  rotate: false
+  xy: 1206, 2
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+frame-slow
+  rotate: false
+  xy: 2885, 700
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+lock
+  rotate: false
+  xy: 3986, 1963
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+mini-block
+  rotate: false
+  xy: 1398, 388
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-bomb
+  rotate: false
+  xy: 1130, 20
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-bonus
+  rotate: false
+  xy: 3986, 1321
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-column
+  rotate: false
+  xy: 2142, 343
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-crystal
+  rotate: false
+  xy: 2142, 22
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-gravity
+  rotate: false
+  xy: 3214, 1029
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-line
+  rotate: false
+  xy: 4062, 2005
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-lucky
+  rotate: false
+  xy: 2986, 953
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-piece
+  rotate: false
+  xy: 938, 21
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+mini-slow
+  rotate: false
+  xy: 972, 21
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+outline-bomb
+  rotate: false
+  xy: 1250, 274
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-bonus
+  rotate: false
+  xy: 1250, 126
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-column
+  rotate: false
+  xy: 1509, 605
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-crystal
+  rotate: false
+  xy: 1657, 605
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-default
+  rotate: false
+  xy: 1997, 800
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-gravity
+  rotate: false
+  xy: 2145, 800
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-line
+  rotate: false
+  xy: 2293, 800
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-lucky
+  rotate: false
+  xy: 2441, 800
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-piece
+  rotate: false
+  xy: 2589, 800
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+outline-slow
+  rotate: false
+  xy: 2737, 800
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+panel-bomb
+  rotate: false
+  xy: 2018, 5
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-bonus
+  rotate: false
+  xy: 2053, 625
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-column
+  rotate: false
+  xy: 2066, 501
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-crystal
+  rotate: false
+  xy: 2066, 377
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-default
+  rotate: false
+  xy: 2177, 676
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-frame
+  rotate: false
+  xy: 2301, 676
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-gravity
+  rotate: false
+  xy: 2425, 676
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-line
+  rotate: false
+  xy: 2549, 676
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-lucky
+  rotate: false
+  xy: 2673, 676
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-off
+  rotate: false
+  xy: 2190, 552
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-piece
+  rotate: false
+  xy: 2190, 428
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+panel-slow
+  rotate: false
+  xy: 2190, 304
+  size: 120, 120
+  split: 42, 42, 42, 42
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+ring-bomb
+  rotate: false
+  xy: 3254, 1111
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-bonus
+  rotate: false
+  xy: 3450, 1111
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-column
+  rotate: false
+  xy: 3646, 1111
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-crystal
+  rotate: false
+  xy: 2006, 948
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-default
+  rotate: false
+  xy: 2202, 948
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-gravity
+  rotate: false
+  xy: 2398, 948
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-line
+  rotate: false
+  xy: 2594, 948
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-lucky
+  rotate: false
+  xy: 2790, 948
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-piece
+  rotate: false
+  xy: 3842, 1111
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+ring-slow
+  rotate: false
+  xy: 1250, 422
+  size: 192, 192
+  orig: 192, 192
+  offset: 0, 0
+  index: -1
+segment-bomb
+  rotate: false
+  xy: 1130, 54
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-bonus
+  rotate: false
+  xy: 3986, 1887
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-column
+  rotate: false
+  xy: 3986, 1811
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-crystal
+  rotate: false
+  xy: 3986, 1735
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-default
+  rotate: false
+  xy: 3986, 1659
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-gravity
+  rotate: false
+  xy: 3986, 1583
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-line
+  rotate: false
+  xy: 3986, 1507
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-lucky
+  rotate: false
+  xy: 3986, 1431
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-bomb
+  rotate: false
+  xy: 3986, 1355
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-bonus
+  rotate: false
+  xy: 2797, 724
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-column
+  rotate: false
+  xy: 2986, 987
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-crystal
+  rotate: false
+  xy: 3062, 987
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-default
+  rotate: false
+  xy: 3138, 987
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-gravity
+  rotate: false
+  xy: 2266, 228
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-line
+  rotate: false
+  xy: 2266, 152
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-lucky
+  rotate: false
+  xy: 2266, 76
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-piece
+  rotate: false
+  xy: 2797, 648
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-off-slow
+  rotate: false
+  xy: 3998, 1035
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-piece
+  rotate: false
+  xy: 3998, 959
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+segment-slow
+  rotate: false
+  xy: 2873, 624
+  size: 72, 72
+  split: 24, 24, 24, 24
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+spark-bomb
+  rotate: false
+  xy: 2, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-bonus
+  rotate: false
+  xy: 1330, 74
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-column
+  rotate: false
+  xy: 2949, 648
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-crystal
+  rotate: false
+  xy: 54, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-default
+  rotate: false
+  xy: 1330, 22
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-gravity
+  rotate: false
+  xy: 106, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-line
+  rotate: false
+  xy: 158, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-lucky
+  rotate: false
+  xy: 210, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p0
+  rotate: false
+  xy: 262, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p1
+  rotate: false
+  xy: 314, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p10
+  rotate: false
+  xy: 366, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p11
+  rotate: false
+  xy: 418, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p2
+  rotate: false
+  xy: 470, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-slow
+  rotate: false
+  xy: 470, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p3
+  rotate: false
+  xy: 522, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p4
+  rotate: false
+  xy: 574, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p5
+  rotate: false
+  xy: 626, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p6
+  rotate: false
+  xy: 678, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p7
+  rotate: false
+  xy: 730, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p8
+  rotate: false
+  xy: 782, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-p9
+  rotate: false
+  xy: 834, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+spark-piece
+  rotate: false
+  xy: 886, 3
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 2142, 56
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+star-off
+  rotate: false
+  xy: 2142, 180
+  size: 120, 120
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+touch
+  rotate: false
+  xy: 3010, 1063
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+
+light2.png
+size: 2048, 2048
+format: RGBA8888
+filter: MipMapLinearLinear, Linear
+repeat: none
+badge-against_the_clock
+  rotate: false
+  xy: 2, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-awesome_player
+  rotate: false
+  xy: 2, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-beat_the_clock
+  rotate: false
+  xy: 210, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-bedrock
+  rotate: false
+  xy: 2, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-blasting_through
+  rotate: false
+  xy: 210, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-boom
+  rotate: false
+  xy: 418, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-chain_reaction
+  rotate: false
+  xy: 2, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-classic
+  rotate: false
+  xy: 210, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-close_call
+  rotate: false
+  xy: 418, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-collector
+  rotate: false
+  xy: 626, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-crystal
+  rotate: false
+  xy: 2, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-crystal_clear
+  rotate: false
+  xy: 210, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-crystal_hoard
+  rotate: false
+  xy: 418, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-crystal_miner
+  rotate: false
+  xy: 626, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-curious
+  rotate: false
+  xy: 834, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-dazzling
+  rotate: false
+  xy: 2, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-dedicated
+  rotate: false
+  xy: 210, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-deep_down
+  rotate: false
+  xy: 418, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-demolition
+  rotate: false
+  xy: 626, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-digging_deeper
+  rotate: false
+  xy: 834, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-double
+  rotate: false
+  xy: 1042, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-easy_stars
+  rotate: false
+  xy: 2, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-expert_player
+  rotate: false
+  xy: 210, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-explorer
+  rotate: false
+  xy: 418, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-feeling_lucky
+  rotate: false
+  xy: 626, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-first_crack
+  rotate: false
+  xy: 834, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-first_fit
+  rotate: false
+  xy: 1042, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-first_line
+  rotate: false
+  xy: 1250, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-full_hand
+  rotate: false
+  xy: 2, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-getting_serious
+  rotate: false
+  xy: 210, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-good_player
+  rotate: false
+  xy: 418, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-hard_case
+  rotate: false
+  xy: 626, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-hard_stars
+  rotate: false
+  xy: 834, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-high_scorer
+  rotate: false
+  xy: 1042, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-legend
+  rotate: false
+  xy: 1250, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-lightning
+  rotate: false
+  xy: 1458, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-line_collector
+  rotate: false
+  xy: 2, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-neat_work
+  rotate: false
+  xy: 210, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-no_help_needed
+  rotate: false
+  xy: 418, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-normal_stars
+  rotate: false
+  xy: 626, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-against_the_clock
+  rotate: false
+  xy: 834, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-awesome_player
+  rotate: false
+  xy: 1042, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-beat_the_clock
+  rotate: false
+  xy: 1250, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-bedrock
+  rotate: false
+  xy: 1458, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-blasting_through
+  rotate: false
+  xy: 1666, 1666
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-boom
+  rotate: false
+  xy: 210, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-chain_reaction
+  rotate: false
+  xy: 418, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-classic
+  rotate: false
+  xy: 626, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-close_call
+  rotate: false
+  xy: 834, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-collector
+  rotate: false
+  xy: 1042, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-crystal
+  rotate: false
+  xy: 1250, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-crystal_clear
+  rotate: false
+  xy: 1458, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-crystal_hoard
+  rotate: false
+  xy: 1666, 1458
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-crystal_miner
+  rotate: false
+  xy: 418, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-curious
+  rotate: false
+  xy: 626, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-dazzling
+  rotate: false
+  xy: 834, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-dedicated
+  rotate: false
+  xy: 1042, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-deep_down
+  rotate: false
+  xy: 1250, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-demolition
+  rotate: false
+  xy: 1458, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-digging_deeper
+  rotate: false
+  xy: 1666, 1250
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-double
+  rotate: false
+  xy: 626, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-easy_stars
+  rotate: false
+  xy: 834, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-expert_player
+  rotate: false
+  xy: 1042, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-explorer
+  rotate: false
+  xy: 1250, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-feeling_lucky
+  rotate: false
+  xy: 1458, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-first_crack
+  rotate: false
+  xy: 1666, 1042
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-first_fit
+  rotate: false
+  xy: 834, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-first_line
+  rotate: false
+  xy: 1042, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-full_hand
+  rotate: false
+  xy: 1250, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-getting_serious
+  rotate: false
+  xy: 1458, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-good_player
+  rotate: false
+  xy: 1666, 834
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-hard_case
+  rotate: false
+  xy: 1042, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-hard_stars
+  rotate: false
+  xy: 1250, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-high_scorer
+  rotate: false
+  xy: 1458, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-legend
+  rotate: false
+  xy: 1666, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-lightning
+  rotate: false
+  xy: 1250, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-line_collector
+  rotate: false
+  xy: 1458, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-neat_work
+  rotate: false
+  xy: 1666, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-no_help_needed
+  rotate: false
+  xy: 1458, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-normal_stars
+  rotate: false
+  xy: 1666, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-oops
+  rotate: false
+  xy: 1666, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+
+light3.png
+size: 2048, 1024
+format: RGBA8888
+filter: MipMapLinearLinear, Linear
+repeat: none
+badge-off-puzzle_easy
+  rotate: false
+  xy: 2, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-puzzle_fan
+  rotate: false
+  xy: 2, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-puzzle_hard
+  rotate: false
+  xy: 210, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-puzzle_master
+  rotate: false
+  xy: 2, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-puzzle_normal
+  rotate: false
+  xy: 210, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-puzzler
+  rotate: false
+  xy: 418, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-puzzles_solved
+  rotate: false
+  xy: 2, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-quad
+  rotate: false
+  xy: 210, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-rescue
+  rotate: false
+  xy: 418, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-shatter
+  rotate: false
+  xy: 626, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-shining
+  rotate: false
+  xy: 210, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-ten_lines
+  rotate: false
+  xy: 418, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-triple
+  rotate: false
+  xy: 626, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-triple_time
+  rotate: false
+  xy: 834, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-off-warming_up
+  rotate: false
+  xy: 418, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-oops
+  rotate: false
+  xy: 626, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-puzzle_easy
+  rotate: false
+  xy: 834, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-puzzle_fan
+  rotate: false
+  xy: 1042, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-puzzle_hard
+  rotate: false
+  xy: 626, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-puzzle_master
+  rotate: false
+  xy: 834, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-puzzle_normal
+  rotate: false
+  xy: 1042, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-puzzler
+  rotate: false
+  xy: 1250, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-puzzles_solved
+  rotate: false
+  xy: 834, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-quad
+  rotate: false
+  xy: 1042, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-rescue
+  rotate: false
+  xy: 1250, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-shatter
+  rotate: false
+  xy: 1458, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-shining
+  rotate: false
+  xy: 1042, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-ten_lines
+  rotate: false
+  xy: 1250, 210
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-triple
+  rotate: false
+  xy: 1458, 418
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-triple_time
+  rotate: false
+  xy: 1666, 626
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+badge-warming_up
+  rotate: false
+  xy: 1250, 2
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1

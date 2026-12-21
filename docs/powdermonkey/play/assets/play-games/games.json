@@ -1,0 +1,425 @@
+{
+  "_comment": [
+    "Powder Monkey's Play Games achievements and leaderboards, in English, Spanish and Catalan: gradlew android:syncPlayGames makes Play match this file.",
+    "Keys are the game's names for them (Achievement and Leaderboard in core): never rename one that is in Play. Order is Play's order.",
+    "steps: an incremental achievement, its progress shown in Play. order: whether fewer (shots) or more (a streak) is better.",
+    "Total points: 855 of the 1000 Play allows."
+  ],
+  "achievements": [
+    {
+      "key": "FIRST_SINK",
+      "points": 5,
+      "name": {
+        "en-US": "Down She Goes",
+        "es-ES": "¡A pique!",
+        "ca": "A fons!"
+      },
+      "description": {
+        "en-US": "Sink your first enemy ship.",
+        "es-ES": "Hunde tu primer barco enemigo.",
+        "ca": "Enfonsa el teu primer vaixell enemic."
+      }
+    },
+    {
+      "key": "FIRST_WIN",
+      "points": 10,
+      "name": {
+        "en-US": "Victory at Sea",
+        "es-ES": "Victoria en el mar",
+        "ca": "Victòria al mar"
+      },
+      "description": {
+        "en-US": "Win your first battle against the computer.",
+        "es-ES": "Gana tu primera batalla contra el ordenador.",
+        "ca": "Guanya la teva primera batalla contra l'ordinador."
+      }
+    },
+    {
+      "key": "BEAT_SWABBER",
+      "points": 10,
+      "name": {
+        "en-US": "Swabber Swept",
+        "es-ES": "Grumete vencido",
+        "ca": "Grumet vençut"
+      },
+      "description": {
+        "en-US": "Beat the Swabber.",
+        "es-ES": "Vence al Grumete.",
+        "ca": "Venç el Grumet."
+      }
+    },
+    {
+      "key": "BEAT_LOOKOUT",
+      "points": 20,
+      "name": {
+        "en-US": "Lookout Outwitted",
+        "es-ES": "Vigía burlado",
+        "ca": "Vigia enganyat"
+      },
+      "description": {
+        "en-US": "Beat the Lookout.",
+        "es-ES": "Vence al Vigía.",
+        "ca": "Venç el Vigia."
+      }
+    },
+    {
+      "key": "BEAT_CAPTAIN",
+      "points": 50,
+      "name": {
+        "en-US": "Captain Defeated",
+        "es-ES": "Capitán derrotado",
+        "ca": "Capità derrotat"
+      },
+      "description": {
+        "en-US": "Beat the Captain.",
+        "es-ES": "Vence al Capitán.",
+        "ca": "Venç el Capità."
+      }
+    },
+    {
+      "key": "SHARPSHOOTER",
+      "points": 30,
+      "name": {
+        "en-US": "Sharpshooter",
+        "es-ES": "Tirador certero",
+        "ca": "Tirador certer"
+      },
+      "description": {
+        "en-US": "Win with 3 stars.",
+        "es-ES": "Gana con 3 estrellas.",
+        "ca": "Guanya amb 3 estrelles."
+      }
+    },
+    {
+      "key": "MASTER_GUNNER",
+      "points": 100,
+      "name": {
+        "en-US": "Master Gunner",
+        "es-ES": "Maestro artillero",
+        "ca": "Mestre artiller"
+      },
+      "description": {
+        "en-US": "Win with 3 stars against the Captain.",
+        "es-ES": "Gana con 3 estrellas contra el Capitán.",
+        "ca": "Guanya amb 3 estrelles contra el Capità."
+      }
+    },
+    {
+      "key": "UNTOUCHED",
+      "points": 60,
+      "name": {
+        "en-US": "Untouched",
+        "es-ES": "Intacto",
+        "ca": "Intacte"
+      },
+      "description": {
+        "en-US": "Win without losing a single ship.",
+        "es-ES": "Gana sin perder ni un barco.",
+        "ca": "Guanya sense perdre cap vaixell."
+      }
+    },
+    {
+      "key": "CLOSE_CALL",
+      "points": 30,
+      "name": {
+        "en-US": "Close Call",
+        "es-ES": "Por los pelos",
+        "ca": "Pels pèls"
+      },
+      "description": {
+        "en-US": "Win with only one ship of your own still afloat.",
+        "es-ES": "Gana con un solo barco tuyo a flote.",
+        "ca": "Guanya amb només un vaixell teu a flot."
+      }
+    },
+    {
+      "key": "JOLLY_ROGER",
+      "points": 10,
+      "name": {
+        "en-US": "Jolly Roger",
+        "es-ES": "Bandera pirata",
+        "ca": "Bandera pirata"
+      },
+      "description": {
+        "en-US": "Win as the Pirates.",
+        "es-ES": "Gana con los Piratas.",
+        "ca": "Guanya amb els Pirates."
+      }
+    },
+    {
+      "key": "FOR_THE_CROWN",
+      "points": 10,
+      "name": {
+        "en-US": "For the Crown",
+        "es-ES": "Por la Corona",
+        "ca": "Per la Corona"
+      },
+      "description": {
+        "en-US": "Win as the Navy.",
+        "es-ES": "Gana con la Armada.",
+        "ca": "Guanya amb l'Armada."
+      }
+    },
+    {
+      "key": "ON_A_ROLL",
+      "points": 20,
+      "name": {
+        "en-US": "On a Roll",
+        "es-ES": "En racha",
+        "ca": "En ratxa"
+      },
+      "description": {
+        "en-US": "Win 3 battles in a row against the computer.",
+        "es-ES": "Gana 3 batallas seguidas contra el ordenador.",
+        "ca": "Guanya 3 batalles seguides contra l'ordinador."
+      }
+    },
+    {
+      "key": "UNSTOPPABLE",
+      "points": 100,
+      "name": {
+        "en-US": "Unstoppable",
+        "es-ES": "Imparable",
+        "ca": "Imparable"
+      },
+      "description": {
+        "en-US": "Win 10 battles in a row against the computer.",
+        "es-ES": "Gana 10 batallas seguidas contra el ordenador.",
+        "ca": "Guanya 10 batalles seguides contra l'ordinador."
+      }
+    },
+    {
+      "key": "SEASONED_SAILOR",
+      "points": 30,
+      "steps": 10,
+      "name": {
+        "en-US": "Seasoned Sailor",
+        "es-ES": "Marinero curtido",
+        "ca": "Mariner curtit"
+      },
+      "description": {
+        "en-US": "Win 10 battles.",
+        "es-ES": "Gana 10 batallas.",
+        "ca": "Guanya 10 batalles."
+      }
+    },
+    {
+      "key": "SEA_LEGEND",
+      "points": 100,
+      "steps": 50,
+      "name": {
+        "en-US": "Sea Legend",
+        "es-ES": "Leyenda de los mares",
+        "ca": "Llegenda dels mars"
+      },
+      "description": {
+        "en-US": "Win 50 battles.",
+        "es-ES": "Gana 50 batallas.",
+        "ca": "Guanya 50 batalles."
+      }
+    },
+    {
+      "key": "FLEET_BREAKER",
+      "points": 60,
+      "steps": 100,
+      "name": {
+        "en-US": "Fleet Breaker",
+        "es-ES": "Rompeflotas",
+        "ca": "Trencaflotes"
+      },
+      "description": {
+        "en-US": "Sink 100 enemy ships.",
+        "es-ES": "Hunde 100 barcos enemigos.",
+        "ca": "Enfonsa 100 vaixells enemics."
+      }
+    },
+    {
+      "key": "KABOOM",
+      "points": 20,
+      "name": {
+        "en-US": "Kaboom",
+        "es-ES": "¡Bum!",
+        "ca": "Bum!"
+      },
+      "description": {
+        "en-US": "Sink a ship with a Powder Keg.",
+        "es-ES": "Hunde un barco con un Barril de Pólvora.",
+        "ca": "Enfonsa un vaixell amb un Barril de Pólvora."
+      }
+    },
+    {
+      "key": "EAGLE_EYE",
+      "points": 20,
+      "name": {
+        "en-US": "Eagle Eye",
+        "es-ES": "Ojo de águila",
+        "ca": "Ull d'àguila"
+      },
+      "description": {
+        "en-US": "Spot 3 ship squares with one look through the Spyglass.",
+        "es-ES": "Descubre 3 casillas de barco con una sola mirada del Catalejo.",
+        "ca": "Descobreix 3 caselles de vaixell amb una sola mirada de l'Ullera."
+      }
+    },
+    {
+      "key": "CHAINED_UP",
+      "points": 20,
+      "name": {
+        "en-US": "Chained Up",
+        "es-ES": "Encadenados",
+        "ca": "Encadenats"
+      },
+      "description": {
+        "en-US": "Hit 3 squares with one Chain Shot.",
+        "es-ES": "Acierta 3 casillas con una Bala Encadenada.",
+        "ca": "Encerta 3 caselles amb una Bala Encadenada."
+      }
+    },
+    {
+      "key": "FULL_BROADSIDE",
+      "points": 20,
+      "name": {
+        "en-US": "Full Broadside",
+        "es-ES": "Andanada completa",
+        "ca": "Andanada completa"
+      },
+      "description": {
+        "en-US": "Hit 3 squares with one Broadside.",
+        "es-ES": "Acierta 3 casillas con una Andanada.",
+        "ca": "Encerta 3 caselles amb una Andanada."
+      }
+    },
+    {
+      "key": "LUCK_OF_THE_DEVIL",
+      "points": 20,
+      "name": {
+        "en-US": "Luck of the Devil",
+        "es-ES": "Suerte del diablo",
+        "ca": "Sort del diable"
+      },
+      "description": {
+        "en-US": "Make Lucky Streak's free shot hit too.",
+        "es-ES": "Haz que el disparo gratis de la Racha de Suerte también acierte.",
+        "ca": "Fes que el tret gratuït de la Ratxa de Sort també encerti."
+      }
+    },
+    {
+      "key": "STEADY_HAND",
+      "points": 20,
+      "name": {
+        "en-US": "Steady Hand",
+        "es-ES": "Mano firme",
+        "ca": "Mà ferma"
+      },
+      "description": {
+        "en-US": "Make Steady Aim's free shot hit.",
+        "es-ES": "Haz que el disparo gratis del Pulso Firme acierte.",
+        "ca": "Fes que el tret gratuït del Pols Ferm encerti."
+      }
+    },
+    {
+      "key": "SALVO",
+      "points": 20,
+      "name": {
+        "en-US": "Salvo!",
+        "es-ES": "¡Salva!",
+        "ca": "Salva!"
+      },
+      "description": {
+        "en-US": "Win a battle with salvo on.",
+        "es-ES": "Gana una batalla con la salva activada.",
+        "ca": "Guanya una batalla amb la salva activada."
+      }
+    },
+    {
+      "key": "DAILY_ORDERS",
+      "points": 10,
+      "name": {
+        "en-US": "Daily Orders",
+        "es-ES": "Órdenes del día",
+        "ca": "Ordres del dia"
+      },
+      "description": {
+        "en-US": "Finish a daily challenge.",
+        "es-ES": "Completa un reto diario.",
+        "ca": "Completa un repte diari."
+      }
+    },
+    {
+      "key": "A_WEEK_AT_SEA",
+      "points": 50,
+      "steps": 7,
+      "name": {
+        "en-US": "A Week at Sea",
+        "es-ES": "Una semana en el mar",
+        "ca": "Una setmana al mar"
+      },
+      "description": {
+        "en-US": "Finish 7 daily challenges.",
+        "es-ES": "Completa 7 retos diarios.",
+        "ca": "Completa 7 reptes diaris."
+      }
+    },
+    {
+      "key": "SHIPMATES",
+      "points": 10,
+      "name": {
+        "en-US": "Shipmates",
+        "es-ES": "Compañeros de a bordo",
+        "ca": "Companys de bord"
+      },
+      "description": {
+        "en-US": "Finish a game with a friend on this phone.",
+        "es-ES": "Termina una partida con un amigo en este móvil.",
+        "ca": "Acaba una partida amb un amic en aquest mòbil."
+      }
+    }
+  ],
+  "leaderboards": [
+    {
+      "key": "FEWEST_SHOTS_EASY",
+      "order": "SMALLER_IS_BETTER",
+      "name": {
+        "en-US": "Fewest shots: Swabber",
+        "es-ES": "Menos disparos: Grumete",
+        "ca": "Menys trets: Grumet"
+      }
+    },
+    {
+      "key": "FEWEST_SHOTS_NORMAL",
+      "order": "SMALLER_IS_BETTER",
+      "name": {
+        "en-US": "Fewest shots: Lookout",
+        "es-ES": "Menos disparos: Vigía",
+        "ca": "Menys trets: Vigia"
+      }
+    },
+    {
+      "key": "FEWEST_SHOTS_HARD",
+      "order": "SMALLER_IS_BETTER",
+      "name": {
+        "en-US": "Fewest shots: Captain",
+        "es-ES": "Menos disparos: Capitán",
+        "ca": "Menys trets: Capità"
+      }
+    },
+    {
+      "key": "WIN_STREAK",
+      "order": "LARGER_IS_BETTER",
+      "name": {
+        "en-US": "Longest win streak",
+        "es-ES": "Racha de victorias más larga",
+        "ca": "Ratxa de victòries més llarga"
+      }
+    },
+    {
+      "key": "DAILY",
+      "order": "SMALLER_IS_BETTER",
+      "name": {
+        "en-US": "Daily challenge",
+        "es-ES": "Reto diario",
+        "ca": "Repte diari"
+      }
+    }
+  ]
+}
