@@ -1,7 +1,7 @@
 # DAMSoft brand and website
 
 DAMSoft makes games and apps. It presents itself as a brand only: no personal name anywhere.
-Games: Odd Blocks Reborn (../oddblocksreborn) and Powder Monkey (../powdermonkey).
+Games: Odd Blocks Reborn (../oddblocksreborn), Powder Monkey (../powdermonkey) and Space Magpie (../spacemagpie).
 
 ## What is here
 - `src/` - brand images as SVG in HTML pages (icon, Play header, itch.io background and banner) and `style.css`.
@@ -26,6 +26,7 @@ Games: Odd Blocks Reborn (../oddblocksreborn) and Powder Monkey (../powdermonkey
 - Keep `docs/google0c0b8105a28638be.html`: Google uses it to check who owns the site.
 - Powder Monkey on Google Play (`com.damsoft.seabattle`): keep the grey "Coming soon" button until the app is in
   DAMSoft's developer account, even if it is already public; then the official badge takes its place.
+  The same goes for Space Magpie (`com.damsoft.spacemagpie`).
 - Game icons in `docs/assets/` are copies of each game's 512 px store icon: copy them again when an icon changes.
 - `docs/<game>/play/` is the game's web version, a copy of the game's `web/build/web-dist` (`gradlew :web:webDist` in
   the game's repo): replace the whole folder with each new version, the same build that goes to itch.io. The home
