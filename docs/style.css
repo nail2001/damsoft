@@ -19,6 +19,8 @@ body.home {
 }
 a { color: var(--accent); }
 .wrap { max-width: 56rem; margin: 0 auto; padding: 0 1.25rem; }
+/* room for three games side by side, with their badges at full size */
+.home .wrap { max-width: 74rem; }
 
 /* header: the mark and the name */
 .brand { display: flex; align-items: center; gap: 1rem; padding: 2.5rem 0 1rem; text-decoration: none; color: var(--text); }
@@ -37,7 +39,7 @@ a { color: var(--accent); }
 .hero .rule { width: 4.5rem; height: 0.3rem; border-radius: 1rem; background: var(--accent); margin: 1.4rem 0; }
 .hero p { color: var(--soft); font-size: 1.15rem; max-width: 34rem; margin: 0; }
 .kicker { color: var(--soft); letter-spacing: 0.2em; font-size: 0.85rem; text-transform: uppercase; margin-bottom: 1rem; }
-.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.25rem; padding-bottom: 3rem; }
 .game { background: var(--card); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.4rem; display: flex; flex-direction: column; gap: 0.9rem; }
 .game header { display: flex; gap: 1rem; align-items: center; }
 .game header img { width: 4.5rem; height: 4.5rem; border-radius: 1rem; }
