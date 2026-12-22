@@ -4,44 +4,116 @@ size: 2048, 2048
 format: RGBA8888
 filter: Linear, Linear
 repeat: none
+badge-a_week_at_sea
+  rotate: false
+  xy: 1566, 1640
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+badge-beat_captain
+  rotate: false
+  xy: 1566, 1456
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+badge-beat_lookout
+  rotate: false
+  xy: 1566, 1272
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+badge-beat_swabber
+  rotate: false
+  xy: 1566, 1088
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
 circle
   rotate: false
-  xy: 1910, 1915
+  xy: 1914, 290
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
+holiday-board-snow
+  rotate: false
+  xy: 526, 87
+  size: 760, 64
+  split: 130, 130, 0, 0
+  orig: 760, 64
+  offset: 0, 0
+  index: -1
+holiday-cheer-navy-snow
+  rotate: false
+  xy: 1286, 673
+  size: 416, 130
+  orig: 416, 130
+  offset: 0, 0
+  index: -1
+holiday-flake
+  rotate: false
+  xy: 518, 2
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+holiday-frame-snow
+  rotate: false
+  xy: 2, 10
+  size: 512, 40
+  split: 60, 60, 0, 0
+  orig: 512, 40
+  offset: 0, 0
+  index: -1
+holiday-hat
+  rotate: false
+  xy: 1779, 1826
+  size: 240, 220
+  orig: 240, 220
+  offset: 0, 0
+  index: -1
+holiday-hat-hanging
+  rotate: false
+  xy: 1779, 1602
+  size: 240, 220
+  orig: 240, 220
+  offset: 0, 0
+  index: -1
 menu-badge-achievements
   rotate: false
-  xy: 526, 1628
+  xy: 1779, 830
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 menu-badge-help
   rotate: false
-  xy: 1186, 1423
+  xy: 1779, 626
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 menu-badge-leaderboards
   rotate: false
-  xy: 1635, 660
+  xy: 1779, 422
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 menu-badge-settings
   rotate: false
-  xy: 1839, 660
+  xy: 1710, 218
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 menu-board
   rotate: false
-  xy: 2, 1832
+  xy: 526, 155
   size: 760, 211
   split: 130, 130, 0, 0
   orig: 760, 211
@@ -49,261 +121,212 @@ menu-board
   index: -1
 menu-cloud-big
   rotate: false
-  xy: 2, 1516
+  xy: 2, 54
   size: 520, 312
   orig: 520, 312
   offset: 0, 0
   index: -1
 menu-cloud-long
   rotate: false
-  xy: 526, 1401
+  xy: 1262, 1824
   size: 500, 222
   orig: 500, 222
   offset: 0, 0
   index: -1
 menu-cloud-small
   rotate: false
-  xy: 1390, 1431
+  xy: 1779, 1406
   size: 260, 192
   orig: 260, 192
   offset: 0, 0
   index: -1
 menu-cloud-tall
   rotate: false
-  xy: 2, 942
+  xy: 842, 494
   size: 440, 292
   orig: 440, 292
   offset: 0, 0
   index: -1
 menu-ship-navy
   rotate: false
-  xy: 1331, 733
+  xy: 1262, 946
   size: 300, 266
   orig: 300, 266
   offset: 0, 0
   index: -1
 menu-ship-pirate
   rotate: false
-  xy: 1654, 1439
+  xy: 1262, 1216
   size: 300, 295
   orig: 300, 295
   offset: 0, 0
   index: -1
 monkey-cheer
   rotate: false
-  xy: 766, 1627
+  xy: 2, 1630
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-cheer-navy
   rotate: false
-  xy: 491, 981
+  xy: 2, 1210
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-climb
   rotate: false
-  xy: 911, 981
+  xy: 2, 790
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-hang
   rotate: false
-  xy: 1186, 1627
+  xy: 2, 370
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-hang-tail
   rotate: false
-  xy: 911, 561
+  xy: 422, 1630
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-jump
   rotate: false
-  xy: 2, 522
+  xy: 422, 1210
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-peek
   rotate: false
-  xy: 422, 522
+  xy: 422, 790
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-peek-navy
   rotate: false
-  xy: 842, 141
+  xy: 422, 370
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-sad
   rotate: false
-  xy: 1262, 141
+  xy: 1290, 206
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-sad-navy
   rotate: false
-  xy: 2, 102
+  xy: 842, 1630
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-sit
   rotate: false
-  xy: 422, 102
+  xy: 842, 1210
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 monkey-sit-navy
   rotate: false
-  xy: 1331, 1003
+  xy: 842, 790
   size: 416, 416
   orig: 416, 416
   offset: 0, 0
   index: -1
 newgame-navy
   rotate: false
-  xy: 1682, 288
+  xy: 1779, 1034
   size: 240, 179
   orig: 240, 179
   offset: 0, 0
   index: -1
 newgame-pirates
   rotate: false
-  xy: 1682, 471
+  xy: 1779, 1217
   size: 240, 185
   orig: 240, 185
   offset: 0, 0
   index: -1
 newgame-tile
   rotate: false
-  xy: 1606, 1738
+  xy: 1262, 1515
   size: 300, 305
   split: 64, 64, 64, 64
   orig: 300, 305
   offset: 0, 0
   index: -1
-ring
-  rotate: false
-  xy: 1910, 1783
-  size: 128, 128
-  orig: 128, 128
-  offset: 0, 0
-  index: -1
 round
   rotate: false
-  xy: 1030, 1435
+  xy: 830, 19
   size: 64, 64
   split: 26, 26, 26, 26
   orig: 64, 64
   offset: 0, 0
   index: -1
-settings-lang-ca
-  rotate: false
-  xy: 1751, 1022
-  size: 204, 144
-  orig: 204, 144
-  offset: 0, 0
-  index: -1
 settings-lang-computer
   rotate: false
-  xy: 1030, 1503
+  xy: 1040, 370
   size: 150, 120
   orig: 150, 120
-  offset: 0, 0
-  index: -1
-settings-lang-phone
-  rotate: false
-  xy: 1878, 164
-  size: 150, 120
-  orig: 150, 120
-  offset: 0, 0
-  index: -1
-ships-navy-brig
-  rotate: false
-  xy: 1635, 864
-  size: 291, 135
-  orig: 291, 135
-  offset: 0, 0
-  index: -1
-ships-navy-frigate
-  rotate: false
-  xy: 1262, 2
-  size: 388, 135
-  orig: 388, 135
   offset: 0, 0
   index: -1
 ships-navy-man-of-war
   rotate: false
-  xy: 2, 1377
+  xy: 1290, 16
   size: 485, 135
   orig: 485, 135
   offset: 0, 0
   index: -1
-ships-navy-schooner
+ships-navy-sloop
   rotate: false
-  xy: 1751, 1170
-  size: 291, 126
-  orig: 291, 126
-  offset: 0, 0
-  index: -1
-ships-pirate-brig
-  rotate: false
-  xy: 1331, 594
-  size: 291, 135
-  orig: 291, 135
-  offset: 0, 0
-  index: -1
-ships-pirate-frigate
-  rotate: false
-  xy: 842, 2
-  size: 388, 135
-  orig: 388, 135
+  xy: 842, 385
+  size: 194, 105
+  orig: 194, 105
   offset: 0, 0
   index: -1
 ships-pirate-man-of-war
   rotate: false
-  xy: 2, 1238
+  xy: 1262, 807
   size: 485, 135
   orig: 485, 135
   offset: 0, 0
   index: -1
-ships-pirate-schooner
+ships-pirate-sloop
   rotate: false
-  xy: 1751, 1300
-  size: 291, 135
-  orig: 291, 135
+  xy: 1566, 952
+  size: 194, 132
+  orig: 194, 132
   offset: 0, 0
   index: -1
 square
   rotate: false
-  xy: 730, 1820
+  xy: 570, 4
   size: 8, 8
   orig: 8, 8
   offset: 0, 0
   index: -1
 star
   rotate: false
-  xy: 1682, 92
+  xy: 1779, 22
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 wave
   rotate: false
-  xy: 2, 34
+  xy: 570, 19
   size: 256, 64
   orig: 256, 64
   offset: 0, 0
@@ -314,465 +337,507 @@ size: 2048, 2048
 format: RGBA8888
 filter: Linear, Linear
 repeat: none
-badge-a_week_at_sea
-  rotate: false
-  xy: 2, 1842
-  size: 180, 180
-  orig: 180, 180
-  offset: 0, 0
-  index: -1
-badge-beat_captain
-  rotate: false
-  xy: 2, 1658
-  size: 180, 180
-  orig: 180, 180
-  offset: 0, 0
-  index: -1
-badge-beat_lookout
-  rotate: false
-  xy: 186, 1842
-  size: 180, 180
-  orig: 180, 180
-  offset: 0, 0
-  index: -1
-badge-beat_swabber
-  rotate: false
-  xy: 2, 1474
-  size: 180, 180
-  orig: 180, 180
-  offset: 0, 0
-  index: -1
 badge-chained_up
   rotate: false
-  xy: 186, 1658
+  xy: 2, 1145
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-close_call
   rotate: false
-  xy: 370, 1842
+  xy: 2, 961
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-daily
   rotate: false
-  xy: 2, 1290
+  xy: 2, 777
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-daily_orders
   rotate: false
-  xy: 186, 1474
+  xy: 2, 593
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-eagle_eye
   rotate: false
-  xy: 370, 1658
+  xy: 2, 409
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-fewest_shots_easy
   rotate: false
-  xy: 554, 1842
+  xy: 2, 225
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-fewest_shots_hard
   rotate: false
-  xy: 2, 1106
+  xy: 2, 41
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-fewest_shots_normal
   rotate: false
-  xy: 186, 1290
+  xy: 186, 1145
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-first_sink
   rotate: false
-  xy: 370, 1474
+  xy: 186, 961
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-first_win
   rotate: false
-  xy: 554, 1658
+  xy: 186, 777
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-fleet_breaker
   rotate: false
-  xy: 738, 1842
+  xy: 186, 593
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-for_the_crown
   rotate: false
-  xy: 2, 922
+  xy: 186, 409
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-full_broadside
   rotate: false
-  xy: 186, 1106
+  xy: 186, 225
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-jolly_roger
   rotate: false
-  xy: 370, 1290
+  xy: 186, 41
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-kaboom
   rotate: false
-  xy: 554, 1474
+  xy: 297, 1414
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-luck_of_the_devil
   rotate: false
-  xy: 738, 1658
+  xy: 370, 1230
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-master_gunner
   rotate: false
-  xy: 922, 1842
+  xy: 370, 1046
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-on_a_roll
   rotate: false
-  xy: 2, 738
+  xy: 370, 862
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-salvo
   rotate: false
-  xy: 186, 922
+  xy: 370, 678
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-sea_legend
   rotate: false
-  xy: 370, 1106
+  xy: 370, 494
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-seasoned_sailor
   rotate: false
-  xy: 554, 1290
+  xy: 370, 310
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-sharpshooter
   rotate: false
-  xy: 738, 1474
+  xy: 370, 126
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-shipmates
   rotate: false
-  xy: 922, 1658
+  xy: 814, 1682
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-steady_hand
   rotate: false
-  xy: 1106, 1842
+  xy: 998, 1682
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-unstoppable
   rotate: false
-  xy: 2, 554
+  xy: 1182, 1682
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-untouched
   rotate: false
-  xy: 186, 738
+  xy: 1366, 1673
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 badge-win_streak
   rotate: false
-  xy: 370, 922
+  xy: 1550, 1673
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 battle-aim
   rotate: false
-  xy: 554, 1106
+  xy: 1734, 1673
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 battle-broadside
   rotate: false
-  xy: 738, 1290
+  xy: 1550, 1489
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 battle-hit
   rotate: false
-  xy: 922, 1474
+  xy: 481, 1489
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 battle-powder-keg
   rotate: false
-  xy: 1106, 1658
+  xy: 554, 1305
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 battle-splash
   rotate: false
-  xy: 1290, 1842
+  xy: 554, 1121
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 battle-spyglass
   rotate: false
-  xy: 2, 370
+  xy: 554, 937
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 battle-steady-aim
   rotate: false
-  xy: 186, 554
+  xy: 554, 753
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 coach-hand
   rotate: false
-  xy: 370, 738
+  xy: 554, 569
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
+holiday-sad-navy-snow
+  rotate: false
+  xy: 2, 1871
+  size: 416, 130
+  orig: 416, 130
+  offset: 0, 0
+  index: -1
+holiday-sit-navy-snow
+  rotate: false
+  xy: 2, 1737
+  size: 416, 130
+  orig: 416, 130
+  offset: 0, 0
+  index: -1
 newgame-back
   rotate: false
-  xy: 554, 922
+  xy: 554, 385
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-captain
   rotate: false
-  xy: 738, 1106
+  xy: 554, 201
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-firepower
   rotate: false
-  xy: 922, 1290
+  xy: 554, 17
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-friend
   rotate: false
-  xy: 1106, 1474
+  xy: 665, 1489
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-lookout
   rotate: false
-  xy: 1290, 1658
+  xy: 849, 1498
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-mark
   rotate: false
-  xy: 1474, 1842
+  xy: 1033, 1498
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-player1
   rotate: false
-  xy: 2, 186
+  xy: 738, 1305
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-player2
   rotate: false
-  xy: 186, 370
+  xy: 738, 1121
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-rule-benders
   rotate: false
-  xy: 370, 554
+  xy: 738, 937
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-salvo
   rotate: false
-  xy: 554, 738
+  xy: 738, 753
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-shapes
   rotate: false
-  xy: 738, 922
+  xy: 738, 569
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-single
   rotate: false
-  xy: 922, 1106
+  xy: 738, 385
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 newgame-swabber
   rotate: false
-  xy: 1106, 1290
+  xy: 738, 201
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 result-calendar
   rotate: false
-  xy: 1290, 1474
+  xy: 738, 17
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 result-shots
   rotate: false
-  xy: 1474, 1658
+  xy: 922, 1314
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 result-star
   rotate: false
-  xy: 1658, 1842
+  xy: 922, 1130
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 result-streak
   rotate: false
-  xy: 1658, 1658
+  xy: 922, 946
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 result-time
   rotate: false
-  xy: 2, 2
+  xy: 922, 762
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
+ring
+  rotate: false
+  xy: 1918, 1725
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+settings-holidays
+  rotate: false
+  xy: 922, 578
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+settings-lang-ca
+  rotate: false
+  xy: 1404, 1857
+  size: 204, 144
+  orig: 204, 144
+  offset: 0, 0
+  index: -1
 settings-lang-en
   rotate: false
-  xy: 1842, 1878
+  xy: 1612, 1857
   size: 204, 144
   orig: 204, 144
   offset: 0, 0
   index: -1
 settings-lang-es
   rotate: false
-  xy: 1842, 1730
+  xy: 1820, 1857
   size: 204, 144
   orig: 204, 144
   offset: 0, 0
   index: -1
+settings-lang-phone
+  rotate: false
+  xy: 370, 2
+  size: 150, 120
+  orig: 150, 120
+  offset: 0, 0
+  index: -1
 settings-music
   rotate: false
-  xy: 186, 186
+  xy: 922, 394
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 settings-sound
   rotate: false
-  xy: 370, 370
+  xy: 922, 210
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 settings-vibration
   rotate: false
-  xy: 554, 554
+  xy: 922, 26
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 setup-clear
   rotate: false
-  xy: 738, 738
+  xy: 1106, 1314
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
 setup-random
   rotate: false
-  xy: 922, 922
+  xy: 1106, 1130
   size: 180, 180
   orig: 180, 180
   offset: 0, 0
   index: -1
-ships-navy-sloop
+ships-navy-brig
   rotate: false
-  xy: 1106, 1181
-  size: 194, 105
-  orig: 194, 105
+  xy: 814, 1866
+  size: 291, 135
+  orig: 291, 135
   offset: 0, 0
   index: -1
-ships-pirate-sloop
+ships-navy-frigate
   rotate: false
-  xy: 1474, 1522
-  size: 194, 132
-  orig: 194, 132
+  xy: 422, 1866
+  size: 388, 135
+  orig: 388, 135
+  offset: 0, 0
+  index: -1
+ships-navy-schooner
+  rotate: false
+  xy: 2, 1329
+  size: 291, 126
+  orig: 291, 126
+  offset: 0, 0
+  index: -1
+ships-pirate-brig
+  rotate: false
+  xy: 2, 1459
+  size: 291, 135
+  orig: 291, 135
+  offset: 0, 0
+  index: -1
+ships-pirate-frigate
+  rotate: false
+  xy: 2, 1598
+  size: 388, 135
+  orig: 388, 135
+  offset: 0, 0
+  index: -1
+ships-pirate-schooner
+  rotate: false
+  xy: 1109, 1866
+  size: 291, 135
+  orig: 291, 135
   offset: 0, 0
   index: -1

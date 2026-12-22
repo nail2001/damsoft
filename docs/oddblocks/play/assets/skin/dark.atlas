@@ -6,343 +6,413 @@ filter: MipMapLinearLinear, Linear
 repeat: none
 block-crystal
   rotate: false
-  xy: 1385, 628
+  xy: 1873, 882
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-gravity
   rotate: false
-  xy: 1873, 872
+  xy: 1006, 15
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p0
   rotate: false
-  xy: 1873, 748
+  xy: 1130, 15
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p1
   rotate: false
-  xy: 3330, 986
+  xy: 1254, 15
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p10
   rotate: false
-  xy: 3454, 986
+  xy: 1378, 15
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p11
   rotate: false
-  xy: 3578, 986
+  xy: 1650, 2
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p2
   rotate: false
-  xy: 3702, 986
+  xy: 1774, 2
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p3
   rotate: false
-  xy: 3826, 986
+  xy: 3966, 752
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p4
   rotate: false
-  xy: 3950, 986
+  xy: 2441, 785
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p5
   rotate: false
-  xy: 1006, 5
+  xy: 2565, 785
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p6
   rotate: false
-  xy: 1130, 5
+  xy: 2689, 785
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p7
   rotate: false
-  xy: 1254, 5
+  xy: 2813, 785
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p8
   rotate: false
-  xy: 3330, 862
+  xy: 1986, 637
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-p9
   rotate: false
-  xy: 3454, 862
+  xy: 2110, 637
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block
   rotate: false
-  xy: 3454, 862
+  xy: 2110, 637
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-plain
   rotate: false
-  xy: 3578, 862
+  xy: 2234, 637
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-shadow
   rotate: false
-  xy: 3702, 862
+  xy: 2358, 637
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 block-special
   rotate: false
-  xy: 3826, 862
+  xy: 2482, 661
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 board-tile
   rotate: false
-  xy: 3950, 862
+  xy: 2606, 661
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 box
   rotate: false
-  xy: 1953, 675
+  xy: 2982, 1148
   size: 1, 1
   orig: 1, 1
   offset: 0, 0
   index: -1
 btn-achievements
   rotate: false
-  xy: 3010, 1794
+  xy: 3010, 1804
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-back
   rotate: false
-  xy: 1006, 373
+  xy: 1006, 383
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-help
   rotate: false
-  xy: 1385, 752
+  xy: 1385, 762
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-holidays-off
+  rotate: false
+  xy: 3010, 1560
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+btn-holidays-on
+  rotate: false
+  xy: 3254, 1804
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-keys
   rotate: false
-  xy: 3010, 1550
+  xy: 1006, 139
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-language
   rotate: false
-  xy: 3254, 1794
+  xy: 1629, 762
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-leader-board
   rotate: false
-  xy: 1006, 129
+  xy: 3010, 1316
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-music-off
   rotate: false
-  xy: 1629, 752
+  xy: 3254, 1560
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-music-on
   rotate: false
-  xy: 3010, 1306
+  xy: 3498, 1804
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-pause
   rotate: false
-  xy: 3254, 1550
+  xy: 3254, 1316
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-play
   rotate: false
-  xy: 1006, 617
+  xy: 1006, 627
   size: 375, 375
   orig: 375, 375
   offset: 0, 0
   index: -1
 btn-settings
   rotate: false
-  xy: 3498, 1794
+  xy: 3498, 1560
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-sound-off
   rotate: false
-  xy: 3254, 1306
+  xy: 3742, 1804
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-sound-on
   rotate: false
-  xy: 3498, 1550
+  xy: 3498, 1316
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-stats
   rotate: false
-  xy: 3742, 1794
+  xy: 3742, 1560
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-theme
   rotate: false
-  xy: 3498, 1306
+  xy: 3742, 1316
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-vibrate-off
   rotate: false
-  xy: 3742, 1550
+  xy: 3010, 1072
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 btn-vibrate-on
   rotate: false
-  xy: 3742, 1306
+  xy: 3254, 1072
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
+bulb-0
+  rotate: false
+  xy: 3986, 1936
+  size: 84, 108
+  orig: 84, 108
+  offset: 0, 0
+  index: -1
+bulb-1
+  rotate: false
+  xy: 1873, 770
+  size: 84, 108
+  orig: 84, 108
+  offset: 0, 0
+  index: -1
+bulb-2
+  rotate: false
+  xy: 3986, 1824
+  size: 84, 108
+  orig: 84, 108
+  offset: 0, 0
+  index: -1
+bulb-3
+  rotate: false
+  xy: 3986, 1712
+  size: 84, 108
+  orig: 84, 108
+  offset: 0, 0
+  index: -1
+bulb-off-0
+  rotate: false
+  xy: 3986, 1600
+  size: 84, 108
+  orig: 84, 108
+  offset: 0, 0
+  index: -1
+bulb-off-1
+  rotate: false
+  xy: 3986, 1488
+  size: 84, 108
+  orig: 84, 108
+  offset: 0, 0
+  index: -1
+bulb-off-2
+  rotate: false
+  xy: 3986, 1376
+  size: 84, 108
+  orig: 84, 108
+  offset: 0, 0
+  index: -1
+bulb-off-3
+  rotate: false
+  xy: 3986, 1264
+  size: 84, 108
+  orig: 84, 108
+  offset: 0, 0
+  index: -1
 core-bomb
   rotate: false
-  xy: 1997, 675
+  xy: 2730, 661
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 core-bonus
   rotate: false
-  xy: 2121, 675
+  xy: 2854, 661
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 core-column
   rotate: false
-  xy: 2245, 675
+  xy: 2978, 704
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 core-gravity
   rotate: false
-  xy: 2369, 675
+  xy: 3102, 704
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 core-line
   rotate: false
-  xy: 2493, 675
+  xy: 1986, 513
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 core-lucky
   rotate: false
-  xy: 2617, 675
+  xy: 2110, 513
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 core-piece
   rotate: false
-  xy: 2741, 675
+  xy: 2234, 513
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 core-slow
   rotate: false
-  xy: 3182, 790
+  xy: 2358, 513
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 font-button
   rotate: false
-  xy: 2006, 1143
+  xy: 2006, 1153
   size: 1000, 891
   orig: 1000, 891
   offset: 0, 0
   index: -1
 font-default
   rotate: false
-  xy: 2, 54
+  xy: 2, 64
   size: 1000, 938
   orig: 1000, 938
   offset: 0, 0
   index: -1
 font-title
   rotate: false
-  xy: 2, 996
+  xy: 2, 1006
   size: 2000, 1038
   orig: 2000, 1038
   offset: 0, 0
   index: -1
 frame
   rotate: false
-  xy: 2449, 551
+  xy: 3722, 604
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -350,7 +420,7 @@ frame
   index: -1
 frame-bomb
   rotate: false
-  xy: 3306, 738
+  xy: 2482, 537
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -358,7 +428,7 @@ frame-bomb
   index: -1
 frame-bonus
   rotate: false
-  xy: 3430, 738
+  xy: 2606, 537
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -366,7 +436,7 @@ frame-bonus
   index: -1
 frame-column
   rotate: false
-  xy: 3554, 738
+  xy: 2730, 537
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -374,7 +444,7 @@ frame-column
   index: -1
 frame-crystal
   rotate: false
-  xy: 3678, 738
+  xy: 2854, 537
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -382,7 +452,7 @@ frame-crystal
   index: -1
 frame-default
   rotate: false
-  xy: 3802, 738
+  xy: 2978, 580
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -390,7 +460,7 @@ frame-default
   index: -1
 frame-gravity
   rotate: false
-  xy: 3926, 738
+  xy: 3102, 580
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -398,7 +468,7 @@ frame-gravity
   index: -1
 frame-line
   rotate: false
-  xy: 1953, 551
+  xy: 3226, 604
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -406,7 +476,7 @@ frame-line
   index: -1
 frame-lucky
   rotate: false
-  xy: 2077, 551
+  xy: 3350, 604
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -414,7 +484,7 @@ frame-lucky
   index: -1
 frame-piece
   rotate: false
-  xy: 2201, 551
+  xy: 3474, 604
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -422,162 +492,218 @@ frame-piece
   index: -1
 frame-slow
   rotate: false
-  xy: 2325, 551
+  xy: 3598, 604
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
   offset: 0, 0
   index: -1
+light-0
+  rotate: false
+  xy: 3986, 1088
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+light-1
+  rotate: false
+  xy: 3846, 528
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+light-2
+  rotate: false
+  xy: 3846, 452
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+light-3
+  rotate: false
+  xy: 4010, 1012
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+light-off-0
+  rotate: false
+  xy: 4010, 936
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+light-off-1
+  rotate: false
+  xy: 3922, 428
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+light-off-2
+  rotate: false
+  xy: 3998, 428
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+light-off-3
+  rotate: false
+  xy: 1986, 437
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
 lock
   rotate: false
-  xy: 3986, 1962
+  xy: 2062, 437
   size: 72, 72
   orig: 72, 72
   offset: 0, 0
   index: -1
 mini-block
   rotate: false
-  xy: 3254, 1076
+  xy: 1398, 384
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-bomb
   rotate: false
-  xy: 1953, 714
+  xy: 1961, 848
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-bonus
   rotate: false
-  xy: 2945, 641
+  xy: 2937, 875
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-column
   rotate: false
-  xy: 4062, 2004
+  xy: 3922, 570
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-crystal
   rotate: false
-  xy: 3986, 1320
+  xy: 3682, 370
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-gravity
   rotate: false
-  xy: 1758, 570
+  xy: 1432, 384
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-line
   rotate: false
-  xy: 1474, 182
+  xy: 1961, 814
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-lucky
   rotate: false
-  xy: 366, 20
+  xy: 2937, 841
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-piece
   rotate: false
-  xy: 3288, 1076
+  xy: 3922, 536
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 mini-slow
   rotate: false
-  xy: 1953, 680
+  xy: 3682, 336
   size: 30, 30
   orig: 30, 30
   offset: 0, 0
   index: -1
 outline-bomb
   rotate: false
-  xy: 1509, 604
+  xy: 1398, 418
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-bonus
   rotate: false
-  xy: 1657, 604
+  xy: 1502, 26
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-column
   rotate: false
-  xy: 1997, 799
+  xy: 3226, 728
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-crystal
   rotate: false
-  xy: 2145, 799
+  xy: 3374, 728
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-default
   rotate: false
-  xy: 2293, 799
+  xy: 3522, 728
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-gravity
   rotate: false
-  xy: 2441, 799
+  xy: 3670, 728
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-line
   rotate: false
-  xy: 2589, 799
+  xy: 3818, 728
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-lucky
   rotate: false
-  xy: 2737, 799
+  xy: 1997, 761
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-piece
   rotate: false
-  xy: 1805, 600
+  xy: 2145, 761
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 outline-slow
   rotate: false
-  xy: 3182, 914
+  xy: 2293, 761
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 panel-bomb
   rotate: false
-  xy: 2573, 551
+  xy: 3846, 604
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -585,7 +711,7 @@ panel-bomb
   index: -1
 panel-bonus
   rotate: false
-  xy: 2697, 551
+  xy: 3970, 628
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -593,7 +719,7 @@ panel-bonus
   index: -1
 panel-column
   rotate: false
-  xy: 2821, 551
+  xy: 3970, 504
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -601,7 +727,7 @@ panel-column
   index: -1
 panel-crystal
   rotate: false
-  xy: 2865, 675
+  xy: 1898, 2
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -609,7 +735,7 @@ panel-crystal
   index: -1
 panel-default
   rotate: false
-  xy: 2989, 742
+  xy: 2606, 413
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -617,7 +743,7 @@ panel-default
   index: -1
 panel-frame
   rotate: false
-  xy: 2989, 618
+  xy: 2730, 413
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -625,7 +751,7 @@ panel-frame
   index: -1
 panel-gravity
   rotate: false
-  xy: 3113, 666
+  xy: 2854, 413
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -633,7 +759,7 @@ panel-gravity
   index: -1
 panel-line
   rotate: false
-  xy: 3113, 542
+  xy: 3102, 456
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -641,7 +767,7 @@ panel-line
   index: -1
 panel-lucky
   rotate: false
-  xy: 3237, 614
+  xy: 2978, 413
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -649,7 +775,7 @@ panel-lucky
   index: -1
 panel-off
   rotate: false
-  xy: 3361, 614
+  xy: 3102, 332
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -657,7 +783,7 @@ panel-off
   index: -1
 panel-piece
   rotate: false
-  xy: 3485, 614
+  xy: 3350, 480
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -665,7 +791,7 @@ panel-piece
   index: -1
 panel-slow
   rotate: false
-  xy: 3609, 614
+  xy: 3474, 480
   size: 120, 120
   split: 42, 42, 42, 42
   orig: 120, 120
@@ -673,84 +799,84 @@ panel-slow
   index: -1
 ring-bomb
   rotate: false
-  xy: 3254, 1110
+  xy: 3226, 876
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-bonus
   rotate: false
-  xy: 3450, 1110
+  xy: 3422, 876
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-column
   rotate: false
-  xy: 3646, 1110
+  xy: 3618, 876
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-crystal
   rotate: false
-  xy: 2006, 947
+  xy: 3814, 876
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-default
   rotate: false
-  xy: 2202, 947
+  xy: 1398, 566
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-gravity
   rotate: false
-  xy: 2398, 947
+  xy: 1594, 566
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-line
   rotate: false
-  xy: 2594, 947
+  xy: 1546, 370
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-lucky
   rotate: false
-  xy: 2790, 947
+  xy: 1494, 174
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-piece
   rotate: false
-  xy: 3842, 1110
+  xy: 1790, 566
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 ring-slow
   rotate: false
-  xy: 2986, 866
+  xy: 1742, 370
   size: 192, 192
   orig: 192, 192
   offset: 0, 0
   index: -1
 scanlines
   rotate: false
-  xy: 1250, 373
+  xy: 1250, 383
   size: 144, 240
   orig: 144, 240
   offset: 0, 0
   index: -1
 segment-bomb
   rotate: false
-  xy: 2885, 871
+  xy: 2138, 437
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -758,7 +884,7 @@ segment-bomb
   index: -1
 segment-bonus
   rotate: false
-  xy: 3986, 1886
+  xy: 2214, 437
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -766,7 +892,7 @@ segment-bonus
   index: -1
 segment-column
   rotate: false
-  xy: 3986, 1810
+  xy: 2290, 437
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -774,7 +900,7 @@ segment-column
   index: -1
 segment-crystal
   rotate: false
-  xy: 3986, 1734
+  xy: 2366, 437
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -782,7 +908,7 @@ segment-crystal
   index: -1
 segment-default
   rotate: false
-  xy: 3986, 1658
+  xy: 2442, 437
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -790,7 +916,7 @@ segment-default
   index: -1
 segment-gravity
   rotate: false
-  xy: 3986, 1582
+  xy: 3226, 504
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -798,7 +924,7 @@ segment-gravity
   index: -1
 segment-line
   rotate: false
-  xy: 3986, 1506
+  xy: 3226, 428
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -806,7 +932,7 @@ segment-line
   index: -1
 segment-lucky
   rotate: false
-  xy: 3986, 1430
+  xy: 3226, 352
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -814,7 +940,7 @@ segment-lucky
   index: -1
 segment-off-bomb
   rotate: false
-  xy: 3986, 1354
+  xy: 3302, 404
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -822,7 +948,7 @@ segment-off-bomb
   index: -1
 segment-off-bonus
   rotate: false
-  xy: 3981, 662
+  xy: 3378, 404
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -830,7 +956,7 @@ segment-off-bonus
   index: -1
 segment-off-column
   rotate: false
-  xy: 1398, 552
+  xy: 3454, 404
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -838,7 +964,7 @@ segment-off-column
   index: -1
 segment-off-crystal
   rotate: false
-  xy: 1398, 476
+  xy: 3530, 404
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -846,7 +972,7 @@ segment-off-crystal
   index: -1
 segment-off-default
   rotate: false
-  xy: 1398, 400
+  xy: 3606, 404
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -854,7 +980,7 @@ segment-off-default
   index: -1
 segment-off-gravity
   rotate: false
-  xy: 1398, 324
+  xy: 3682, 404
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -862,7 +988,7 @@ segment-off-gravity
   index: -1
 segment-off-line
   rotate: false
-  xy: 1398, 248
+  xy: 3758, 404
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -870,7 +996,7 @@ segment-off-line
   index: -1
 segment-off-lucky
   rotate: false
-  xy: 1398, 172
+  xy: 3302, 328
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -878,7 +1004,7 @@ segment-off-lucky
   index: -1
 segment-off-piece
   rotate: false
-  xy: 3981, 586
+  xy: 3378, 328
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -886,7 +1012,7 @@ segment-off-piece
   index: -1
 segment-off-slow
   rotate: false
-  xy: 1398, 96
+  xy: 3454, 328
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -894,7 +1020,7 @@ segment-off-slow
   index: -1
 segment-piece
   rotate: false
-  xy: 1378, 20
+  xy: 3530, 328
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
@@ -902,190 +1028,253 @@ segment-piece
   index: -1
 segment-slow
   rotate: false
-  xy: 1474, 528
+  xy: 3606, 328
   size: 72, 72
   split: 24, 24, 24, 24
   orig: 72, 72
   offset: 0, 0
   index: -1
+snow-dot
+  rotate: false
+  xy: 1650, 134
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+snow-on-B
+  rotate: false
+  xy: 3498, 1072
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+snow-on-C
+  rotate: false
+  xy: 3742, 1072
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+snow-on-D
+  rotate: false
+  xy: 2006, 909
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+snow-on-K
+  rotate: false
+  xy: 2250, 909
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+snow-on-L
+  rotate: false
+  xy: 2494, 909
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+snow-on-O
+  rotate: false
+  xy: 2738, 909
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+snow-on-S
+  rotate: false
+  xy: 1250, 139
+  size: 240, 240
+  orig: 240, 240
+  offset: 0, 0
+  index: -1
+snowflake
+  rotate: false
+  xy: 3986, 1164
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
 spark-bomb
   rotate: false
-  xy: 3237, 738
+  xy: 2, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-bonus
   rotate: false
-  xy: 2, 2
+  xy: 4010, 884
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-column
   rotate: false
-  xy: 3113, 814
+  xy: 54, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-crystal
   rotate: false
-  xy: 2885, 819
+  xy: 106, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-default
   rotate: false
-  xy: 1550, 552
+  xy: 158, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p9
   rotate: false
-  xy: 1550, 552
+  xy: 158, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-gravity
   rotate: false
-  xy: 1474, 476
+  xy: 210, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-line
   rotate: false
-  xy: 54, 2
+  xy: 262, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p4
   rotate: false
-  xy: 54, 2
+  xy: 262, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-lucky
   rotate: false
-  xy: 1602, 552
+  xy: 314, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p0
   rotate: false
-  xy: 1474, 424
+  xy: 366, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p1
   rotate: false
-  xy: 106, 2
+  xy: 418, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p10
   rotate: false
-  xy: 1654, 552
+  xy: 470, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p11
   rotate: false
-  xy: 1474, 372
+  xy: 522, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p2
   rotate: false
-  xy: 158, 2
+  xy: 574, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p3
   rotate: false
-  xy: 1706, 552
+  xy: 626, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p5
   rotate: false
-  xy: 1474, 320
+  xy: 678, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p6
   rotate: false
-  xy: 210, 2
+  xy: 730, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p7
   rotate: false
-  xy: 1474, 268
+  xy: 782, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-p8
   rotate: false
-  xy: 262, 2
+  xy: 834, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-piece
   rotate: false
-  xy: 1474, 216
+  xy: 886, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 spark-slow
   rotate: false
-  xy: 314, 2
+  xy: 938, 12
   size: 48, 48
   orig: 48, 48
   offset: 0, 0
   index: -1
 star
   rotate: false
-  xy: 3857, 614
+  xy: 3722, 480
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 star-off
   rotate: false
-  xy: 3733, 614
+  xy: 3598, 480
   size: 120, 120
   orig: 120, 120
   offset: 0, 0
   index: -1
 touch
   rotate: false
-  xy: 3010, 1062
+  xy: 2982, 828
   size: 240, 240
   orig: 240, 240
   offset: 0, 0
   index: -1
 vignette
   rotate: false
-  xy: 1250, 129
+  xy: 1690, 126
   size: 144, 240
   orig: 144, 240
   offset: 0, 0

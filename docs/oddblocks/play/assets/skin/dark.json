@@ -70,6 +70,7 @@
         sound: { imageUp: btn-sound-off, imageChecked: btn-sound-on },
         music: { imageUp: btn-music-off, imageChecked: btn-music-on },
         vibrate: { imageUp: btn-vibrate-off, imageChecked: btn-vibrate-on },
+        holidays: { imageUp: btn-holidays-off, imageChecked: btn-holidays-on },
         leader-board: { imageUp: btn-leader-board, imageDown: btn-leader-board-pressed },
         achievements: { imageUp: btn-achievements, imageDown: btn-achievements-pressed }
     },
