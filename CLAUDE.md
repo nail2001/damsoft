@@ -31,6 +31,8 @@ Games: Odd Blocks Reborn (../oddblocksreborn), Powder Monkey (../powdermonkey) a
 - `docs/<game>/play/` is the game's web version, a copy of the game's `web/build/web-dist` (`gradlew :web:webDist` in
   the game's repo): replace the whole folder with each new version, the same build that goes to itch.io. The home
   page's "Play in your browser" button opens it in the page's language (`lang.js` adds `?lang=`).
+- `docs/anotherschoolday/preview/` is an unfinished game (../anotherschoolday) for testers: no page links to it and search engines
+  are told to leave it out. It's built with `gradlew web:webDist -Ppreview`; replace the whole folder with each new preview.
 - Each game's card shows its newest published version in small grey letters after its name (`.version`, in the three languages): change it when
   its `play/` folder gets a new version.
 - When a game comes out on a new store, update the home page (official store badges in two columns with a line
