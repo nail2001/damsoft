@@ -599,7 +599,7 @@ spot 55,47
 en The microwave has switched itself off. Luckily there wasn't a real fire.
 es El microondas se ha apagado solo. Por suerte, no ha habido un incendio de verdad.
 ca El microones s'ha apagat sol. Per sort, no hi ha hagut un incendi de debò.
-spot 49,25
+spot 45,30
 en On the board there's a sheet: "Fire panel: repair pending". The date is from last spring.
 es En el tablón hay una hoja: "Panel de incendios: reparación pendiente". La fecha es de la primavera pasada.
 ca Al tauler hi ha un full: "Panell d'incendis: reparació pendent". La data és de la primavera passada.

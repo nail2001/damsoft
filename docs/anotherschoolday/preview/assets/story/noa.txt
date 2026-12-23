@@ -874,7 +874,7 @@ ca He estat a punt de no venir. Perdona.
 - leo worried
 en If it wasn't me, who was it? Because I was there, and I didn't see anyone. Literally no one. Only that smell.
 es Si no he sido yo, ¿quién ha sido? Porque yo estaba ahí y no vi a nadie. Literal, a nadie. Solo ese olor.
-ca Si no he sigut jo, qui ha sigut? Perquè jo era allà i no vaig veure ningú. Literal, ningú. Només aquella olor.
+ca Si no he sigut jo, qui ha sigut? Perquè jo era allà i no he vist ningú. Literal, ningú. Només aquella olor.
 * napkin
 en "Wait. What smell?"
 es "Espera. ¿Qué olor?"
@@ -1037,16 +1037,16 @@ es Lo cuentas todo, muy deprisa, antes de arrepentirte. Al principio, Leo parece
 ca Ho expliques tot, molt de pressa, abans de penedir-te'n. Al principi, Leo sembla espantat. Després sembla alleujat.
 - carme [say=truth]
 en And did you see that photo, Noa?
-es ¿Y tú viste esa foto, Noa?
-ca I tu la vas veure, aquesta foto, Noa?
+es ¿Y tú has visto esa foto, Noa?
+ca I tu l'has vista, aquesta foto, Noa?
 - noa worried [say=truth, exam=looked]
 en Yes. For a second. Question 3.
 es Sí. Un segundo. La pregunta 3.
 ca Sí. Un segon. La pregunta 3.
 - noa [say=truth, exam=no]
 en No. I covered it with my hand.
-es No. La tapé con la mano.
-ca No. La vaig tapar amb la mà.
+es No. La he tapado con la mano.
+ca No. L'he tapada amb la mà.
 - [say=truth]
 en Carme takes a while to answer. "Thank you," she says at last. She isn't angry, but you don't know what's going to happen now.
 es Carme tarda en contestar. "Gracias", dice al final. No está enfadada, pero no sabes qué va a pasar ahora.
