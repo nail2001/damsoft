@@ -46,6 +46,7 @@ a { color: var(--accent); }
 .game h2 { font-size: 1.25rem; font-weight: 600; margin: 0; line-height: 1.25; }
 .game p { color: var(--soft); margin: 0; flex: 1; }
 .tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.version { margin-left: 0.6rem; font-size: 0.72rem; color: #7C869C; white-space: nowrap; }
 /* the stores in two columns with a line between: Google Play over Microsoft, Snap Store over itch.io */
 .links { display: flex; container-type: inline-size; }
 .stores { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
