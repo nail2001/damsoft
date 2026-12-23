@@ -1,0 +1,903 @@
+# Carme's day: the headteacher. The endings of the whole day are here. See docs/DESIGN.md.
+
+== morning 7:40
+en Your office
+es Tu despacho
+ca El teu despatx
+who carme 24
+who ramon 74
+pic inside
+spot 81,55 ~plant
+en A cactus. You water it once a month. It's the only thing here that never asks you for anything.
+es Un cactus. Lo riegas una vez al mes. Es lo único de aquí que nunca te pide nada.
+ca Un cactus. El regues un cop al mes. És l'únic d'aquí que mai no et demana res.
+spot 74,16 ~cups
+en The school's cups. They're from a chess championship in 1998.
+es Las copas del instituto. Son de un campeonato de ajedrez de 1998.
+ca Les copes de l'institut. Són d'un campionat d'escacs del 1998.
+-
+en You're the headteacher. Today an inspector is coming, and you've been awake since five o'clock. You've put on your good jacket.
+es Eres la directora. Hoy viene un inspector, y llevas despierta desde las cinco. Te has puesto la chaqueta buena.
+ca Ets la directora. Avui ve un inspector, i estàs desperta des de les cinc. T'has posat la jaqueta bona.
+- ramon worried @carme
+en Good morning, Carme. The fire alarm panel is blinking again.
+es Buenos días, Carme. El panel de la alarma de incendios vuelve a parpadear.
+ca Bon dia, Carme. El panell de l'alarma d'incendis torna a fer pampallugues.
+- carme worried @ramon
+en Again? Today of all days?
+es ¿Otra vez? ¿Justo hoy?
+ca Una altra vegada? Justament avui?
+-
+en Ramon is the caretaker. He has been telling you since spring that the panel is broken. It has already gone off by itself twice.
+es Ramon es el conserje. Desde la primavera te dice que el panel está averiado. Ya ha saltado solo dos veces.
+ca Ramon és el conserge. Des de la primavera et diu que el panell està espatllat. Ja ha saltat sol dues vegades.
+- ramon @carme
+en The technician can't come before this evening. Shall I ring him?
+es El técnico no puede venir antes de esta tarde. ¿Lo llamo?
+ca El tècnic no pot venir abans d'aquest vespre. Li truco?
+* gate {call=made}
+en "Yes, ring him. Let him come this evening."
+es "Sí, llámalo. Que venga esta tarde."
+ca "Sí, truca-li. Que vingui aquest vespre."
+* gate {call=later}
+en "Tomorrow. Today I don't want the inspector to see a technician here."
+es "Mañana. Hoy no quiero que el inspector vea a un técnico por aquí."
+ca "Demà. Avui no vull que l'inspector vegi un tècnic per aquí."
+
+== gate 8:00
+en The school gate
+es La puerta del instituto
+ca La porta de l'institut
+who carme 14
+who inspector 36
+who noa 70
+who leo 88
+pic gate
+-
+en The inspector has arrived ten minutes early. He has a folder, and he writes everything down.
+es El inspector ha llegado diez minutos antes. Lleva una carpeta y lo apunta todo.
+ca L'inspector ha arribat deu minuts abans. Porta una carpeta i ho apunta tot.
+- inspector @carme
+en Phones are forbidden here, aren't they? Do you check the bags every day?
+es Aquí los móviles están prohibidos, ¿verdad? ¿Miran las mochilas todos los días?
+ca Aquí els mòbils estan prohibits, oi? Mireu les motxilles cada dia?
+-
+en You don't check them every day. You check them today because he's here. By the bikes, Leo and Noa are whispering. When you look at them, they stop.
+es No las miráis todos los días. Las miráis hoy porque ha venido él. Al lado de las bicis, Leo y Noa hablan en voz baja. Cuando los miras, se callan.
+ca No les mireu cada dia. Les mireu avui perquè ha vingut ell. Al costat de les bicis, Leo i Noa parlen en veu baixa. Quan te'ls mires, callen.
+* staffroom {bags=honest}
+en "No. Only when we think there's a problem."
+es "No. Solo cuando creemos que hay un problema."
+ca "No. Només quan creiem que hi ha un problema."
+* staffroom {bags=lie}
+en "Of course. Every day."
+es "Claro. Todos los días."
+ca "És clar. Cada dia."
+
+== staffroom 8:05
+en The staff room
+es La sala de profesores
+ca La sala de professors
+who carme 24
+who marc 74
+pic staffroom_full
+- carme @all
+en Right, everybody. The inspector is here all day. Bags at the door, no phones, no running and, please, no surprises. Does anyone have anything to tell me?
+es A ver, escuchad. El inspector estará aquí todo el día. Mochilas en la puerta, nada de móviles, nada de correr y, por favor, nada de sorpresas. ¿Alguien tiene algo que decirme?
+ca A veure, escolteu. L'inspector serà aquí tot el dia. Motxilles a la porta, res de mòbils, res de córrer i, si us plau, res de sorpreses. Algú m'ha de dir alguna cosa?
+- [told=nobody]
+en Nobody answers. Marc looks at the floor. You think that he wants to tell you something, but you don't have time to ask him.
+es Nadie contesta. Marc mira al suelo. Crees que quiere decirte algo, pero no tienes tiempo de preguntarle.
+ca Ningú no contesta. Marc mira a terra. Et sembla que et vol dir alguna cosa, però no tens temps de preguntar-l'hi.
+- marc worried @carme [told=carme]
+en Yesterday I left the maths exam on the photocopier. Somebody may have seen it.
+es Ayer me dejé el examen de mates en la fotocopiadora. Puede que alguien lo haya visto.
+ca Ahir em vaig deixar l'examen de mates a la fotocopiadora. Potser algú l'ha vist.
+- carme worried @marc [told=carme]
+en Today, Marc? Did it have to be today?
+es ¿Hoy, Marc? ¿Tenía que ser hoy?
+ca Avui, Marc? Havia de ser avui?
+- [told=carme]
+en You ask him to find out who it was before the inspector does. He could have kept quiet, and he has told you. You forget to thank him.
+es Le pides que averigüe quién ha sido antes que el inspector. Podría haberse callado, y te lo ha dicho. Se te olvida darle las gracias.
+ca Li demanes que esbrini qui ha estat abans que l'inspector. Podria haver callat, i t'ho ha dit. T'oblides de donar-li les gràcies.
+* door
+en Go down to the entrance to check the bags.
+es Bajar a la entrada a mirar las mochilas.
+ca Baixar a l'entrada a mirar les motxilles.
+
+== door 8:12
+en The entrance
+es La entrada
+ca L'entrada
+who carme 78
+who noa 26
+who leo 50 [phone=refused]
+pic entrance_queue
+spot 50,18 ~clock
+en The clock is wrong. It has said two o'clock for three years.
+es El reloj está mal. Hace tres años que marca las dos.
+ca El rellotge va malament. Fa tres anys que marca les dues.
+- carme happy @all
+en Good morning! Bags open, please. It's only a moment. Good morning! No running on the stairs!
+es ¡Buenos días! Mochilas abiertas, por favor. Es solo un momento. ¡Buenos días! ¡Sin correr por la escalera!
+ca Bon dia! Motxilles obertes, si us plau. És només un moment. Bon dia! Sense córrer per l'escala!
+-
+en You've been smiling for ten minutes, and your face hurts.
+es Llevas diez minutos sonriendo, y te duele la cara.
+ca Fa deu minuts que somrius, i et fa mal la cara.
+- [hide=bag]
+en In Noa's bag there's a notebook, a book and a scarf. Under the scarf you can feel something hard and flat. It's a phone, you're sure.
+es En la mochila de Noa hay una libreta, un libro y una bufanda. Debajo de la bufanda notas una cosa dura y plana. Es un móvil, estás segura.
+ca A la motxilla de Noa hi ha una llibreta, un llibre i una bufanda. Sota la bufanda notes una cosa dura i plana. És un mòbil, n'estàs segura.
+- [hide=case]
+en Noa's pencils are in order, from light to dark. You love that. But the pencil case is too heavy. There's a phone under the pencils, you're sure.
+es Los lápices de Noa están ordenados, de claro a oscuro. Te encanta. Pero el estuche pesa demasiado. Debajo de los lápices hay un móvil, estás segura.
+ca Els llapis de Noa estan endreçats, de clar a fosc. T'encanta. Però l'estoig pesa massa. Sota els llapis hi ha un mòbil, n'estàs segura.
+- carme @noa [hide=sock]
+en Are you all right, Noa?
+es ¿Estás bien, Noa?
+ca Estàs bé, Noa?
+- noa happy @carme [hide=sock]
+en Yes! It's my new trainers. They hurt a bit.
+es ¡Sí! Son las zapatillas nuevas. Me hacen un poco de daño.
+ca Sí! Són les bambes noves. Em fan una mica de mal.
+- [hide=sock]
+en Noa is limping, and there's something rectangular in {her|his} sock. It's a phone, you're sure.
+es Noa cojea, y lleva una cosa rectangular en el calcetín. Es un móvil, estás segura.
+ca Noa coixeja, i porta una cosa rectangular al mitjó. És un mòbil, n'estàs segura.
+- [hide=pocket]
+en Noa goes in with the inspector, talking about the weather. {She|He} doesn't take {her|his} hand out of {her|his} pocket. There's a phone in there, you're sure.
+es Noa entra con el inspector, hablando del tiempo. No saca la mano del bolsillo. Ahí lleva un móvil, estás segura.
+ca Noa entra amb l'inspector, parlant del temps. No treu la mà de la butxaca. Hi porta un mòbil, n'estàs segura.
+- noa happy @carme [helped=yes]
+en Carme, I love your jacket. Is it new?
+es Carme, me encanta tu chaqueta. ¿Es nueva?
+ca Carme, m'encanta la teva jaqueta. És nova?
+- [helped=yes]
+en You're very pleased, and you tell {her|him} where you bought it. Then you see Leo behind you. He's holding his sandwich with both hands, as if it could break. There's a phone in it, you're sure.
+es Te hace mucha ilusión, y le cuentas dónde la compraste. Entonces ves a Leo detrás de ti. Lleva el bocadillo con las dos manos, como si se pudiera romper. Dentro hay un móvil, estás segura.
+ca Et fa molta il·lusió, i li expliques on la vas comprar. Llavors veus Leo darrere teu. Porta l'entrepà amb les dues mans, com si es pogués trencar. A dins hi ha un mòbil, n'estàs segura.
+- [helped=no]
+en You unwrap Leo's sandwich. It's tuna, and it smells very strong. You wrap it up again at once. But the bread was too hard. There's a phone in it, you're sure.
+es Abres el bocadillo de Leo. Es de atún, y huele muy fuerte. Lo vuelves a cerrar enseguida. Pero el pan estaba demasiado duro. Dentro hay un móvil, estás segura.
+ca Obres l'entrepà de Leo. És de tonyina, i fa una olor molt forta. El tornes a tancar de seguida. Però el pa era massa dur. A dins hi ha un mòbil, n'estàs segura.
+* fish {noticed=let}
+en Say nothing. If you find a phone today, the inspector will write it down.
+es No decir nada. Si hoy encuentras un móvil, el inspector lo apuntará.
+ca No dir res. Si avui trobes un mòbil, l'inspector ho apuntarà.
+* fish {noticed=later}
+en Say nothing now. You'll talk about it tomorrow, without the inspector.
+es No decir nada ahora. Hablarás del tema mañana, sin el inspector.
+ca No dir res ara. En parlaràs demà, sense l'inspector.
+x
+en Take the phone away.
+es Quitarle el móvil.
+ca Prendre-li el mòbil.
+lock
+en In Noa's day, nobody took the phone away.
+es En el día de Noa, nadie quitó el móvil.
+ca En el dia de Noa, ningú no va prendre el mòbil.
+
+== fish 10:45
+en Outside your office
+es Delante de tu despacho
+ca Davant del teu despatx
+who carme 47
+who inspector 78
+pic office
+spot 26,39 ~panel
+en The panel. The light blinks every three seconds. When somebody asks you, you say that it's "sensitive".
+es El panel. La luz parpadea cada tres segundos. Cuando alguien te pregunta, dices que es "sensible".
+ca El panell. El llum fa pampallugues cada tres segons. Quan algú t'ho pregunta, dius que és "sensible".
+spot 88,44 ~fish
+en The fish is called Director. The students chose the name.
+es El pez se llama Director. El nombre lo eligieron los alumnos.
+ca El peix es diu Director. El nom el van triar els alumnes.
+-
+en So far, the visit is going well. Then the inspector stops in front of the grey box on the wall.
+es Por ahora, la visita va bien. Entonces el inspector se para delante de la caja gris de la pared.
+ca De moment, la visita va bé. Llavors l'inspector s'atura davant de la caixa grisa de la paret.
+- inspector @carme
+en What's this? One of the lights is blinking.
+es ¿Qué es esto? Una de las luces parpadea.
+ca Què és això? Un dels llums fa pampallugues.
+* alarm {panel=lie}
+en "That's normal. It means that it's working."
+es "Es normal. Quiere decir que funciona."
+ca "És normal. Vol dir que funciona."
+* alarm {panel=truth}
+en "It's the fire alarm. We have to repair it."
+es "Es la alarma de incendios. Tenemos que repararla."
+ca "És l'alarma d'incendis. L'hem de reparar."
+* alarm {panel=change}
+en "Have you seen our fish? He's called Director."
+es "¿Ha visto nuestro pez? Se llama Director."
+ca "Ha vist el nostre peix? Es diu Director."
+
+== alarm 11:40
+en Your office
+es Tu despacho
+ca El teu despatx
+who carme 26
+who inspector 74
+pic inside
+- [panel=change]
+en You've been talking about the fish for almost an hour. The inspector now knows what it eats, where it sleeps and how old it is.
+es Lleváis casi una hora hablando del pez. El inspector ya sabe qué come, dónde duerme y cuántos años tiene.
+ca Fa gairebé una hora que parleu del peix. L'inspector ja sap què menja, on dorm i quants anys té.
+- [panel!=change]
+en You're showing the inspector this year's papers. He reads them all, even the ones that nobody ever reads.
+es Le estás enseñando al inspector los papeles de este curso. Los lee todos, hasta los que no lee nunca nadie.
+ca Estàs ensenyant a l'inspector els papers d'aquest curs. Els llegeix tots, fins i tot els que no llegeix mai ningú.
+- ~alarm
+en And then the fire alarm goes off.
+es Y entonces salta la alarma de incendios.
+ca I llavors salta l'alarma d'incendis.
+- carme worried @all
+en Not today, please. Not today.
+es Hoy no, por favor. Hoy no.
+ca Avui no, si us plau. Avui no.
+-
+en The first thing you think of is the panel. You think that it has gone off by itself again, and that it's your fault.
+es Lo primero en lo que piensas es el panel. Crees que ha vuelto a saltar solo, y que es culpa tuya.
+ca El primer en què penses és el panell. Creus que ha tornat a saltar sol, i que és culpa teva.
+-
+en Then somebody shouts in the corridor: "It was Leo!" And you feel relieved. If it was a student, it wasn't the panel. A second later you're ashamed of feeling that.
+es Entonces alguien grita en el pasillo: "¡Ha sido Leo!" Y sientes alivio. Si ha sido un alumno, no ha sido el panel. Un segundo después te da vergüenza sentir eso.
+ca Llavors algú crida al passadís: "Ha sigut Leo!" I sents alleujament. Si ha estat un alumne, no ha estat el panell. Un segon després et fa vergonya sentir això.
+* siren
+en Send the inspector out to the playground and go to the panel.
+es Mandar al inspector al patio e ir al panel.
+ca Enviar l'inspector al pati i anar al panell.
+
+== siren 11:42
+en Outside your office
+es Delante de tu despacho
+ca Davant del teu despatx
+who carme 47 worried
+pic office
+spot 70,36 ~glass {button=seen}
+en The red button. To press it, you have to break the glass, and the glass is whole. Nobody has pressed it.
+es El botón rojo. Para pulsarlo hay que romper el cristal, y el cristal está entero. Nadie lo ha pulsado.
+ca El botó vermell. Per prémer-lo s'ha de trencar el vidre, i el vidre està sencer. Ningú no l'ha premut.
+spot 88,44 ~fish
+en The fish is the only one who hasn't gone out to the playground.
+es El pez es el único que no ha salido al patio.
+ca El peix és l'únic que no ha sortit al pati.
+- ~alarm
+en Everybody has gone down to the playground. There's no fire, only a smell of burning. The noise is so loud that you can't think.
+es Todo el mundo ha bajado al patio. No hay fuego, solo huele a quemado. El ruido es tan fuerte que no te deja pensar.
+ca Tothom ha baixat al pati. No hi ha foc, només fa olor de cremat. El soroll és tan fort que no et deixa pensar.
+-
+en To switch off the noise, you have to repeat a code on the panel. The instructions got lost in 2011.
+es Para apagar el ruido hay que repetir un código en el panel. Las instrucciones se perdieron en 2011.
+ca Per apagar el soroll s'ha de repetir un codi al panell. Les instruccions es van perdre el 2011.
+play panel
+en Switch off the noise.
+es Apagar el ruido.
+ca Apagar el soroll.
+* yard <silent>
+en Silence at last. Go down to the playground.
+es Por fin, silencio. Bajar al patio.
+ca Per fi, silenci. Baixar al pati.
+* yard <skip>
+en Pull out the cable. Ramon will plug it in again later.
+es Desenchufar el cable. Ramon lo volverá a enchufar después.
+ca Desendollar el cable. Ramon el tornarà a endollar després.
+
+== yard 11:52
+en The playground
+es El patio
+ca El pati
+who carme 26
+who ramon 70
+pic playground_lines
+- ramon @carme
+en There's no fire. It smells a bit, that's all. The panel says zone two.
+es No hay fuego. Huele un poco, nada más. El panel dice zona dos.
+ca No hi ha foc. Fa una mica d'olor i prou. El panell diu zona dos.
+-
+en Zone two is the corridor and the staff room. Leo was in the corridor. But the smell is coming from the staff room.
+es La zona dos es el pasillo y la sala de profesores. Leo estaba en el pasillo. Pero el olor viene de la sala de profesores.
+ca La zona dos és el passadís i la sala de professors. Leo era al passadís. Però l'olor ve de la sala de professors.
+- [button=seen]
+en And you've seen the glass on the button. It isn't broken. You know that Leo didn't press it.
+es Y has visto el cristal del botón. No está roto. Sabes que Leo no lo ha pulsado.
+ca I has vist el vidre del botó. No està trencat. Saps que Leo no l'ha premut.
+gone ramon
+who leo 60
+who inspector 84
+-
+en Five hundred people are looking at you, and so is the inspector. They're all waiting for you to do something about Leo.
+es Te miran quinientas personas, y también el inspector. Todos esperan que hagas algo con Leo.
+ca Et miren cinc-centes persones, i també l'inspector. Tothom espera que facis alguna cosa amb Leo.
+- carme @leo
+en Leo. My office, half past two.
+es Leo. En mi despacho, a las dos y media.
+ca Leo. Al meu despatx, a dos quarts de tres.
+-
+en Everybody has heard you. Why did you do it?
+es Te ha oído todo el mundo. ¿Por qué lo has hecho?
+ca T'ha sentit tothom. Per què ho has fet?
+* smoke {why=blame}
+en Because the inspector was watching, and a guilty student is easier to explain than a broken panel.
+es Porque miraba el inspector, y es más fácil explicar un alumno culpable que un panel averiado.
+ca Perquè mirava l'inspector, i és més fàcil explicar un alumne culpable que un panell espatllat.
+* smoke {why=protect}
+en To take Leo away from there. Everybody was staring at him.
+es Para sacar a Leo de ahí. Todo el mundo lo estaba mirando.
+ca Per treure Leo d'allà. Tothom se'l mirava.
+* smoke {why=lost}
+en You don't know. You had to say something.
+es No lo sabes. Tenías que decir algo.
+ca No ho saps. Havies de dir alguna cosa.
+
+== smoke 12:12
+en The staff room
+es La sala de profesores
+ca La sala de professors
+who carme 82 worried
+pic staffroom_smoke [croissant=left]
+pic staffroom [croissant!=left]
+spot 18,45 ~coffee [coffee=fixed]
+en The screen says READY. Somebody has repaired the coffee machine and hasn't told anybody. You'd like to thank them.
+es En la pantalla pone READY. Alguien ha arreglado la máquina de café y no se lo ha dicho a nadie. Te gustaría darle las gracias.
+ca A la pantalla hi diu READY. Algú ha arreglat la màquina de cafè i no ho ha dit a ningú. T'agradaria donar-li les gràcies.
+-
+en You follow the smell to the staff room. Somebody has just left: the door is still moving.
+es Sigues el olor hasta la sala de profesores. Alguien acaba de salir: la puerta todavía se mueve.
+ca Segueixes l'olor fins a la sala de professors. Algú acaba de sortir: la porta encara es mou.
+- [croissant=left]
+en The microwave is open. Inside there's a croissant, completely black. So this was the smoke.
+es El microondas está abierto. Dentro hay un cruasán completamente negro. O sea, que el humo venía de aquí.
+ca El microones és obert. A dins hi ha un croissant completament negre. O sigui, que el fum venia d'aquí.
+- [croissant=bin]
+en The microwave is empty, but it's still hot. In the bin, under the paper towels, there's a black croissant. Somebody has hidden it.
+es El microondas está vacío, pero todavía quema. En la papelera, debajo de las servilletas, hay un cruasán negro. Alguien lo ha escondido.
+ca El microones és buit, però encara crema. A la paperera, sota els tovallons, hi ha un croissant negre. Algú l'ha amagat.
+- [croissant=bag]
+en The microwave is empty, but it's still hot, and there are black crumbs inside. Somebody has burnt something and has taken it away.
+es El microondas está vacío, pero todavía quema, y dentro hay migas negras. Alguien ha quemado algo y se lo ha llevado.
+ca El microones és buit, però encara crema, i a dins hi ha engrunes negres. Algú ha cremat alguna cosa i se l'ha endut.
+- carme worried @all
+en It wasn't Leo. It was a teacher.
+es No ha sido Leo. Ha sido un profesor.
+ca No ha estat Leo. Ha estat un professor.
+-
+en But a little smoke isn't enough to set off an alarm that works. On the board there's a sheet: "Fire panel: repair pending". The signature is yours.
+es Pero un poco de humo no basta para que salte una alarma que funciona. En el tablón hay una hoja: "Panel de incendios: reparación pendiente". La firma es tuya.
+ca Però una mica de fum no n'hi ha prou perquè salti una alarma que funciona. Al tauler hi ha un full: "Panell d'incendis: reparació pendent". La signatura és teva.
+* papers {sheet=left}
+en Leave the sheet where it is. Anybody can read it.
+es Dejar la hoja donde está. Que la lea quien quiera.
+ca Deixar el full on és. Que el llegeixi qui vulgui.
+* papers {sheet=hidden}
+en Take the sheet down and put it in your pocket, before the inspector sees it.
+es Quitar la hoja y guardártela en el bolsillo, antes de que la vea el inspector.
+ca Treure el full i guardar-te'l a la butxaca, abans que el vegi l'inspector.
+
+== papers 13:30
+en Your office
+es Tu despacho
+ca El teu despatx
+who carme 28 worried
+pic inside
+spot 81,55 ~plant
+en The cactus. Today you'd like to be a cactus too: nobody asks it any questions.
+es El cactus. Hoy a ti también te gustaría ser un cactus: a él nadie le hace preguntas.
+ca El cactus. Avui a tu també t'agradaria ser un cactus: a ell ningú no li fa preguntes.
+-
+en Everybody is having lunch. You've closed the door, and you've taken out all the papers about the panel. They're in a mess.
+es Todo el mundo está comiendo. Has cerrado la puerta y has sacado todos los papeles del panel. Están desordenados.
+ca Tothom està dinant. Has tancat la porta i has tret tots els papers del panell. Estan desendreçats.
+play papers
+en Put the papers in order.
+es Ordenar los papeles.
+ca Endreçar els papers.
+* money <sorted>
+en Read them from the beginning.
+es Leerlos desde el principio.
+ca Llegir-los des del principi.
+* money <skip>
+en Leave them as they are. You know what they say.
+es Dejarlos como están. Ya sabes lo que dicen.
+ca Deixar-los com estan. Ja saps què hi diu.
+
+== money 13:50
+en Your office
+es Tu despacho
+ca El teu despatx
+who carme 28 worried
+pic inside
+-
+en Repairing the panel cost 2,300 euros. In September the heating broke down, and there was only money for one thing. You chose the heating.
+es Reparar el panel costaba 2.300 euros. En septiembre se estropeó la calefacción, y solo había dinero para una cosa. Elegiste la calefacción.
+ca Reparar el panell costava 2.300 euros. Al setembre es va espatllar la calefacció, i només hi havia diners per a una cosa. Vas triar la calefacció.
+-
+en Five hundred people were going to be cold. It wasn't a bad decision. The bad thing was not telling anybody.
+es Quinientas personas iban a pasar frío. No fue una mala decisión. Lo malo fue no decírselo a nadie.
+ca Cinc-centes persones passarien fred. No va ser una mala decisió. El que va estar malament va ser no dir-ho a ningú.
+- ~knock
+en There's a knock at the door. It's half past two, and Leo has arrived.
+es Llaman a la puerta. Son las dos y media, y ha llegado Leo.
+ca Truquen a la porta. Són dos quarts de tres, i ha arribat Leo.
+* leo
+en "Come in, Leo."
+es "Pasa, Leo."
+ca "Passa, Leo."
+
+== leo 14:30
+en Your office
+es Tu despacho
+ca El teu despatx
+who leo 24
+who carme 58
+who inspector 86
+pic inside
+-
+en Leo looks at the floor. The inspector has his pen ready.
+es Leo mira al suelo. El inspector tiene el boli preparado.
+ca Leo mira a terra. L'inspector té el bolígraf a punt.
+- carme @leo
+en What were you doing in the corridor in the middle of an exam?
+es ¿Qué hacías en el pasillo en medio de un examen?
+ca Què feies al passadís enmig d'un examen?
+- leo worried @carme
+en I needed some air. But I didn't press anything. I swear.
+es Necesitaba aire. Pero no he pulsado nada. Te lo juro.
+ca Necessitava aire. Però no he premut res. T'ho juro.
+-
+en You already know that it's true. You also know that he's hiding something else, because he has his hand on his pocket.
+es Tú ya sabes que es verdad. También sabes que esconde otra cosa, porque tiene la mano en el bolsillo.
+ca Tu ja saps que és veritat. També saps que amaga una altra cosa, perquè té la mà a la butxaca.
+who noa 8 late [say!=quiet]
+- noa worried @carme [say=truth]
+en Leo went out to tell Marc the truth. He had a photo of the exam. And I knew.
+es Leo ha salido para contarle la verdad a Marc. Tenía una foto del examen. Y yo lo sabía.
+ca Leo ha sortit per dir la veritat a Marc. Tenia una foto de l'examen. I jo ho sabia.
+- carme @noa [say=truth]
+en And did you see that photo, Noa?
+es ¿Y tú has visto esa foto, Noa?
+ca I tu l'has vista, aquesta foto, Noa?
+- noa worried @carme [say=truth, exam=looked]
+en Yes. For a second. Question 3.
+es Sí. Un segundo. La pregunta 3.
+ca Sí. Un segon. La pregunta 3.
+- noa @carme [say=truth, exam=no]
+en No. I covered it with my hand.
+es No. La he tapado con la mano.
+ca No. L'he tapada amb la mà.
+- [say=truth]
+en Noa is thirteen, and {she|he} has just told you something that could get {her|him} into trouble. You haven't told anybody about the panel. "Thank you," you say.
+es Noa tiene trece años, y acaba de contarte algo que le puede traer problemas. Tú no le has contado a nadie lo del panel. "Gracias", dices.
+ca Noa té tretze anys, i t'acaba d'explicar una cosa que li pot portar problemes. Tu no has explicat a ningú això del panell. "Gràcies", dius.
+- noa worried @carme [say=glass]
+en The glass on the button isn't broken. If he'd pressed it, it would be broken.
+es El cristal del botón no está roto. Si lo hubiera pulsado, estaría roto.
+ca El vidre del botó no està trencat. Si l'hagués premut, estaria trencat.
+- [say=glass]
+en The inspector goes out to look at the button and comes back. Now he knows it too: nobody pressed it. You stop smiling.
+es El inspector sale a mirar el botón y vuelve. Ahora él también lo sabe: nadie lo ha pulsado. Dejas de sonreír.
+ca L'inspector surt a mirar el botó i torna. Ara ell també ho sap: ningú no l'ha premut. Deixes de somriure.
+- noa @carme [say=smell]
+en It smelled of burnt butter before the alarm went off. We've written it down on this napkin. The red mark is only tomato.
+es Olía a mantequilla quemada antes de que sonara la alarma. Lo hemos apuntado en esta servilleta. La mancha roja es solo tomate.
+ca Feia olor de mantega cremada abans que sonés l'alarma. Ho hem apuntat en aquest tovalló. La taca vermella només és tomàquet.
+- [say=smell]
+en They're thirteen, and with a napkin they've found out the same as you. The inspector asks if he can keep it.
+es Tienen trece años, y con una servilleta han averiguado lo mismo que tú. El inspector pregunta si se la puede quedar.
+ca Tenen tretze anys, i amb un tovalló han esbrinat el mateix que tu. L'inspector pregunta si se'l pot quedar.
+- [say=quiet]
+en Through the glass in the door you can see Noa, sitting outside. You think that {she|he} wants to come in, but {she|he} doesn't.
+es A través del cristal de la puerta ves a Noa en la silla de fuera. Crees que quiere entrar, pero no entra.
+ca A través del vidre de la porta veus Noa a la cadira de fora. Et sembla que vol entrar, però no entra.
+who carme 58 stern
+- carme @all
+en Nobody goes home until I've spoken over the loudspeaker. At half past four.
+es Nadie se va a casa hasta que yo hable por megafonía. A las cuatro y media.
+ca Ningú no se'n va a casa fins que jo parli per megafonia. A dos quarts de cinc.
+gone noa
+gone inspector
+who carme 58
+-
+en They all go out. Leo is the last. For a moment, there's nobody else in the office.
+es Salen todos. Leo es el último. Por un momento, no hay nadie más en el despacho.
+ca Surten tots. Leo és l'últim. Per un moment, no hi ha ningú més al despatx.
+* marc {promise=believe}
+en "I believe you, Leo."
+es "Te creo, Leo."
+ca "Et crec, Leo."
+* marc {promise=wait}
+en "Wait until half past four, please."
+es "Espera hasta las cuatro y media, por favor."
+ca "Espera fins a dos quarts de cinc, si us plau."
+* marc {promise=nothing}
+en Say nothing, and close the door.
+es No decir nada y cerrar la puerta.
+ca No dir res i tancar la porta.
+
+== marc 14:50
+en Your office
+es Tu despacho
+ca El teu despatx
+who marc 18
+who carme 56
+who inspector 86
+pic inside
+-
+en Marc was sitting outside, on one of the small chairs. Now he's in front of your desk, and he smells of burnt toast.
+es Marc estaba sentado fuera, en una de las sillas pequeñas. Ahora está delante de tu mesa, y huele a tostada quemada.
+ca Marc estava assegut a fora, en una de les cadires petites. Ara és davant de la teva taula, i fa olor de torrada cremada.
+- marc worried @carme [owns=truth]
+en It was me. It was a croissant.
+es He sido yo. Ha sido un cruasán.
+ca He sigut jo. Ha sigut un croissant.
+- carme @marc [owns=truth]
+en A croissant.
+es Un cruasán.
+ca Un croissant.
+- marc worried @carme [owns=truth]
+en Thirty minutes instead of thirty seconds. The buttons stick.
+es Treinta minutos en vez de treinta segundos. Los botones se enganchan.
+ca Trenta minuts en lloc de trenta segons. Els botons s'encallen.
+- [owns=truth, croissant=bag]
+en He opens his bag and puts a black croissant on your desk. It leaves a mark on an important document.
+es Abre la bolsa y te pone un cruasán negro en la mesa. Deja una mancha en un documento importante.
+ca Obre la bossa i et posa un croissant negre a la taula. Deixa una taca en un document important.
+- [owns=truth, croissant=bin]
+en He tells you that he hid it in the bin. You don't tell him that you had already found it.
+es Te dice que lo ha escondido en la papelera. No le dices que tú ya lo habías encontrado.
+ca Et diu que l'ha amagat a la paperera. No li dius que tu ja l'havies trobat.
+- marc worried @carme [owns=truth]
+en You can tell everybody. It was me, not Leo.
+es Puedes contárselo a todo el mundo. He sido yo, no Leo.
+ca Ho pots explicar a tothom. He sigut jo, no Leo.
+- carme worried @marc [owns=truth]
+en The alarm shouldn't have gone off for that. Leave it with me.
+es La alarma no tendría que haber saltado por eso. Déjamelo a mí.
+ca L'alarma no hauria d'haver saltat per això. Deixa-m'ho a mi.
+- [owns=truth]
+en Marc thinks that it's all his fault. You know that half of it is yours, and you haven't told him.
+es Marc cree que toda la culpa es suya. Tú sabes que la mitad es tuya, y no se lo has dicho.
+ca Marc es pensa que tota la culpa és seva. Tu saps que la meitat és teva, i no l'hi has dit.
+- marc worried @carme [owns=leo]
+en It wasn't Leo. I can't tell you how I know.
+es No ha sido Leo. No puedo decirte cómo lo sé.
+ca No ha sigut Leo. No et puc dir com ho sé.
+- carme worried @marc [owns=leo]
+en You can't, or you don't want to?
+es ¿No puedes o no quieres?
+ca No pots o no vols?
+- [owns=leo]
+en He looks at the floor. You could ask him if he burnt something this morning. But then he could ask you about the panel. You just thank him.
+es Mira al suelo. Podrías preguntarle si esta mañana ha quemado algo. Pero entonces él podría preguntarte por el panel. Solo le das las gracias.
+ca Mira a terra. Podries preguntar-li si aquest matí ha cremat alguna cosa. Però llavors ell et podria preguntar pel panell. Només li dones les gràcies.
+- marc @carme [owns=nothing]
+en Nothing important. I wanted to... ask about the photocopier.
+es Nada importante. Quería... preguntar por la fotocopiadora.
+ca Res important. Volia... preguntar per la fotocopiadora.
+- [owns=nothing]
+en You talk about the photocopier for four minutes. You both know that he hasn't come for that, and neither of you says so.
+es Habláis de la fotocopiadora durante cuatro minutos. Los dos sabéis que no ha venido por eso, y ninguno lo dice.
+ca Parleu de la fotocopiadora durant quatre minuts. Tots dos sabeu que no ha vingut per això, i cap dels dos no ho diu.
+* report
+en Say goodbye to Marc.
+es Despedirte de Marc.
+ca Acomiadar-te de Marc.
+
+== report 15:20
+en Your office
+es Tu despacho
+ca El teu despatx
+who carme 26
+who inspector 74
+pic inside
+-
+en The inspector closes his folder. He has filled eleven pages.
+es El inspector cierra la carpeta. Ha llenado once páginas.
+ca L'inspector tanca la carpeta. Ha omplert onze pàgines.
+- inspector @carme [bags=lie]
+en A student tells me that you had never checked the bags before today.
+es Un alumno me ha dicho que hasta hoy nunca habían mirado las mochilas.
+ca Un alumne m'ha dit que fins avui no havíeu mirat mai les motxilles.
+- inspector @carme [panel=lie, sheet=left]
+en This morning you told me that the panel was working. In the staff room there's a sheet that says the opposite.
+es Esta mañana me ha dicho que el panel funcionaba. En la sala de profesores hay una hoja que dice lo contrario.
+ca Aquest matí m'heu dit que el panell funcionava. A la sala de professors hi ha un full que diu el contrari.
+- inspector @carme [panel=change, sheet=left]
+en Your fish is very nice. But in the staff room there's a sheet about the fire panel.
+es Su pez es muy simpático. Pero en la sala de profesores hay una hoja sobre el panel de incendios.
+ca El vostre peix és molt simpàtic. Però a la sala de professors hi ha un full sobre el panell d'incendis.
+- [panel=lie|change, sheet=hidden]
+en He doesn't ask about the panel. The sheet is folded in your pocket, and you can't stop touching it.
+es No pregunta por el panel. La hoja está doblada en tu bolsillo, y no puedes dejar de tocarla.
+ca No pregunta pel panell. El full és plegat a la teva butxaca, i no pots parar de tocar-lo.
+- inspector @carme [panel=truth]
+en You told me that the panel had to be repaired. How long have you known?
+es Me ha dicho que había que reparar el panel. ¿Desde cuándo lo sabe?
+ca M'heu dit que s'havia de reparar el panell. Des de quan ho sabeu?
+- inspector @carme
+en Is there anything that you'd like to add to my report?
+es ¿Quiere añadir algo a mi informe?
+ca Voleu afegir res al meu informe?
+* mic {report=truth}
+en "Yes. The panel has been broken since spring, and I put off the repair."
+es "Sí. El panel está averiado desde la primavera, y yo retrasé la reparación."
+ca "Sí. El panell està espatllat des de la primavera, i jo vaig ajornar la reparació."
+* mic {report=silent}
+en "No. Nothing else."
+es "No. Nada más."
+ca "No. Res més."
+
+== mic 16:25
+en Your office
+es Tu despacho
+ca El teu despatx
+who carme 28 worried
+pic inside
+spot 74,16 ~cups
+en The chess cups. The one in the middle is yours. You were a student here too.
+es Las copas de ajedrez. La del medio es tuya. Tú también estudiaste aquí.
+ca Les copes d'escacs. La del mig és teva. Tu també vas estudiar aquí.
+- [report=truth]
+en The inspector has written it down. He hasn't got angry. He has only said: "Thank you. Almost nobody tells me."
+es El inspector lo ha apuntado. No se ha enfadado. Solo ha dicho: "Gracias. Casi nadie me lo cuenta."
+ca L'inspector ho ha apuntat. No s'ha enfadat. Només ha dit: "Gràcies. Gairebé ningú no m'ho explica."
+- [report=silent]
+en The inspector has written "nothing to add". You feel worse than before.
+es El inspector ha escrito "nada que añadir". Te sientes peor que antes.
+ca L'inspector ha escrit "res a afegir". Et sents pitjor que abans.
+-
+en In five minutes you have to speak over the loudspeaker. Five hundred people are waiting in the street, with their coats on. Leo is one of them.
+es Dentro de cinco minutos tienes que hablar por megafonía. Quinientas personas esperan en la calle, con el abrigo puesto. Leo es una de ellas.
+ca D'aquí a cinc minuts has de parlar per megafonia. Cinc-centes persones esperen al carrer, amb l'abric posat. Leo n'és una.
+-
+en What are you going to say?
+es ¿Qué vas a decir?
+ca Què diràs?
+* speech {speech=both} [owns=truth]
+en Tell the whole truth: the croissant and the panel. Ask Marc to come up and speak too.
+es Contar toda la verdad: el cruasán y el panel. Pedirle a Marc que suba y hable él también.
+ca Explicar tota la veritat: el croissant i el panell. Demanar a Marc que pugi i parli ell també.
+* speech {speech=me}
+en Say that the panel was broken, that you knew, and that it's your fault.
+es Decir que el panel estaba averiado, que lo sabías y que es culpa tuya.
+ca Dir que el panell estava espatllat, que ho sabies i que és culpa teva.
+* speech {speech=noone}
+en Say that nobody pressed the button, and nothing else.
+es Decir que nadie ha pulsado el botón, y nada más.
+ca Dir que ningú no ha premut el botó, i res més.
+* speech {speech=leo} [owns=nothing]
+en Say that it was a student. That way nobody will ask about the panel.
+es Decir que ha sido un alumno. Así nadie preguntará por el panel.
+ca Dir que ha estat un alumne. Així ningú no preguntarà pel panell.
+lock [say=glass]
+en The inspector has seen that the glass isn't broken. He knows that nobody pressed the button.
+es El inspector ha visto que el cristal no está roto. Sabe que nadie ha pulsado el botón.
+ca L'inspector ha vist que el vidre no està trencat. Sap que ningú no ha premut el botó.
+x [owns=truth|leo]
+en Say that it was a student. That way nobody will ask about the panel.
+es Decir que ha sido un alumno. Así nadie preguntará por el panel.
+ca Dir que ha estat un alumne. Així ningú no preguntarà pel panell.
+lock
+en Marc has told you that it wasn't Leo.
+es Marc te ha dicho que no ha sido Leo.
+ca Marc t'ha dit que no ha estat Leo.
+
+== speech 16:30
+en The loudspeaker
+es La megafonía
+ca La megafonia
+who carme 24 mic
+who marc 74 late [speech=both]
+pic inside
+- carme @all
+en Attention, please. This is Carme. About what happened this morning...
+es Atención, por favor. Soy Carme. Sobre lo que ha pasado esta mañana...
+ca Atenció, si us plau. Soc Carme. Sobre el que ha passat aquest matí...
+- carme @all [speech=leo]
+en The alarm went off because of a student. I'll speak to his family tomorrow. You can go home.
+es La alarma ha saltado por culpa de un alumno. Mañana hablaré con su familia. Podéis iros a casa.
+ca L'alarma ha saltat per culpa d'un alumne. Demà parlaré amb la seva família. Podeu anar a casa.
+- [speech=leo]
+en You haven't said his name. You don't need to. From the window you can see everybody turn round and look at Leo.
+es No has dicho su nombre. No hace falta. Desde la ventana ves que todos se giran y miran a Leo.
+ca No has dit el seu nom. No cal. Des de la finestra veus que tothom es gira i mira Leo.
+- carme @all [speech=noone]
+en Nobody pressed the button. Leo didn't do anything. You can go home.
+es Nadie ha pulsado el botón. Leo no ha hecho nada. Podéis iros a casa.
+ca Ningú no ha premut el botó. Leo no ha fet res. Podeu anar a casa.
+- [speech=noone]
+en It's true, but it isn't the whole truth. You switch off the microphone before you're tempted to explain the rest.
+es Es verdad, pero no es toda la verdad. Apagas el micrófono antes de que te entren ganas de explicar el resto.
+ca És veritat, però no és tota la veritat. Apagues el micròfon abans que et vinguin ganes d'explicar la resta.
+- carme @all [speech=me|both]
+en Nobody pressed the button. The alarm has been broken since spring. I knew, and I put off the repair. It's my fault.
+es Nadie ha pulsado el botón. La alarma está averiada desde la primavera. Yo lo sabía, y retrasé la reparación. Es culpa mía.
+ca Ningú no ha premut el botó. L'alarma està espatllada des de la primavera. Jo ho sabia, i vaig ajornar la reparació. És culpa meva.
+- marc worried @all [speech=both]
+en And the smoke was my fault. I burnt a croissant in the microwave. I'm Marc, the maths teacher. I set it for thirty minutes instead of thirty seconds.
+es Y el humo ha sido culpa mía. He quemado un cruasán en el microondas. Soy Marc, el de mates. He puesto treinta minutos en vez de treinta segundos.
+ca I el fum ha estat culpa meva. He cremat un croissant al microones. Soc Marc, el de mates. He posat trenta minuts en lloc de trenta segons.
+- ~laugh [speech=both]
+en For a second there's silence. Then you hear five hundred people laughing. They aren't laughing at Leo. Even Marc laughs.
+es Durante un segundo hay silencio. Luego oyes reír a quinientas personas. No se ríen de Leo. Hasta Marc se ríe.
+ca Durant un segon hi ha silenci. Després sents riure cinc-centes persones. No riuen de Leo. Fins i tot Marc riu.
+- [speech=me, owns=truth]
+en You don't mention the croissant. Marc told you in your office, and you want him to decide if he tells the whole school.
+es No mencionas el cruasán. Marc te lo ha contado en tu despacho, y quieres que decida él si se lo cuenta a todo el instituto.
+ca No parles del croissant. Marc t'ho ha explicat al teu despatx, i vols que decideixi ell si ho explica a tot l'institut.
+- [speech=me, owns=leo|nothing]
+en You also say that somebody burnt something in the staff room. You don't know who it was, and you say that it doesn't matter: a little smoke shouldn't set off an alarm.
+es También dices que alguien ha quemado algo en la sala de profesores. No sabes quién ha sido, y dices que da igual: un poco de humo no tendría que hacer saltar una alarma.
+ca També dius que algú ha cremat alguna cosa a la sala de professors. No saps qui ha estat, i dius que tant és: una mica de fum no hauria de fer saltar una alarma.
+- carme @all [speech=me|both]
+en This morning we all blamed Leo, and I was the first. We were wrong. Leo, I'm sorry.
+es Esta mañana todos hemos culpado a Leo, y yo la primera. Nos hemos equivocado. Leo, lo siento.
+ca Aquest matí tots hem culpat Leo, i jo la primera. Ens hem equivocat. Leo, em sap greu.
+* end
+en Go down to the gate.
+es Bajar a la puerta.
+ca Baixar a la porta.
+
+== end 16:40
+en The school gate
+es La puerta del instituto
+ca La porta de l'institut
+who carme 16
+who leo 58
+who noa 80
+who marc 37 late [speech=both]
+who marc 37 late [speech=leo, last=owe]
+pic gate_crowd
+- [speech=leo]
+en Leo is by the gate with Noa. The others pass them without saying goodbye.
+es Leo está en la puerta con Noa. Los demás pasan por su lado sin despedirse.
+ca Leo és a la porta amb Noa. Els altres passen pel seu costat sense acomiadar-se.
+- leo worried @carme [speech=leo, promise=believe]
+en You told me that you believed me.
+es Me has dicho que me creías.
+ca M'has dit que em creies.
+- leo worried @carme [speech=leo, promise=wait|nothing]
+en I told you that it wasn't me.
+es Te he dicho que no había sido yo.
+ca T'he dit que no havia sigut jo.
+- marc worried @all [speech=leo, last=owe]
+en Listen, everybody! It wasn't Leo. It was me. I burnt a croissant.
+es ¡Escuchad todos! No ha sido Leo. He sido yo. Se me ha quemado un cruasán.
+ca Escolteu tots! No ha sigut Leo. He sigut jo. Se m'ha cremat un croissant.
+- [speech=leo, last=owe]
+en Marc has said it out loud, in front of the whole school. He has done what you didn't dare to do.
+es Marc lo ha dicho en voz alta, delante de todo el instituto. Ha hecho lo que tú no te has atrevido a hacer.
+ca Marc ho ha dit en veu alta, davant de tot l'institut. Ha fet el que tu no t'has atrevit a fer.
+- [speech=leo, last=home|call]
+en You don't know what to answer. Noa takes Leo by the arm and they go away together.
+es No sabes qué contestar. Noa agarra a Leo del brazo y se van juntos.
+ca No saps què contestar. Noa agafa Leo pel braç i se'n van junts.
+gone leo [speech=leo, last=home|call]
+gone noa [speech=leo, last=home|call]
+- leo @carme [speech=noone]
+en Thanks for saying that it wasn't me. But then, why did it go off?
+es Gracias por decir que no he sido yo. Pero entonces, ¿por qué ha saltado?
+ca Gràcies per dir que no he sigut jo. Però llavors, per què ha saltat?
+- carme worried @leo [speech=noone]
+en It's a long story, Leo.
+es Es una historia muy larga, Leo.
+ca És una història molt llarga, Leo.
+- [speech=noone]
+en Tomorrow there will be ten new stories about the alarm, and none of them will be the true one. But nobody is looking at Leo any more.
+es Mañana habrá diez historias nuevas sobre la alarma, y ninguna será la verdadera. Pero ya nadie mira a Leo.
+ca Demà hi haurà deu històries noves sobre l'alarma, i cap no serà la veritable. Però ja ningú no mira Leo.
+- leo happy @carme [speech=me]
+en Bro, no headteacher has ever said sorry to me. I mean... thank you, Carme.
+es Bro, nunca me había pedido perdón una directora. Digo... gracias, Carme.
+ca Bro, mai no m'havia demanat perdó una directora. Vull dir... gràcies, Carme.
+- leo happy @marc [speech=both]
+en A croissant, bro! We were all out in the cold because of a croissant!
+es ¡Un cruasán, bro! ¡Todos pasando frío en el patio por un cruasán!
+ca Un croissant, bro! Tots passant fred al pati per un croissant!
+- marc happy @leo [speech=both]
+en Tomorrow I'll bring one for each of you. Not burnt.
+es Mañana os traigo uno a cada uno. Sin quemar.
+ca Demà us en porto un a cadascú. Sense cremar.
+- noa happy @carme [speech=me|both]
+en That was very brave, Carme.
+es Has sido muy valiente, Carme.
+ca Has estat molt valenta, Carme.
+- [speech=me|both, say=truth]
+en You tell Noa that you learnt it from {her|him}. {She|He} told the truth at half past two, when you still didn't dare.
+es Le dices a Noa que lo has aprendido de {ella|él}. A las dos y media ha dicho la verdad, cuando tú todavía no te atrevías a decirla.
+ca Dius a Noa que ho has après d'{ella|ell}. A dos quarts de tres ha dit la veritat, quan tu encara no t'atrevies a dir-la.
+- [call=made]
+en A van stops in front of the school. It's the technician. The panel will be repaired tonight.
+es Una furgoneta se para delante del instituto. Es el técnico. Esta noche el panel quedará reparado.
+ca Una furgoneta s'atura davant de l'institut. És el tècnic. Aquesta nit el panell quedarà reparat.
+- [call=later, report=truth]
+en The inspector has asked for the money to repair the panel. The technician will come on Monday.
+es El inspector ha pedido el dinero para reparar el panel. El técnico vendrá el lunes.
+ca L'inspector ha demanat els diners per reparar el panell. El tècnic vindrà dilluns.
+- [call=later, report=silent]
+en Upstairs, in the empty corridor, the light on the panel is still blinking.
+es Arriba, en el pasillo vacío, la luz del panel sigue parpadeando.
+ca A dalt, al passadís buit, el llum del panell encara fa pampallugues.
++ [call=made]
+en Carme had the technician called first thing in the morning.
+es Carme hizo llamar al técnico a primera hora.
+ca Carme va fer trucar al tècnic a primera hora.
++ [call=later]
+en Carme put off the technician once more.
+es Carme volvió a retrasar la visita del técnico.
+ca Carme va tornar a ajornar la visita del tècnic.
++ [bags=honest]
+en She told the inspector the truth about the bags.
+es Le dijo al inspector la verdad sobre las mochilas.
+ca Va dir a l'inspector la veritat sobre les motxilles.
++ [bags=lie]
+en She told the inspector that they checked the bags every day.
+es Le dijo al inspector que miraban las mochilas todos los días.
+ca Va dir a l'inspector que miraven les motxilles cada dia.
++ [noticed=let]
+en She knew about the phone, and she pretended not to.
+es Sabía lo del móvil, e hizo como que no.
+ca Sabia això del mòbil, i va fer veure que no.
++ [noticed=later]
+en She knew about the phone, and she'll talk about it tomorrow.
+es Sabía lo del móvil, y mañana hablará del tema.
+ca Sabia això del mòbil, i demà en parlarà.
++ [why=blame]
+en She called Leo so that nobody would look at the panel.
+es Llamó a Leo para que nadie mirara el panel.
+ca Va cridar Leo perquè ningú no mirés el panell.
++ [why=protect]
+en She called Leo to take him away from everybody's eyes.
+es Llamó a Leo para apartarlo de las miradas.
+ca Va cridar Leo per apartar-lo de les mirades.
++ [why=lost]
+en She called Leo without knowing why.
+es Llamó a Leo sin saber por qué.
+ca Va cridar Leo sense saber per què.
++ [sheet=left]
+en She left the sheet about the repair where everybody could read it.
+es Dejó la hoja de la reparación donde todos podían leerla.
+ca Va deixar el full de la reparació on tothom el podia llegir.
++ [sheet=hidden]
+en She hid the sheet about the repair.
+es Escondió la hoja de la reparación.
+ca Va amagar el full de la reparació.
++ [report=truth]
+en The inspector's report tells the truth about the panel.
+es El informe del inspector dice la verdad sobre el panel.
+ca L'informe de l'inspector diu la veritat sobre el panell.
++ [report=silent]
+en The inspector's report doesn't mention the panel.
+es El informe del inspector no menciona el panel.
+ca L'informe de l'inspector no parla del panell.
+- [speech=leo, last=home|call]
+en ENDING 1 of 4: It was Leo. The day ends with a lie, and Leo is the one who pays for it.
+es FINAL 1 de 4: Ha sido Leo. El día termina con una mentira, y quien la paga es Leo.
+ca FINAL 1 de 4: Ha sigut Leo. El dia s'acaba amb una mentida, i qui la paga és Leo.
+- [speech=leo, last=owe]
+en ENDING 1 of 4: It was Leo. The day was going to end with a lie, but Marc didn't allow it.
+es FINAL 1 de 4: Ha sido Leo. El día iba a terminar con una mentira, pero Marc no lo ha permitido.
+ca FINAL 1 de 4: Ha sigut Leo. El dia s'anava a acabar amb una mentida, però Marc no ho ha permès.
+- [speech=noone]
+en ENDING 2 of 4: Nobody did it. Leo is innocent, but nobody knows what happened.
+es FINAL 2 de 4: No ha sido nadie. Leo es inocente, pero nadie sabe qué ha pasado.
+ca FINAL 2 de 4: No ha sigut ningú. Leo és innocent, però ningú no sap què ha passat.
+- [speech=me]
+en ENDING 3 of 4: It was me. One person has told the truth in front of everybody.
+es FINAL 3 de 4: He sido yo. Una persona ha dicho la verdad delante de todos.
+ca FINAL 3 de 4: He estat jo. Una persona ha dit la veritat davant de tothom.
+- [speech=both, say=truth]
+en ENDING 4 of 4: It was us. Noa, Marc and Carme have all told the truth. This is the best way that the day can end.
+es FINAL 4 de 4: Hemos sido nosotros. Noa, Marc y Carme han dicho la verdad. Es la mejor forma en que puede acabar el día.
+ca FINAL 4 de 4: Hem estat nosaltres. Noa, Marc i Carme han dit la veritat. És la millor manera en què es pot acabar el dia.
+- [speech=both, say!=truth]
+en ENDING 4 of 4: It was us. Marc and Carme have told the truth. But Noa still has something to tell.
+es FINAL 4 de 4: Hemos sido nosotros. Marc y Carme han dicho la verdad. Pero a Noa todavía le queda algo por contar.
+ca FINAL 4 de 4: Hem estat nosaltres. Marc i Carme han dit la veritat. Però a Noa encara li queda una cosa per explicar.
+-
+en The day can end in other ways. It depends on what Noa, Marc and Carme decide. Start again with any of them and change something.
+es El día puede acabar de otras maneras. Depende de lo que decidan Noa, Marc y Carme. Vuelve a empezar con cualquiera de los tres y cambia algo.
+ca El dia es pot acabar d'altres maneres. Depèn del que decideixin Noa, Marc i Carme. Torna a començar amb qualsevol dels tres i canvia alguna cosa.

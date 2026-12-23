@@ -63,6 +63,8 @@ a { color: var(--accent); }
 .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.2rem; border-radius: 0.4rem; background: var(--accent); color: var(--deep); font-weight: 600; text-decoration: none; }
 .button:hover { background: var(--text); }
 .doc .button { color: var(--deep); }
+/* what to know about a game that is not finished, where its stores will go */
+.early { border-left: 3px solid var(--accent); padding-left: 0.9rem; align-self: start; }
 /* the game in the browser, above its stores */
 .play { display: flex; }
 .steps > li { margin-bottom: 1.4rem; }
