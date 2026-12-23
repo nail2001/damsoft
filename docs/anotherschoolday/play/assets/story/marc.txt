@@ -179,9 +179,9 @@ en Dina is biting her nails. She studies more than anyone, but she gets so nervo
 es Dina se está mordiendo las uñas. Es la que más estudia, pero en los exámenes se pone tan nerviosa que siempre suspende.
 ca Dina s'està mossegant les ungles. És qui més estudia, però als exàmens es posa tan nerviosa que sempre suspèn.
 -
-en Behind the recycling bins you can see the shoes of two students. You recognise them: they're Leo's and Noa's.
-es Detrás de los contenedores se ven los zapatos de dos alumnos. Los reconoces: son los de Leo y Noa.
-ca Darrere dels contenidors es veuen les sabates de dos alumnes. Les reconeixes: són les de Leo i Noa.
+en Behind the recycling bins two students are hiding. You recognise their hair: they're Leo and Noa.
+es Detrás de los contenedores se esconden dos alumnos. Los reconoces por el pelo: son Leo y Noa.
+ca Darrere dels contenidors s'amaguen dos alumnes. Els reconeixes pels cabells: són Leo i Noa.
 - [advice=confess]
 en You can't hear what they're saying. But Leo looks at you twice, as if he wanted to tell you something and didn't dare.
 es No oyes lo que dicen. Pero Leo te mira dos veces, como si quisiera decirte algo y no se atreviera.
