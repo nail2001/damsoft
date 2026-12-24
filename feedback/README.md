@@ -14,3 +14,8 @@ It is what the games' privacy policies say: change both together. Messages are d
 4. Copy the web app's address (it ends in `/exec`) into `SEND_TO` in `docs/feedback.js`.
 
 After changing `Code.gs`: Deploy → Manage deployments → edit → New version, so the address stays the same.
+
+## Safety
+This repository is public, and so is the web app's address: any visitor's browser needs it. It can only add a message;
+it never shows any. The sheet stays private: never share it, and never write its address here. If someone sends rubbish,
+Deploy → Manage deployments → archive stops the box at once. Treat links in messages as you would in any stranger's email.

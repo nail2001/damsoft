@@ -1,7 +1,7 @@
 // The "Did you like it?" box on each game's page: sends the answer to DAMSoft's own Google Sheet (feedback/Code.gs).
 // It sends only what the player chose and wrote, their email if they gave one, the game and the page's language. Until SEND_TO is filled in, the box stays hidden.
 (function () {
-  var SEND_TO = '';
+  var SEND_TO = 'https://script.google.com/macros/s/AKfycbwfkM0V-hPvERbTWTGrIWmgbjVl2JFylj5Ftka0dsoPxnhhIyFWsQNOPgqfppl7RWOFpw/exec';
   var box = document.querySelector('.tell');
   if (!box || !SEND_TO) return;
   var form = box.querySelector('form'), button = form.querySelector('button');
