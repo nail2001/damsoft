@@ -28,6 +28,7 @@ Apps: Roll or Spin (../rollorspin).
 - The site is public at https://nail2001.github.io/damsoft/: pushing `master` updates it. Push only when the user says so.
 - Every page holds all three languages: English, Spanish and Catalan. `lang.js` picks the browser's language or the
   one in the link (`?lang=es`); Catalan falls back to Spanish on a page without it. Add new text in all three.
+  The language buttons show flags (`docs/assets/flags/`, set in `style.css`); their names stay in the page for screen readers.
 - Keep `docs/google0c0b8105a28638be.html`: Google uses it to check who owns the site.
 - Powder Monkey on Google Play (`com.damsoft.seabattle`): keep the grey "Coming soon" button until the app is in
   DAMSoft's developer account, even if it is already public; then the official badge takes its place.
@@ -55,11 +56,13 @@ Apps: Roll or Spin (../rollorspin).
 - A game's page has its store description (`store/microsoft/<language>/description.txt` in the game's repo, without what
   is only about the Windows window) and its first four store screenshots, as `docs/<game>/screens/<language>-<n>.webp`
   (1280x720): update them when they change in the stores.
+- A game's page has two columns: on the left, icon, name, play button with the "Stores" frame beside it, description, feedback frame and
+  privacy; on the right, a panel with the small screenshots, which `docs/shots.js` opens big. On a phone the panel is a row under the stores.
 - The line about Google's trademarks goes only on the pages that show or name Google Play's button: the games' own pages.
 - Each game's page has a "Did you like it?" box, and so has its card on the home page, under a talk balloon (`#tell` in
   `docs/index.html`: keep its texts like the other pages'); its messages go to a Google Sheet of DAMSoft's account: `feedback/README.md`.
   A new game needs its name in `GAMES` in `feedback/Code.gs` and the paragraph about messages in its privacy policy.
-- When a game comes out on a new store, update the game's page (official store badges in two columns with a line
+- When a game comes out on a new store, update the "Stores" frame of the game's page (official store badges in two columns with a line
   between: Google Play over Microsoft Store, then Snap Store over itch.io; a grey "Coming soon" button until the game
   is public there) and that game's privacy policy so it covers the new version.
 

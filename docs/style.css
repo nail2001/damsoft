@@ -24,18 +24,22 @@ a { color: var(--accent); }
 .brand img { width: 2.6rem; height: auto; }
 .brand b { font-size: 1.9rem; font-weight: 600; letter-spacing: 0.02em; }
 .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-.langs button {
-  background: none; border: 1px solid var(--line); color: var(--soft); border-radius: 999px;
-  padding: 0.25rem 0.8rem; font: inherit; font-size: 0.85rem; cursor: pointer;
-}
-.langs button[aria-pressed="true"] { border-color: var(--accent); color: var(--text); }
+/* the languages, as flags: their names stay for screen readers, and as a hint (lang.js) */
+.langs { display: flex; gap: 0.2rem; margin-top: 1.5rem; }
+.langs button { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; padding: 0; border: 0; background: none; font-size: 0; cursor: pointer; }
+.langs button::before { content: ""; display: block; width: 2.1rem; height: 1.4rem; border-radius: 0.25rem; background: center / cover no-repeat; opacity: 0.55; }
+.langs button[data-set="en"]::before { background-image: url("assets/flags/en.svg"); }
+.langs button[data-set="es"]::before { background-image: url("assets/flags/es.svg"); }
+.langs button[data-set="ca"]::before { background-image: url("assets/flags/ca.svg"); }
+.langs button:hover::before { opacity: 1; }
+.langs button[aria-pressed="true"]::before { opacity: 1; box-shadow: 0 0 0 2px var(--mid), 0 0 0 4px var(--accent); }
 
 /* home */
 .front { align-items: flex-start; margin-bottom: 2.5rem; }
-.front .langs { margin-top: 2.2rem; }
+.front .langs { margin-top: 2.6rem; }
 .front .brand { padding-bottom: 0.5rem; }
+@media (max-width: 22rem) { .langs, .front .langs { margin-top: 0; } }
 .subtitle { font-size: 1.15rem; letter-spacing: 0.04em; margin: 0; }
-@media (max-width: 30rem) { .front .langs { margin-top: 0; } }
 .ends { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; }
 .section { font-size: 1.4rem; font-weight: 600; margin: 0 0 1rem; }
 .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; padding-bottom: 2.75rem; }
@@ -98,16 +102,46 @@ a.version:hover { color: var(--accent); }
 .details .lead { font-size: 1.15rem; color: var(--soft); }
 .details ul { padding-left: 1.2rem; }
 .details .play .bubble { width: 6rem; height: 6rem; }
-.details .links { margin-top: 1.5rem; }
 /* what the brand believes in: two columns when there is room */
 .points { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem 2rem; margin: 0; }
 .points dt { font-weight: 600; font-size: 1.1rem; color: var(--accent); }
 .points dd { margin: 0.2rem 0 0; color: #D9E2F5; }
-.shots { margin-top: 2.5rem; }
+/* the page in two columns: on the right, a panel with the small screenshots; on a phone, they are a row under the stores */
+.wide { max-width: 64rem; }
+.columns { display: grid; grid-template-columns: minmax(0, 1fr) 12.5rem; grid-template-rows: auto 1fr; column-gap: 2.5rem; }
+.columns .intro, .columns .more { grid-column: 1; }
+.columns aside { grid-column: 2; grid-row: 1 / span 2; align-self: start; position: sticky; top: 1.25rem; }
 html.js .shots[data-l] { display: none; }
-.shots, html.en .shots[data-l="en"], html.es .shots[data-l="es"], html.ca .shots[data-l="ca"] { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0.8rem; }
-.shots a { line-height: 0; }
-.shots img { width: 100%; height: auto; border-radius: 0.6rem; border: 1px solid var(--line); }
+.shots, html.en .shots[data-l="en"], html.es .shots[data-l="es"], html.ca .shots[data-l="ca"] { display: grid; gap: 0.8rem; }
+.shots a { line-height: 0; border-radius: 0.6rem; }
+.shots img { width: 100%; height: auto; border-radius: 0.6rem; border: 1px solid var(--line); transition: border-color 0.2s; cursor: zoom-in; }
+.shots a:hover img { border-color: var(--accent); }
+@media (max-width: 56rem) {
+  .columns { display: block; }
+  .columns aside { position: static; margin-top: 1.25rem; }
+  .shots, html.en .shots[data-l="en"], html.es .shots[data-l="es"], html.ca .shots[data-l="ca"] { grid-template-columns: repeat(4, 1fr); gap: 0.5rem; }
+}
+/* a screenshot opened big */
+.big { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: none; }
+html:has(.big[open]) { overflow: hidden; }
+.big::backdrop { background: rgba(3, 6, 13, 0.93); }
+.big[open] { display: grid; place-items: center; }
+.big img { max-width: min(1280px, 96vw); max-height: 92vh; border-radius: 0.6rem; }
+.big button { position: absolute; width: 3rem; height: 3rem; padding: 0 0 0.3rem; border: 1px solid var(--line); border-radius: 50%; background: rgba(10, 20, 48, 0.8); color: var(--text); font: inherit; font-size: 1.8rem; line-height: 1; cursor: pointer; }
+.big button:hover { border-color: var(--accent); color: var(--accent); }
+.big [data-do="before"] { left: 1rem; }
+.big [data-do="after"] { right: 1rem; }
+.big [data-do="close"] { top: 1rem; right: 1rem; }
+/* on a narrow screen the arrows go under the picture */
+@media (max-width: 56rem) and (orientation: portrait) { .big [data-do="before"], .big [data-do="after"] { bottom: 18vh; } }
+/* a part of the page with its own frame: the stores, the box to tell us if it was liked */
+.frame { padding: 1rem; border: 1px solid var(--line); border-radius: 1.1rem; background: var(--card); }
+.details .frame h2 { margin: 0 0 0.8rem; font-size: 1.1rem; }
+.details .tell.frame { max-width: none; margin-top: 2.5rem; padding: 1.25rem; }
+/* the play button and, beside it when there is room, the stores; the frame is as wide as two columns of 44 px tall badges */
+.get { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 1.5rem; }
+.get .play { flex: 1 1 12rem; }
+.get .frame { flex: 0 1 24.1rem; }
 
 .tag { display: inline-block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
 .version { font-size: 0.75rem; font-weight: 400; color: #7C869C; white-space: nowrap; }

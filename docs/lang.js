@@ -30,10 +30,13 @@
   document.addEventListener('DOMContentLoaded', function () {
     show(root.lang);
     var buttons = document.querySelectorAll('.langs button');
-    for (var i = 0; i < buttons.length; i++) buttons[i].addEventListener('click', function () {
-      var lang = this.getAttribute('data-set');
-      try { localStorage.setItem('lang', lang); } catch (e) {}
-      show(lang);
-    });
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].title = buttons[i].textContent;
+      buttons[i].addEventListener('click', function () {
+        var lang = this.getAttribute('data-set');
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+        show(lang);
+      });
+    }
   });
 })();
