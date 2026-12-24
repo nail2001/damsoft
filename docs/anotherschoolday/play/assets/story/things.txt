@@ -41,9 +41,9 @@ en Lost umbrellas. Everyone looks for theirs only on days when it rains.
 es Paraguas perdidos. Todo el mundo busca el suyo solo los días de lluvia.
 ca Paraigües perduts. Tothom busca el seu només els dies de pluja.
 thing clock 50,18 ~clock
-en This clock says twelve o'clock all day. At twelve o'clock it works perfectly.
-es Este reloj marca las doce todo el día. A las doce funciona perfectamente.
-ca Aquest rellotge marca les dotze tot el dia. A les dotze funciona perfectament.
+en This clock is right. In the last class of the day, everybody thinks it goes too slowly.
+es Este reloj va bien. En la última clase del día, a todos les parece que va demasiado despacio.
+ca Aquest rellotge va bé. A l'última classe del dia, a tothom li sembla que va massa a poc a poc.
 thing stairs 29,21 ~stairs
 en The classrooms are upstairs. The students who forget their books are always downstairs.
 es Las clases están arriba. Los alumnos que se olvidan los libros siempre están abajo.

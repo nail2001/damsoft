@@ -115,9 +115,9 @@ who noa 26
 who leo 50 [phone=refused]
 pic entrance_queue
 spot 50,18 #clock ~clock
-en The clock is wrong. It has said twelve o'clock for three years.
-es El reloj está mal. Hace tres años que marca las doce.
-ca El rellotge va malament. Fa tres anys que marca les dotze.
+en At last the clock is right. For three years it said twelve o'clock.
+es Por fin el reloj va bien. Durante tres años ha marcado las doce.
+ca Per fi el rellotge va bé. Durant tres anys ha marcat les dotze.
 - carme happy @all
 en Good morning! Bags open, please. It's only a moment. Good morning! No running on the stairs!
 es ¡Buenos días! Mochilas abiertas, por favor. Es solo un momento. ¡Buenos días! ¡Sin correr por la escalera!
