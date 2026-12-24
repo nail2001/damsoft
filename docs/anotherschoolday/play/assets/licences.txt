@@ -70,9 +70,9 @@ ACE-Step 1.5, by ACE Studio and StepFun, for the music. MIT License. https://hug
 Stable Audio 3 small SFX, by Stability AI, for the sounds, with Google's T5Gemma text encoder. Stability AI Community License. Powered by Stability AI. https://stability.ai/community-license-agreement
 
 
-== Code ==
+== Code and texts ==
 
-The game's code was written by DAMSoft, with the help of Claude (https://claude.ai), by Anthropic.
+The game's code and its texts, in the three languages, were written by DAMSoft with the help of Claude (https://claude.ai), an AI assistant by Anthropic.
 
 
 == Apache License, Version 2.0 ==

@@ -6,7 +6,15 @@
 
   // a game's own page has its box in place
   var own = document.querySelector('.tell');
-  if (own) start(own);
+  if (own) {
+    start(own);
+    // the game's own question, at its end, opens the page with the answer: it is chosen here, and sent only if the player presses Send
+    var answer = (location.search.match(/[?&]liked=(yes|so-so|no)(&|$)/) || [])[1];
+    if (answer) {
+      own.querySelector('input[name="liked"][value="' + answer + '"]').checked = true;
+      window.addEventListener('load', function () { own.scrollIntoView({ block: 'center' }); });
+    }
+  }
 
   // on the home page, each card's talk balloon opens and closes a box under it
   var balloons = document.querySelectorAll('.ask');
