@@ -4,7 +4,7 @@
  *
  * @OnlyCurrentDoc
  */
-const GAMES = ['anotherschoolday', 'spacemagpie', 'powdermonkey', 'oddblocks'];
+const GAMES = ['anotherschoolday', 'spacemagpie', 'powdermonkey', 'oddblocks', 'rollorspin'];
 const LIKED = ['yes', 'so-so', 'no', ''];
 const LANGUAGES = ['en', 'es', 'ca'];
 const LONGEST = 1000;
