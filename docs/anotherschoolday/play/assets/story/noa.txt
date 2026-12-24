@@ -1106,7 +1106,7 @@ es La puerta del instituto
 ca La porta de l'institut
 who noa 24
 who leo 76
-pic gate
+pic gate_dry
 -
 en Leo is by the bikes, in the same place as this morning. Only eight hours have gone by, but it feels like a week.
 es Leo está al lado de las bicis, en el mismo sitio que esta mañana. Solo han pasado ocho horas, pero parece una semana.

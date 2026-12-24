@@ -74,7 +74,7 @@ thing coats 73,37 ~coats
 en The coats have the best place in the classroom: they're warm, and nobody asks them questions.
 es Los abrigos tienen el mejor sitio de la clase: están calentitos y nadie les hace preguntas.
 ca Els abrics tenen el millor lloc de la classe: estan calentets i ningú els fa preguntes.
-thing rain 8,22 ~rain
+thing rain 8,22 !classroom_dry ~rain
 en It's raining. Looking out of this window is the most popular subject at school.
 es Está lloviendo. Mirar por esta ventana es la asignatura más popular del instituto.
 ca Està plovent. Mirar per aquesta finestra és l'assignatura més popular de l'institut.

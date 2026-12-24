@@ -339,7 +339,7 @@ es La sala de profesores
 ca La sala de professors
 who carme 82 worried
 pic staffroom_smoke [croissant=left]
-pic staffroom [croissant!=left]
+pic staffroom_dry [croissant!=left]
 spot 18,45 #coffee ~coffee [coffee=fixed]
 en The screen says READY. Somebody has repaired the coffee machine and hasn't told anybody. You'd like to thank them.
 es En la pantalla pone READY. Alguien ha arreglado la máquina de café y no se lo ha dicho a nadie. Te gustaría darle las gracias.

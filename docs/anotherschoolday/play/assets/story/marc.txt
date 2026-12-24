@@ -818,7 +818,7 @@ es Tu clase
 ca La teva classe
 who marc 18
 who leo 72
-pic classroom
+pic classroom_dry
 spot 26,18 #globe ~globe
 en You turn the globe. It has squeaked for eleven years. You've promised to oil it every year.
 es Haces girar el globo. Lleva once años chirriando. Todos los años prometes ponerle aceite.
@@ -875,7 +875,7 @@ es Lo que el día recuerda
 ca El que el dia recorda
 who marc 22
 who leo 72
-pic classroom
+pic classroom_dry
 - leo happy [last=owe]
 en A croissant? Bro! I mean... Marc!
 es ¿Un cruasán? ¡Bro! Digo... ¡Marc!
