@@ -12,7 +12,8 @@ Another School Day (../anotherschoolday).
 - `web/` - rendered images for the games' web versions: `loading-logo.png`, shown while a game loads (each game keeps
   a copy as `web/damsoft-logo.png`: copy it again when it changes).
 - `docs/` - the website, served by GitHub Pages from this folder. The home page has a simple card for each game
-  (icon, name, version; after a line, a play button that opens a new tab, and More details); each game's own page is `docs/<game>/index.html` (full
+  (icon and name, which open the game's page; version, which opens its history; talk balloon; after a line, a play
+  button that opens a new tab); each game's own page is `docs/<game>/index.html` (full
   description, screenshots, stores, privacy), with its privacy policy in `docs/<game>/privacy/`.
   `docs/about/` tells what the brand is and believes in; the home page links it at the bottom.
 
@@ -40,6 +41,8 @@ Another School Day (../anotherschoolday).
   `docs/assets/play-bubble.webp` comes from `src/play-bubble.png`, made with Qwen-Image-2512 and its Lightning 4-step LoRA
   (seed 7101, on black, the black made transparent by its brightness); the movement is CSS.
 - A game that isn't out yet can have a card and page marked as a pre-release, with a note (`.early`) in place of the stores.
+- `docs/<game>/versions/` is the game's version history: with each new version, add it on top with its date and what changes for
+  the player, in the three languages, short and without technical details.
 - Each game's card and page show its newest published version in small grey letters after its name (`.version`, in the three languages): change both when
   its `play/` folder gets a new version.
 - The home page has two sections: "New releases" (for about four weeks after a game's 1.0, newest on top) and "Latest
