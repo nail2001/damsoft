@@ -1,7 +1,8 @@
 # DAMSoft brand and website
 
 DAMSoft makes games and apps. It presents itself as a brand only: no personal name anywhere.
-Games: Odd Blocks Reborn (../oddblocksreborn), Powder Monkey (../powdermonkey) and Space Magpie (../spacemagpie).
+Games: Odd Blocks Reborn (../oddblocksreborn), Powder Monkey (../powdermonkey), Space Magpie (../spacemagpie) and
+Another School Day (../anotherschoolday).
 
 ## What is here
 - `src/` - brand images as SVG in HTML pages (icon, Play header, itch.io background and banner) and `style.css`.
@@ -31,8 +32,9 @@ Games: Odd Blocks Reborn (../oddblocksreborn), Powder Monkey (../powdermonkey) a
 - `docs/<game>/play/` is the game's web version, a copy of the game's `web/build/web-dist` (`gradlew :web:webDist` in
   the game's repo): replace the whole folder with each new version, the same build that goes to itch.io. The home
   page's "Play in your browser" button opens it in the page's language (`lang.js` adds `?lang=`).
-- `docs/anotherschoolday/play/` is a pre-release (../anotherschoolday), marked as such on its card, which has a note (`.early`) in place of the
-  stores. Its icon is a copy of the game's `android/ic_launcher-web.png`. Replace the folder only when the user says so.
+- Another School Day (../anotherschoolday): its icon is a copy of the game's `android/ic_launcher-web.png`. Its app on Google Play is also in
+  the older account: keep its grey "Coming soon" button until it is in DAMSoft's.
+- A game that isn't out yet can have a card marked as a pre-release, with a note (`.early`) in place of the stores.
 - Each game's card shows its newest published version in small grey letters after its name (`.version`, in the three languages): change it when
   its `play/` folder gets a new version.
 - When a game comes out on a new store, update the home page (official store badges in two columns with a line
