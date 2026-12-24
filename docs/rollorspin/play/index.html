@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Roll or Spin</title>
+<style>
+html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden }
+body { background: linear-gradient(#14254F, #03060D) #03060D }
+#loading { position: fixed; inset: 0; margin: auto; max-width: 60%; max-height: 40% }
+</style>
+</head>
+<body>
+<img id="loading" src="damsoft-logo.png" alt="DAMSoft">
+<div id="app"></div>
+<script>
+// Compose loses the Enter of a phone's keyboard: it comes without saying which key it was, and in the same frame as the end of the word
+// being written, when Compose ignores all keys. So it is told again, complete, once the word is in.
+addEventListener("keydown", event => {
+    if (event.key !== "Enter" || event.code || !event.isTrusted) return;
+    event.stopImmediatePropagation();
+    const target = event.composedPath()[0];
+    const known = { key: "Enter", code: "Enter", keyCode: 13, which: 13, bubbles: true, composed: true, cancelable: true };
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+        for (const type of ["keydown", "keyup"]) target.dispatchEvent(new KeyboardEvent(type, known));
+    }));
+}, true);
+// Compose writes through a hidden copy of the text. Chrome on Android can't put the caret after a line break that ends it, and the next
+// letter would go to the line before: there, the copy gets one more line break. The text itself doesn't have it.
+const place = Selection.prototype.setBaseAndExtent;
+Selection.prototype.setBaseAndExtent = function (start, from, end, to) {
+    if (end.nodeType === 3 && end.data.endsWith("\n") && to === end.length) end.appendData("\n");
+    place.call(this, start, from, end, to);
+};
+</script>
+<script src="rollorspin.js"></script>
+</body>
+</html>
