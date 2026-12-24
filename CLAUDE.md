@@ -37,6 +37,9 @@ Another School Day (../anotherschoolday).
 - A game that isn't out yet can have a card marked as a pre-release, with a note (`.early`) in place of the stores.
 - Each game's card shows its newest published version in small grey letters after its name (`.version`, in the three languages): change it when
   its `play/` folder gets a new version.
+- Order of the games on the home page: new releases first (the ones tagged "New", for about four weeks after their
+  1.0, newest on top), then the rest by the date of their last published version, most recent first. Check the order
+  and the "New" tags each time a game gets a new version.
 - When a game comes out on a new store, update the home page (official store badges in two columns with a line
   between: Google Play over Microsoft Store, then Snap Store over itch.io; a grey "Coming soon" button until the game
   is public there) and that game's privacy policy so it covers the new version.
