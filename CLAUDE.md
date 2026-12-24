@@ -12,7 +12,7 @@ Another School Day (../anotherschoolday).
 - `web/` - rendered images for the games' web versions: `loading-logo.png`, shown while a game loads (each game keeps
   a copy as `web/damsoft-logo.png`: copy it again when it changes).
 - `docs/` - the website, served by GitHub Pages from this folder. The home page has a simple card for each game
-  (icon, name, version, Play in a new tab, More details); each game's own page is `docs/<game>/index.html` (full
+  (icon, name, version; after a line, a play button that opens a new tab, and More details); each game's own page is `docs/<game>/index.html` (full
   description, screenshots, stores, privacy), with its privacy policy in `docs/<game>/privacy/`.
 
 ## Brand style (use it in every game and page)
@@ -35,6 +35,9 @@ Another School Day (../anotherschoolday).
   buttons open it in the page's language (`lang.js` adds `?lang=` to every link with `data-go`).
 - Another School Day (../anotherschoolday): its icon is a copy of the game's `android/ic_launcher-web.png`. Its app on Google Play is also in
   the older account: keep its grey "Coming soon" button until it is in DAMSoft's.
+- The play button is a glass bubble without words on the cards (their text is `.unseen`, for screen readers). Its picture
+  `docs/assets/play-bubble.webp` comes from `src/play-bubble.png`, made with Qwen-Image-2512 and its Lightning 4-step LoRA
+  (seed 7101, on black, the black made transparent by its brightness); the movement is CSS.
 - A game that isn't out yet can have a card and page marked as a pre-release, with a note (`.early`) in place of the stores.
 - Each game's card and page show its newest published version in small grey letters after its name (`.version`, in the three languages): change both when
   its `play/` folder gets a new version.
