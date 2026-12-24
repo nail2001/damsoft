@@ -11,8 +11,9 @@ Another School Day (../anotherschoolday).
 - `itch/` - itch.io profile: rendered images and `profile-page.md`.
 - `web/` - rendered images for the games' web versions: `loading-logo.png`, shown while a game loads (each game keeps
   a copy as `web/damsoft-logo.png`: copy it again when it changes).
-- `docs/` - the website, served by GitHub Pages from this folder. Home page with every game and app, and each game's
-  pages under `docs/<game>/` (privacy policy in `docs/<game>/privacy/`).
+- `docs/` - the website, served by GitHub Pages from this folder. The home page has a simple card for each game
+  (icon, name, version, Play in a new tab, More details); each game's own page is `docs/<game>/index.html` (full
+  description, screenshots, stores, privacy), with its privacy policy in `docs/<game>/privacy/`.
 
 ## Brand style (use it in every game and page)
 - Abyss blue gradient `#14254F` (top) to `#03060D` (bottom).
@@ -30,17 +31,20 @@ Another School Day (../anotherschoolday).
   The same goes for Space Magpie (`com.damsoft.spacemagpie`).
 - Game icons in `docs/assets/` are copies of each game's 512 px store icon: copy them again when an icon changes.
 - `docs/<game>/play/` is the game's web version, a copy of the game's `web/build/web-dist` (`gradlew :web:webDist` in
-  the game's repo): replace the whole folder with each new version, the same build that goes to itch.io. The home
-  page's "Play in your browser" button opens it in the page's language (`lang.js` adds `?lang=`).
+  the game's repo): replace the whole folder with each new version, the same build that goes to itch.io. The Play
+  buttons open it in the page's language (`lang.js` adds `?lang=` to every link with `data-go`).
 - Another School Day (../anotherschoolday): its icon is a copy of the game's `android/ic_launcher-web.png`. Its app on Google Play is also in
   the older account: keep its grey "Coming soon" button until it is in DAMSoft's.
-- A game that isn't out yet can have a card marked as a pre-release, with a note (`.early`) in place of the stores.
-- Each game's card shows its newest published version in small grey letters after its name (`.version`, in the three languages): change it when
+- A game that isn't out yet can have a card and page marked as a pre-release, with a note (`.early`) in place of the stores.
+- Each game's card and page show its newest published version in small grey letters after its name (`.version`, in the three languages): change both when
   its `play/` folder gets a new version.
-- Order of the games on the home page: new releases first (the ones tagged "New", for about four weeks after their
-  1.0, newest on top), then the rest by the date of their last published version, most recent first. Check the order
-  and the "New" tags each time a game gets a new version.
-- When a game comes out on a new store, update the home page (official store badges in two columns with a line
+- The home page has two sections: "New releases" (for about four weeks after a game's 1.0, newest on top) and "Latest
+  updates" (the rest, by the date of their last published version, most recent first). Check both each time a game
+  gets a new version.
+- A game's page has its store description (`store/microsoft/<language>/description.txt` in the game's repo, without what
+  is only about the Windows window) and its first four store screenshots, as `docs/<game>/screens/<language>-<n>.webp`
+  (1280x720): update them when they change in the stores.
+- When a game comes out on a new store, update the game's page (official store badges in two columns with a line
   between: Google Play over Microsoft Store, then Snap Store over itch.io; a grey "Coming soon" button until the game
   is public there) and that game's privacy policy so it covers the new version.
 
