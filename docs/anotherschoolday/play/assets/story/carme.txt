@@ -7,11 +7,11 @@ ca El teu despatx
 who carme 24
 who ramon 74
 pic inside
-spot 81,55 ~plant
+spot 81,55 #plant ~cactus
 en A cactus. You water it once a month. It's the only thing here that never asks you for anything.
 es Un cactus. Lo riegas una vez al mes. Es lo único de aquí que nunca te pide nada.
 ca Un cactus. El regues un cop al mes. És l'únic d'aquí que mai no et demana res.
-spot 74,16 ~cups
+spot 74,16 #cups ~cups
 en The school's cups. They're from a chess championship in 1998.
 es Las copas del instituto. Son de un campeonato de ajedrez de 1998.
 ca Les copes de l'institut. Són d'un campionat d'escacs del 1998.
@@ -114,10 +114,10 @@ who carme 78
 who noa 26
 who leo 50 [phone=refused]
 pic entrance_queue
-spot 50,18 ~clock
-en The clock is wrong. It has said two o'clock for three years.
-es El reloj está mal. Hace tres años que marca las dos.
-ca El rellotge va malament. Fa tres anys que marca les dues.
+spot 50,18 #clock ~clock
+en The clock is wrong. It has said twelve o'clock for three years.
+es El reloj está mal. Hace tres años que marca las doce.
+ca El rellotge va malament. Fa tres anys que marca les dotze.
 - carme happy @all
 en Good morning! Bags open, please. It's only a moment. Good morning! No running on the stairs!
 es ¡Buenos días! Mochilas abiertas, por favor. Es solo un momento. ¡Buenos días! ¡Sin correr por la escalera!
@@ -186,11 +186,11 @@ ca Davant del teu despatx
 who carme 47
 who inspector 78
 pic office
-spot 26,39 ~panel
+spot 26,39 #panel ~panel
 en The panel. The light blinks every three seconds. When somebody asks you, you say that it's "sensitive".
 es El panel. La luz parpadea cada tres segundos. Cuando alguien te pregunta, dices que es "sensible".
 ca El panell. El llum fa pampallugues cada tres segons. Quan algú t'ho pregunta, dius que és "sensible".
-spot 88,44 ~fish
+spot 88,44 #fish ~fish
 en The fish is called Director. The students chose the name.
 es El pez se llama Director. El nombre lo eligieron los alumnos.
 ca El peix es diu Director. El nom el van triar els alumnes.
@@ -257,11 +257,11 @@ es Delante de tu despacho
 ca Davant del teu despatx
 who carme 47 worried
 pic office
-spot 70,36 ~glass {button=seen}
+spot 70,36 #glass ~glass {button=seen}
 en The red button. To press it, you have to break the glass, and the glass is whole. Nobody has pressed it.
 es El botón rojo. Para pulsarlo hay que romper el cristal, y el cristal está entero. Nadie lo ha pulsado.
 ca El botó vermell. Per prémer-lo s'ha de trencar el vidre, i el vidre està sencer. Ningú no l'ha premut.
-spot 88,44 ~fish
+spot 88,44 #fish ~fish
 en The fish is the only one who hasn't gone out to the playground.
 es El pez es el único que no ha salido al patio.
 ca El peix és l'únic que no ha sortit al pati.
@@ -340,7 +340,7 @@ ca La sala de professors
 who carme 82 worried
 pic staffroom_smoke [croissant=left]
 pic staffroom [croissant!=left]
-spot 18,45 ~coffee [coffee=fixed]
+spot 18,45 #coffee ~coffee [coffee=fixed]
 en The screen says READY. Somebody has repaired the coffee machine and hasn't told anybody. You'd like to thank them.
 es En la pantalla pone READY. Alguien ha arreglado la máquina de café y no se lo ha dicho a nadie. Te gustaría darle las gracias.
 ca A la pantalla hi diu READY. Algú ha arreglat la màquina de cafè i no ho ha dit a ningú. T'agradaria donar-li les gràcies.
@@ -383,7 +383,7 @@ es Tu despacho
 ca El teu despatx
 who carme 28 worried
 pic inside
-spot 81,55 ~plant
+spot 81,55 #plant ~cactus
 en The cactus. Today you'd like to be a cactus too: nobody asks it any questions.
 es El cactus. Hoy a ti también te gustaría ser un cactus: a él nadie le hace preguntas.
 ca El cactus. Avui a tu també t'agradaria ser un cactus: a ell ningú no li fa preguntes.
@@ -636,7 +636,7 @@ es Tu despacho
 ca El teu despatx
 who carme 28 worried
 pic inside
-spot 74,16 ~cups
+spot 74,16 #cups ~cups
 en The chess cups. The one in the middle is yours. You were a student here too.
 es Las copas de ajedrez. La del medio es tuya. Tú también estudiaste aquí.
 ca Les copes d'escacs. La del mig és teva. Tu també vas estudiar aquí.

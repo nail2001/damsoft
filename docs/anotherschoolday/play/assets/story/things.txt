@@ -1,0 +1,302 @@
+# What can be found by touching each place's pictures, whoever's day it is: seven things in each. The names are kept in the
+# player's device: they never change. A spot of a scene with the same #name says something else there.
+
+== gate
+thing sparrow 64,20 ~sparrow
+en The sparrow again. It's the only one here who comes without being told to.
+es Otra vez el gorrión. Es el único que viene sin que nadie lo obligue.
+ca Una altra vegada el pardal. És l'únic que ve sense que ningú l'obligui.
+thing bike 42,59 ~bike
+en Two bikes. They have spent more hours at school than some students.
+es Dos bicis. Han pasado más horas en el instituto que algunos alumnos.
+ca Dues bicis. Han passat més hores a l'institut que alguns alumnes.
+thing entry 56,53 ~entry
+en The main door. In the morning everybody goes in very slowly. In the afternoon everybody is out in eight seconds.
+es La puerta principal. Por la mañana, todos entran muy despacio. Por la tarde salen todos en ocho segundos.
+ca La porta principal. Al matí, tothom entra molt a poc a poc. A la tarda surten tots en vuit segons.
+thing tree 79,22 ~tree
+en This tree stops working in October and starts again in April. Nobody asks it for a sick note.
+es Este árbol deja de trabajar en octubre y vuelve en abril. Nadie le pide un justificante.
+ca Aquest arbre deixa de treballar a l'octubre i torna a l'abril. Ningú li demana un justificant.
+thing gate 36,45 ~gate
+en The gate squeaks so much that you can't arrive late in secret. It's cheaper than a camera.
+es La puerta chirría tanto que no se puede llegar tarde sin que se enteren. Sale más barata que una cámara.
+ca La porta grinyola tant que no es pot arribar tard sense que se n'adonin. Surt més barata que una càmera.
+thing plaque 27,48 ~plaque
+en The school's motto: "Knowledge opens every door." This door is opened with a key.
+es El lema del instituto: "El saber abre todas las puertas." Esta puerta se abre con llave.
+ca El lema de l'institut: "El saber obre totes les portes." Aquesta porta s'obre amb clau.
+thing light 55,40 ~light
+en The lights are always on. The school teaches a lesson about saving energy every spring.
+es Las luces siempre están encendidas. Cada primavera, el instituto da una charla sobre ahorrar energía.
+ca Els llums sempre estan encesos. Cada primavera, l'institut fa una xerrada sobre estalviar energia.
+
+== entrance
+thing plant 82,28 ~plant
+en A very big plant. Everybody thinks that somebody else waters it.
+es Una planta muy grande. Todos creen que la riega otra persona.
+ca Una planta molt gran. Tothom es pensa que la rega algú altre.
+thing umbrella 14,53 ~umbrella
+en Lost umbrellas. Everyone looks for theirs only on days when it rains.
+es Paraguas perdidos. Todo el mundo busca el suyo solo los días de lluvia.
+ca Paraigües perduts. Tothom busca el seu només els dies de pluja.
+thing clock 50,18 ~clock
+en This clock says twelve o'clock all day. At twelve o'clock it works perfectly.
+es Este reloj marca las doce todo el día. A las doce funciona perfectamente.
+ca Aquest rellotge marca les dotze tot el dia. A les dotze funciona perfectament.
+thing stairs 29,21 ~stairs
+en The classrooms are upstairs. The students who forget their books are always downstairs.
+es Las clases están arriba. Los alumnos que se olvidan los libros siempre están abajo.
+ca Les classes són a dalt. Els alumnes que s'obliden els llibres sempre són a baix.
+thing board 64,29 ~board
+en The noticeboard. The newest notice is about a trip in 2022. It was cancelled.
+es El tablón de anuncios. El aviso más nuevo es de una excursión de 2022. Se canceló.
+ca El tauler d'anuncis. L'avís més nou és d'una excursió del 2022. Es va cancel·lar.
+thing poster 12,33 ~poster
+en A sheet of paper says: "It is forbidden to put paper on this wall."
+es Un papel dice: "Prohibido poner papeles en esta pared."
+ca Un paper diu: "Prohibit posar papers en aquesta paret."
+thing handle 94,30 ~handle
+en This door is always locked. There are at least six theories about what's behind it. It's a mop.
+es Esta puerta siempre está cerrada. Hay al menos seis teorías sobre lo que hay detrás. Es una fregona.
+ca Aquesta porta sempre està tancada. Hi ha almenys sis teories sobre què hi ha darrere. És una fregona.
+
+== classroom
+thing chalk 50,28 ~chalk
+en A triangle. Nobody has ever needed one outside this room, but here it's very important.
+es Un triángulo. Fuera de esta clase nadie lo ha necesitado nunca, pero aquí es muy importante.
+ca Un triangle. Fora d'aquesta classe ningú l'ha necessitat mai, però aquí és molt important.
+thing globe 26,18 ~globe
+en The whole world is here, and it's covered in dust.
+es Aquí está el mundo entero, y está lleno de polvo.
+ca Aquí hi ha el món sencer, i està ple de pols.
+thing coats 73,37 ~coats
+en The coats have the best place in the classroom: they're warm, and nobody asks them questions.
+es Los abrigos tienen el mejor sitio de la clase: están calentitos y nadie les hace preguntas.
+ca Els abrics tenen el millor lloc de la classe: estan calentets i ningú els fa preguntes.
+thing rain 8,22 ~rain
+en It's raining. Looking out of this window is the most popular subject at school.
+es Está lloviendo. Mirar por esta ventana es la asignatura más popular del instituto.
+ca Està plovent. Mirar per aquesta finestra és l'assignatura més popular de l'institut.
+thing lamp 45,15 ~lamp
+en The light above the board has been flickering since September. Half the class counts the flashes.
+es La luz de la pizarra parpadea desde septiembre. Media clase cuenta los parpadeos.
+ca El llum de la pissarra fa pampallugues des del setembre. Mitja classe les compta.
+thing books 26,41 ~books
+en Forty books. The one called "How to concentrate" is still in its plastic wrapping.
+es Cuarenta libros. El que se llama "Cómo concentrarse" todavía tiene el plástico puesto.
+ca Quaranta llibres. El que es diu "Com concentrar-se" encara té el plàstic posat.
+thing sponge 64,47 ~sponge
+en The board eraser. It doesn't clean the board: it moves the chalk to another place.
+es El borrador. No limpia la pizarra: cambia la tiza de sitio.
+ca L'esborrador. No neteja la pissarra: canvia el guix de lloc.
+
+== bins
+thing cat 60,19 @bins ~cat
+en The cat has slept through the whole break. It looks more rested than any student.
+es El gato se ha pasado todo el patio durmiendo. Está más descansado que cualquier alumno.
+ca El gat s'ha passat tot el pati dormint. Està més descansat que qualsevol alumne.
+thing paper 27,42 ~paper
+en The blue bin is for paper. The paper is on the ground, beside it.
+es El contenedor azul es para el papel. El papel está en el suelo, al lado.
+ca El contenidor blau és per al paper. El paper és a terra, al costat.
+thing lid 40,55 ~lid
+en The yellow bin is only for plastic. Inside there's an apple, a sock and a recorder.
+es El contenedor amarillo es solo para plástico. Dentro hay una manzana, un calcetín y una flauta.
+ca El contenidor groc és només per al plàstic. A dins hi ha una poma, un mitjó i una flauta.
+thing bottles 50,55 ~bottles
+en The green bin. Glass bottles are forbidden at school. The bin is full of glass bottles.
+es El contenedor verde. En el instituto están prohibidas las botellas de vidrio. El contenedor está lleno de ellas.
+ca El contenidor verd. A l'institut estan prohibides les ampolles de vidre. El contenidor n'és ple.
+thing flower 84,51 ~flower
+en A beautiful flower beside the rubbish. It clearly didn't look at the place before it moved in.
+es Una flor preciosa al lado de la basura. Está claro que no visitó el sitio antes de instalarse.
+ca Una flor preciosa al costat de les escombraries. És evident que no va visitar el lloc abans d'instal·lar-s'hi.
+thing leaves 88,13 ~leaves
+en Orange leaves. In art class everybody has to draw them, every single autumn.
+es Hojas naranjas. En plástica, todo el mundo tiene que dibujarlas, todos los otoños.
+ca Fulles taronges. A plàstica, tothom les ha de dibuixar, cada tardor.
+thing brick 61,42 ~brick
+en This wall has 1,204 bricks. Leo counted them in a PE lesson.
+es Este muro tiene 1.204 ladrillos. Leo los contó en una clase de educación física.
+ca Aquest mur té 1.204 maons. Leo els va comptar en una classe d'educació física.
+
+== playground
+thing ball 31,29 ~ball
+en The basketball net is broken. That way, nobody can say if the ball went in.
+es La red de la canasta está rota. Así nadie puede decir si la pelota ha entrado.
+ca La xarxa de la cistella està trencada. Així ningú pot dir si la pilota ha entrat.
+thing football 83,35 ~football
+en A football on the roof. It has the best view in the school, and it hasn't paid for it.
+es Un balón en el tejado. Tiene las mejores vistas del instituto, y sin pagar.
+ca Una pilota a la teulada. Té les millors vistes de l'institut, i sense pagar.
+thing glove 36,57 @playground_break ~glove
+en One red glove. Its owner has one warm hand and one cold hand.
+es Un guante rojo. Su dueño tiene una mano caliente y otra fría.
+ca Un guant vermell. El seu propietari té una mà calenta i una de freda.
+thing chimney 53,27 ~chimney
+en The chimney of the old heating. The new heating has no chimney. It has no heat either.
+es La chimenea de la calefacción antigua. La calefacción nueva no tiene chimenea. Tampoco da calor.
+ca La xemeneia de la calefacció antiga. La calefacció nova no té xemeneia. Tampoc fa calor.
+thing blinds 56,39 ~blinds
+en A lot of windows. In every one of them there's a teacher checking who isn't playing properly.
+es Muchas ventanas. En todas hay un profesor mirando quién se está portando mal.
+ca Moltes finestres. A totes hi ha un professor mirant qui s'està portant malament.
+thing shed 75,52 ~shed
+en The sports shed. It keeps three flat balls and one hundred and twelve spiders.
+es La caseta de deportes. Dentro hay tres balones pinchados y ciento doce arañas.
+ca La caseta d'esports. A dins hi ha tres pilotes punxades i cent dotze aranyes.
+thing fence 8,52 ~fence
+en The fence is there to keep the students and the footballs in. It doesn't work with the footballs.
+es La valla sirve para que no salgan los alumnos ni los balones. Con los balones no funciona.
+ca La tanca serveix perquè no surtin els alumnes ni les pilotes. Amb les pilotes no funciona.
+
+== canteen
+thing fork 16,52 ~fork
+en Macaroni for two hundred people. It was made with love, and with one single tomato.
+es Macarrones para doscientas personas. Están hechos con cariño, y con un solo tomate.
+ca Macarrons per a dues-centes persones. Estan fets amb afecte, i amb un sol tomàquet.
+thing drink 38,44 ~drink
+en The label says "orange flavour". The orange doesn't agree.
+es La etiqueta dice "sabor a naranja". La naranja no está de acuerdo.
+ca L'etiqueta diu "gust de taronja". La taronja no hi està d'acord.
+thing cup 78,20 ~cup
+en Paper cups. A notice asks you to use them only once. Another asks you to use fewer cups.
+es Vasos de papel. Un cartel pide usarlos una sola vez. Otro pide gastar menos vasos.
+ca Gots de paper. Un cartell demana fer-los servir un sol cop. Un altre demana gastar menys gots.
+thing menu 27,18 ~menu
+en Monday, macaroni. Tuesday, pasta. Wednesday, macaroni with cheese. It's called a varied diet.
+es Lunes, macarrones. Martes, pasta. Miércoles, macarrones con queso. Lo llaman dieta variada.
+ca Dilluns, macarrons. Dimarts, pasta. Dimecres, macarrons amb formatge. En diuen dieta variada.
+thing ladle 8,32 ~ladle
+en The cook asks everybody: "A little or a lot?" Then he serves them all the same.
+es El cocinero pregunta a todos: "¿Poco o mucho?" Luego les sirve lo mismo.
+ca El cuiner pregunta a tothom: "Poc o molt?" Després els serveix el mateix.
+thing plates 6,60 ~plates
+en Clean plates. The one on top still has a little of yesterday's soup on it.
+es Platos limpios. En el de arriba todavía queda un poco de la sopa de ayer.
+ca Plats nets. Al de dalt encara hi queda una mica de la sopa d'ahir.
+thing latch 51,28 ~latch
+en This window opens only four centimetres. The smell of fried fish needs at least a metre.
+es Esta ventana solo se abre cuatro centímetros. El olor a pescado frito necesita al menos un metro.
+ca Aquesta finestra només s'obre quatre centímetres. L'olor de peix fregit necessita almenys un metre.
+
+== office
+thing glass 70,36 ~glass
+en The fire alarm button. "Only in an emergency", it says. A maths exam doesn't count.
+es El botón de la alarma de incendios. "Solo en caso de emergencia", dice. Un examen de mates no cuenta.
+ca El botó de l'alarma d'incendis. "Només en cas d'emergència", diu. Un examen de mates no compta.
+thing panel 26,39 ~panel
+en A grey box with little lights. It looks very important, so nobody touches it.
+es Una caja gris con lucecitas. Parece muy importante, así que nadie la toca.
+ca Una caixa grisa amb llumets. Sembla molt important, així que ningú la toca.
+thing fish 88,44 ~fish
+en The fish has seen every student who was ever sent here. It has never told anybody anything.
+es El pez ha visto a todos los alumnos que han mandado aquí. Nunca le ha contado nada a nadie.
+ca El peix ha vist tots els alumnes que han enviat aquí. Mai no ha explicat res a ningú.
+thing switch 35,40 ~switch
+en A light switch. A label says: "Do not switch off." Nobody knows what happens if you do.
+es Un interruptor. Una etiqueta dice: "No apagar." Nadie sabe qué pasa si lo apagas.
+ca Un interruptor. Una etiqueta diu: "No apagar." Ningú sap què passa si l'apagues.
+thing door 50,33 !corridor_leo ~door
+en The headteacher's door. The glass isn't clear, so that you can imagine something worse.
+es La puerta de la directora. El cristal no deja ver nada, para que te imagines algo peor.
+ca La porta de la directora. El vidre no deixa veure res, perquè t'imaginis una cosa pitjor.
+thing pipe 12,32 ~pipe
+en The pipes make strange noises. They're older than the building, and nobody can explain how.
+es Las tuberías hacen ruidos raros. Son más viejas que el edificio, y nadie sabe explicar cómo.
+ca Les canonades fan sorolls estranys. Són més velles que l'edifici, i ningú sap explicar com.
+thing bulb 30,19 ~bulb
+en Two light bulbs from another century. They've never been changed. The new ones last a year.
+es Dos bombillas del siglo pasado. No se han cambiado nunca. Las nuevas duran un año.
+ca Dues bombetes del segle passat. No s'han canviat mai. Les noves duren un any.
+
+== staffroom
+thing coffee 18,45 ~coffee
+en The coffee machine. In this room, only the timetable causes more arguments.
+es La máquina de café. En esta sala, solo el horario provoca más discusiones.
+ca La màquina de cafè. En aquesta sala, només l'horari provoca més discussions.
+thing copier 81,50 ~copier
+en The photocopier breaks down only when somebody has an exam in five minutes.
+es La fotocopiadora solo se estropea cuando alguien tiene un examen dentro de cinco minutos.
+ca La fotocopiadora només s'espatlla quan algú té un examen d'aquí a cinc minuts.
+thing note 49,25 ~cup
+en The teachers' noticeboard: three meetings, and one meeting to have fewer meetings.
+es El tablón de los profesores: tres reuniones, y otra reunión para hacer menos reuniones.
+ca El tauler dels professors: tres reunions, i una altra reunió per fer menys reunions.
+thing microwave 55,47 ~microwave
+en The microwave. Somebody heated up fish in 2017, and people still talk about it.
+es El microondas. En 2017 alguien calentó pescado, y todavía se habla de ello.
+ca El microones. El 2017 algú hi va escalfar peix, i encara se'n parla.
+thing jars 71,29 ~jars
+en The good cups are locked away for special visits. In twenty years nobody has been special enough.
+es Las tazas buenas están guardadas para las visitas especiales. En veinte años, ninguna ha sido lo bastante especial.
+ca Les tasses bones estan guardades per a les visites especials. En vint anys, cap ha estat prou especial.
+thing radiator 6,64 ~radiator
+en The radiator has two temperatures: off, and desert.
+es El radiador tiene dos temperaturas: apagado y desierto.
+ca El radiador té dues temperatures: apagat i desert.
+thing spoons 68,44 ~spoons
+en There are four spoons for thirty teachers. Every September there are twelve. Nobody knows anything.
+es Hay cuatro cucharas para treinta profesores. Cada septiembre hay doce. Nadie sabe nada.
+ca Hi ha quatre culleres per a trenta professors. Cada setembre n'hi ha dotze. Ningú sap res.
+
+== stairs
+thing plane 62,67 ~plane
+en A paper aeroplane. It's the best use that anybody has found for that worksheet.
+es Un avión de papel. Es lo más útil que alguien ha hecho con esa ficha.
+ca Un avió de paper. És la cosa més útil que algú ha fet amb aquesta fitxa.
+thing extinguisher 11,35 ~extinguisher
+en The fire extinguisher was last checked in 2016. The label says: "Next check: soon."
+es La última revisión del extintor fue en 2016. La etiqueta dice: "Próxima revisión: pronto."
+ca L'última revisió de l'extintor va ser el 2016. L'etiqueta diu: "Pròxima revisió: aviat."
+thing rail 90,64 ~rail
+en It's forbidden to slide down the handrail. It's also the shiniest handrail in the city.
+es Está prohibido bajar deslizándose por la barandilla. También es la barandilla más brillante de la ciudad.
+ca Està prohibit baixar lliscant per la barana. També és la barana més brillant de la ciutat.
+thing gust 49,20 ~gust
+en The window doesn't close properly. They call it "natural ventilation".
+es La ventana no cierra bien. Lo llaman "ventilación natural".
+ca La finestra no tanca bé. En diuen "ventilació natural".
+thing step 42,60 ~step
+en Thirty-one steps. When you're late, there are at least sixty.
+es Treinta y un escalones. Cuando llegas tarde, hay por lo menos sesenta.
+ca Trenta-un graons. Quan arribes tard, n'hi ha com a mínim seixanta.
+thing drip 33,22 ~drip
+en This pipe drips when it rains. When it doesn't rain, it drips too, so as not to lose practice.
+es Esta tubería gotea cuando llueve. Cuando no llueve también gotea, para no perder la práctica.
+ca Aquesta canonada goteja quan plou. Quan no plou també goteja, per no perdre la pràctica.
+thing plaster 87,37 ~plaster
+en A crack in the wall. It has grown more this year than the first-year students.
+es Una grieta en la pared. Este año ha crecido más que los alumnos de primero.
+ca Una esquerda a la paret. Aquest any ha crescut més que els alumnes de primer.
+
+== inside
+thing plant 81,55 ~cactus
+en A cactus. It's the friendliest thing in this office, according to the students.
+es Un cactus. Según los alumnos, es lo más simpático de este despacho.
+ca Un cactus. Segons els alumnes, és el més simpàtic d'aquest despatx.
+thing cups 74,16 ~cups
+en Three chess cups. The school once had a football team too. That's why there are only chess cups.
+es Tres copas de ajedrez. El instituto también tuvo equipo de fútbol. Por eso solo hay copas de ajedrez.
+ca Tres copes d'escacs. L'institut també va tenir equip de futbol. Per això només hi ha copes d'escacs.
+thing portrait 60,24 ~portrait
+en The first headteacher. His eyes follow you around the room, looking for chewing gum.
+es El primer director. Te sigue con la mirada por todo el despacho, por si llevas chicle.
+ca El primer director. Et segueix amb la mirada per tot el despatx, per si portes xiclet.
+thing photo 49,27 ~photo
+en Three students in a photo from 1998. They're smiling: the photographer had promised them no homework.
+es Tres alumnos en una foto de 1998. Sonríen: el fotógrafo les había prometido que no tendrían deberes.
+ca Tres alumnes en una foto del 1998. Somriuen: el fotògraf els havia promès que no tindrien deures.
+thing stamp 58,53 ~stamp
+en The stamp says "URGENT". The ink is completely dry.
+es El sello dice "URGENTE". La tinta está completamente seca.
+ca El segell diu "URGENT". La tinta està completament seca.
+thing mic 68,43 ~mic
+en The microphone for the loudspeakers. One day it was left on during a phone call. It was a great day.
+es El micrófono de los altavoces. Un día se quedó encendido durante una llamada. Fue un gran día.
+ca El micròfon dels altaveus. Un dia es va quedar encès durant una trucada. Va ser un gran dia.
+thing folders 94,30 ~folders
+en Forty years of problems, in alphabetical order. The solutions must be in another office.
+es Cuarenta años de problemas, por orden alfabético. Las soluciones deben de estar en otro despacho.
+ca Quaranta anys de problemes, per ordre alfabètic. Les solucions deuen ser en un altre despatx.

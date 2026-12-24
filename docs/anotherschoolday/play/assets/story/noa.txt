@@ -7,11 +7,11 @@ ca La porta de l'institut
 who noa 18
 who leo 90
 pic gate_door
-spot 64,20 ~sparrow
+spot 64,20 #sparrow ~sparrow
 en A sparrow. It comes to school every day, and nobody makes it come.
 es Un gorrión. Viene al instituto todos los días, y nadie le obliga.
 ca Un pardal. Ve a l'institut cada dia, i ningú no l'obliga.
-spot 42,59 ~bike
+spot 42,59 #bike ~bike
 en Two bikes with no locks. Somebody was half asleep this morning and forgot to lock them.
 es Dos bicis sin candado. Alguien iba medio dormido esta mañana y se olvidó de ponerlo.
 ca Dues bicis sense cadenat. Algú anava mig adormit aquest matí i es va oblidar de posar-lo.
@@ -96,11 +96,11 @@ who noa 26
 who leo 46 [phone=refused]
 who carme 78
 pic entrance_queue
-spot 82,28 ~plant
+spot 82,28 #plant ~plant
 en This plant already looked half dead on your first day here. It still looks exactly the same.
 es Esta planta ya parecía medio muerta tu primer día aquí. Sigue exactamente igual.
 ca Aquesta planta ja semblava mig morta el teu primer dia aquí. Continua exactament igual.
-spot 14,53 ~umbrella
+spot 14,53 #umbrella ~umbrella
 en Your umbrella is in there somewhere. You lost it in October.
 es Tu paraguas está ahí dentro, en alguna parte. Lo perdiste en octubre.
 ca El teu paraigua és aquí dins, en algun lloc. El vas perdre a l'octubre.
@@ -275,11 +275,11 @@ who noa 14 desk
 who leo 44 desk
 who marc 80
 pic classroom_full
-spot 51,34 ~chalk
+spot 51,34 #chalk ~chalk
 en There's a triangle on the board. Marc draws one in every lesson.
 es En la pizarra hay un triángulo. Marc dibuja uno en todas las clases.
 ca A la pissarra hi ha un triangle. Marc en dibuixa un a totes les classes.
-spot 26,18 ~globe
+spot 26,18 #globe ~globe
 en This globe is so old that it shows a country that doesn't exist any more.
 es Este globo terráqueo es tan viejo que sale un país que ya no existe.
 ca Aquest globus terraqüi és tan vell que hi surt un país que ja no existeix.
@@ -384,11 +384,11 @@ ca Darrere dels contenidors
 who noa 12
 who leo 76
 pic bins
-spot 60,19 ~cat
+spot 60,19 #cat @bins ~cat
 en This cat isn't a student, but it comes every day, because people give it ham.
 es Este gato no es alumno, pero viene todos los días, porque le dan jamón.
 ca Aquest gat no és alumne, però ve cada dia, perquè li donen pernil.
-spot 27,42 paper ~paper
+spot 27,42 #paper paper ~paper
 en Somebody threw this paper at the bin and missed. Can you do better?
 es Alguien tiró este papel al contenedor y falló. ¿Lo haces tú mejor?
 ca Algú va tirar aquest paper al contenidor i va fallar. Ho fas millor tu?
@@ -488,7 +488,7 @@ ca L'examen
 who noa 14 desk
 who leo 42 desk
 pic classroom_handout
-spot 92,37 ~coats
+spot 73,37 #coats ~coats
 en Twenty-seven coats for twenty-six students. One has been here since last year, and nobody knows whose it is.
 es Veintisiete abrigos para veintiséis estudiantes. Uno lleva aquí desde el curso pasado, y nadie sabe de quién es.
 ca Vint-i-set abrics per a vint-i-sis estudiants. Un és aquí des del curs passat, i ningú no sap de qui és.
@@ -720,11 +720,11 @@ ca El pati
 who noa 22
 who dina 87 late
 pic playground_leo
-spot 31,29 basket ~ball
+spot 31,29 #ball basket ~ball
 en There's a ball under the bench. While everyone waits, you could try a few shots.
 es Hay un balón debajo del banco. Mientras todo el mundo espera, podrías tirar a canasta.
 ca Hi ha una pilota sota el banc. Mentre tothom espera, podries tirar a cistella.
-spot 83,35 ~football
+spot 83,35 #football ~football
 en That football has been on the roof for more than twenty years. Nobody knows who kicked it up there.
 es Ese balón lleva más de veinte años en el tejado. Nadie sabe quién lo tiró.
 ca Aquella pilota fa més de vint anys que és a la teulada. Ningú no sap qui la va tirar.
@@ -835,11 +835,11 @@ ca El menjador
 who noa 26
 who leo 74
 pic canteen_full
-spot 16,52 ~fork
+spot 16,52 #fork ~fork
 en Macaroni with tomato. It's the best thing that has happened to you today.
 es Macarrones con tomate. Es lo mejor que te ha pasado hoy.
 ca Macarrons amb tomàquet. És el millor que t'ha passat avui.
-spot 38,44 ~drink
+spot 38,44 #drink ~drink
 en Orange juice. It hardly tastes of orange.
 es Zumo de naranja. Casi no sabe a naranja.
 ca Suc de taronja. Gairebé no té gust de taronja.
@@ -964,15 +964,15 @@ ca Davant del despatx
 who chair 32
 who noa 79 chair
 pic office_stains
-spot 70,36 ~glass {glass=seen}
+spot 70,36 #glass ~glass {glass=seen}
 en The red button. The glass isn't broken. To press it, you have to break the glass first.
 es El botón rojo. El cristal no está roto. Para pulsarlo, primero hay que romper el cristal.
 ca El botó vermell. El vidre no està trencat. Per prémer-lo, primer s'ha de trencar el vidre.
-spot 26,39 ~panel
+spot 26,39 #panel ~panel
 en A very old grey box. It's the control panel for the fire alarm. One of its lights keeps blinking.
 es Una caja gris muy vieja. Es el panel de la alarma de incendios. Una de las luces no para de parpadear.
 ca Una caixa grisa molt vella. És el panell de l'alarma d'incendis. Un dels llums no para de fer pampallugues.
-spot 88,44 ~fish
+spot 88,44 #fish ~fish
 en An orange fish. Everyone who waits here ends up looking at it.
 es Un pez naranja. Todos los que esperan aquí acaban mirándolo.
 ca Un peix taronja. Tothom qui espera aquí acaba mirant-se'l.

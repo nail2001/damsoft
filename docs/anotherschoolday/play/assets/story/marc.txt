@@ -7,15 +7,15 @@ ca La sala de professors
 who marc 30
 who carme 76 late
 pic staffroom_full
-spot 18,45 coffee ~coffee {coffee=fixed}
+spot 18,45 #coffee coffee ~coffee {coffee=fixed}
 en The screen says ERROR 7. You could open the machine and try to repair it.
 es En la pantalla pone ERROR 7. Podrías abrir la máquina e intentar arreglarla.
 ca A la pantalla hi diu ERROR 7. Podries obrir la màquina i intentar arreglar-la.
-spot 81,50 ~copier
+spot 81,50 #copier ~copier
 en The photocopier. This is where you left the exams yesterday.
 es La fotocopiadora. Aquí te dejaste ayer los exámenes.
 ca La fotocopiadora. Aquí et vas deixar ahir els exàmens.
-spot 49,25 ~cup
+spot 49,25 #note ~cup
 en A note says: "Please give me back my mug." It has been there since 2019.
 es Una nota dice: "Por favor, devolvedme mi taza." Lleva ahí desde 2019.
 ca Una nota diu: "Si us plau, torneu-me la meva tassa." És aquí des del 2019.
@@ -58,10 +58,6 @@ who marc 30 [told=carme]
 who carme 72 [told=carme]
 who marc 30 [told=nobody]
 pic staffroom_full
-spot 51,34 ~chalk
-en Your triangle. You think it came out rather well.
-es Tu triángulo. Te ha quedado bastante bien.
-ca El teu triangle. T'ha quedat prou bé.
 
 - [told=carme]
 en "Today, Marc?" said Carme, very quietly. "Did it have to be today?" And she asked you to find out who it was before the inspector did.
@@ -80,6 +76,10 @@ es ERROR 7 quería decir que había siete piezas mal puestas. Las has colocado b
 ca ERROR 7 volia dir que hi havia set peces mal posades. Les has col·locat bé, i ara la màquina funciona.
 gone carme
 pic classroom_full
+spot 50,28 #chalk ~chalk
+en Your triangle. You think it came out rather well.
+es Tu triángulo. Te ha quedado bastante bien.
+ca El teu triangle. T'ha quedat prou bé.
 who marc 18
 who noa 50 desk
 who leo 80 desk
@@ -144,15 +144,15 @@ ca Guàrdia de pati
 who marc 22
 who dina 72 late
 pic playground_break
-spot 36,57 ~coats
+spot 36,57 #glove ~glove
 en A red glove. Somebody has lost it.
 es Un guante rojo. Alguien lo ha perdido.
 ca Un guant vermell. Algú l'ha perdut.
-spot 31,29 ~ball
+spot 31,29 #ball ~ball
 en You used to play basketball quite well. That was twenty years ago, so you'd better not try now.
 es Antes jugabas bastante bien al baloncesto. Fue hace veinte años, así que mejor no lo intentas ahora.
 ca Abans jugaves força bé a bàsquet. Va ser fa vint anys, així que val més que ara no ho provis.
-spot 83,35 ~football
+spot 83,35 #football ~football
 en You kicked that football onto the roof yourself, when you were a student here. You were fourteen. You've never told anybody.
 es Ese balón lo tiraste tú al tejado, cuando eras alumno de aquí. Tenías catorce años. Nunca se lo has contado a nadie.
 ca Aquella pilota la vas tirar tu a la teulada, quan eres alumne d'aquí. Tenies catorze anys. No ho has explicat mai a ningú.
@@ -218,7 +218,7 @@ es La sala de profesores
 ca La sala de professors
 who marc 30
 pic staffroom
-spot 55,47 ~microwave
+spot 55,47 #microwave ~microwave
 en The microwave is very old, and the buttons don't work well. Sometimes you have to press them several times.
 es El microondas es muy viejo, y los botones no funcionan bien. A veces hay que apretarlos varias veces.
 ca El microones és molt vell, i els botons no funcionen bé. De vegades s'han de prémer més d'un cop.
@@ -265,7 +265,7 @@ ca L'escala
 who marc 22
 who dina 76 cry
 pic stairs
-spot 62,67 ~plane
+spot 62,67 #plane ~plane
 en A paper aeroplane. Somebody made it with a worksheet from your class.
 es Un avión de papel. Alguien lo ha hecho con una ficha de tu clase.
 ca Un avió de paper. Algú l'ha fet amb una fitxa de la teva classe.
@@ -595,11 +595,11 @@ es La sala de profesores
 ca La sala de professors
 who marc 88
 pic staffroom_smoke
-spot 55,47 ~microwave
+spot 55,47 #microwave ~microwave
 en The microwave has switched itself off. Luckily there wasn't a real fire.
 es El microondas se ha apagado solo. Por suerte, no ha habido un incendio de verdad.
 ca El microones s'ha apagat sol. Per sort, no hi ha hagut un incendi de debò.
-spot 45,30 ~paper
+spot 45,30 #note ~paper
 en On the board there's a sheet: "Fire panel: repair pending". The date is from last spring.
 es En el tablón hay una hoja: "Panel de incendios: reparación pendiente". La fecha es de la primavera pasada.
 ca Al tauler hi ha un full: "Panell d'incendis: reparació pendent". La data és de la primavera passada.
@@ -631,7 +631,7 @@ ca El menjador
 who marc 22
 who dina 68 late
 pic canteen_full
-spot 78,20 ~cup
+spot 78,20 #cup ~cup
 en A cup of coffee. You're too nervous to drink it.
 es Un vaso de café. Tienes demasiados nervios para tomártelo.
 ca Un got de cafè. Tens massa nervis per prendre-te'l.
@@ -696,15 +696,15 @@ ca Davant del despatx
 who marc 32 chair
 who noa 79 chair
 pic office_stains
-spot 70,36 ~glass
+spot 70,36 #glass ~glass
 en The red button. The glass isn't broken, so nobody has pressed it. The others haven't noticed yet.
 es El botón rojo. El cristal no está roto, así que nadie lo ha pulsado. Los demás todavía no se han dado cuenta.
 ca El botó vermell. El vidre no està trencat, així que ningú no l'ha premut. Els altres encara no se n'han adonat.
-spot 26,39 ~panel
+spot 26,39 #panel ~panel
 en The fire alarm panel. It has gone off by itself twice this school year. Carme says that it's "sensitive".
 es El panel de la alarma de incendios. Este curso ya ha saltado solo dos veces. Carme dice que es "sensible".
 ca El panell de l'alarma d'incendis. Aquest curs ja ha saltat sol dues vegades. Carme diu que és "sensible".
-spot 88,44 ~fish
+spot 88,44 #fish ~fish
 en The fish opens and closes its mouth without saying anything. You've been doing the same all day.
 es El pez abre y cierra la boca sin decir nada. Tú llevas todo el día haciendo lo mismo.
 ca El peix obre i tanca la boca sense dir res. Tu fa tot el dia que fas el mateix.
@@ -819,7 +819,7 @@ ca La teva classe
 who marc 18
 who leo 72
 pic classroom
-spot 26,18 ~globe
+spot 26,18 #globe ~globe
 en You turn the globe. It has squeaked for eleven years. You've promised to oil it every year.
 es Haces girar el globo. Lleva once años chirriando. Todos los años prometes ponerle aceite.
 ca Fas girar el globus. Fa onze anys que grinyola. Cada any promets posar-hi oli.
