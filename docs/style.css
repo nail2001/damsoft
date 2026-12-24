@@ -42,7 +42,17 @@ a { color: var(--accent); }
 /* a game's card: its icon, name and version; after a line, the ways to play it or know more */
 .game { background: var(--card); border: 1px solid var(--line); border-radius: 1.1rem; padding: 1.25rem; display: flex; gap: 1.25rem; align-items: center; }
 .game > img { width: 6rem; height: 6rem; border-radius: 1.2rem; flex: none; }
-.game > :nth-child(2) { flex: 1; min-width: 0; }
+.game .name { position: relative; flex: 1; min-width: 0; }
+/* the talk balloon, beside the version: opens the box to tell us if the game was liked, under the card */
+.ask { position: absolute; left: 1.9rem; bottom: -0.75rem; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--soft); cursor: pointer; }
+.ask[hidden] { display: none; }
+.ask svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ask:hover, .ask[aria-expanded="true"] { color: var(--accent); }
+.game { flex-wrap: wrap; }
+.game .tell { flex: 0 0 100%; grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1.1rem; }
+.game .tell h4 { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.8rem; }
+/* an open box makes only its own card taller */
+.games:has(.tell:not([hidden])) { align-items: start; }
 .game h3 { font-size: 1.2rem; font-weight: 600; margin: 0; line-height: 1.25; }
 .game .version { display: block; margin-top: 0.3rem; }
 .actions { align-self: stretch; flex: none; min-width: 7.6rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; border-left: 1px solid var(--line); padding-left: 1.25rem; }
