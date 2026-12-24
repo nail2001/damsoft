@@ -18,6 +18,8 @@ function doPost(request) {
     if (m.website) return answer(true);
     const text = String(m.text || '').trim().slice(0, LONGEST);
     if (!GAMES.includes(m.game) || !LIKED.includes(m.liked) || !LANGUAGES.includes(m.language) || (!text && !m.liked)) return answer(false);
+    const email = String(m.email || '').trim();
+    if (email && (email.length > 200 || !/^[^\s@,;<>"]+@[^\s@,;<>"]+\.[^\s@,;<>"]+$/.test(email))) return answer(false);
 
     const lock = LockService.getScriptLock();
     lock.waitLock(10000);
@@ -26,14 +28,14 @@ function doPost(request) {
       today = countToday();
       if (today > ROWS_A_DAY) return answer(false);
       const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
-      if (sheet.getLastRow() === 0) sheet.appendRow(['Date', 'Game', 'Liked it', 'Message', 'Language']);
+      if (sheet.getLastRow() === 0) sheet.appendRow(['Date', 'Game', 'Liked it', 'Message', 'Language', 'Email for a reply']);
       // the apostrophe keeps a message such as "=1+1" as text, never a formula
-      sheet.appendRow([new Date(), m.game, m.liked, text ? "'" + text : '', m.language]);
+      sheet.appendRow([new Date(), m.game, m.liked, text ? "'" + text : '', m.language, email ? "'" + email : '']);
       SpreadsheetApp.flush();
     } finally {
       lock.releaseLock();
     }
-    if (today <= EMAILS_A_DAY) tell(m, text);
+    if (today <= EMAILS_A_DAY) tell(m, text, email);
     return answer(true);
   } catch (error) {
     console.error(error);
@@ -51,11 +53,16 @@ function countToday() {
   return now;
 }
 
-/** An email to the sheet's owner. The message is saved even if this fails. */
-function tell(m, text) {
+/** An email to the sheet's owner; replying to it writes to the player, if they gave their email. The message is saved even if this fails. */
+function tell(m, text, email) {
   try {
-    MailApp.sendEmail(Session.getEffectiveUser().getEmail(), 'A message about ' + m.game,
-      'Liked it: ' + (m.liked || '(not said)') + '\nLanguage: ' + m.language + '\n\n' + (text || '(no message)'));
+    const mail = {
+      to: Session.getEffectiveUser().getEmail(),
+      subject: 'A message about ' + m.game + (email ? ' (wants a reply)' : ''),
+      body: 'Liked it: ' + (m.liked || '(not said)') + '\nLanguage: ' + m.language + '\nReply to: ' + (email || '(no email)') + '\n\n' + (text || '(no message)')
+    };
+    if (email) mail.replyTo = email;
+    MailApp.sendEmail(mail);
   } catch (error) {
     console.error(error);
   }

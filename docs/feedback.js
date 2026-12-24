@@ -1,5 +1,5 @@
 // The "Did you like it?" box on each game's page: sends the answer to DAMSoft's own Google Sheet (feedback/Code.gs).
-// It sends only what the player chose and wrote, the game and the page's language. Until SEND_TO is filled in, the box stays hidden.
+// It sends only what the player chose and wrote, their email if they gave one, the game and the page's language. Until SEND_TO is filled in, the box stays hidden.
 (function () {
   var SEND_TO = '';
   var box = document.querySelector('.tell');
@@ -22,7 +22,7 @@
     var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 20000);
     // plain text, so the browser sends it to Google's address without asking first
     fetch(SEND_TO, { method: 'POST', credentials: 'omit', signal: stop.signal, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({
-      game: form.getAttribute('data-game'), language: document.documentElement.lang, liked: liked ? liked.value : '', text: text, website: form.elements.website.value
+      game: form.getAttribute('data-game'), language: document.documentElement.lang, liked: liked ? liked.value : '', text: text, email: form.elements.email.value.trim(), website: form.elements.website.value
     }) }).then(function (answer) { return answer.json(); }).then(function (answer) {
       if (!answer.ok) throw new Error('not saved');
       form.hidden = true;
