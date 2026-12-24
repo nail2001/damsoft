@@ -115,6 +115,24 @@ footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.85r
 footer p { margin: 0.4rem 0 0; }
 /* the trademarks line: there, but quiet */
 footer .legal { color: #7C869C; font-size: 0.72rem; }
+/* the box to tell us if a game was liked (feedback.js) */
+.tell { max-width: 44rem; }
+.tell form { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.tell [hidden], .tell[hidden] { display: none; }
+.liked { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.liked input { position: absolute; opacity: 0; }
+.liked label > span { display: block; padding: 0.55rem 1.2rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); cursor: pointer; }
+.liked label:hover > span { border-color: var(--soft); }
+.liked input:checked + span { border-color: var(--accent); background: rgba(45, 225, 194, 0.18); }
+.liked input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.words { width: 100%; color: #D9E2F5; }
+.words textarea, .words input { display: block; width: 100%; margin-top: 0.4rem; padding: 0.7rem 0.9rem; border: 1px solid var(--line); border-radius: 0.7rem; background: rgba(3, 6, 13, 0.45); color: var(--text); font: inherit; resize: vertical; }
+.words textarea:focus-visible, .words input:focus-visible { outline: 2px solid var(--accent); }
+.tell button { min-height: 44px; padding: 0 1.6rem; border: 0; border-radius: 999px; background: var(--accent); color: var(--deep); font: inherit; font-weight: 600; cursor: pointer; }
+.tell button:hover { background: var(--text); }
+.tell button:disabled { opacity: 0.5; cursor: default; }
+.tell .hint { margin: 0; color: var(--soft); font-size: 0.85rem; }
+
 /* documents such as privacy policies */
 .doc { max-width: 42rem; padding-bottom: 3rem; }
 .doc h1 { font-size: 1.7rem; font-weight: 600; line-height: 1.25; }
