@@ -14,6 +14,7 @@ Another School Day (../anotherschoolday).
 - `docs/` - the website, served by GitHub Pages from this folder. The home page has a simple card for each game
   (icon, name, version; after a line, a play button that opens a new tab, and More details); each game's own page is `docs/<game>/index.html` (full
   description, screenshots, stores, privacy), with its privacy policy in `docs/<game>/privacy/`.
+  `docs/about/` tells what the brand is and believes in; the home page links it at the bottom.
 
 ## Brand style (use it in every game and page)
 - Abyss blue gradient `#14254F` (top) to `#03060D` (bottom).
@@ -47,6 +48,7 @@ Another School Day (../anotherschoolday).
 - A game's page has its store description (`store/microsoft/<language>/description.txt` in the game's repo, without what
   is only about the Windows window) and its first four store screenshots, as `docs/<game>/screens/<language>-<n>.webp`
   (1280x720): update them when they change in the stores.
+- The line about Google's trademarks goes only on the pages that show or name Google Play's button: the games' own pages.
 - When a game comes out on a new store, update the game's page (official store badges in two columns with a line
   between: Google Play over Microsoft Store, then Snap Store over itch.io; a grey "Coming soon" button until the game
   is public there) and that game's privacy policy so it covers the new version.
