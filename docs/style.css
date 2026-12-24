@@ -31,11 +31,12 @@ a { color: var(--accent); }
 .langs button[aria-pressed="true"] { border-color: var(--accent); color: var(--text); }
 
 /* home */
-.hero { padding: 3.5rem 0 3rem; }
-.hero h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); font-weight: 600; line-height: 1.05; margin: 0; }
-.hero .rule { width: 4.5rem; height: 0.3rem; border-radius: 1rem; background: var(--accent); margin: 1.4rem 0; }
-.hero p { color: var(--soft); font-size: 1.15rem; max-width: 34rem; margin: 0; }
-.kicker { color: var(--soft); letter-spacing: 0.2em; font-size: 0.85rem; text-transform: uppercase; margin-bottom: 1rem; }
+.front { align-items: flex-start; margin-bottom: 2.5rem; }
+.front .langs { margin-top: 2.2rem; }
+.front .brand { padding-bottom: 0.5rem; }
+.subtitle { font-size: 1.15rem; letter-spacing: 0.04em; margin: 0; }
+@media (max-width: 30rem) { .front .langs { margin-top: 0; } }
+.ends { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; }
 .section { font-size: 1.4rem; font-weight: 600; margin: 0 0 1rem; }
 .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; padding-bottom: 2.75rem; }
 /* a game's card: its icon, name and version; after a line, the ways to play it or know more */
@@ -81,6 +82,10 @@ a { color: var(--accent); }
 .details ul { padding-left: 1.2rem; }
 .details .play .bubble { width: 6rem; height: 6rem; }
 .details .links { margin-top: 1.5rem; }
+/* what the brand believes in: two columns when there is room */
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem 2rem; margin: 0; }
+.points dt { font-weight: 600; font-size: 1.1rem; color: var(--accent); }
+.points dd { margin: 0.2rem 0 0; color: #D9E2F5; }
 .shots { margin-top: 2.5rem; }
 html.js .shots[data-l] { display: none; }
 .shots, html.en .shots[data-l="en"], html.es .shots[data-l="es"], html.ca .shots[data-l="ca"] { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0.8rem; }
