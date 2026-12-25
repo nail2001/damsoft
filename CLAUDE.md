@@ -59,7 +59,7 @@ Apps: Roll or Spin (../rollorspin).
 - A game's page has two columns: on the left, icon, name, play button with the "Stores" frame beside it, description, feedback frame and
   privacy; on the right, a panel with the small screenshots, which `docs/shots.js` opens big. On a phone the panel is a row under the stores.
 - The line about Google's trademarks goes only on the pages that show or name Google Play's button: the games' own pages.
-- Each game's page has a "Did you like it?" box, and so has its card on the home page, under a talk balloon (`#tell` in
+- Each game's page has a feedback box (comment, feature request or bug; `#feedback` opens the page at it, for the games' own buttons), and so has its card on the home page, under a talk balloon (`#tell` in
   `docs/index.html`: keep its texts like the other pages'); its messages go to a Google Sheet of DAMSoft's account: `feedback/README.md`.
   A new game needs its name in `GAMES` in `feedback/Code.gs` and the paragraph about messages in its privacy policy.
 - When a game comes out on a new store, update the "Stores" frame of the game's page (official store badges in two columns with a line

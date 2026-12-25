@@ -121,14 +121,14 @@
 
     <!-- feedback.js shows it and sends it -->
     <div class="tell frame" hidden>
-      <h2><span data-l="en">Did you like it?</span><span data-l="es">¿Te ha gustado?</span><span data-l="ca">T'ha agradat?</span></h2>
+      <h2><span data-l="en">Feedback</span><span data-l="es">Escríbenos</span><span data-l="ca">Escriu-nos</span></h2>
       <form data-game="anotherschoolday">
-        <div class="liked">
-          <label><input type="radio" name="liked" value="yes"><span><span data-l="en">Yes</span><span data-l="es">Sí</span><span data-l="ca">Sí</span></span></label>
-          <label><input type="radio" name="liked" value="so-so"><span><span data-l="en">So-so</span><span data-l="es">Más o menos</span><span data-l="ca">Més o menys</span></span></label>
-          <label><input type="radio" name="liked" value="no"><span><span data-l="en">No</span><span data-l="es">No</span><span data-l="ca">No</span></span></label>
+        <div class="kinds">
+          <label><input type="radio" name="kind" value="comment" checked><span><span data-l="en">Comment</span><span data-l="es">Comentario</span><span data-l="ca">Comentari</span></span></label>
+          <label><input type="radio" name="kind" value="feature"><span><span data-l="en">Feature request</span><span data-l="es">Sugerencia</span><span data-l="ca">Suggeriment</span></span></label>
+          <label><input type="radio" name="kind" value="bug"><span><span data-l="en">Bug</span><span data-l="es">Error</span><span data-l="ca">Error</span></span></label>
         </div>
-        <label class="words"><span data-l="en">Tell us more, if you want</span><span data-l="es">Cuéntanos más, si quieres</span><span data-l="ca">Explica'ns més, si vols</span>
+        <label class="words"><span class="any"><span data-l="en">Your message</span><span data-l="es">Tu mensaje</span><span data-l="ca">El teu missatge</span></span><span class="bug"><span data-l="en">What happened, and on what device</span><span data-l="es">Qué ha pasado y en qué dispositivo</span><span data-l="ca">Què ha passat i en quin dispositiu</span></span>
           <textarea name="text" rows="3" maxlength="1000"></textarea></label>
         <label class="words"><span data-l="en">Your email, only if you want a reply</span><span data-l="es">Tu correo, solo si quieres respuesta</span><span data-l="ca">El teu correu, només si vols resposta</span>
           <input type="email" name="email" maxlength="200" autocomplete="email"></label>
@@ -137,7 +137,7 @@
         <p class="hint"><span data-l="en">Only DAMSoft reads it, and it isn't published. We use your email only to reply to you. If you are under 14, please don't give one.</span><span data-l="es">Solo lo lee DAMSoft y no se publica. Usamos tu correo solo para responderte. Si tienes menos de 14 años, no lo pongas.</span><span data-l="ca">Només ho llegeix DAMSoft i no es publica. Fem servir el teu correu només per respondre't. Si tens menys de 14 anys, no el posis.</span></p>
       </form>
       <div role="status">
-        <p data-note="empty" hidden><span data-l="en">Choose an answer or write something first.</span><span data-l="es">Primero elige una respuesta o escribe algo.</span><span data-l="ca">Primer tria una resposta o escriu alguna cosa.</span></p>
+        <p data-note="empty" hidden><span data-l="en">Write something first.</span><span data-l="es">Primero escribe algo.</span><span data-l="ca">Primer escriu alguna cosa.</span></p>
         <p data-note="sending" hidden><span data-l="en">Sending...</span><span data-l="es">Enviando...</span><span data-l="ca">S'està enviant...</span></p>
         <p data-note="thanks" hidden><span data-l="en">Thank you! We read every message.</span><span data-l="es">¡Gracias! Leemos todos los mensajes.</span><span data-l="ca">Gràcies! Llegim tots els missatges.</span></p>
         <p data-note="failed" hidden><span data-l="en">It couldn't be sent. Try again in a moment.</span><span data-l="es">No se ha podido enviar. Vuelve a probar en un momento.</span><span data-l="ca">No s'ha pogut enviar. Torna-ho a provar d'aquí a un moment.</span></p>

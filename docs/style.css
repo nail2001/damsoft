@@ -48,7 +48,7 @@ a { color: var(--accent); }
 .game .icon { flex: none; line-height: 0; }
 .game .icon img { width: 6rem; height: 6rem; border-radius: 1.2rem; }
 .game .name { position: relative; flex: 1; min-width: 0; }
-/* the talk balloon, beside the version: opens the box to tell us if the game was liked, under the card */
+/* the talk balloon, beside the version: opens the box to write to us about the game, under the card */
 .ask { position: absolute; left: 2.1rem; bottom: -0.65rem; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--soft); cursor: pointer; }
 .ask[hidden] { display: none; }
 .ask svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -134,7 +134,7 @@ html:has(.big[open]) { overflow: hidden; }
 .big [data-do="close"] { top: 1rem; right: 1rem; }
 /* on a narrow screen the arrows go under the picture */
 @media (max-width: 56rem) and (orientation: portrait) { .big [data-do="before"], .big [data-do="after"] { bottom: 18vh; } }
-/* a part of the page with its own frame: the stores, the box to tell us if it was liked */
+/* a part of the page with its own frame: the stores, the box to write to us */
 .frame { padding: 1rem; border: 1px solid var(--line); border-radius: 1.1rem; background: var(--card); }
 .details .frame h2 { margin: 0 0 0.8rem; font-size: 1.1rem; }
 .details .tell.frame { max-width: none; margin-top: 2.5rem; padding: 1.25rem; }
@@ -166,16 +166,19 @@ footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 0.85r
 footer p { margin: 0.4rem 0 0; }
 /* the trademarks line: there, but quiet */
 footer .legal { color: #7C869C; font-size: 0.72rem; }
-/* the box to tell us if a game was liked (feedback.js) */
+/* the box to write to us about a game (feedback.js) */
 .tell { max-width: 44rem; }
 .tell form { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
 .tell [hidden], .tell[hidden] { display: none; }
-.liked { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-.liked input { position: absolute; opacity: 0; }
-.liked label > span { display: block; padding: 0.55rem 1.2rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); cursor: pointer; }
-.liked label:hover > span { border-color: var(--soft); }
-.liked input:checked + span { border-color: var(--accent); background: rgba(45, 225, 194, 0.18); }
-.liked input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kinds { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.kinds input { position: absolute; opacity: 0; }
+.kinds label > span { display: block; padding: 0.55rem 1.2rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); cursor: pointer; }
+.kinds label:hover > span { border-color: var(--soft); }
+.kinds input:checked + span { border-color: var(--accent); background: rgba(45, 225, 194, 0.18); }
+.kinds input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* a bug needs to be told in its own way */
+.tell .bug, .tell form:has([value="bug"]:checked) .any { display: none; }
+.tell form:has([value="bug"]:checked) .bug { display: inline; }
 .words { width: 100%; color: #D9E2F5; }
 .words textarea, .words input { display: block; width: 100%; margin-top: 0.4rem; padding: 0.7rem 0.9rem; border: 1px solid var(--line); border-radius: 0.7rem; background: rgba(3, 6, 13, 0.45); color: var(--text); font: inherit; resize: vertical; }
 .words textarea:focus-visible, .words input:focus-visible { outline: 2px solid var(--accent); }
