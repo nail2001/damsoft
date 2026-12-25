@@ -1,9 +1,9 @@
 # Messages from players
 
-Each game's page has a "Did you like it?" box. `docs/feedback.js` sends it to `Code.gs`, a Google Apps Script inside a
+Each game's page has a feedback box, and each game a button that opens it (`#feedback`). `docs/feedback.js` sends it to `Code.gs`, a Google Apps Script inside a
 Google Sheet of DAMSoft's account, which adds a row and sends an email (20 a day at most). Nobody else sees the messages.
 
-What is sent: the game, the page's language, "liked it" (yes, so-so, no) the text and, only if they want a reply,
+What is sent: the game, the page's language, the kind of message (comment, feature request or bug), the text and, only if they want a reply,
 their email. Replying to the email that comes in writes to the player, from DAMSoft's account.
 It is what the games' privacy policies say: change both together. Messages are deleted from the sheet within two years.
 

@@ -1,19 +1,27 @@
-// The "Did you like it?" box, on each game's page and under each card of the home page: sends the answer to DAMSoft's own Google Sheet (feedback/Code.gs).
-// It sends only what the player chose and wrote, their email if they gave one, the game and the page's language. Until SEND_TO is filled in, the box stays hidden.
+// The box to write to us (a comment, a feature request or a bug), on each game's page and under each card of the home page: sends the answer to DAMSoft's own Google Sheet (feedback/Code.gs).
+// It sends only the kind of message, what the player wrote, their email if they gave one, the game and the page's language. Until SEND_TO is filled in, the box stays hidden.
 (function () {
   var SEND_TO = 'https://script.google.com/macros/s/AKfycbwfkM0V-hPvERbTWTGrIWmgbjVl2JFylj5Ftka0dsoPxnhhIyFWsQNOPgqfppl7RWOFpw/exec';
   if (!SEND_TO) return;
+  var LIKED = {
+    en: { yes: 'I liked it.', 'so-so': 'I liked it so-so.', no: "I didn't like it." },
+    es: { yes: 'Me ha gustado.', 'so-so': 'Me ha gustado más o menos.', no: 'No me ha gustado.' },
+    ca: { yes: "M'ha agradat.", 'so-so': "M'ha agradat més o menys.", no: "No m'ha agradat." }
+  };
 
   // a game's own page has its box in place
   var own = document.querySelector('.tell');
   if (own) {
     start(own);
-    // the game's own question, at its end, opens the page with the answer: it is chosen here, and sent only if the player presses Send
-    var answer = (location.search.match(/[?&]liked=(yes|so-so|no)(&|$)/) || [])[1];
-    if (answer) {
-      own.querySelector('input[name="liked"][value="' + answer + '"]').checked = true;
-      window.addEventListener('load', function () { own.scrollIntoView({ block: 'center' }); });
+    // a game's feedback button opens its page at the box (#feedback)
+    var there = location.hash === '#feedback';
+    // Another School Day 1.1 asked at its end if it was liked: its answer is written in the box, and sent only if the player presses Send
+    var liked = (location.search.match(/[?&]liked=(yes|so-so|no)(&|$)/) || [])[1];
+    if (liked) {
+      var words = LIKED[document.documentElement.lang] || LIKED.en;
+      own.querySelector('textarea').value = words[liked] + ' ';
     }
+    if (there || liked) window.addEventListener('load', function () { own.scrollIntoView({ block: 'center' }); });
   }
 
   // on the home page, each card's talk balloon opens and closes a box under it
@@ -50,15 +58,14 @@
 
     form.addEventListener('submit', function (event) {
       event.preventDefault();
-      var liked = form.querySelector('input[name="liked"]:checked');
       var text = form.elements.text.value.trim();
-      if (!liked && !text) return say('empty');
+      if (!text) return say('empty');
       button.disabled = true;
       say('sending');
       var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 20000);
       // plain text, so the browser sends it to Google's address without asking first
       fetch(SEND_TO, { method: 'POST', credentials: 'omit', signal: stop.signal, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({
-        game: form.getAttribute('data-game'), language: document.documentElement.lang, liked: liked ? liked.value : '', text: text, email: form.elements.email.value.trim(), website: form.elements.website.value
+        game: form.getAttribute('data-game'), language: document.documentElement.lang, kind: form.elements.kind.value, text: text, email: form.elements.email.value.trim(), website: form.elements.website.value
       }) }).then(function (answer) { return answer.json(); }).then(function (answer) {
         if (!answer.ok) throw new Error('not saved');
         form.hidden = true;

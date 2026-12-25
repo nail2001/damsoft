@@ -1,11 +1,12 @@
 /**
- * Receives the messages from the "Did you like it?" box on the games' pages (docs/feedback.js).
+ * Receives the messages from the feedback box on the games' pages (docs/feedback.js).
  * It lives inside a Google Sheet of DAMSoft's account: see README.md. Each message is a new row and an email.
  *
  * @OnlyCurrentDoc
  */
 const GAMES = ['anotherschoolday', 'spacemagpie', 'powdermonkey', 'oddblocks', 'rollorspin'];
-const LIKED = ['yes', 'so-so', 'no', ''];
+const KINDS = ['comment', 'feature', 'bug'];
+const NAMES = { comment: 'Comment', feature: 'Feature request', bug: 'Bug' };
 const LANGUAGES = ['en', 'es', 'ca'];
 const LONGEST = 1000;
 const ROWS_A_DAY = 300;   // more than this in a day is somebody playing tricks
@@ -16,8 +17,13 @@ function doPost(request) {
     const m = JSON.parse(request.postData.contents);
     // people don't see this field: only programs that fill in everything do
     if (m.website) return answer(true);
-    const text = String(m.text || '').trim().slice(0, LONGEST);
-    if (!GAMES.includes(m.game) || !LIKED.includes(m.liked) || !LANGUAGES.includes(m.language) || (!text && !m.liked)) return answer(false);
+    let text = String(m.text || '').trim().slice(0, LONGEST);
+    // a page kept by a browser from before 2026-12-25 asked "Did you like it?" instead of the kind of message
+    if (!m.kind && ['yes', 'so-so', 'no', ''].includes(m.liked)) {
+      if (m.liked) text = ('Liked it: ' + m.liked + '. ' + text).trim();
+      m.kind = 'comment';
+    }
+    if (!GAMES.includes(m.game) || !KINDS.includes(m.kind) || !LANGUAGES.includes(m.language) || !text) return answer(false);
     const email = String(m.email || '').trim();
     if (email && (email.length > 200 || !/^[^\s@,;<>"]+@[^\s@,;<>"]+\.[^\s@,;<>"]+$/.test(email))) return answer(false);
 
@@ -28,9 +34,10 @@ function doPost(request) {
       today = countToday();
       if (today > ROWS_A_DAY) return answer(false);
       const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
-      if (sheet.getLastRow() === 0) sheet.appendRow(['Date', 'Game', 'Liked it', 'Message', 'Language', 'Email for a reply']);
+      if (sheet.getLastRow() === 0) sheet.appendRow(['Date', 'Game', 'Kind', 'Message', 'Language', 'Email for a reply']);
+      if (sheet.getRange(1, 3).getValue() === 'Liked it') sheet.getRange(1, 3).setValue('Kind');
       // the apostrophe keeps a message such as "=1+1" as text, never a formula
-      sheet.appendRow([new Date(), m.game, m.liked, text ? "'" + text : '', m.language, email ? "'" + email : '']);
+      sheet.appendRow([new Date(), m.game, m.kind, "'" + text, m.language, email ? "'" + email : '']);
       SpreadsheetApp.flush();
     } finally {
       lock.releaseLock();
@@ -58,8 +65,8 @@ function tell(m, text, email) {
   try {
     const mail = {
       to: Session.getEffectiveUser().getEmail(),
-      subject: 'A message about ' + m.game + (email ? ' (wants a reply)' : ''),
-      body: 'Liked it: ' + (m.liked || '(not said)') + '\nLanguage: ' + m.language + '\nReply to: ' + (email || '(no email)') + '\n\n' + (text || '(no message)')
+      subject: NAMES[m.kind] + ' about ' + m.game + (email ? ' (wants a reply)' : ''),
+      body: 'Language: ' + m.language + '\nReply to: ' + (email || '(no email)') + '\n\n' + text
     };
     if (email) mail.replyTo = email;
     MailApp.sendEmail(mail);
