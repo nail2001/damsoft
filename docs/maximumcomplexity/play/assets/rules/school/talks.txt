@@ -1,0 +1,292 @@
+
+act ta_begins
+tags outside outing
+w 2.5
+in milestone
+at classroom
+do all.mood+2
+en Today, instead of the usual lesson: {visit}. {me} sits at the back.
+es Hoy, en vez de la clase de siempre: {visit}. {me} se sienta al fondo.
+ca Avui, en lloc de la classe de sempre: {visit}. {me} seu al fons.
+act ta_police
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.police
+want 17+0.15*(me.stress-35) : afraid_of
+do me.stress+5 me.selfcontrol+0.4
+en "And if you only forwarded it?", asks {me}. The answer is no, that isn't nothing. {me} deletes something under the desk.
+es «¿Y si solo lo has reenviado?», pregunta {me}. La respuesta es que eso no es nada poco. {me} borra algo bajo la mesa.
+ca «I si només ho has reenviat?», pregunta {me}. La resposta és que això no és poca cosa. {me} esborra alguna cosa sota la taula.
+way
+en {me} asks to try on the cap. They let {me:him|her}. The photo doesn't leave the classroom.
+es {me} pide probarse la gorra. Le dejan. La foto no sale del aula.
+ca {me} demana d'emprovar-se la gorra. L'hi deixen. La foto no surt de l'aula.
+way
+en {me} doesn't look up during the whole talk. The last time {me:he|she} saw a uniform this close was at home.
+es {me} no levanta la vista en toda la charla. La última vez que vio un uniforme tan cerca fue en su casa.
+ca {me} no aixeca els ulls en tota la xerrada. L'última vegada que va veure un uniforme tan a prop va ser a casa seva.
+act ta_health
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.health
+want 17+0.15*(me.curiosity-45) : curious
+do me.k_biology+0.4 me.askhelp+0.7 me.stress-2
+en The questions go into a box, without a name. {me} recognises the handwriting of nearly all of them, and keeps quiet.
+es Las preguntas van a una caja, sin nombre. {me} reconoce la letra de casi todas, y se calla.
+ca Les preguntes van a una capsa, sense nom. {me} reconeix la lletra de gairebé totes, i calla.
+way
+en {me} says that at home everybody smokes and nobody has died. Then {me:he|she} remembers {me:his|her} grandfather.
+es {me} dice que en su casa fuman todos y no se ha muerto nadie. Luego se acuerda de su abuelo.
+ca {me} diu que a casa seva fuma tothom i no s'ha mort ningú. Després es recorda del seu avi.
+way
+en {me} stays behind to ask something "for a friend". Whoever gives the talk answers as if there really were a friend.
+es {me} se queda al final a preguntar algo «para un amigo». Quien da el taller contesta como si el amigo existiera.
+ca {me} es queda al final a preguntar una cosa «per a un amic». Qui fa el taller respon com si l'amic existís.
+act ta_body
+tags laugh
+w 1.5
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.body
+want 15+0.2*(me.sociability-45) : nervous
+do sit.noise+8 all.mood+2 me.stress-3
+en At the first word {me} laughs until {me:he|she} cries, out of nerves. By the tenth nobody laughs any more.
+es Con la primera palabra {me} se ríe hasta llorar, de puro nervio. A la décima ya no se ríe nadie.
+ca Amb la primera paraula {me} riu fins a plorar, de nervis. A la desena ja no riu ningú.
+way
+en {me} asks aloud what everybody was wondering. There is a silence, and then a very good answer.
+es {me} pregunta en voz alta lo que se preguntaba todo el mundo. Hay un silencio, y luego una respuesta muy buena.
+ca {me} pregunta en veu alta el que es preguntava tothom. Hi ha un silenci, i després una resposta molt bona.
+act ta_rescue
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.rescue
+want 18+0.15*(me.energy-50) : try_hard
+do me.confidence+0.8 me.mood+6 me.k_biology+0.3
+en {me} does the chest compressions counting aloud. After two minutes {me:he|she} understands why people take turns.
+es {me} hace las compresiones contando en voz alta. A los dos minutos entiende por qué hay que turnarse.
+ca {me} fa les compressions comptant en veu alta. Al cap de dos minuts entén per què cal fer torns.
+way
+en In the drill {me} remembers to touch the door before opening it. Nobody else did.
+es En el simulacro {me} se acuerda de tocar la puerta antes de abrirla. No lo ha hecho nadie más.
+ca Al simulacre {me} es recorda de tocar la porta abans d'obrir-la. No ho ha fet ningú més.
+act ta_feelings
+w 2.5
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.feelings
+want 16+0.2*(me.sensitivity-45) : unsure
+do me.askhelp+1.2 me.stress-6 me.belonging+3
+en They have to write on a paper something that weighs on them, and crumple it up. {me} takes a long time, and keeps the ball of paper.
+es Tienen que escribir en un papel algo que les pese, y arrugarlo. {me} tarda mucho, y se guarda la bola.
+ca Han d'escriure en un paper una cosa que els pesi, i rebregar-lo. {me} triga molt, i es guarda la bola.
+way
+en "Hands up who has cried this year." Nobody. Then {me}. Then nineteen more.
+es «Que levante la mano quien haya llorado este año.» Nadie. Luego {me}. Luego diecinueve más.
+ca «Que aixequi la mà qui hagi plorat aquest any.» Ningú. Després {me}. Després dinou més.
+way
+en {me} says that all this is nonsense, and is the only one who copies down the phone number on the last slide.
+es {me} dice que todo esto son tonterías, y es la única persona que copia el teléfono de la última diapositiva.
+ca {me} diu que tot això són bestieses, i és l'única persona que copia el telèfon de l'última diapositiva.
+act ta_feelings_you
+tags kindness
+w 2.5
+in lesson groupwork
+rest 20d
+apart 20d
+to pupil
+if sit.talk&sit.feelings&you.mood<52
+want 11+0.25*(me.empathy-45) : kind
+do you.mood+7 you.belonging+6 back.trust+6 back.closeness+5
+en In the exercise they have to say something good about whoever is beside them. {me} doesn't choose an easy one for {you}.
+es En el ejercicio hay que decirle algo bueno a quien tienen al lado. {me} no elige una frase fácil para {you}.
+ca A l'exercici cal dir una cosa bona a qui tenen al costat. {me} no tria una frase fàcil per a {you}.
+act ta_respect
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.respect
+want 15+0.2*(me.empathy-45) : curious
+do me.empathy+0.6 me.k_values+0.6
+en "That happened to me", says {me}, before having decided to say it.
+es «Eso me pasó a mí», dice {me}, antes de haber decidido decirlo.
+ca «Això em va passar a mi», diu {me}, abans d'haver decidit dir-ho.
+way
+en {me} says that checking somebody's phone is a way of caring. There is so much noise that the bell isn't heard.
+es {me} dice que mirarle el móvil a alguien es una forma de cuidarlo. Hay tanto ruido que no se oye el timbre.
+ca {me} diu que mirar el mòbil a algú és una manera de cuidar-lo. Hi ha tant soroll que no se sent el timbre.
+way
+en The actors stop the scene and ask what could be done. {me} gets up and does it.
+es Se detiene la escena y preguntan qué se podría hacer. {me} se levanta y lo hace.
+ca S'atura l'escena i pregunten què s'hi podria fer. {me} s'aixeca i ho fa.
+act ta_ability
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.ability
+want 17+0.15*(me.empathy-45) : curious
+do me.empathy+0.7 me.mood+4
+en {me} asks how somebody who can't see knows that the light has been left on. "I get told off when the bill comes."
+es {me} pregunta cómo sabe alguien que no ve que se ha dejado la luz encendida. «Me riñen cuando llega la factura.»
+ca {me} pregunta com sap algú que no hi veu que s'ha deixat el llum encès. «Em renyen quan arriba la factura.»
+way
+en {me} learns to say {me:his|her} name with {me:his|her} hands. {me:He|She} says it all day.
+es {me} aprende a decir su nombre con las manos. Se pasa el día diciéndolo.
+ca {me} aprèn a dir el seu nom amb les mans. Es passa el dia dient-lo.
+way
+en {me} loses eleven to two sitting in a chair with wheels, and asks for another match.
+es {me} pierde once a dos en una silla de ruedas, y pide la revancha.
+ca {me} perd onze a dos en una cadira de rodes, i demana la revenja.
+act ta_money
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.money
+want 17+0.15*(me.numbers-45) : curious
+do me.k_maths+0.3 me.selfcontrol+0.4 me.stress+2
+en {me} adds up rent, light and food with the wage of the example. "There's nothing left", {me:he|she} says. "No", say the ones giving the talk.
+es {me} suma alquiler, luz y comida con el sueldo del ejemplo. «No queda nada», dice. «No», le contestan.
+ca {me} suma lloguer, llum i menjar amb el sou de l'exemple. «No en queda res», diu. «No», li responen.
+way
+en The man says how much he lost, and {me} works out how many years of {me:his|her} mother's work that is.
+es Aquel hombre dice cuánto perdió, y {me} calcula cuántos años de trabajo de su madre son.
+ca Aquell home diu quant va perdre, i {me} calcula quants anys de feina de la seva mare són.
+act ta_jobs
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.jobs
+want 17+0.15*(me.curiosity-45) : unsure
+do me.homework+0.8 me.confidence+0.5
+en "I failed five in the third year", says the electrician. {me} puts down the pen and listens for the first time.
+es «A mí me quedaron cinco en tercero», dice la persona electricista. {me} deja el bolígrafo y escucha por primera vez.
+ca «A mi me'n van quedar cinc a tercer», diu la persona electricista. {me} deixa el bolígraf i escolta per primera vegada.
+way
+en {me} asks how many years it takes. Then how much it costs. Then whether one can work at the same time.
+es {me} pregunta cuántos años son. Luego cuánto cuesta. Luego si se puede trabajar a la vez.
+ca {me} pregunta quants anys són. Després quant costa. Després si es pot treballar alhora.
+act ta_books
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.books
+want 16+0.2*(me.words-45) : curious
+do me.k_spanish+0.5 me.k_catalan+0.5 me.mood+4
+en {me} asks why the brother had to die. The author takes a while to answer: he really had a brother.
+es {me} pregunta por qué tenía que morir el hermano. La respuesta tarda: hubo un hermano de verdad.
+ca {me} pregunta per què s'havia de morir el germà. La resposta triga: hi va haver un germà de debò.
+way
+en {me} asks for the book to be signed. It is from the library, so {me:he|she} asks for a paper to be signed too.
+es {me} pide que le firmen el libro. Es de la biblioteca, así que pide también una firma en un papel.
+ca {me} demana que li signin el llibre. És de la biblioteca, així que demana també una signatura en un paper.
+act ta_songs
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.songs
+want 17+0.15*(me.arts-45) : fun
+do me.mood+7 me.confidence+0.7 all.mood+2
+en In twenty minutes {me} has eight lines about the number 14 bus. The class learns the chorus.
+es En veinte minutos {me} tiene ocho versos sobre el autobús 14. La clase se aprende el estribillo.
+ca En vint minuts {me} té vuit versos sobre el bus 14. La classe s'aprèn la tornada.
+way
+en {me} says {me:he|she} doesn't dance. At the end there is no way of getting {me:him|her} to stop.
+es {me} dice que no baila. Al final no hay manera de que pare.
+ca {me} diu que no balla. Al final no hi ha manera que pari.
+act ta_lab
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.lab
+want 16+0.2*(me.science-45) : curious
+do me.k_biology+0.5 me.k_physics+0.5 me.curiosity+0.4
+en {me} asks what happens if the experiment goes wrong for ten years. "That was my ten years", they answer.
+es {me} pregunta qué pasa si el experimento sale mal durante diez años. «Eso fueron mis diez años», le contestan.
+ca {me} pregunta què passa si l'experiment surt malament durant deu anys. «Aquells van ser els meus deu anys», li responen.
+way
+en At {me}'s table the thing they are mixing grows, comes out of the glass and goes on.
+es En la mesa de {me}, lo que mezclan crece, se sale del vaso y sigue.
+ca A la taula de {me}, el que barregen creix, surt del got i continua.
+act ta_screens
+w 1.5
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.screens
+want 14+0.2*(me.phone-45) : habit
+do me.phone-1.5 me.stress+2
+en They look up how many hours a day they spend on the phone. {me} looks at {me:his|her} number and turns the phone face down.
+es Miran cuántas horas al día pasan con el móvil. {me} ve su número y pone el móvil boca abajo.
+ca Miren quantes hores al dia passen amb el mòbil. {me} veu el seu número i posa el mòbil cap per avall.
+act ta_road
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.road
+want 17 : curious
+do me.selfcontrol+0.4 me.stress+3
+en "It was eleven at night and I was late", the man begins. {me}, who comes by scooter, doesn't move until the end.
+es «Eran las once de la noche y llegaba tarde», empieza. {me}, que viene en patinete, no se mueve hasta el final.
+ca «Eren les onze de la nit i feia tard», comença. {me}, que ve amb patinet, no es mou fins al final.
+way
+en {me} mends a puncture for the first time. {me:He|She} goes round the table showing {me:his|her} black hands.
+es {me} arregla un pinchazo por primera vez. Va por las mesas enseñando las manos negras.
+ca {me} arregla una punxada per primera vegada. Va per les taules ensenyant les mans negres.
+act ta_world
+w 2.5
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.world
+want 16+0.2*(me.empathy-45) : curious
+do me.empathy+0.7 me.k_social+0.5
+en {me} asks what they missed most. "The noise of my street", and nobody says anything for a while.
+es {me} pregunta qué fue lo que más echó de menos. «El ruido de mi calle», y nadie dice nada en un rato.
+ca {me} pregunta què va ser el que més va trobar a faltar. «El soroll del meu carrer», i ningú no diu res una estona.
+way !me.always_here
+en At the end {me} goes up to the visitor and they talk for a while in another language. {me} comes back with a different face.
+es Al final {me} se acerca a quien ha venido y hablan un rato en otra lengua. Vuelve con otra cara.
+ca Al final {me} s'acosta a qui ha vingut i parlen una estona en una altra llengua. Torna amb una altra cara.
+act ta_solidarity
+tags kindness
+w 2
+in lesson groupwork
+rest 20d
+apart 20d
+if sit.talk&sit.solidarity
+want 15+0.2*(me.empathy-45) : kind
+do me.empathy+0.4 me.mood+4 me.belonging+3
+en {me} puts {me:his|her} name on two lists, and then asks if there is a third.
+es {me} se apunta en dos listas, y luego pregunta si hay una tercera.
+ca {me} s'apunta a dues llistes, i després pregunta si n'hi ha una tercera.
+act ta_bored
+w 1
+in lesson groupwork
+rest 20d
+if sit.talk
+want 10+0.2*(48-me.curiosity) : bored
+do me.mood-2 me.attention-6
+apart 6d
+en {me} has already heard this talk at another school, with the same jokes.
+es {me} ya ha oído esta charla en otro instituto, con los mismos chistes.
+ca {me} ja ha sentit aquesta xerrada en un altre institut, amb els mateixos acudits.
+way
+en {me} draws the visitor, with a lot of hair. Later {me:he|she} gives them the drawing.
+es {me} dibuja a quien ha venido, con mucho pelo. Luego le regala el dibujo.
+ca {me} dibuixa qui ha vingut, amb molts cabells. Després li regala el dibuix.

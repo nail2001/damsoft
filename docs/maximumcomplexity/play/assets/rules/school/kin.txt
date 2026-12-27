@@ -1,0 +1,339 @@
+
+
+act kin_break
+tags chat kindness
+w 1.5
+in break change
+to kin
+rest 12d
+want 20+0.12*rel.closeness : kin
+do me.mood+3 you.mood+2 me.loneliness-4 you.loneliness-4 rel.closeness+1 back.closeness+1
+en {me} looks for {you} in the yard only to give {you:him|her} half a sandwich.
+es {me} busca a {you} en el patio solo para darle medio bocadillo.
+ca {me} busca {you} al pati només per donar-li mig entrepà.
+way school.floors>1
+en {me} and {you} pass each other on the stairs and greet with an eyebrow. At home they share a room.
+es {me} y {you} se cruzan en la escalera y se saludan con una ceja. En casa comparten habitación.
+ca {me} i {you} es creuen a l'escala i se saluden amb una cella. A casa comparteixen habitació.
+way
+en {me} asks {you} for the key. {you} asks for it back at the end of the day, twice.
+es {me} le pide la llave a {you}. {you} se la reclama al final del día, dos veces.
+ca {me} demana la clau a {you}. {you} l'hi reclama al final del dia, dues vegades.
+way
+en {me} pretends not to know {you} in front of {me:his|her} friends. {you} waves with both arms.
+es {me} hace como que no conoce a {you} delante de sus amistades. {you} saluda con los dos brazos.
+ca {me} fa veure que no coneix {you} davant de les seves amistats. {you} saluda amb els dos braços.
+way
+en {me} asks {you} what mood they are in at home today, so as to be prepared.
+es {me} le pregunta a {you} de qué humor están hoy en casa, para ir sobre aviso.
+ca {me} pregunta a {you} de quin humor estan avui a casa, per anar {me:previngut|previnguda}.
+way
+en {me} takes {you} the PE bag that {you:he|she} had left in the hall.
+es {me} le lleva a {you} la bolsa de gimnasia que se había dejado en el recibidor.
+ca {me} porta a {you} la bossa de gimnàstica que s'havia deixat al rebedor.
+act kin_street
+w 1
+in street
+to kin
+rest 14d
+want 18+0.1*rel.closeness : kin
+do me.mood+2 rel.closeness+1
+en {me} and {you} leave home together and arrive at school five metres apart.
+es {me} y {you} salen de casa a la vez y llegan al instituto a cinco metros de distancia.
+ca {me} i {you} surten de casa alhora i arriben a l'institut a cinc metres de distància.
+way
+en {you} is still tying {you:his|her} shoelaces. {me} waits at the corner, swearing that it is the last time.
+es {you} aún se está atando los cordones. {me} espera en la esquina, y jura que es la última vez.
+ca {you} encara es corda les sabates. {me} espera a la cantonada, i jura que és l'última vegada.
+way
+en {me} and {you} argue all the way about who finished the milk.
+es {me} y {you} discuten todo el camino por quién se acabó la leche.
+ca {me} i {you} discuteixen tot el camí per qui es va acabar la llet.
+way
+en {me} and {you} get their story straight before arriving.
+es {me} y {you} se ponen de acuerdo en la versión antes de llegar.
+ca {me} i {you} es posen d'acord en la versió abans d'arribar.
+act kin_row
+tags home_row
+w 2
+in home
+to kin
+rest 18d
+want 14+0.15*(me.temper-40)+0.2*(rel.tension-4) : kin_row
+do rel.tension+7 back.tension+7 me.stress+4 you.stress+4 me.mood-3 you.mood-3
+en {me} and {you} aren't speaking: it is about a charger.
+es {me} y {you} no se hablan: es por un cargador.
+ca {me} i {you} no es parlen: és per un carregador.
+way school.floors>2
+en {me} finds {you} wearing {me:his|her} jumper. It is heard on the second floor.
+es {me} se encuentra a {you} con su jersey puesto. Se oye en el segundo piso.
+ca {me} troba {you} amb el seu jersei posat. Se sent al segon pis.
+way
+en {me} draws a line on the floor of the room. {you} steps over it, slowly.
+es {me} pinta una raya en el suelo de la habitación. {you} la pisa, despacio.
+ca {me} pinta una ratlla a terra de l'habitació. {you} la trepitja, a poc a poc.
+way
+en {me} tells at dinner something that {you} had asked {me:him|her} not to tell.
+es {me} cuenta en la cena algo que {you} le había pedido que no contara.
+ca {me} explica al sopar una cosa que {you} li havia demanat que no expliqués.
+way
+en "You always take {you:his|her} side", says {me}, and shuts the door. {you} is on the other side of it.
+es «Siempre le dais la razón a {you}», dice {me} en casa, y cierra la puerta. {you} está al otro lado.
+ca «Sempre doneu la raó a {you}», diu {me} a casa, i tanca la porta. {you} és a l'altra banda.
+act kin_peace
+tags kindness
+w 2
+in home
+to kin
+rest 16d
+if rel.tension>6
+want 16+0.15*(me.forgiveness-40) : kin
+do rel.tension-14 back.tension-14 rel.closeness+3 back.closeness+3 me.mood+5 you.mood+5
+en {me} leaves the last yoghurt for {you}, without a note. {you} understands it.
+es {me} le deja a {you} el último yogur, sin nota. {you} lo entiende.
+ca {me} deixa l'últim iogurt a {you}, sense nota. {you} ho entén.
+way
+en {me} and {you} hadn't spoken since Monday. A video makes them both laugh, and that is it.
+es {me} y {you} no se hablaban desde el lunes. Se ríen a la vez con un vídeo, y ya está.
+ca {me} i {you} no es parlaven des de dilluns. Riuen alhora amb un vídeo, i ja està.
+way
+en {me} knocks on the door before going in. {you} makes room on the bed.
+es {me} llama a la puerta antes de entrar. {you} le hace sitio en la cama.
+ca {me} truca a la porta abans d'entrar. {you} li fa lloc al llit.
+act kin_helps
+tags helped kindness
+w 2
+in home
+to kin
+rest 16d
+want 10+0.15*(me.patience-40)+0.12*(me.helps-30) : kin
+do you.homework+1 you.stress-5 back.closeness+3 back.trust+3 me.confidence+0.3
+en {me} goes over the lesson with {you} at bedtime, in whispers.
+es {me} le toma la lección a {you} a la hora de dormir, en susurros.
+ca {me} pren la lliçó a {you} a l'hora de dormir, en xiuxiuejos.
+way
+en {me} explains to {you} how that teacher marks. It is worth a point and a half.
+es {me} le explica a {you} cómo se corrige en esa asignatura. Vale punto y medio.
+ca {me} explica a {you} com es corregeix en aquella assignatura. Val punt i mig.
+way
+en {you} inherits {me}'s notes from another year, with drawings included.
+es {you} hereda los apuntes de {me} de otro año, con dibujos incluidos.
+ca {you} hereta els apunts de {me} d'un altre any, amb dibuixos inclosos.
+way
+en {me} makes dinner for {you}: rice with an egg, and the television on.
+es {me} le hace la cena a {you}: arroz con huevo, y la tele puesta.
+ca {me} fa el sopar a {you}: arròs amb ou, i la tele engegada.
+act kin_confides
+tags confide
+w 3
+talk 50
+in home
+to kin
+rest 35d
+want 0.3*(me.stress-45)+0.12*(rel.trust-50)+4 : nervous
+do me.stress-12 me.loneliness-8 rel.trust+4 rel.closeness+3 back.closeness+3 you.stress+3
+en With the light off, {me} tells {you} what {me:he|she} has told nobody. {you} takes a while to answer.
+es Con la luz apagada, {me} le cuenta a {you} lo que no le ha contado a nadie. {you} tarda en contestar.
+ca Amb el llum apagat, {me} explica a {you} el que no ha explicat a ningú. {you} triga a contestar.
+way
+en "You won't tell them, will you?", asks {me}. {you} says no, and holds out a little finger.
+es «No se lo dirás, ¿verdad?», pregunta {me}. {you} dice que no, y le ofrece el meñique.
+ca «No els ho diràs, oi?», pregunta {me}. {you} diu que no, i li ofereix el dit petit.
+way
+en {me} says "it's nothing" and {you}, who has known {me:him|her} all {you:his|her} life, sits down on the bed.
+es {me} dice «no es nada», y {you}, que {me:lo|la} conoce de toda la vida, se sienta en la cama.
+ca {me} diu «no és res», i {you}, que {me:el|la} coneix de tota la vida, s'asseu al llit.
+act kin_stands
+tags standup
+w 4
+seeing actor mock insult shove humiliation left_out
+to pupil
+rest 2d
+if mx.sibling&!rel.sibling
+want 40+0.15*(me.courage-50) : kin
+do x.mood+7 x.belonging+5 x.stress-5 rel.tension+16 back.tension+10 me.stress+6 mx.closeness+3
+hook stood
+en "What did you say to {x}?", asks {me}. {you} hadn't counted on there being two of the same family.
+es «¿Qué le has dicho a {x}?», pregunta {me}. {you} no contaba con que fueran dos de la misma familia.
+ca «Què has dit a {x}?», pregunta {me}. {you} no comptava que fossin dos de la mateixa família.
+way
+en {me} crosses the whole yard to stand between {you} and {x}. At home they had been fighting since Sunday.
+es {me} cruza todo el patio para ponerse entre {you} y {x}. En casa llevaban peleándose desde el domingo.
+ca {me} travessa tot el pati per posar-se entre {you} i {x}. A casa es barallaven des de diumenge.
+act kin_twin
+w 1.5
+in break change lunch
+to kin
+rest 28d
+if rel.twin&rel.same
+want 24 : kin
+do me.mood+3 you.mood+2
+en Somebody calls {me} by {you}'s name. {me} answers all the same: it's quicker.
+es Alguien llama a {me} con el nombre de {you}. {me} contesta igual: acaba antes.
+ca Algú crida {me} amb el nom de {you}. {me} contesta igualment: acaba abans.
+way
+en {me} says the end of a sentence that {you} had begun. They don't notice; the others do.
+es {me} dice el final de una frase que había empezado {you}. No se dan cuenta; los demás, sí.
+ca {me} diu el final d'una frase que havia començat {you}. No se n'adonen; els altres, sí.
+way
+en {me} has had {me:his|her} hair done differently from {you}'s. It was about time, {me:he|she} says.
+es {me} se ha peinado distinto de {you}. Ya era hora, dice.
+ca {me} s'ha pentinat diferent de {you}. Ja era hora, diu.
+way
+en "I'm not half of anything", says {me} when somebody asks for "the twins".
+es «No soy la mitad de nada», dice {me} cuando alguien pregunta por la parejita.
+ca «No soc la meitat de res», diu {me} quan algú pregunta per la parelleta.
+act kin_compared
+tags let_down
+w 2.5
+in lesson
+by teacher
+to pupil
+rest 50d
+if you.kin>0
+want 8+0.2*(55-me.listening) : distance_kept
+do you.mood-6 you.confidence-0.6 back.closeness-3 back.tension+4
+en "I had somebody else from your home", says {me} to {you}, and leaves the sentence there.
+es «Ya he tenido a alguien de tu casa», le dice {me} a {you}, y deja la frase ahí.
+ca «Ja he tingut algú de casa teva», diu {me} a {you}, i deixa la frase aquí.
+way
+en {me} calls {you} by the name of the one in the other class. {you} answers without correcting it.
+es {me} llama a {you} con el nombre de quien va a otra clase. {you} contesta sin corregirlo.
+ca {me} crida {you} amb el nom de qui va a una altra classe. {you} contesta sense corregir-ho.
+act kin_little
+w 1.5
+in home
+rest 16d
+if me.younger>0
+want 13+0.1*me.duties : kin
+do me.energy-3 me.mood+2 me.loneliness-3
+en {me} reads the same story for the fourth time to the little one at home, who corrects {me:him|her} if {me:he|she} skips a word.
+es {me} lee por cuarta vez el mismo cuento en casa, y {me:lo|la} corrigen si se salta una palabra.
+ca {me} llegeix per quarta vegada el mateix conte a casa, i {me:el|la} corregeixen si se salta una paraula.
+way
+en {me} does the bath, the dinner and the pyjamas of the little one. The homework, afterwards.
+es {me} se encarga del baño, la cena y el pijama de quien viene detrás. Los deberes, después.
+ca {me} s'encarrega del bany, el sopar i el pijama de qui ve darrere. Els deures, després.
+way
+en There is a drawing on {me}'s essay. It is a dinosaur, and it is dedicated.
+es Hay un dibujo encima de la redacción de {me}. Es un dinosaurio, y está dedicado.
+ca Hi ha un dibuix damunt la redacció de {me}. És un dinosaure, i està dedicat.
+way
+en {me} loses on purpose at cards against somebody of six. It has to look real.
+es {me} pierde a propósito a las cartas contra alguien de seis años. Tiene que parecer verdad.
+ca {me} perd expressament a les cartes contra algú de sis anys. Ha de semblar veritat.
+act kin_big
+w 1.5
+in home
+rest 18d
+if me.older>0
+want 14 : kin
+do me.mood+3 me.confidence+0.3
+en {me} wears to school a jacket that somebody older at home hasn't noticed is missing yet.
+es {me} estrena una chaqueta que en casa alguien mayor aún no ha echado en falta.
+ca {me} estrena una jaqueta que a casa algú més gran encara no ha trobat a faltar.
+way
+en The eldest at home explains to {me} what you mustn't do at secondary school. It is a list of things done.
+es En casa, quien va por delante le explica a {me} lo que no hay que hacer en el instituto. Es una lista de lo que hizo.
+ca A casa, qui va al davant explica a {me} el que no s'ha de fer a l'institut. És una llista del que va fer.
+way
+en {me} asks to be taken along. "You're too young." It is the third Saturday.
+es {me} pide que {me:lo|la} dejen ir también. «Eres demasiado joven.» Es el tercer sábado.
+ca {me} demana que també {me:el|la} deixin anar-hi. «Encara no tens edat.» És el tercer dissabte.
+way
+en The eldest at home comes to sign something for {me}, imitating a signature. It is better not to say whose.
+es Alguien mayor de casa le firma una nota a {me}, imitando una letra. Mejor no decir la de quién.
+ca Algú gran de casa signa una nota a {me}, imitant una lletra. Més val no dir la de qui.
+act kin_new_baby
+w 2
+in home
+rest 40d
+if me.baby>0
+want 15 : kin
+do me.energy-8 me.mood+3
+en The baby has cried from two to four. {me} knows it by heart.
+es El bebé ha llorado de dos a cuatro. {me} se lo sabe de memoria.
+ca El nadó ha plorat de dues a quatre. {me} s'ho sap de memòria.
+way
+en {me} discovers that the baby falls asleep with the times tables. They have got as far as seven.
+es {me} descubre que el bebé se duerme con las tablas de multiplicar. Van por la del siete.
+ca {me} descobreix que el nadó s'adorm amb les taules de multiplicar. Van per la del set.
+
+act her_answers
+w 1.5
+in home
+rest 35d
+if me.speaks_heritage>0
+want 16 : two_worlds
+do me.mood+2
+en At home they ask {me} in one language and {me:he|she} answers in another. Nobody has noticed for years.
+es En casa le preguntan a {me} en una lengua y contesta en otra. Hace años que nadie se da cuenta.
+ca A casa pregunten a {me} en una llengua i contesta en una altra. Fa anys que ningú no se n'adona.
+way
+en {me} says "I'm from here", as every time. "But where are you really from?" "From the third floor."
+es {me} dice «soy de aquí», como siempre. «Ya, pero ¿de dónde de verdad?» «Del tercer piso.»
+ca {me} diu «soc d'aquí», com sempre. «Ja, però d'on de debò?» «Del tercer pis.»
+way
+en {me} dreams, counts and gets angry in the languages of here. For lullabies there is only the other one.
+es {me} sueña, cuenta y se enfada en las lenguas de aquí. Para las nanas solo sirve la otra.
+ca {me} somia, compta i s'enfada en les llengües d'aquí. Per a les cançons de bressol només serveix l'altra.
+way
+en {me} goes with {me:his|her} family to a counter, and does the talking. {me:He|She} was born four streets away.
+es {me} acompaña a su familia a una ventanilla, y habla en nombre de todos. Nació a cuatro calles.
+ca {me} acompanya la família a una finestreta, i parla en nom de tothom. Va néixer a quatre carrers.
+act her_understands
+w 1.5
+in home
+rest 35d
+if me.few_words>0
+want 15 : two_worlds
+do me.mood+1 me.loneliness+1
+en {me} talks on the phone with {me:his|her} grandmother: four words of hers and four of {me:his|hers}. They laugh a lot.
+es {me} habla por teléfono con su abuela: cuatro palabras de una y cuatro de la otra parte. Se ríen mucho.
+ca {me} parla per telèfon amb la seva àvia: quatre paraules d'una i quatre de l'altra part. Riuen molt.
+way
+en They tell a joke at table, and {me} asks for the end to be translated.
+es En la mesa cuentan un chiste, y {me} pide que le traduzcan el final.
+ca A taula expliquen un acudit, i {me} demana que li tradueixin el final.
+way
+en {me} asks to be taught to say {me:his|her} own surname as it is said there.
+es {me} pide que le enseñen a decir su propio apellido como se dice allí.
+ca {me} demana que li ensenyin a dir el seu propi cognom com es diu allà.
+act her_name
+w 1.5
+in lesson
+by teacher
+to pupil
+rest 40d
+if you.roots_abroad>0&you.born_here>0
+want 8+0.12*(60-me.openness) : distance_kept
+do you.mood-3 back.closeness-2
+en {me} asks {you} slowly whether {you:he|she} understands Catalan. {you}, who was born here, answers fast.
+es {me} le pregunta despacio a {you} si entiende el catalán. {you}, que nació aquí, contesta deprisa.
+ca {me} pregunta a poc a poc a {you} si entén el català. {you}, que va néixer aquí, contesta de pressa.
+way
+en {me} looks at the surname on the list and offers {you} the easy version of the exercise. {you} asks for the normal one.
+es {me} mira el apellido en la lista y le ofrece a {you} la versión fácil del ejercicio. {you} pide la normal.
+ca {me} mira el cognom a la llista i ofereix a {you} la versió fàcil de l'exercici. {you} demana la normal.
+way
+en {me} says {you}'s name wrongly for the third time, and this time asks how it is said, and writes it down.
+es {me} dice mal el nombre de {you} por tercera vez, y esta vez pregunta cómo se dice, y se lo apunta.
+ca {me} diu malament el nom de {you} per tercera vegada, i aquesta vegada pregunta com es diu, i s'ho apunta.
+act her_summer
+w 1.5
+in home break
+rest 50d
+if me.roots_abroad>0&me.born_here>0
+want 13 : two_worlds
+do me.mood+2
+en "There they call me the one from here, and here the one from there", says {me}, and shrugs.
+es «Allí soy de aquí, y aquí soy de allí», dice {me}, y se encoge de hombros.
+ca «Allà soc d'aquí, i aquí soc d'allà», diu {me}, i arronsa les espatlles.
+way
+en {me} shows photographs of a village where {me:he|she} has been three times, and of cousins {me:he|she} doesn't tell apart.
+es {me} enseña fotos de un pueblo donde ha estado tres veces, y de unos primos que no distingue.
+ca {me} ensenya fotos d'un poble on ha estat tres vegades, i d'uns cosins que no distingeix.
+way
+en A parcel has come for {me}'s family. It smells of another kitchen.
+es Ha llegado un paquete para la familia de {me}. Huele a otra cocina.
+ca Ha arribat un paquet per a la família de {me}. Fa olor d'una altra cuina.

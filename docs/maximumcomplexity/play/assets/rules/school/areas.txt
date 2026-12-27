@@ -1,0 +1,413 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+area old_town
+en an old town
+es un casco antiguo
+ca un nucli antic
+short Old town | Casco antiguo | Nucli antic
+weight 1
+blocks 38-70 30-52
+streets 4-7 11-15
+grid 0.05
+homes row 8 flats 2 slab 0 house 0.4
+heights 3-5
+floors 0.1 1 4 5 3
+near 0.8
+edge river 0.2
+has park 0.5
+has square 2.5
+has court 0.7
+has market 0.8
+has library 0.7
+has health 0.7
+has youth 0.6
+has primary 1.5
+has bakery 3
+has kiosk 1.5
+has shop 4
+has supermarket 1.4
+has bar 5
+has workshop 1
+has site 0.6
+buses 1-2
+has station 0.5
+noise 5
+green 0.15
+slope 0.2
+area estate
+en an estate of blocks of flats
+es un polígono de bloques de pisos
+ca un polígon de blocs de pisos
+short Estate of blocks | Polígono de bloques | Polígon de blocs
+weight 1.4
+blocks 75-130 55-85
+streets 8-11 18-26
+grid 0.6
+homes row 0.5 flats 3 slab 8 house 0.2
+heights 5-12
+floors 1 4 4 3 0.6
+near 0.86
+edge motorway 0.45
+edge railway 0.25
+has park 1.2
+has square 1.2
+has court 1.6
+has market 0.5
+has library 0.5
+has health 0.8
+has youth 0.7
+has primary 1.6
+has bakery 2
+has kiosk 1
+has shop 3
+has supermarket 1.5
+has bar 3
+has carpark 1.6
+has allotments 0.2
+has empty 0.8
+buses 2-4
+has station 0.45
+noise 5
+green 0.4
+slope 0.1
+area suburb
+en a suburb of new streets
+es un barrio de las afueras, de calles nuevas
+ca un barri dels afores, de carrers nous
+short New suburb | Afueras nuevas | Afores nous
+weight 1
+blocks 70-120 50-75
+streets 9-12 18-24
+grid 0.8
+homes row 2 flats 5 slab 1.5 house 4
+heights 2-6
+floors 3 5 3 0.6 0
+near 0.66
+edge motorway 0.35
+edge fields 0.35
+has park 1.7
+has square 0.8
+has court 1
+has library 0.3
+has health 0.5
+has youth 0.25
+has primary 1.2
+has bakery 1
+has shop 1.2
+has supermarket 1
+has bar 1.5
+has carpark 0.6
+has site 1.2
+has empty 1.8
+buses 1-2
+has station 0.2
+noise 2
+green 0.5
+slope 0.1
+area industrial
+en an industrial town
+es una ciudad industrial
+ca una ciutat industrial
+short Industrial town | Ciudad industrial | Ciutat industrial
+weight 1.1
+blocks 60-110 45-75
+streets 7-11 14-20
+grid 0.4
+homes row 5 flats 5 slab 1 house 1
+heights 2-6
+floors 1 4 4 1.6 0.3
+near 0.76
+edge river 0.4
+edge railway 0.45
+has park 0.8
+has square 1.1
+has court 1
+has market 0.5
+has library 0.6
+has health 0.8
+has youth 0.5
+has primary 1.3
+has bakery 2
+has kiosk 0.6
+has shop 2.4
+has supermarket 1.2
+has bar 3
+has workshop 2.4
+has factory 3
+has carpark 0.8
+has empty 0.8
+buses 1-3
+has station 0.6
+noise 7
+green 0.2
+slope 0.1
+area hillside
+en a village in the mountains
+es un pueblo de montaña
+ca un poble de muntanya
+short Mountain village | Pueblo de montaña | Poble de muntanya
+weight 0.9
+blocks 34-70 26-44
+streets 4-6 8-10
+grid 0
+homes row 4 flats 0.5 slab 0 house 5
+heights 1-3
+floors 3 5 2 0 0
+near 0.5
+reach 190-260
+open 0.42
+ring woods 130
+edge river 0.45
+edge fields 0.35
+has park 0.25
+has square 1
+has court 0.6
+has library 0.4
+has health 0.7
+has youth 0.3
+has primary 0.9
+has bakery 1.2
+has kiosk 0.2
+has shop 1.3
+has supermarket 0.4
+has bar 1.8
+has workshop 0.8
+has allotments 1.3
+has empty 0.4
+buses 1-2
+noise 0
+green 0.7
+slope 1
+area seafront
+en a neighbourhood by the sea
+es un barrio marítimo
+ca un barri mariner
+short By the sea | Barrio marítimo | Barri mariner
+weight 0.7
+regions catalonia
+blocks 40-85 30-55
+streets 5-9 14-20
+grid 0.5
+homes row 6 flats 4 slab 1 house 0.8
+heights 2-6
+floors 0.3 3 4 3 1
+near 0.8
+edge sea 1
+edge railway 0.35
+has park 0.7
+has square 1.4
+has court 1
+has market 0.7
+has library 0.5
+has health 0.7
+has youth 0.6
+has primary 1.3
+has bakery 2
+has kiosk 1
+has shop 3
+has supermarket 1.2
+has bar 4
+has workshop 1
+has site 0.6
+buses 1-3
+has station 0.45
+noise 4
+green 0.2
+slope 0
+area town
+en a small town among fields
+es un pueblo grande entre campos
+ca un poble gran entre camps
+short Small town | Pueblo grande | Poble gran
+weight 0.7
+blocks 45-90 35-60
+streets 5-8 11-15
+grid 0.2
+homes row 6 flats 1 slab 0 house 4
+heights 1-3
+floors 3 5 3 0.3 0
+near 0.58
+reach 270-340
+open 0.24
+ring fields 130
+edge fields 1
+edge river 0.35
+edge railway 0.15
+has park 0.8
+has square 1.6
+has court 0.8
+has market 0.35
+has library 0.6
+has health 0.7
+has youth 0.45
+has primary 1
+has bakery 1.7
+has kiosk 0.3
+has shop 1.8
+has supermarket 0.8
+has bar 2.2
+has workshop 1
+has factory 0.3
+has allotments 1.4
+has empty 0.7
+buses 1-2
+has station 0.25
+noise 1
+green 0.45
+slope 0.1
+
+
+thing park whole 45-100 = the park | el parque | el parc
+thing square whole 26-48 = the square | la plaza | la plaça
+thing court whole 32-46 = the sports courts | las pistas deportivas | les pistes esportives
+thing market whole 30-50 = the market | el mercado | el mercat
+thing library whole 18-30 = the public library | la biblioteca pública | la biblioteca pública
+thing health whole 18-32 = the health centre | el centro de salud | el centre de salut
+thing youth whole 14-24 = the youth centre | el centro juvenil | el casal de joves
+thing primary whole 45-70 = the primary school | la escuela de primaria | l'escola de primària
+thing factory whole 50-95 = the factory | la fábrica | la fàbrica
+thing carpark whole 28-55 = the car park | el aparcamiento | l'aparcament
+thing allotments whole 30-60 = the allotments | los huertos | els horts
+thing site whole 20-40 = the building site | la obra | l'obra
+thing empty whole 25-60 = the empty plot | el solar | el solar
+thing station whole 14-22 = the station | la estación | l'estació
+thing bakery = the bakery | la panadería | el forn
+thing kiosk = the kiosk | el quiosco | el quiosc
+thing shop = the corner shop | la tienda | la botiga
+thing supermarket = the supermarket | el supermercado | el supermercat
+thing bar = the bar | el bar | el bar
+thing workshop = the garage | el taller | el taller
+thing centre = the children's home | el centro de acogida | el centre d'acollida
+edge river 24-60 = the river | el río | el riu
+edge railway 12-20 = the railway line | la vía del tren | la via del tren
+edge motorway 26-40 = the motorway | la autopista | l'autopista
+edge sea = the sea | el mar | el mar
+edge fields = the fields | los campos | els camps
+edge woods = the woods | el bosque | el bosc
+
+
+called Les Fontetes | Las Fuentecillas
+called El Pla dels Horts | El Llano de los Huertos
+called La Bòbila Vella | El Tejar Viejo
+called Can Pinyol | Casa Piñón
+called Els Quatre Pins | Los Cuatro Pinos
+called La Sínia | La Noria
+called El Molí Trencat | El Molino Roto
+called Les Eres Altes | Las Eras Altas
+called La Rajoleria | La Ladrillera
+called El Camp del Vidre | El Campo del Vidrio
+called Turó del Vent | Cerro del Viento
+called La Teixidora | La Tejedora
+called Les Tres Cases | Las Tres Casas
+called El Rec Sec | La Acequia Seca
+called La Figuera Gran | La Higuera Grande
+called El Pou Nou | El Pozo Nuevo
+called Vinyes Baixes | Viñas Bajas
+called El Pont de Fusta | El Puente de Madera
+called La Corda | La Cordelería
+called Els Safareigs | Los Lavaderos
+called El Garrofer | El Algarrobo
+called Les Cotxeres Velles | Las Cocheras Viejas
+called La Barraca Blava | La Barraca Azul
+
+street del Forn | del Horno
+street de la Font | de la Fuente
+street dels Tarongers | de los Naranjos
+street de les Moreres | de las Moreras
+street del Sol | del Sol
+street de la Lluna | de la Luna
+street dels Fusters | de los Carpinteros
+street de les Teixidores | de las Tejedoras
+street del Pou | del Pozo
+street de la Sal | de la Sal
+street del Vidre | del Vidrio
+street dels Terrissers | de los Alfareros
+street de la Rosella | de la Amapola
+street de l'Alzina | de la Encina
+street de l'Oliverar | del Olivar
+street de la Vinya | de la Viña
+street del Mig | de Enmedio
+street de Dalt | de Arriba
+street de Baix | de Abajo
+street de les Orenetes | de las Golondrinas
+street dels Pardals | de los Gorriones
+street de la Garsa | de la Urraca
+street del Rec | de la Acequia
+street de la Bugada | de la Colada
+street de les Planxadores | de las Planchadoras
+street dels Matalassers | de los Colchoneros
+street de la Llana | de la Lana
+street del Cotó | del Algodón
+street de la Cera | de la Cera
+street de la Farina | de la Harina
+street del Pa | del Pan
+street de la Mel | de la Miel
+street dels Ametllers | de los Almendros
+street dels Til·lers | de los Tilos
+street dels Plàtans | de los Plátanos
+street de les Acàcies | de las Acacias
+street de la Menta | de la Menta
+street del Romaní | del Romero
+street de la Farigola | del Tomillo
+street de l'Espígol | de la Lavanda
+street del Roure | del Roble
+street del Pi | del Pino
+street de les Heures | de las Hiedras
+street de la Magrana | de la Granada
+street de les Cireres | de las Cerezas
+street del Vent | del Viento
+street de la Pluja | de la Lluvia
+street de la Boira | de la Niebla
+street de la Rosada | del Rocío
+street del Gel | del Hielo
+street dels Miralls | de los Espejos
+street de les Agulles | de las Agujas
+street dels Botons | de los Botones
+street dels Llibreters | de los Libreros
+street de la Impremta | de la Imprenta
+street de les Mestres | de las Maestras
+street de les Llevadores | de las Parteras
+street dels Paletes | de los Albañiles
+street dels Forners | de los Panaderos
+street de les Pescateres | de las Pescaderas
+street del Cànem | del Cáñamo
+street de la Corda | de la Cuerda
+street del Tint | del Tinte
+street de la Pedrera | de la Cantera
+street de la Bassa | de la Balsa
+street dels Lledoners | de los Almeces
+street de la Primavera | de la Primavera
+street de la Tardor | del Otoño
+street de la Concòrdia | de la Concordia
+street de l'Amistat | de la Amistad
+street de la Cooperativa | de la Cooperativa
+street del Treball | del Trabajo
+street de la Marinada | de la Brisa
+street dels Hortolans | de los Hortelanos
+street de la Civada | de la Avena
+street del Blat | del Trigo
+street de l'Ordi | de la Cebada
+street de la Userda | de la Alfalfa
+street del Gessamí | del Jazmín
+street de la Mimosa | de la Mimosa
+street dels Lliris | de los Lirios
+street de les Violetes | de las Violetas
+street del Magraner | del Granado
+street del Llorer | del Laurel

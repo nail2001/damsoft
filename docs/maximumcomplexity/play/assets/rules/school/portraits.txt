@@ -1,0 +1,627 @@
+
+
+
+
+
+
+
+
+
+
+
+fact sociability_high
+en talks to everybody | is always in the middle of some conversation | makes friends in any queue
+es habla con todo el mundo | siempre está en medio de alguna conversación | hace amigos en cualquier cola
+ca parla amb tothom | sempre és al mig d'alguna conversa | fa amics a qualsevol cua
+fact sociability_low
+en keeps to a few people | says little in a big group | would rather have one friend than ten
+es se mueve entre poca gente | habla poco cuando hay mucha gente | prefiere un amigo a diez
+ca es mou entre poca gent | parla poc quan hi ha molta gent | s'estima més un amic que deu
+fact selfcontrol_high
+en thinks before acting | keeps a cool head | knows when to stop
+es piensa antes de actuar | mantiene la cabeza fría | sabe cuándo parar
+ca pensa abans d'actuar | manté el cap fred | sap quan parar
+fact selfcontrol_low
+en acts first and thinks later | says it before thinking it | gets carried away
+es actúa primero y piensa después | lo suelta antes de pensarlo | se deja llevar
+ca actua primer i pensa després | ho deixa anar abans de pensar-ho | es deixa portar
+fact sensitivity_high
+en takes things to heart | remembers a harsh word for days | feels everything a lot
+es se toma las cosas a pecho | le da vueltas durante días a una mala palabra* | lo siente todo mucho
+ca es pren les coses a la valenta | dona voltes durant dies a una mala paraula | ho sent tot molt
+fact sensitivity_low
+en doesn't take things personally | lets most things go by | isn't easily hurt
+es no se toma nada como algo personal | deja pasar casi todo | no se ofende con facilidad
+ca no es pren res com una cosa personal | deixa passar gairebé tot | no s'ofèn amb facilitat
+fact curiosity_high
+en wants to know everything | asks one question after another | gets interested in the oddest things
+es quiere saberlo todo | hace una pregunta detrás de otra | se interesa por las cosas más raras
+ca ho vol saber tot | fa una pregunta darrere l'altra | s'interessa per les coses més estranyes
+fact curiosity_low
+en asks few questions | is happy with the short answer | doesn't go looking for what is new
+es hace pocas preguntas | se conforma con la respuesta corta | no va buscando novedades
+ca fa poques preguntes | en té prou amb la resposta curta | no va buscant novetats
+fact perseverance_high
+en doesn't leave things halfway | tries again as many times as it takes | sees things through
+es no deja las cosas a medias | lo intenta las veces que haga falta | termina lo que empieza
+ca no deixa les coses a mitges | ho prova les vegades que calgui | acaba el que comença
+fact perseverance_low
+en starts many things and finishes few | tires of things soon | gives up when it gets long
+es empieza muchas cosas y acaba pocas | se cansa pronto de las cosas | lo deja cuando se hace largo
+ca comença moltes coses i n'acaba poques | es cansa aviat de les coses | ho deixa quan es fa llarg
+fact empathy_high
+en puts {me:himself|herself} in other people's place | sees at once how the others feel | cares about how the others are
+es se pone en el lugar de los demás | ve enseguida cómo se sienten los demás | se preocupa por cómo están los demás
+ca es posa al lloc dels altres | veu de seguida com se senten els altres | es preocupa per com estan els altres
+fact empathy_low
+en doesn't always notice how the others feel | is slow to see that somebody is upset | misses what isn't said out loud
+es no siempre nota cómo se sienten los demás | tarda en ver que alguien está mal | no capta lo que no se dice en voz alta
+ca no sempre nota com se senten els altres | triga a veure que algú està malament | no capta el que no es diu en veu alta
+fact confidence_high
+en trusts {me:himself|herself} to manage | is sure of {me:himself|herself} | starts from the idea that it will go well
+es se ve capaz de casi todo | confía en sí {me:mismo|misma} | da por hecho que le saldrá bien
+ca es veu capaç de gairebé tot | confia en si {me:mateix|mateixa} | dona per fet que li sortirà bé
+fact confidence_low
+en doubts {me:himself|herself} a lot | thinks that the others do it better | needs to be told that it is all right
+es duda mucho de sí {me:mismo|misma} | cree que los demás lo hacen mejor | necesita que le digan que está bien
+ca dubta molt de si {me:mateix|mateixa} | creu que els altres ho fan millor | necessita que li diguin que està bé
+fact approval_high
+en cares a lot what people think | wants to be liked | looks round to see how it has gone down
+es está muy pendiente de lo que piensan los demás | quiere caer bien | mira alrededor para ver cómo ha sentado
+ca està molt pendent del que pensen els altres | vol caure bé | mira al voltant per veure com ha caigut
+fact approval_low
+en doesn't mind what people say | does things without looking round first | doesn't need anybody to agree
+es no está pendiente del qué dirán | hace las cosas sin mirar antes alrededor | no necesita que nadie le dé la razón
+ca no està pendent del que diran | fa les coses sense mirar abans al voltant | no necessita que ningú li doni la raó
+fact patience_high
+en takes things calmly | can wait | explains the same thing three times without a sigh
+es se lo toma con calma | sabe esperar | explica lo mismo tres veces sin suspirar
+ca s'ho pren amb calma | sap esperar | explica el mateix tres vegades sense sospirar
+fact patience_low
+en has little patience | wants everything now | can't bear waiting
+es tiene poca paciencia | lo quiere todo ya | no soporta esperar
+ca té poca paciència | ho vol tot de seguida | no suporta esperar
+fact optimism_high
+en sees the good side | expects things to turn out well | finds something good in a bad day
+es ve el lado bueno | cuenta con que las cosas saldrán bien | encuentra algo bueno en un mal día
+ca veu el costat bo | compta que les coses aniran bé | troba alguna cosa bona en un mal dia
+fact optimism_low
+en expects the worst | looks for the catch | would rather not build up hopes
+es se espera lo peor | busca dónde está la pega | prefiere no hacerse ilusiones
+ca s'espera el pitjor | busca on hi ha la trampa | prefereix no fer-se il·lusions
+fact courage_high
+en stands up when it is needed | isn't frightened of much | goes first when nobody wants to
+es da la cara cuando hace falta | se asusta de pocas cosas | sale {me:el primero|la primera} cuando nadie quiere
+ca dona la cara quan cal | s'espanta de poques coses | surt {me:el primer|la primera} quan ningú no vol
+fact courage_low
+en would rather not face things | steps back when there is trouble | waits for somebody else to say it
+es prefiere no plantar cara | da un paso atrás cuando hay lío | espera a que lo diga otra persona
+ca prefereix no plantar cara | fa un pas enrere quan hi ha embolic | espera que ho digui algú altre
+fact leadership_high
+en gets the others moving | ends up organising everybody | is who the others look at before deciding
+es tira del grupo | acaba organizando a todo el mundo | es a quien miran los demás antes de decidir
+ca estira el grup | acaba organitzant tothom | és a qui miren els altres abans de decidir
+fact leadership_low
+en would rather follow than lead | lets the others decide | is happy without being in charge
+es prefiere seguir a mandar | deja que decidan los demás | está a gusto sin mandar
+ca prefereix seguir que manar | deixa que decideixin els altres | està bé sense manar
+fact honesty_high
+en doesn't like lying | owns up | tells the truth even when it doesn't help
+es no miente | reconoce lo que ha hecho | dice la verdad aunque no le convenga
+ca no menteix | reconeix el que ha fet | diu la veritat encara que no li convingui
+fact honesty_low
+en bends the truth if it suits | has an excuse ready | leaves out the part that matters when telling something
+es adorna la verdad si le conviene | tiene una excusa a punto | se calla la parte importante cuando cuenta algo
+ca adorna la veritat si li convé | té una excusa a punt | es calla la part important quan explica alguna cosa
+fact generosity_high
+en gives without keeping count | lends whatever is asked for | gives away half of the sandwich
+es da sin llevar la cuenta | presta lo que le pidan | regala medio bocadillo
+ca dona sense portar el compte | deixa el que li demanin | regala mig entrepà
+fact generosity_low
+en finds it hard to share | lends things reluctantly | looks after what is {me:his|hers}
+es comparte poco | presta las cosas a regañadientes | mira mucho por lo suyo
+ca comparteix poc | deixa les coses de mala gana | mira molt pel que és seu
+fact jealousy_high
+en gets jealous | finds it hard when a friend goes off with others | wants the friends all to {me:himself|herself}
+es se pone {me:celoso|celosa} | lleva mal que un amigo se vaya con otros | quiere a los amigos en exclusiva
+ca es posa {me:gelós|gelosa} | porta malament que un amic se'n vagi amb altres | vol els amics en exclusiva
+fact jealousy_low
+en is glad when things go well for the others | shares {me:his|her} friends without a thought | doesn't know what jealousy is
+es se alegra de lo que les sale bien a los demás | comparte a los amigos sin problema | no sabe lo que son los celos
+ca s'alegra del que els surt bé als altres | comparteix els amics sense problema | no sap què és la gelosia
+fact temper_high
+en flares up easily | gets angry in a second | loses {me:his|her} temper over small things
+es se enciende enseguida | se enfada en un segundo | salta por cosas pequeñas
+ca s'encén de seguida | s'enfada en un segon | salta per coses petites
+fact temper_low
+en is hard to anger | hardly ever gets angry | stays calm when the others shout
+es no se enfada casi nunca | se queda en calma cuando los demás gritan | no levanta la voz
+ca no s'enfada gairebé mai | es queda en calma quan els altres criden | no alça la veu
+fact forgiveness_high
+en forgives soon | forgets a quarrel by the next day | doesn't hold grudges
+es perdona pronto | al día siguiente ya ha olvidado la pelea* | no guarda rencor
+ca perdona aviat | l'endemà ja ha oblidat la baralla* | no guarda rancor
+fact forgiveness_low
+en doesn't forget an offence | takes a long time to forgive | remembers who said what
+es no olvida una ofensa | tarda mucho en perdonar | se acuerda de quién dijo qué
+ca no oblida una ofensa | triga molt a perdonar | recorda qui va dir què
+fact creativity_high
+en is full of ideas | thinks of what nobody else would | turns any task into something else
+es tiene muchas ideas | piensa en lo que no se le ocurre a nadie | convierte cualquier trabajo en otra cosa
+ca té moltes idees | pensa en el que no se li acut a ningú | converteix qualsevol feina en una altra cosa
+fact creativity_low
+en prefers what is already known | likes clear instructions | does it the way it has always been done
+es prefiere lo conocido | quiere instrucciones claras | lo hace como se ha hecho siempre
+ca prefereix el que ja coneix | vol instruccions clares | ho fa com s'ha fet sempre
+fact memory_high
+en remembers things after hearing them once | has everybody's birthday in {me:his|her} head | never needs to look at the timetable
+es recuerda las cosas con oírlas una vez | se sabe el cumpleaños de todos | no necesita mirar el horario
+ca recorda les coses només de sentir-les una vegada | se sap l'aniversari de tothom | no necessita mirar l'horari
+fact memory_low
+en forgets things easily | has to be told twice | leaves half of what is needed at home
+es se olvida de las cosas | necesita oírlo dos veces | se deja en casa la mitad de lo que hace falta
+ca s'oblida de les coses | necessita sentir-ho dues vegades | es deixa a casa la meitat del que cal
+fact tidiness_high
+en is well organised | has every paper where it should be | plans the week ahead
+es se organiza bien | tiene cada papel donde toca | planea la semana por adelantado
+ca s'organitza bé | té cada paper on toca | planifica la setmana per endavant
+fact tidiness_low
+en lives in some disorder | has a bag where anything may turn up | finds things late or not at all
+es vive en cierto desorden | tiene una mochila donde puede aparecer cualquier cosa | encuentra las cosas tarde o no las encuentra
+ca viu en un cert desordre | té una motxilla on pot aparèixer qualsevol cosa | troba les coses tard o no les troba
+fact independence_high
+en goes {me:his|her} own way | manages alone | doesn't wait for anybody
+es va a su aire | se las arregla sin ayuda | no espera a nadie
+ca va a la seva | se'n surt sense ajuda | no espera ningú
+fact independence_low
+en doesn't like doing things alone | looks for company even to sharpen a pencil | asks who is coming before deciding
+es prefiere no hacer nada sin compañía | busca compañía hasta para sacar punta a un lápiz | pregunta quién va antes de decidirse
+ca prefereix no fer res sense companyia | busca companyia fins i tot per fer punta a un llapis | pregunta qui hi va abans de decidir-se
+fact rivalry_high
+en has to win | compares marks with everybody | can't let anybody go ahead
+es tiene que ganar | compara sus notas con las de todos | no deja que nadie se le adelante
+ca ha de guanyar | compara les notes amb les de tothom | no deixa que ningú li passi al davant
+fact rivalry_low
+en doesn't care about winning | plays for the sake of playing | lets the others be first
+es juega por jugar | no compite con nadie | deja que ganen los demás
+ca juga per jugar | no competeix amb ningú | deixa que guanyin els altres
+fact adaptability_high
+en adapts to anything | takes changes as they come | feels at home anywhere in two days
+es se adapta a todo | lleva bien los cambios | en dos días está a gusto en cualquier sitio*
+ca s'adapta a tot | porta bé els canvis | en dos dies està bé a qualsevol lloc*
+fact adaptability_low
+en is upset by changes | wants to know beforehand what is going to happen | has a bad day when the timetable changes
+es lleva mal los cambios | quiere saber antes lo que va a pasar | tiene un mal día si cambia el horario
+ca porta malament els canvis | vol saber abans què passarà | té un mal dia si canvia l'horari
+fact worrying_high
+en worries about everything | goes over things again and again | thinks today about next week's exam
+es se preocupa por todo | da mil vueltas a las cosas | piensa hoy en el examen de la semana que viene
+ca es preocupa per tot | dona mil voltes a les coses | pensa avui en l'examen de la setmana que ve
+fact worrying_low
+en doesn't worry much | sleeps soundly the night before an exam | crosses each bridge on getting to it
+es se preocupa poco | duerme tan bien la noche antes de un examen | ya lo pensará cuando llegue el momento*
+ca es preocupa poc | dorm tan bé la nit abans d'un examen | ja hi pensarà quan arribi el moment*
+fact trusting_high
+en trusts people | believes what {me:he|she} is told | thinks well of people from the start
+es se fía de la gente | se cree lo que le cuentan | piensa bien de la gente de entrada
+ca es refia de la gent | es creu el que li expliquen | pensa bé de la gent d'entrada
+fact trusting_low
+en takes time to trust anybody | wonders what is behind a favour | tells very few people anything that matters
+es tarda en fiarse de alguien | se pregunta qué hay detrás de un favor | cuenta lo importante a muy poca gente
+ca triga a refiar-se d'algú | es pregunta què hi ha darrere d'un favor | explica el que importa a molt poca gent
+fact openness_high
+en goes up to whoever is new | likes people who aren't like {me:him|her} | wants to hear how others live
+es se acerca a quien es nuevo | busca a gente distinta de {me:él|ella} | quiere saber cómo viven los demás
+ca s'acosta a qui és nou | busca gent diferent d'{me:ell|ella} | vol saber com viuen els altres
+fact openness_low
+en stays with the usual people | takes a while to let anybody new in | feels better among people {me:he|she} already knows
+es se queda con la gente de siempre | tarda en dejar entrar a alguien nuevo | está mejor entre gente conocida
+ca es queda amb la gent de sempre | triga a deixar entrar algú nou | està millor entre gent coneguda
+fact daring_high
+en likes risk | says yes to any dare | jumps first and looks afterwards
+es busca el riesgo | dice que sí a cualquier reto | salta primero y mira después
+ca busca el risc | diu que sí a qualsevol repte | salta primer i mira després
+fact daring_low
+en is careful | looks twice before crossing | doesn't take risks
+es va con cuidado | mira dos veces antes de cruzar | no se arriesga
+ca va amb compte | mira dues vegades abans de creuar | no s'arrisca
+fact teamwork_high
+en works well with others | does {me:his|her} part and helps with the rest | makes any group work better
+es trabaja bien en equipo | hace su parte y ayuda con el resto | hace que cualquier grupo funcione mejor
+ca treballa bé en equip | fa la seva part i ajuda amb la resta | fa que qualsevol grup funcioni millor
+fact teamwork_low
+en works better alone | would rather do the whole project than share it out | loses patience with group work
+es trabaja mejor a solas | prefiere hacer el trabajo entero a repartirlo | lleva mal los trabajos en grupo
+ca treballa millor sense ningú | prefereix fer el treball sencer que repartir-lo | porta malament els treballs en grup
+fact selfrespect_high
+en won't be walked over | knows how to say no | makes people respect {me:him|her}
+es no se deja pisar | sabe decir que no | se hace respetar
+ca no es deixa trepitjar | sap dir que no | es fa respectar
+fact selfrespect_low
+en puts up with too much | finds it hard to say no | says that it doesn't matter when it does
+es aguanta demasiado | dice que sí cuando querría decir que no | dice que no importa cuando sí que importa
+ca aguanta massa | diu que sí quan voldria dir que no | diu que no importa quan sí que importa
+fact shyness_high
+en is shy | speaks very quietly in front of people | needs time with new people
+es habla muy bajito delante de la gente | tarda en coger confianza | pasa vergüenza si {me:lo|la} miran
+ca parla molt fluix davant de la gent | triga a agafar confiança | passa vergonya si {me:el|la} miren
+fact shyness_low
+en isn't shy at all | will talk to anybody | goes up to the board without being asked twice
+es no conoce la vergüenza | habla con cualquiera | sale a la pizarra sin que se lo pidan dos veces
+ca no coneix la vergonya | parla amb qualsevol | surt a la pissarra sense que li ho demanin dues vegades
+fact frankness_high
+en says what {me:he|she} thinks | doesn't beat about the bush | gives an opinion without being asked
+es dice lo que piensa | no se anda con rodeos | da su opinión sin que se la pidan
+ca diu el que pensa | no va amb embuts | dona la seva opinió sense que li demanin
+fact frankness_low
+en keeps {me:his|her} opinions to {me:himself|herself} | says "I don't mind" and does | nods even without agreeing
+es se guarda lo que piensa | dice que le da igual cuando no se lo da | asiente aunque no esté de acuerdo
+ca es guarda el que pensa | diu que li és igual quan no li ho és | fa que sí encara que no hi estigui d'acord
+fact fairness_high
+en can't stand injustice | speaks up for whoever is treated badly | wants the same rules for everybody
+es no soporta las injusticias | defiende a quien tratan mal | quiere las mismas normas para todos
+ca no suporta les injustícies | defensa qui tracten malament | vol les mateixes normes per a tothom
+fact fairness_low
+en doesn't get involved in other people's rows | keeps out of what isn't {me:his|her} business | looks the other way to avoid trouble
+es no se mete en líos ajenos | se mantiene al margen de lo que no va con {me:él|ella} | mira hacia otro lado para evitar problemas
+ca no es fica en embolics d'altri | es manté al marge del que no va amb {me:ell|ella} | mira cap a una altra banda per evitar problemes
+fact punctual_high
+en is always on time | is there before the bell | has never had to run for the door
+es llega siempre a la hora | está allí antes del timbre | nunca tiene que correr hacia la puerta
+ca arriba sempre a l'hora | hi és abans del timbre | no ha de córrer mai cap a la porta
+fact punctual_low
+en often arrives late | comes in when the lesson has begun | lives five minutes behind everybody else
+es llega tarde a menudo | entra con la clase empezada | vive cinco minutos por detrás de los demás
+ca arriba tard sovint | entra amb la classe començada | viu cinc minuts per darrere dels altres
+fact homework_high
+en brings the homework done | does the homework the same afternoon | hands everything in
+es trae los deberes hechos | hace los deberes la misma tarde | lo entrega todo
+ca porta els deures fets | fa els deures la mateixa tarda | ho lliura tot
+fact homework_low
+en seldom does the homework | copies the homework at the door, if at all | leaves the homework for a later that doesn't come
+es hace pocas veces los deberes | copia los deberes en la puerta, si los hace | deja los deberes para un luego que no llega
+ca fa poques vegades els deures | copia els deures a la porta, si els fa | deixa els deures per a un després que no arriba
+fact askhelp_high
+en asks for help without a problem | puts a hand up at the first doubt | goes to the teacher's desk when something isn't clear
+es pide ayuda sin problema | levanta la mano a la primera duda | va a la mesa del profesor cuando algo no queda claro
+ca demana ajuda sense problema | alça la mà al primer dubte | va a la taula del professor quan una cosa no queda clara
+fact askhelp_low
+en doesn't ask for help | says "I understand" without understanding | keeps the doubts to {me:himself|herself}
+es no pide ayuda | dice que lo entiende sin entenderlo | se queda con las dudas
+ca no demana ajuda | diu que ho entén sense entendre-ho | es queda amb els dubtes
+fact answerback_high
+en answers teachers back | always has a reply for whoever is in charge | argues over every instruction
+es contesta a los profesores | siempre tiene una respuesta para quien manda | discute cada orden
+ca contesta als professors | sempre té una resposta per a qui mana | discuteix cada ordre
+fact answerback_low
+en does as {me:he|she} is told | doesn't argue with teachers | listens to a telling-off in silence
+es hace lo que le dicen | no discute con los profesores | escucha una bronca en silencio
+ca fa el que li diuen | no discuteix amb els professors | escolta una esbroncada en silenci
+fact helps_high
+en gives a hand before being asked | stays behind to help tidy up | explains things to whoever is stuck
+es echa una mano antes de que se la pidan | se queda a ayudar a recoger | explica las cosas a quien se atasca
+ca dona un cop de mà abans que li ho demanin | es queda a ajudar a recollir | explica les coses a qui s'encalla
+fact helps_low
+en seldom offers to help | waits to be asked for help | leaves each one to manage
+es se ofrece poco a ayudar | espera a que le pidan ayuda | deja que cada cual se las arregle
+ca s'ofereix poc a ajudar | espera que li demanin ajuda | deixa que cadascú s'espavili
+fact phone_high
+en can't leave the phone alone | knows without looking when the phone has buzzed | looks at the phone every few minutes
+es no suelta el móvil | sabe sin mirar cuándo ha vibrado el móvil | mira el móvil cada pocos minutos
+ca no deixa anar el mòbil | sap sense mirar quan ha vibrat el mòbil | mira el mòbil cada pocs minuts
+fact phone_low
+en leaves the phone in the bag | takes hours to answer a message | could spend a day without the phone
+es deja el móvil en la mochila | tarda horas en contestar un mensaje | podría pasar un día sin el móvil
+ca deixa el mòbil a la motxilla | triga hores a contestar un missatge | podria passar un dia sense el mòbil
+fact sleep_high
+en sleeps well | comes well rested | goes to bed at a sensible hour
+es duerme bien | llega con el sueño hecho | se acuesta a una hora razonable
+ca dorm bé | arriba amb la son feta | se'n va a dormir a una hora raonable
+fact sleep_low
+en sleeps little | comes to school half asleep | goes to bed too late
+es duerme poco | llega al instituto con sueño | se acuesta demasiado tarde
+ca dorm poc | arriba a l'institut amb son | se'n va a dormir massa tard
+fact exercise_high
+en is always on the move | goes everywhere at a run | needs to move
+es no para de moverse | va corriendo a todas partes | necesita moverse
+ca no para de moure's | va corrent a tot arreu | necessita moure's
+fact exercise_low
+en looks for the nearest bench | would rather sit than run | finds a reason not to run in PE
+es busca siempre el banco más cercano | prefiere sentarse a correr | encuentra un motivo para no correr en Educación Física
+ca busca sempre el banc més proper | prefereix seure que córrer | troba un motiu per no córrer a Educació Física
+
+
+
+fact strictness_high
+en doesn't let anything go by | has few rules, and they are kept | wants silence before starting
+es no deja pasar ni una | tiene pocas normas, y se cumplen | quiere silencio antes de empezar
+ca no en deixa passar ni una | té poques normes, i es compleixen | vol silenci abans de començar
+fact strictness_low
+en is flexible about the rules | gives second chances | would rather make a deal than give an order
+es es flexible con las normas | da segundas oportunidades | prefiere un trato a una orden
+ca és flexible amb les normes | dona segones oportunitats | prefereix un tracte a una ordre
+fact humour_high
+en has a sense of humour | gets a laugh when it is most needed | gets out of a tense moment with a joke
+es tiene sentido del humor | arranca una risa cuando más falta hace | sale de un momento tenso con una broma
+ca té sentit de l'humor | fa riure quan més cal | surt d'un moment tens amb una broma
+fact humour_low
+en is serious | jokes very little | goes straight to the point
+es bromea muy poco | va al grano | habla siempre en serio
+ca fa molt poques bromes | va al gra | parla sempre seriosament
+fact warmth_high
+en is close to people | asks how you are and waits for the answer | knows what is going on in people's lives
+es tiene un trato cercano | pregunta qué tal y espera la respuesta | sabe cómo le va a cada uno
+ca té un tracte proper | pregunta com va i espera la resposta | sap com li va a cadascú
+fact warmth_low
+en keeps a distance | doesn't mix work and confidences | is polite and not much more
+es mantiene las distancias | no mezcla el trabajo con las confidencias | trata a todos con educación y poco más
+ca manté les distàncies | no barreja la feina amb les confidències | tracta tothom amb educació i poca cosa més
+fact demand_high
+en asks a lot of everybody | isn't satisfied with half an answer | sets the bar high
+es exige mucho a todos | no se conforma con media respuesta | pone el listón alto
+ca exigeix molt a tothom | no es conforma amb mitja resposta | posa el llistó alt
+fact demand_low
+en asks for little | is satisfied if everybody does something | values the effort more than the result
+es pide poco | se conforma con que todos hagan algo | valora más el esfuerzo que el resultado
+ca demana poc | es conforma que tothom faci alguna cosa | valora més l'esforç que el resultat
+fact motivation_high
+en is keen on the job | comes in with ideas on a Monday | still enjoys the job
+es trabaja con ganas | llega con ideas un lunes | sigue disfrutando de su trabajo
+ca treballa amb ganes | arriba amb idees un dilluns | encara gaudeix de la feina
+fact motivation_low
+en has lost heart for the job | counts the days to the holidays | does what has to be done and goes home
+es ha perdido la ilusión por el trabajo | cuenta los días que faltan para las vacaciones | hace lo que toca y se va a casa
+ca ha perdut la il·lusió per la feina | compta els dies que falten per a les vacances | fa el que toca i se'n va a casa
+fact listening_high
+en knows how to listen | lets people finish | hears what isn't being said
+es sabe escuchar | deja que la gente termine de hablar | oye lo que no se dice
+ca sap escoltar | deixa que la gent acabi de parlar | sent el que no es diu
+fact listening_low
+en listens with one ear | answers before the question ends | has {me:his|her} mind on the next thing while people talk
+es escucha a medias | contesta antes de que acabe la pregunta | piensa en lo siguiente mientras le hablan
+ca escolta a mitges | contesta abans que s'acabi la pregunta | pensa en la cosa següent mentre li parlen
+fact presence_high
+en is noticed on coming in | can quieten a corridor with a look | fills the room
+es se hace notar al entrar | calma un pasillo con una mirada | llena el aula
+ca es fa notar quan entra | calma un passadís amb una mirada | omple l'aula
+fact presence_low
+en has a hard time being heard | goes unnoticed in a corridor | has to ask for silence several times
+es se hace oír con dificultad | pasa sin que nadie se dé cuenta por el pasillo | tiene que pedir silencio varias veces
+ca es fa sentir amb dificultat | passa sense que ningú se n'adoni pel passadís | ha de demanar silenci diverses vegades
+fact technical_high
+en can make any machine work | is who people call when the projector dies | has everything on the computer
+es se entiende con cualquier aparato | recibe todas las llamadas cuando falla el proyector | lo tiene todo en el ordenador
+ca s'entén amb qualsevol aparell | rep totes les trucades quan falla el projector | ho té tot a l'ordinador
+fact technical_low
+en fights with the projector | trusts paper more than screens | asks for help with the computer
+es se pelea con el proyector | se fía más del papel que de las pantallas | pide ayuda con el ordenador
+ca es baralla amb el projector | es refia més del paper que de les pantalles | demana ajuda amb l'ordinador
+fact experience_high
+en has many years of work behind {me:him|her} | has seen everything in this job | remembers how things were done twenty years ago
+es lleva muchos años en el oficio | ha visto de todo en este trabajo | recuerda cómo se hacían las cosas hace veinte años
+ca porta molts anys en l'ofici | ha vist de tot en aquesta feina | recorda com es feien les coses fa vint anys
+fact experience_low
+en has been in the job for a short time | is still learning the job | is in {me:his|her} first years at work
+es lleva poco tiempo en el oficio | todavía está aprendiendo el oficio | está en sus primeros años de trabajo
+ca porta poc temps en l'ofici | encara està aprenent l'ofici | és als primers anys de feina
+
+
+
+now sleeps_less
+if grown.sleep<-5 & me.sleep<52
+want 1.2-0.06*grown.sleep
+en has been sleeping less than in September | goes to bed later than at the beginning of the year
+es duerme menos que en septiembre | se acuesta más tarde que a principio de curso
+ca dorm menys que al setembre | se'n va a dormir més tard que a principi de curs
+now trusts_more
+if grown.confidence>5
+want 1.2+0.06*grown.confidence
+en believes in {me:himself|herself} more than in September | has gained confidence since the year began
+es cree en sí {me:mismo|misma} más que en septiembre | ha ganado seguridad desde que empezó el curso
+ca creu en si {me:mateix|mateixa} més que al setembre | ha guanyat seguretat des que va començar el curs
+now trusts_less
+if grown.confidence<-5
+want 1.2-0.06*grown.confidence
+en has lost confidence since the year began | doubts more than in September
+es ha perdido seguridad desde que empezó el curso | duda más que en septiembre
+ca ha perdut seguretat des que va començar el curs | dubta més que al setembre
+now works_more
+if grown.homework>7
+want 1.2+0.05*grown.homework
+en works more than at the beginning of the year | has begun to bring the homework done
+es trabaja más que a principio de curso | ha empezado a traer los deberes hechos
+ca treballa més que a principi de curs | ha començat a portar els deures fets
+now works_less
+if grown.homework<-7
+want 1.2-0.05*grown.homework
+en works less than at the beginning of the year | has been letting the homework go
+es trabaja menos que a principio de curso | ha ido dejando los deberes
+ca treballa menys que a principi de curs | ha anat deixant els deures
+now absent
+if me.pupil & me.missed>12
+want 1.5+0.05*me.missed
+en has missed a lot of lessons lately | hasn't been seen much at school these weeks
+es ha faltado a muchas clases últimamente | ha venido poco al instituto estas semanas
+ca ha faltat a moltes classes últimament | ha vingut poc a l'institut aquestes setmanes
+now failing
+if me.fails>3
+want 1.4+0.15*me.fails
+en failed several subjects in the last report | has a difficult report to turn round
+es suspendió varias en el último boletín | tiene unas notas que remontar
+ca en va suspendre unes quantes a l'últim butlletí | té unes notes per remuntar
+now passing
+if me.pupil & me.fails<1 & day.week>15
+want 1.1
+en passed everything in the last report | has a clean report
+es aprobó todo en el último boletín | tiene todo aprobado
+ca ho va aprovar tot a l'últim butlletí | ho té tot aprovat
+now friend
+with friend
+want 1.7
+en is nearly always with {you} | tells {you} everything | goes everywhere with {you}
+es está casi siempre con {you} | se lo cuenta todo a {you} | va a todas partes con {you}
+ca és gairebé sempre amb {you} | ho explica tot a {you} | va a tot arreu amb {you}
+now alone
+if me.pupil & me.loneliness>60 & me.friends<1
+want 2.2
+en spends a lot of time alone | hasn't found {me:his|her} place in the group yet
+es pasa mucho tiempo a solas | no ha encontrado todavía su sitio en el grupo
+ca passa molta estona sense companyia | encara no ha trobat el seu lloc al grup
+now belongs
+if me.pupil & grown.belonging>8 & me.belonging>58
+want 1.4
+en feels more and more at home in the group | has found {me:his|her} place in the group
+es se siente cada vez más a gusto en el grupo | ha encontrado su sitio en el grupo
+ca se sent cada vegada més a gust al grup | ha trobat el seu lloc al grup
+now tense
+if me.stress>60
+want 1.2+0.04*(me.stress-60)
+en is having some tense weeks | has a lot on {me:his|her} mind
+es pasa unas semanas de mucha tensión | tiene muchas cosas en la cabeza
+ca passa unes setmanes de molta tensió | té moltes coses al cap
+now overworked
+if me.staff & me.workload>86
+want 1.6
+en has more work than hours | takes work home every day
+es tiene más trabajo que horas | se lleva trabajo a casa todos los días
+ca té més feina que hores | s'emporta feina a casa cada dia
+
+
+
+same honesty_high honesty_low honest exaggerates storyteller keeps_word
+same frankness_high frankness_low honest last_word
+same tidiness_high tidiness_low tidy loses_things lists checks_bag borrows_pens
+same memory_high memory_low remembers_all loses_things forgets_names writes borrows_pens
+same fairness_high fairness_low unfairness votes
+same generosity_high generosity_low shares treats trades
+same rivalry_high rivalry_low competitive hates_losing
+same helps_high helps_low protective cares_small teaches translator
+same shyness_high shyness_low blushes greets_all hugs aim_courage sociability_high sociability_low
+same sociability_high sociability_low needs_quiet greets_all secretive
+same trusting_high trusting_low secretive
+same exercise_high exercise_low restless walks_around spins_chair
+same sleep_high sleep_low sleeps_less sleepy night_owl early_bird likes_sleeping one_more
+same punctual_high punctual_low first_in checks_time one_more
+same curiosity_high curiosity_low asks_why follows_ants
+same independence_high independence_low asks_permission needs_quiet
+same leadership_high leadership_low independence_low
+same confidence_high confidence_low doubts apologises trusts_more trusts_less
+same empathy_high empathy_low reads_faces
+same worrying_high worrying_low checks_bag
+same homework_high homework_low works_more works_less
+same creativity_high creativity_low dreams_aloud invents_words
+same adaptability_high adaptability_low rituals same_seat
+same temper_high temper_low patience_high patience_low
+same selfcontrol_high selfcontrol_low temper_high daring_high daring_low
+same selfrespect_high selfrespect_low
+same courage_high courage_low daring_high daring_low
+same perseverance_high perseverance_low stubborn
+same humour_high humour_low jokes_dry nervous_jokes
+same warmth_high warmth_low listening_high listening_low
+same failing passing
+same alone friend belongs
+same absent works_less
+same tense overworked
+
+
+
+but shyness_high leadership_high
+but shyness_high courage_high
+but shyness_high frankness_high
+but shyness_high fairness_high
+but shyness_high humour_high
+but sociability_high trusting_low
+but sociability_low leadership_high
+but sociability_low helps_high
+but sociability_low teamwork_high
+but temper_high forgiveness_high
+but temper_high empathy_high
+but temper_high generosity_high
+but temper_low rivalry_high
+but temper_low selfrespect_high
+but confidence_low perseverance_high
+but confidence_low creativity_high
+but confidence_high askhelp_high
+but worrying_high courage_high
+but worrying_high optimism_high
+but independence_high teamwork_high
+but independence_high approval_high
+but independence_high helps_high
+but tidiness_low creativity_high
+but tidiness_low homework_high
+but tidiness_low memory_high
+but creativity_high perseverance_low
+but curiosity_high homework_low
+but curiosity_high perseverance_low
+but patience_low perseverance_high
+but patience_low helps_high
+but answerback_high honesty_high
+but answerback_high generosity_high
+but answerback_high homework_high
+but selfcontrol_low empathy_high
+but selfcontrol_low forgiveness_high
+but trusting_low generosity_high
+but optimism_low perseverance_high
+but optimism_low humour_high
+but frankness_low sensitivity_high
+but frankness_low fairness_high
+but leadership_high askhelp_low
+but memory_high homework_low
+but punctual_low homework_high
+but strictness_high humour_high
+but strictness_high warmth_high
+but strictness_high listening_high
+but demand_high warmth_high
+but demand_high patience_high
+but demand_high humour_high
+but humour_low warmth_high
+but presence_low listening_high
+but motivation_low patience_high
+but motivation_low warmth_high
+but tidiness_low motivation_high
+but technical_low motivation_high
+but experience_low presence_high
+but warmth_low motivation_high
+
+
+
+shape first
+en {me} {a} and {b}. | {me} {a}, and {b}. | {me} {a}. | {me} {a}. {He} {b}.
+es {me} {a} y {b}. | {me} {a}. | {me} {a}. También {b}.
+ca {me} {a} i {b}. | {me} {a}. | {me} {a}. També {b}.
+shape contrast
+en {me} {a}, but {b}. | {me} {a}, though {he} {b}. | {me} {a}. Even so, {he} {b}.
+es {me} {a}, pero {b}. | {me} {a}, aunque {b}. | {me} {a}. Aun así, {b}.
+ca {me} {a}, però {b}. | {me} {a}, tot i que {b}. | {me} {a}. Tot i així, {b}.
+shape more
+en {He} {a} and {b}. | {He} {a}. | {He} {a}, and {b}.
+es Además, {a}. | {a} y {b}. | {a}.
+ca A més, {a}. | {a} i {b}. | {a}.
+shape more_contrast
+en {He} {a}, but {b}. | {He} {a}, though {he} {b}.
+es {a}, pero {b}. | {a}, aunque también {b}.
+ca {a}, però {b}. | {a}, tot i que també {b}.
+shape like
+en What {he} likes most is {like}. | Out of lessons, {he} lives for {like}. | Ask about {like}, and {he} won't stop talking. | {His} free time goes on {like}.
+es Lo que más le gusta: {like}. | Fuera de clase, lo suyo es otra cosa: {like}. | En su tiempo libre, {like}. | Hay algo de lo que no se cansa: {like}.
+ca El que més li agrada: {like}. | Fora de classe, el seu món és un altre: {like}. | Al temps lliure, {like}. | Hi ha una cosa de la qual no es cansa: {like}.
+shape aim
+en {He} {aim}. | Deep down, {he} {aim}. | If anybody asks, {he} {aim}.
+es {aim}. | En el fondo, {aim}. | Si alguien se lo pregunta, {aim}.
+ca {aim}. | En el fons, {aim}. | Si algú li ho pregunta, {aim}.
+shape aim_year
+en This year {he} {aim}. | {He} {aim}. | Deep down, {he} {aim}.
+es Este curso {aim}. | {aim}. | En el fondo, {aim}.
+ca Aquest curs {aim}. | {aim}. | En el fons, {aim}.
+shape now
+en Lately {he} {a}. | {He} {a}.
+es Últimamente {a}. | {a}.
+ca Últimament {a}. | {a}.
+shape short
+en {a}, and {b} | {a}; {b}
+es {a}; {b} | {a}, y {b}
+ca {a}; {b} | {a}, i {b}
+shape short_contrast
+en {a}, but {b}
+es {a}, pero {b}
+ca {a}, però {b}

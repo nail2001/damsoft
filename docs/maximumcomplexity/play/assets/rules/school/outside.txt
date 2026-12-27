@@ -1,0 +1,611 @@
+
+
+act w_flu
+tags outside illness
+w 4
+in world
+tone pressure
+rest 25d
+pick 4
+want 10 : chance
+if me.pupil
+flag me absent 54h
+flag me ill 54h
+raise flu 5d
+en There is flu going round: {me} is one of those who fall ill.
+es Hay gripe: {me} es de los primeros en caer.
+ca Hi ha grip: {me} és dels primers a caure.
+way
+en {me} wakes up with a fever. Half the building is coughing.
+es {me} se despierta con fiebre. Medio edificio tose.
+ca {me} es desperta amb febre. Mig edifici tus.
+way
+en {me} is staying in bed today: thirty-eight and a half.
+es {me} hoy se queda en la cama: treinta y ocho y medio.
+ca {me} avui es queda al llit: trenta-vuit i mig.
+act w_heating
+tags outside breakdown
+w 4
+in world
+tone pressure
+rest 25d
+want 9 : chance
+raise broken_boiler 3d
+do all.mood-4 all.stress+4
+en The hot water and the lights fail in half the building, and nobody knows for how long.
+es Se estropean la luz y el agua caliente en medio edificio, y nadie sabe para cuánto.
+ca S'espatllen la llum i l'aigua calenta a mig edifici, i ningú sap per quant de temps.
+act w_rain
+tags outside
+w 2
+in world
+tone neutral
+rest 5d
+want 16 : chance
+raise rain 9h
+do all.mood-1
+en It pours all day: nobody can go out to the yard.
+es Llueve a cántaros todo el día: no se puede salir al patio.
+ca Plou a bots i barrals tot el dia: no es pot sortir al pati.
+act w_teacher_away
+tags outside
+w 3
+in world
+by teacher
+tone pressure
+pick 1
+rest 9d
+want 12 : chance
+flag me absent 30h
+en {me} is ill, and there is nobody to stand in: whoever is on duty looks after the class.
+es {me} está de baja y no hay sustituto: se queda con el grupo quien está de guardia.
+ca {me} està de baixa i no hi ha substitut: es queda amb el grup qui està de guàrdia.
+act w_drill
+tags outside
+w 2
+in world
+tone relief
+rest 30d
+want 9 : chance
+do all.stress-3 all.mood+3
+en The alarm goes off: it is a fire drill, and the whole school ends up in the street.
+es Suena la alarma: es un simulacro, y todo el instituto acaba en la calle.
+ca Sona l'alarma: és un simulacre, i tot l'institut acaba al carrer.
+act w_tournament
+tags outside
+w 3
+in world
+tone relief
+rest 25d
+if day.number>4
+want 11 : chance
+raise tournament 5d
+do all.mood+4 all.belonging+2
+en A tournament between groups begins, and it is all anyone talks about.
+es Empieza un torneo entre grupos, y no se habla de otra cosa.
+ca Comença un torneig entre grups, i no es parla de res més.
+act w_strike
+tags outside
+w 3
+in world
+tone neutral
+rest 60d
+if day.number>9
+want 7 : chance
+raise strike 7h
+do all.stress+2
+en There is a strike for more staff in the school: today there are only minimum services.
+es Hay huelga para pedir más personal en el instituto: hoy solo hay servicios mínimos.
+ca Hi ha vaga per demanar més personal a l'institut: avui només hi ha serveis mínims.
+act w_phones
+tags outside decision
+w 3
+in world
+by head
+tone pressure
+pick 1
+rest 40d
+if day.phones_banned&day.number>5
+want 7 : chance
+do all.mood-3 me.workload+5
+en {me} goes from class to class with a box: any phone that is seen stays in the office until the family comes.
+es {me} pasa por las aulas con una caja: móvil que se vea, móvil que se queda en secretaría hasta que venga la familia.
+ca {me} passa per les aules amb una caixa: mòbil que es vegi, mòbil que es queda a secretaria fins que vingui la família.
+act w_family_trouble
+tags outside home_trouble
+w 4
+in world
+tone pressure
+pick 1
+rest 7d
+if me.pupil
+want 14 : chance
+do me.stress+18 me.mood-12 me.energy-8
+flag me home_bad 30d
+thread open worry self 45
+en Something has happened at {me}'s home, and {me:he|she} comes to school with {me:his|her} mind elsewhere.
+es Ha pasado algo en casa de {me}, y viene al instituto con la cabeza en otro sitio.
+ca Ha passat alguna cosa a casa de {me}, i ve a l'institut amb el cap en un altre lloc.
+act w_good_news
+tags outside
+w 3
+in world
+tone relief
+pick 1
+rest 7d
+if me.pupil
+want 11 : chance
+do me.mood+16 me.stress-14 me.confidence+0.8
+thread close worry self
+en {me} arrives with good news from home and can't stop smiling.
+es {me} llega con una buena noticia de casa y no puede dejar de sonreír.
+ca {me} arriba amb una bona notícia de casa i no pot parar de somriure.
+act w_project
+tags outside culture
+w 3
+in world
+tone relief
+rest 25d
+if day.number>3
+want 10 : chance
+raise project 7d
+do all.curiosity+0.6 all.mood+3
+en A theatre company comes to work with the group for a week.
+es Una compañía de teatro viene a trabajar una semana con el grupo.
+ca Una companyia de teatre ve a treballar una setmana amb el grup.
+act w_lost_money
+tags outside suspicion
+w 4
+in world
+tone pressure
+pick 1
+rest 30d
+if me.pupil&day.number>6
+want 9 : chance
+to pupil
+do me.stress+14 me.mood-10 all.stress+3 rel.tension+16 rel.trust-12
+thread open grudge mine 26
+hook found_later
+en Money has gone missing from {me}'s bag, and {me:he|she} looks at {you}.
+es A {me} le falta dinero de la mochila, y mira a {you}.
+ca A {me} li falten diners de la motxilla, i mira {you}.
+act w_found_money
+tags cleared
+w 4
+in milestone
+do rel.tension-16 rel.closeness+2 back.tension+6
+thread close grudge mine
+en {me} finds the money at the bottom of the bag: {you} had nothing to do with it.
+es {me} encuentra el dinero en el fondo de la mochila: {you} no tenía nada que ver.
+ca {me} troba els diners al fons de la motxilla: {you} no hi tenia res a veure.
+
+act m_friends
+tags friends
+w 4
+in milestone
+do me.belonging+5 you.belonging+5
+en {me} and {you} have become friends.
+es {me} y {you} se han hecho amig{both:os|as}.
+ca {me} i {you} s'han fet ami{both:cs|gues}.
+way
+en {me} and {you} have started to wait for each other at the gate.
+es {me} y {you} han empezado a esperarse en la puerta.
+ca {me} i {you} han començat a esperar-se a la porta.
+way
+en Nobody says it, but {me} and {you} are friends now.
+es Nadie lo dice, pero {me} y {you} ya son {both:amigos|amigas}.
+ca Ningú no ho diu, però {me} i {you} ja són {both:amics|amigues}.
+way
+en {me} already knows what {you} is going to say before {you:he|she} says it.
+es {me} ya sabe lo que va a decir {you} antes de que lo diga.
+ca {me} ja sap què dirà {you} abans que ho digui.
+way
+en At {me}'s home they already ask about {you} by name.
+es En casa de {me} ya preguntan por {you} por su nombre.
+ca A casa de {me} ja pregunten per {you} pel seu nom.
+act m_apart
+tags apart
+w 5
+in milestone
+do me.belonging-5 you.belonging-5 me.mood-5 you.mood-5
+en {me} and {you} are no longer friends.
+es {me} y {you} ya no son amig{both:os|as}.
+ca {me} i {you} ja no són ami{both:cs|gues}.
+way
+en {me} and {you} no longer sit together, and neither of them has said why.
+es {me} y {you} ya no se sientan en la misma mesa, y nadie ha dicho por qué.
+ca {me} i {you} ja no seuen a la mateixa taula, i ningú no ha dit per què.
+way
+en When they meet, {me} and {you} say hello, and that is all that is left.
+es Cuando se cruzan, {me} y {you} se saludan, y es todo lo que queda.
+ca Quan es creuen, {me} i {you} se saluden, i és tot el que en queda.
+act m_forgotten
+tags forgotten
+w 1.5
+in milestone
+en {me} no longer thinks about what happened with {you}.
+es A {me} se le ha pasado lo de {you}.
+ca A {me} ja li ha passat el que va tenir amb {you}.
+way
+en {me} catches {me:himself|herself} laughing at something that {you} has said.
+es {me} se sorprende riéndose de algo que ha dicho {you}.
+ca {me} se sorprèn rient d'una cosa que ha dit {you}.
+way
+en It has been days since {me} last thought about what happened with {you}.
+es Hace días que {me} no piensa en lo que pasó con {you}.
+ca Fa dies que {me} no pensa en el que va passar amb {you}.
+act m_relief
+tags relieved
+w 1
+in milestone
+en What was worrying {me} no longer weighs so much.
+es Lo que le preocupaba a {me} ya no pesa tanto.
+ca El que preocupava {me} ja no pesa tant.
+act m_goodmark
+tags goodmark
+w 2
+in milestone
+do me.mood+6
+en {me} gets {mark} in {subject}.
+es {me} saca un {mark} en {subject}.
+ca {me} treu un {mark} en {subject}.
+way
+en {mark} in {subject}. {me} looks at it twice.
+es {mark} en {subject}. {me} lo mira dos veces.
+ca {mark} en {subject}. {me} s'ho mira dues vegades.
+way me.confidence<50
+en {me} expected less: {mark} in {subject}.
+es {me} esperaba menos: {mark} en {subject}.
+ca {me} esperava menys: {mark} en {subject}.
+way
+en "{mark}?", asks {me}, and turns the sheet over in case it is somebody else's. It is {me:his|her} {subject}.
+es «¿{mark}?», pregunta {me}, y le da la vuelta a la hoja por si es de otra persona. Es {subject}, y es suya.
+ca «{mark}?», pregunta {me}, i gira el full per si és d'algú altre. És {subject}, i és seu.
+way
+en {me} takes home a {mark} in {subject}, and puts it on the fridge {me:himself|herself}.
+es {me} se lleva a casa un {mark} en {subject}, y lo pega en la nevera sin que nadie se lo diga.
+ca {me} s'emporta a casa un {mark} en {subject}, i l'enganxa a la nevera sense que ningú li ho digui.
+act m_badmark
+tags badmark
+w 2
+in milestone
+do me.mood-6 me.stress+4
+en {me} fails {subject}: {mark}.
+es {me} suspende {subject}: {mark}.
+ca {me} suspèn {subject}: {mark}.
+way
+en {subject} comes back in red: {mark}, for {me}.
+es {subject} vuelve en rojo: {mark}, para {me}.
+ca {subject} torna en vermell: {mark}, per a {me}.
+way me.homework>58
+en {me} had studied for {subject}, and it is {mark} all the same.
+es {me} había estudiado para {subject}, y aun así: {mark}.
+ca {me} havia estudiat per a {subject}, i tot i així: {mark}.
+way
+en {me} folds the {subject} exam until the {mark} can't be seen.
+es {me} dobla el examen de {subject} hasta que no se ve el {mark}.
+ca {me} plega l'examen de {subject} fins que no es veu el {mark}.
+way
+en {me} adds up the marks of {subject} again, in case there is a mistake. It is {mark}.
+es {me} vuelve a sumar los puntos de {subject}, por si hay un error. Es un {mark}.
+ca {me} torna a sumar els punts de {subject}, per si hi ha un error. És un {mark}.
+way
+en "{mark} in {subject}. I had studied", says {me}, to nobody.
+es «Un {mark} en {subject}. Había estudiado», dice {me}, a nadie en concreto.
+ca «Un {mark} en {subject}. Havia estudiat», diu {me}, a ningú en concret.
+act m_new_pupil
+tags arrival
+w 5
+in milestone
+en {me} arrives at the group, with the year already begun.
+es {me} llega al grupo con el curso empezado.
+ca {me} arriba al grup amb el curs començat.
+act m_cools
+w 0
+in milestone
+act w_lift
+tags outside breakdown
+w 2
+in world
+tone neutral
+rest 40d
+want 7 : chance
+pick 1
+if me.pupil & school.lift>0 & school.floors>2
+do me.stress+5 me.energy-5
+en The lift breaks down, and {me}, on crutches, has every lesson on the second floor.
+es Se estropea el ascensor, y {me}, con muletas, tiene todas las clases en el segundo piso.
+ca S'espatlla l'ascensor, i {me}, amb crosses, té totes les classes al segon pis.
+act w_leak
+tags outside breakdown
+w 3
+in world
+tone pressure
+rest 40d
+want 7 : chance
+do all.mood-2 all.stress+2
+en The ceiling leaks over the back rows: buckets, and everyone squeezed at the front.
+es Hay goteras sobre las últimas filas: cubos, y todos apretados delante.
+ca Hi ha goteres sobre les últimes files: galledes, i tothom atapeït al davant.
+act w_network
+tags outside breakdown
+w 2
+in world
+tone neutral
+rest 25d
+want 8 : chance
+do all.stress+1
+en The network goes down in the middle of the morning, and with it half the lessons that were ready.
+es Se cae la red a media mañana, y con ella la mitad de las clases preparadas.
+ca Cau la xarxa a mig matí, i amb ella la meitat de les classes preparades.
+act w_author
+tags outside culture
+w 3
+in world
+tone relief
+rest 40d
+want 8 : chance
+do all.curiosity+0.6 all.mood+3
+en A writer who grew up in these streets comes to talk with the group, and stays until the caretakers close.
+es Una escritora que creció en estas calles viene a hablar con el grupo, y se queda hasta que cierran.
+ca Una escriptora que va créixer en aquests carrers ve a parlar amb el grup, i es queda fins que tanquen.
+act w_mural
+tags outside culture
+w 3
+in world
+tone relief
+rest 70d
+want 7 : chance
+do all.belonging+3 all.mood+4
+en The grey wall of the yard is painted by everyone: one hand each.
+es Pintan entre todos la pared gris del patio: una mano cada uno.
+ca Pinten entre tots la paret grisa del pati: una mà cadascú.
+act w_festival
+tags outside culture
+w 3
+in world
+tone relief
+rest 60d
+want 7 : chance
+do all.belonging+3 all.mood+5 all.stress-4
+en The families bring food for the school festival: there isn't room on the tables.
+es Las familias traen comida para la fiesta del instituto: no cabe en las mesas.
+ca Les famílies porten menjar per a la festa de l'institut: no hi cap a les taules.
+act w_families_cafe
+tags outside family_in
+w 2.5
+in world
+tone relief
+rest 30d
+want 6 : chance
+by family
+pick 2
+do me.faith+8 me.stress-5
+en At the families' coffee morning, {me} speaks for the first time.
+es En el café de familias, {me} habla por primera vez.
+ca Al cafè de famílies, {me} parla per primera vegada.
+act w_no_heating_money
+tags outside decision
+w 2.5
+in world
+tone pressure
+rest 70d
+want 5 : chance
+by director
+pick 1
+do me.stress+8 me.workload+6
+en {me} has to choose between mending the heating and paying for the trip.
+es {me} tiene que elegir entre arreglar la calefacción y pagar la salida.
+ca {me} ha de triar entre arreglar la calefacció i pagar la sortida.
+act w_new_rule
+tags outside decision
+w 2.5
+in world
+tone neutral
+rest 50d
+want 5 : chance
+by director
+pick 1
+do me.workload+3 all.mood-2
+en {me} decides that nobody stays in the corridors between lessons.
+es {me} decide que nadie se quede en los pasillos entre clase y clase.
+ca {me} decideix que ningú no es quedi als passadissos entre classe i classe.
+act w_inspection
+tags outside decision
+w 2.5
+in world
+tone pressure
+rest 80d
+want 6 : chance
+by director
+pick 1
+do me.stress+10 me.workload+8
+en The inspector is coming on Thursday, and {me} looks for a folder from two years ago.
+es El jueves viene la inspección, y {me} busca una carpeta de hace dos años.
+ca Dijous ve la inspecció, i {me} busca una carpeta de fa dos anys.
+act w_protest
+tags outside protest
+w 3
+in world
+tone neutral
+rest 50d
+want 4 : chance
+do all.belonging+3
+en At the way out, families and teachers cut the street for ten minutes to ask for more staff.
+es A la salida, familias y profesorado cortan la calle diez minutos para pedir más personal.
+ca A la sortida, famílies i professorat tallen el carrer deu minuts per demanar més personal.
+act w_job_lost
+tags outside home_trouble
+w 3
+in world
+tone pressure
+rest 20d
+whom me.jobless=0
+want 7 : chance
+by family
+pick 1
+do me.stress+22 me.mood-14 me.means-8
+flag me jobless 250d
+en {me} has been told at work not to come back on Monday.
+es A {me} le han dicho en el trabajo que no vuelva el lunes.
+ca A {me} li han dit a la feina que no torni dilluns.
+act w_job_found
+tags outside 
+w 3
+in world
+tone relief
+rest 20d
+whom me.jobless>0
+want 16 : chance
+by family
+pick 1
+do me.stress-16 me.mood+14 me.workload+8
+flag me jobless 1m
+en {me} has found a job, at last. The timetable is another matter.
+es {me} ha encontrado trabajo, por fin. El horario es otra cosa.
+ca {me} ha trobat feina, per fi. L'horari és una altra cosa.
+act w_baby
+tags outside born
+w 3
+in world
+tone relief
+rest 50d
+want 5 : chance
+pick 1
+if me.pupil
+do me.mood+10 me.energy-6 me.duties+5
+en {me} has a baby sister since last night, and hasn't slept.
+es {me} tiene una hermana desde anoche, y no ha dormido.
+ca {me} té una germana des d'ahir a la nit, i no ha dormit.
+act w_loss
+tags outside home_trouble
+w 4
+in world
+tone pressure
+rest 60d
+want 5 : chance
+pick 1
+if me.pupil
+thread open worry self 50
+do me.stress+14 me.mood-20 me.energy-10
+flag me home_bad 30d
+en {me}'s grandmother has died, far away, and nobody at home could travel.
+es Ha muerto la abuela de {me}, lejos, y en casa nadie ha podido viajar.
+ca Ha mort l'àvia de {me}, lluny, i a casa ningú no ha pogut viatjar.
+act w_fasting_exam
+tags outside 
+w 2
+in world
+tone neutral
+rest 30d
+want 5 : chance
+do all.stress+3
+en Three exams have fallen on the same day, and nobody noticed until this morning.
+es Han caído tres exámenes el mismo día, y nadie se ha dado cuenta hasta esta mañana.
+ca Han caigut tres exàmens el mateix dia, i ningú se n'ha adonat fins aquest matí.
+act w_heat
+tags outside 
+w 2
+in world
+tone neutral
+rest 20d
+want 7 : chance
+if day.number>140|day.number<10
+do all.energy-8 all.attention-6
+en It is thirty-four degrees in the classroom, and there is one fan.
+es En el aula hay treinta y cuatro grados y un solo ventilador.
+ca A l'aula hi ha trenta-quatre graus i un sol ventilador.
+act w_cat
+tags outside 
+w 2
+in world
+tone relief
+rest 80d
+want 5 : chance
+do all.mood+5 all.attention-8
+en A cat gets into the school, and it takes a whole lesson to get it out.
+es Se cuela un gato en el instituto, y cuesta una clase entera sacarlo.
+ca Es cola un gat a l'institut, i costa una classe sencera treure'l.
+act w_substitute
+tags outside staff_new
+w 2.5
+in world
+tone relief
+rest 25d
+want 6 : chance
+by teacher
+pick 1
+do me.workload-10 me.stress-8
+en The substitute arrives at last, and {me} has a free hour for the first time in weeks.
+es Por fin llega el sustituto, y {me} tiene una hora libre por primera vez en semanas.
+ca Per fi arriba el substitut, i {me} té una hora lliure per primera vegada en setmanes.
+act w_double_duty
+tags outside staff_low
+w 2.5
+in world
+tone pressure
+rest 12d
+want 9 : chance
+by teacher
+pick 1
+do me.workload+10 me.stress+8
+en Four teachers are missing today: {me} covers two groups at once with the door open.
+es Hoy faltan cuatro docentes: {me} cubre dos grupos a la vez con la puerta abierta.
+ca Avui falten quatre docents: {me} cobreix dos grups alhora amb la porta oberta.
+act m_report_good
+tags report
+w 3
+in milestone
+do me.mood+10 me.confidence+1.5 me.stress-6
+en {me}'s report is good, in everything.
+es El boletín de {me} es bueno, en todo.
+ca L'informe de {me} és bo, en tot.
+act m_report_bad
+tags report bad_report
+w 3
+in milestone
+do me.mood-9 me.confidence-1.5 me.stress+9
+en {me}'s report comes with {n} subjects not passed.
+es El boletín de {me} viene con {n} materias sin aprobar.
+ca L'informe de {me} arriba amb {n} matèries sense aprovar.
+act m_passes
+tags report year_end
+w 5
+in milestone
+do me.mood+14 me.confidence+2 me.stress-12
+en {me} goes on to the next year.
+es {me} pasa de curso.
+ca {me} passa de curs.
+act m_passes_pending
+tags report year_end
+w 5
+in milestone
+do me.mood+4 me.stress-3
+en The team discusses it for a long time: {me} goes on to the next year, with subjects to make up.
+es El equipo lo discute mucho rato: {me} pasa de curso, con materias pendientes.
+ca L'equip ho discuteix molta estona: {me} passa de curs, amb matèries pendents.
+act m_repeats
+tags report year_end
+w 6
+in milestone
+do me.mood-14 me.confidence-3 me.stress+8
+en The team decides that {me} will repeat the year. {me:His|Her} family is heard first.
+es El equipo decide que {me} repita curso. Antes escuchan a la familia.
+ca L'equip decideix que {me} repeteixi curs. Abans escolten la família.
+act m_birthday
+tags birthday
+w 1.5
+in milestone
+at school
+do me.mood+7 me.belonging+2
+en {me} turns {n} today.
+es {me} cumple {n} años hoy.
+ca {me} fa {n} anys avui.
+way me.friends>2
+en {me} turns {n} today. They sing to {me:him|her} at the entrance, very badly.
+es {me} cumple {n} años hoy. Le cantan en la entrada, fatal.
+ca {me} fa {n} anys avui. Li canten a l'entrada, molt malament.
+way me.friends<1
+en {me} turns {n} today. {me:He|She} says so to nobody, and at the last hour the tutor remembers.
+es {me} cumple {n} años hoy. No se lo dice a nadie, y a última hora se acuerda quien lleva la tutoría.
+ca {me} fa {n} anys avui. No ho diu a ningú, i a última hora se'n recorda qui porta la tutoria.

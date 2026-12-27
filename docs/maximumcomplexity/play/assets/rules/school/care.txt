@@ -1,0 +1,184 @@
+
+
+plot under_sleeves
+weight 0.3
+hard
+en Long sleeves
+es Manga larga
+ca Màniga llarga
+cast a pupil : 50-me.mood
+cast b friend
+cast c guidance
+beat seen h_sl_seen 2-8 > keeps tells
+beat tells h_sl_tells 1-4 if x.askhelp>42 odds 0.7 > room
+beat keeps h_sl_keeps 4-9 > found
+beat found h_sl_found 3-9 > room
+beat room h_sl_room 0-1 > family
+beat family h_sl_family 1-3 > waits treated
+beat treated h_sl_treated 12-22 odds 0.55 > later
+beat waits h_sl_waits 14-24 > later again
+beat later h_sl_later 25-45 odds 0.7
+beat again h_sl_again 20-40
+act h_sl_seen
+tags plot distress
+w 4
+in milestone
+at court
+do me.stress+10 me.mood-8 x.stress+14
+en It is hot, and {me} doesn't roll up {me:his|her} sleeves. {x} sees why for a second. {me} says: "Don't tell anybody. Swear it".
+es Hace calor, y {me} no se remanga. {x} ve por qué durante un segundo. {me} le dice: «No se lo digas a nadie. Júramelo».
+ca Fa calor, i {me} no s'arromanga. {x} veu per què durant un segon. {me} li diu: «No ho diguis a ningú. Jura-m'ho».
+act h_sl_tells
+tags plot asked_for_help support
+w 4
+in milestone
+at talkroom
+do x.stress-6 x.askhelp+2 me.stress+6
+en {x} tells {you}: "I swore I wouldn't". {you} answers that it is the kind of promise that has to be broken, and that {x:he|she} has just done something difficult and good.
+es {x} se lo cuenta a {you}: «Le juré que no». {you} le contesta que es de esas promesas que hay que romper, y que acaba de hacer algo difícil y bueno.
+ca {x} ho explica a {you}: «Li vaig jurar que no». {you} li respon que és d'aquelles promeses que s'han de trencar, i que acaba de fer una cosa difícil i bona.
+act h_sl_keeps
+tags plot secret_kept
+w 3
+in milestone
+at classroom
+do x.stress+12 x.energy-8 me.stress+4
+en {x} keeps the secret. {x:He|She} sits beside {me} in every lesson, rings every night, and is beginning not to sleep.
+es {x} guarda el secreto. Se sienta con {me} en todas las clases, {me:lo|la} llama todas las noches, y empieza a no dormir.
+ca {x} guarda el secret. Seu amb {me} a totes les classes, li truca cada nit, i comença a no dormir.
+act h_sl_found
+tags plot noticed
+w 4
+in milestone
+at gym
+do me.stress+12 x.stress-6
+en It is the PE teacher who notices, and doesn't ask in front of the rest. {x} breathes for the first time in two weeks.
+es Quien se da cuenta es el profesorado de Educación Física, y no pregunta delante de los demás. {x} respira por primera vez en dos semanas.
+ca Qui se n'adona és el professorat d'Educació Física, i no pregunta davant dels altres. {x} respira per primera vegada en dues setmanes.
+act h_sl_room
+tags plot support
+w 5
+in milestone
+at talkroom
+do me.stress-8 me.askhelp+2 you.stress+8 you.workload+6
+en A small room, two chairs, the phone switched off. {you} doesn't say "why" nor "you have everything". {you:He|She} says: "Thank you for telling me", and "I'll have to tell it to those who can look after you. We'll decide together how".
+es Una habitación pequeña, dos sillas, el teléfono apagado. {you} no dice «por qué» ni «si lo tienes todo». Dice: «Gracias por contármelo», y «Voy a tener que decírselo a quien te puede cuidar. Decidimos juntos cómo».
+ca Una habitació petita, dues cadires, el telèfon apagat. {you} no diu «per què» ni «si ho tens tot». Diu: «Gràcies per explicar-m'ho», i «Ho hauré de dir a qui et pot cuidar. Decidim junts com».
+act h_sl_family
+tags plot family_in
+w 4
+in milestone
+at headroom
+do me.stress+6 you.workload+4
+en {me}'s family says it is to call attention. {you} says that yes, it is asking for help, and that it has worked: here they are. They leave with a phone number and a visit to the doctor tomorrow.
+es La familia de {me} dice que es para llamar la atención. {you} dice que es pedir ayuda, y que ha funcionado: aquí están. Se van con un teléfono y una visita médica para mañana.
+ca La família de {me} diu que és per cridar l'atenció. {you} diu que és demanar ajuda, i que ha funcionat: ja són aquí. Se'n van amb un telèfon i una visita mèdica per a demà.
+act h_sl_treated
+tags plot support
+w 4
+in milestone
+at school
+do me.stress-14 me.mood+10
+en {me} goes to the health centre on Thursdays. In the class they think it is the dentist. {x} knows, and copies the notes twice.
+es {me} va al centro de salud los jueves. En clase creen que es el dentista. {x} lo sabe, y copia los apuntes dos veces.
+ca {me} va al centre de salut els dijous. A classe es pensen que és el dentista. {x} ho sap, i copia els apunts dues vegades.
+act h_sl_waits
+tags plot unmet
+w 4
+in milestone
+at talkroom
+do me.stress+4 me.mood-4 you.stress+12 you.workload+8
+en There is a waiting list for the health centre. Until then there is {you}, on Mondays and Wednesdays, with a list of what helps {me} on bad afternoons: the dog, music, ringing {x}.
+es En el centro de salud mental hay lista de espera. Hasta entonces está {you}, los lunes y los miércoles, con una lista de lo que le sirve a {me} en las tardes malas: el perro, la música, llamar a {x}.
+ca Al centre de salut mental hi ha llista d'espera. Fins llavors hi ha {you}, els dilluns i els dimecres, amb una llista del que serveix a {me} les tardes dolentes: el gos, la música, trucar a {x}.
+act h_sl_later
+tags plot good_end
+w 4
+in milestone
+at court
+do me.mood+14 me.stress-14 me.belonging+8
+mark me askhelp+12
+en {me} rolls up {me:his|her} sleeves without thinking about it. {x} notices and says nothing about it: {x:he|she} passes {me:him|her} the ball.
+es {me} se remanga sin pensarlo. {x} se da cuenta y no dice nada: le pasa la pelota.
+ca {me} s'arromanga sense pensar-hi. {x} se n'adona i no diu res: li passa la pilota.
+act h_sl_again
+tags plot mixed_end
+w 4
+in milestone
+at talkroom
+do me.mood-4 me.stress+4 you.stress+6
+mark me askhelp+8
+en It has happened again. This time it is {me} who comes, the same morning. {you} says it isn't starting from nothing: last time it took {me:him|her} months to say so.
+es Ha vuelto a pasar. Esta vez es {me} quien viene, la misma mañana. {you} le dice que no es volver a empezar: la otra vez tardó meses en decirlo.
+ca Ha tornat a passar. Aquesta vegada és {me} qui ve, el mateix matí. {you} li diu que no és tornar a començar: l'altra vegada va trigar mesos a dir-ho.
+plot not_be_here
+weight 0.25
+hard
+en The back page
+es La última página
+ca L'última pàgina
+cast a pupil : 48-me.mood
+cast b tutor
+cast c psychologist
+beat page h_nb_page 3-10 > asks
+beat asks h_nb_asks 0-0 > calls
+beat calls h_nb_calls 0-0 > net
+beat net h_nb_net 2-5 > better slow
+beat better h_nb_better 22-40 odds 0.65
+beat slow h_nb_slow 25-45
+act h_nb_page
+tags plot distress
+w 4
+in milestone
+at staffroom
+do x.stress+16 me.stress+10 me.mood-12
+en Marking notebooks, {x} reaches {me}'s last page. There is a sentence written very small: {me:he|she} would rather not be here any more. {x} puts down the red pen and doesn't leave it for tomorrow.
+es Corrigiendo libretas, {x} llega a la última página de la de {me}. Hay una frase escrita muy pequeña: preferiría no estar. {x} deja el bolígrafo rojo y no lo deja para mañana.
+ca Corregint llibretes, {x} arriba a l'última pàgina de la de {me}. Hi ha una frase escrita molt petita: s'estimaria més no ser-hi. {x} deixa el bolígraf vermell i no ho deixa per a demà.
+act h_nb_asks
+tags plot support
+w 5
+in milestone
+at talkroom
+do me.stress-10 me.askhelp+3 you.workload+6
+en {you} asks slowly, and then asks directly. Asking doesn't put the idea into anybody's head: it opens the door. {me} says yes, that {me:he|she} has thought about it. And cries, as if {me:he|she} had put down a suitcase.
+es {you} pregunta poco a poco, y luego pregunta directamente. Preguntarlo no le mete la idea a nadie: abre la puerta. {me} dice que sí, que lo ha pensado. Y llora como quien suelta una maleta.
+ca {you} pregunta a poc a poc, i després pregunta directament. Preguntar-ho no fica la idea a ningú: obre la porta. {me} diu que sí, que hi ha pensat. I plora com qui deixa anar una maleta.
+act h_nb_calls
+tags plot family_in
+w 5
+in milestone
+at talkroom
+do x.stress+6 you.workload+8 me.stress-4
+en {me} isn't left alone for a minute. {x} doesn't teach today. The family comes, and they all go together to the emergency service. The rest of the school believes there has been a fever.
+es A {me} no {me:lo|la} dejan a solas ni un minuto. {x} hoy no da clase. Viene la familia, y van juntos a urgencias. El resto del instituto cree que ha sido una fiebre.
+ca A {me} no {me:el|la} deixen a soles ni un minut. {x} avui no fa classe. Ve la família, i van junts a urgències. La resta de l'institut es pensa que ha estat una febre.
+act h_nb_net
+tags plot support
+w 4
+in milestone
+at talkroom
+do me.stress-10 me.belonging+6 x.stress-4
+en They write on a card, with {me}, what to do on a bad day: whom to tell here, whom at home, which number answers at night. {me} puts it inside the phone cover. Fewer exams for a month, without explaining why to the class.
+es Escriben en una tarjeta, con {me}, qué hacer un mal día: a quién decírselo aquí, a quién en casa, qué teléfono contesta de noche. {me} la guarda en la funda del móvil. Un mes con menos exámenes, sin explicarle a la clase por qué.
+ca Escriuen en una targeta, amb {me}, què fer un mal dia: a qui dir-ho aquí, a qui a casa, quin telèfon respon de nit. {me} la guarda a la funda del mòbil. Un mes amb menys exàmens, sense explicar a la classe per què.
+act h_nb_better
+tags plot good_end
+w 4
+in milestone
+at classroom
+do me.mood+16 me.stress-14 me.belonging+8
+mark me askhelp+14
+en In the new notebook, on the last page, {me} has drawn {x} with an enormous red pen. {x} gives it a mark: a ten.
+es En la libreta nueva, en la última página, {me} ha dibujado a {x} con un bolígrafo rojo enorme. {x} le pone nota: un diez.
+ca A la llibreta nova, a l'última pàgina, {me} ha dibuixat {x} amb un bolígraf vermell enorme. {x} li posa nota: un deu.
+act h_nb_slow
+tags plot mixed_end
+w 4
+in milestone
+at talkroom
+do me.mood+4 me.stress-4 you.stress+6
+mark me askhelp+8
+en Some weeks are better and some aren't. {me} has used the card twice. {you} says that this is what it is for, and that they'll be seeing each other on Tuesday.
+es Unas semanas van mejor y otras no. {me} ha usado la tarjeta dos veces. {you} dice que para eso está, y que se ven el martes.
+ca Unes setmanes van millor i d'altres no. {me} ha fet servir la targeta dues vegades. {you} diu que per a això hi és, i que es veuen dimarts.

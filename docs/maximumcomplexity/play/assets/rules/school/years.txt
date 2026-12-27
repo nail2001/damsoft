@@ -1,0 +1,581 @@
+
+act y_letters
+only exchange
+tags outside culture
+w 3
+in world
+tone relief
+rest 70d
+want 22 : chance
+do all.curiosity+0.5 all.mood+4
+en The first letters from the other school arrive, and nobody understands the handwriting.
+es Llegan las primeras cartas del otro instituto, y nadie entiende la letra.
+ca Arriben les primeres cartes de l'altre institut, i ningú no entén la lletra.
+act y_guest
+only exchange
+tags outside guest
+w 4
+in world
+tone relief
+rest 45d
+want 20 : chance
+if me.pupil&day.number>30
+pick 3
+do me.mood+8 me.stress+4 me.k_english+2 me.confidence+1
+en Somebody from the other school sleeps at {me}'s home for a week, and they talk with a translator, drawings and food.
+es Alguien del otro instituto duerme una semana en casa de {me}, y se entienden con un traductor, dibujos y comida.
+ca Algú de l'altre institut dorm una setmana a casa de {me}, i s'entenen amb un traductor, dibuixos i menjar.
+act y_nohost
+only exchange
+tags outside
+w 3
+in world
+tone pressure
+rest 90d
+want 14 : chance
+if me.pupil&me.means<45&day.number>25
+pick 1
+do me.mood-9 me.stress+7 me.belonging-4
+en {me} says at home that nobody asked for host families. At school {me:he|she} says that at home they'd rather not.
+es {me} dice en casa que nadie ha pedido familias de acogida. En el instituto dice que en casa prefieren que no.
+ca {me} diu a casa que ningú no ha demanat famílies d'acollida. A l'institut diu que a casa s'estimen més que no.
+act y_translates
+only exchange
+w 2
+in break lunch
+to pupil
+rest 9d
+want 0.12*me.curiosity-1 : curious
+do rel.closeness+3 back.closeness+3 me.k_english+0.4
+en {me} and {you} write to the other school together, and argue over how to say "see you soon".
+es {me} y {you} escriben {both:juntos|juntas} al otro instituto, y discuten cómo se dice «hasta pronto».
+ca {me} i {you} escriuen {both:junts|juntes} a l'altre institut, i discuteixen com es diu «fins aviat».
+way
+en {me} teaches {you} a word that has come in the last letter.
+es {me} le enseña a {you} una palabra que venía en la última carta.
+ca {me} ensenya a {you} una paraula que venia a l'última carta.
+act y_interviews
+only newspaper
+w 2
+tags interview
+in break lunch
+to pupil
+rest 8d
+want 0.1*me.curiosity+0.05*me.words-2 : curious
+do you.confidence+0.6 you.belonging+3 rel.known+8 back.closeness+3 me.k_catalan+0.3 me.k_spanish+0.3
+en {me} interviews {you} for the newspaper: ten questions, and the last one is the good one.
+es {me} entrevista a {you} para el periódico: diez preguntas, y la buena es la última.
+ca {me} entrevista {you} per al diari: deu preguntes, i la bona és l'última.
+way
+en {me} asks {you} what {you:he|she} would change in this school, and writes it down word for word.
+es {me} le pregunta a {you} qué cambiaría del instituto, y lo apunta palabra por palabra.
+ca {me} pregunta a {you} què canviaria de l'institut, i ho apunta paraula per paraula.
+way
+en {me} records {you} with the phone, and for the first ten minutes the phone was off.
+es {me} graba a {you} con el móvil, y los diez primeros minutos no estaba grabando.
+ca {me} grava {you} amb el mòbil, i els deu primers minuts no estava gravant.
+way
+en {me} asks {you} what {you:he|she} would change about the school. {you} needs a second sheet.
+es {me} le pregunta a {you} qué cambiaría del instituto. {you} necesita una segunda hoja.
+ca {me} pregunta a {you} què canviaria de l'institut. {you} necessita un segon full.
+way
+en {me} and {you} end up talking about something that won't be in the paper.
+es {me} y {you} acaban hablando de algo que no saldrá en el periódico.
+ca {me} i {you} acaben parlant d'una cosa que no sortirà al diari.
+act y_issue
+only newspaper
+tags outside published
+w 3
+in world
+tone relief
+rest 28d
+want 24 : chance
+do all.mood+4 all.belonging+2
+en A new issue of the school newspaper comes out, and for one break nobody asks for a phone.
+es Sale un número nuevo del periódico del instituto, y durante un recreo nadie echa de menos el móvil.
+ca Surt un número nou del diari de l'institut, i durant un esbarjo ningú no troba a faltar el mòbil.
+way
+en The newspaper publishes a letter about the state of the toilets. The following week there is soap.
+es El periódico publica una carta sobre el estado de los baños. A la semana siguiente hay jabón.
+ca El diari publica una carta sobre l'estat dels lavabos. La setmana següent hi ha sabó.
+act y_article
+only newspaper
+tags outside published decision
+w 4
+in world
+tone pressure
+rest 60d
+want 18 : chance
+by director
+pick 1
+if day.number>25
+do me.stress+9 me.workload+4 all.curiosity+0.6
+en The newspaper wants to publish how many teachers are missing, and {me} has to decide whether it comes out.
+es El periódico quiere publicar cuántos docentes faltan, y {me} tiene que decidir si sale.
+ca El diari vol publicar quants docents falten, i {me} ha de decidir si surt.
+act y_misquoted
+only newspaper
+tags outside
+w 3
+in world
+tone pressure
+rest 40d
+want 16 : chance
+if me.pupil&day.number>15
+pick 1
+do me.stress+10 me.mood-8
+en The newspaper prints something that {me} said, but not how {me:he|she} said it.
+es El periódico publica algo que dijo {me}, pero no como lo dijo.
+ca El diari publica una cosa que va dir {me}, però no com la va dir.
+act y_heat_day
+only heat
+tags outside breakdown
+w 3
+in world
+tone pressure
+rest 6d
+want 30 : chance
+if day.number<25|day.number>140
+do all.energy-9 all.stress+4 all.attention-6
+en Thirty-four degrees in the classroom at ten in the morning.
+es Treinta y cuatro grados en el aula a las diez de la mañana.
+ca Trenta-quatre graus a l'aula a les deu del matí.
+way
+en The blinds don't close, and the front row is in full sun.
+es Las persianas no cierran, y a la primera fila le da el sol de lleno.
+ca Les persianes no tanquen, i a la primera fila li toca el sol de ple.
+act y_faints
+only heat
+tags outside illness
+w 4
+in world
+tone pressure
+rest 40d
+want 22 : chance
+if me.pupil&(day.number<25|day.number>140)
+pick 1
+do me.energy-25 me.stress+10 all.stress+3
+en {me} gets dizzy in class from the heat, and spends the rest of the morning lying down with {me:his|her} feet up.
+es {me} se marea en clase por el calor, y pasa el resto de la mañana con los pies en alto.
+ca {me} es mareja a classe per la calor, i passa la resta del matí amb els peus enlaire.
+act y_shade
+only heat
+tags outside
+w 2.5
+in world
+tone relief
+rest 30d
+want 20 : chance
+if day.number<30|day.number>130
+do all.mood+5 all.stress-4
+en Lessons move to the shade of the entrance, with the chairs carried down one by one.
+es Las clases se trasladan a la sombra de la entrada, con las sillas bajadas de una en una.
+ca Les classes es traslladen a l'ombra de l'entrada, amb les cadires baixades d'una en una.
+act y_fans
+only heat
+tags outside family_in
+w 3
+in world
+tone neutral
+rest 90d
+want 12 : chance
+by family
+pick 2
+if day.number>100
+do me.faith+6 me.workload+3
+en {me} turns up at the school with a fan from home, and isn't the only one.
+es {me} se presenta en el instituto con un ventilador de casa, y no viene {me:solo|sola}.
+ca {me} es presenta a l'institut amb un ventilador de casa, i no ve {me:sol|sola}.
+act y_noise
+only works
+w 1.5
+in lesson
+rest 12d
+want 5 : hard
+do me.attention-6 me.stress+2
+en A drill starts in the yard, and {me} loses the thread for good.
+es Empieza un taladro en el patio, y {me} pierde el hilo del todo.
+ca Comença un trepant al pati, i {me} perd el fil del tot.
+way
+en {me} covers {me:his|her} ears with both hands until the machine stops.
+es {me} se tapa los oídos con las dos manos hasta que para la máquina.
+ca {me} es tapa les orelles amb les dues mans fins que s'atura la màquina.
+act y_no_room
+only works
+w 2
+tags provoke
+in break
+to pupil
+rest 9d
+want 0.1*me.energy+0.06*(60-me.empathy)-2 : hard
+do rel.tension+5 back.tension+6 sit.tension+8
+en With half the yard fenced off, {me} and {you} want the same three metres.
+es Con medio patio vallado, {me} y {you} quieren los mismos tres metros.
+ca Amb mig pati tancat, {me} i {you} volen els mateixos tres metres.
+way
+en {me} tells {you} that this side of the fence was taken.
+es {me} le dice a {you} que este lado de la valla ya estaba cogido.
+ca {me} diu a {you} que aquest costat de la tanca ja estava agafat.
+act y_crane
+only works
+w 1.5
+in break
+to pupil
+rest 12d
+want 0.1*me.curiosity-1 : curious
+do rel.closeness+3 back.closeness+3 me.mood+3
+en {me} and {you} spend the break watching the crane, and bet on where it will turn.
+es {me} y {you} pasan el recreo mirando la grúa, y apuestan hacia dónde girará.
+ca {me} i {you} passen l'esbarjo mirant la grua, i aposten cap on girarà.
+act y_found_bones
+only works
+tags outside culture
+w 4
+in world
+tone relief
+rest 200d
+want 18 : chance
+if day.number>30
+do all.curiosity+1 all.mood+6
+en The works stop: under the court there is an old wall. An archaeologist explains it to the group from the other side of the fence.
+es Las obras se paran: debajo de la pista hay un muro antiguo. Una arqueóloga se lo explica al grupo desde el otro lado de la valla.
+ca Les obres s'aturen: sota la pista hi ha un mur antic. Una arqueòloga ho explica al grup des de l'altre costat de la tanca.
+act y_delay
+only works
+tags outside decision
+w 3
+in world
+tone pressure
+rest 60d
+want 18 : chance
+by director
+pick 1
+if day.number>40
+do me.stress+9 me.workload+5 all.mood-3
+en {me} has to say it: the works won't be finished by spring.
+es {me} lo tiene que decir: las obras no estarán acabadas en primavera.
+ca {me} ho ha de dir: les obres no estaran acabades a la primavera.
+act y_match
+only cup
+tags outside match
+w 3
+in world
+tone relief
+rest 24d
+want 24 : chance
+if day.number>12
+do all.mood+6 all.belonging+3 all.energy-4
+en The school team wins, and the bus sings all the way back.
+es Gana el equipo del instituto, y el autocar canta todo el camino de vuelta.
+ca Guanya l'equip de l'institut, i l'autocar canta tot el camí de tornada.
+way
+en The team wins in the last minute, and in the yard it is played again, move by move.
+es El equipo gana en el último minuto, y en el patio se vuelve a jugar, jugada a jugada.
+ca L'equip guanya a l'últim minut, i al pati es torna a jugar, jugada a jugada.
+act y_bench
+only cup
+tags outside
+w 3
+in world
+tone pressure
+rest 40d
+want 16 : chance
+if me.pupil&me.sport>45&day.number>12
+pick 1
+do me.mood-10 me.confidence-0.8 me.stress+5
+en {me} spends the whole match on the bench, with the boots tied.
+es {me} pasa todo el partido en el banquillo, con las botas atadas.
+ca {me} passa tot el partit a la banqueta, amb les botes cordades.
+act y_final
+only cup
+tags outside match
+w 4.5
+in world
+tone neutral
+rest 200d
+want 26 : chance
+if day.number>120
+do all.mood-3 all.belonging+7
+en The final is lost by one point. At the school gate there are more people waiting than if they had won.
+es La final se pierde por un punto. En la puerta del instituto espera más gente que si la hubieran ganado.
+ca La final es perd per un punt. A la porta de l'institut espera més gent que si l'haguessin guanyada.
+act y_trains
+only cup
+w 2
+in break
+to pupil
+rest 8d
+want 0.12*me.sport-3 : fun
+do rel.closeness+3 back.closeness+4 you.energy-4 me.k_sport+0.4 you.k_sport+0.4
+en {me} trains penalties with {you}, who has never been a goalkeeper.
+es {me} entrena penaltis con {you}, que nunca se ha puesto de {you:portero|portera}.
+ca {me} entrena penals amb {you}, que mai no s'ha posat de {you:porter|portera}.
+way
+en {me} explains the play of the last match to {you} with four stones.
+es {me} le explica a {you} la jugada del último partido con cuatro piedras.
+ca {me} explica a {you} la jugada de l'últim partit amb quatre pedres.
+act y_signs_up
+only library_back
+w 2
+in break lunch
+rest 16d
+want 0.08*me.words+0.06*me.curiosity-3 : curious
+do me.mood+4 me.stress-4 me.k_catalan+0.4 me.k_spanish+0.4 me.homework+0.4
+en {me} takes a book home, the first one in years.
+es {me} se lleva un libro a casa, el primero en años.
+ca {me} s'emporta un llibre a casa, el primer en anys.
+way
+en {me} asks whether there is a book about somebody like {me:him|her}. They look for it together.
+es {me} pregunta si hay algún libro sobre alguien como {me:él|ella}. Lo buscan entre todos.
+ca {me} pregunta si hi ha cap llibre sobre algú com {me:ell|ella}. El busquen entre tots.
+way
+en {me} returns a book late, with a note inside for whoever reads it next.
+es {me} devuelve un libro tarde, con una nota dentro para quien lo lea después.
+ca {me} torna un llibre tard, amb una nota a dins per a qui el llegeixi després.
+act y_recommends
+only library_back
+w 2
+in break lunch street
+to pupil
+rest 14d
+want 0.08*me.words-1.5 : common
+do rel.closeness+4 back.closeness+4 you.curiosity+0.3
+en {me} lends {you} a book and says: "skip the first chapter".
+es {me} le deja un libro a {you} y le dice: «sáltate el primer capítulo».
+ca {me} deixa un llibre a {you} i li diu: «salta't el primer capítol».
+act y_shelves
+only library_back
+tags outside culture
+w 3
+in world
+tone relief
+rest 200d
+want 22 : chance
+do all.belonging+4 all.mood+3
+en Everyone carries books: a line of pupils from the van to the shelves, passing them from hand to hand.
+es Todo el mundo lleva libros: una cadena de alumnos desde la furgoneta hasta los estantes, de mano en mano.
+ca Tothom porta llibres: una cadena d'alumnes des de la furgoneta fins als prestatges, de mà en mà.
+act y_closed_again
+only library_back
+tags outside decision
+w 3
+in world
+tone pressure
+rest 50d
+want 16 : chance
+by head
+pick 1
+if day.number>30
+do me.stress+7 me.workload+5 all.mood-2
+en There is nobody to look after the library in the afternoons. {me} hangs up a sheet to share out the hours.
+es No hay quien se ocupe de la biblioteca por las tardes. {me} cuelga una hoja para repartir las horas.
+ca No hi ha qui s'ocupi de la biblioteca a les tardes. {me} penja un full per repartir les hores.
+act y_trees
+only green_yard
+tags outside culture
+w 4
+in world
+tone relief
+rest 200d
+want 26 : chance
+if day.number>20
+do all.belonging+5 all.mood+6
+en They break up the concrete and plant eleven trees. Each group gives a name to one.
+es Levantan el cemento y plantan once árboles. Cada grupo le pone nombre a uno.
+ca Aixequen el ciment i planten onze arbres. Cada grup posa nom a un.
+act y_waters
+only green_yard
+w 2
+in break
+to pupil
+rest 12d
+if day.number>35
+want 0.07*me.helps+0.05*me.empathy-2 : kind
+do rel.closeness+4 back.closeness+4 me.stress-4 you.stress-4
+en {me} and {you} water the group's tree with bottles, because there is no hose.
+es {me} y {you} riegan el árbol del grupo con botellas, porque no hay manguera.
+ca {me} i {you} reguen l'arbre del grup amb ampolles, perquè no hi ha mànega.
+way
+en {me} ties the tree to a stake, and {you} holds it straight.
+es {me} ata el árbol a una estaca, y {you} lo aguanta recto.
+ca {me} lliga l'arbre a una estaca, i {you} l'aguanta dret.
+act y_snapped
+only green_yard
+tags outside
+w 4
+in world
+tone pressure
+rest 60d
+want 16 : chance
+if day.number>45
+do all.mood-6 all.stress+3
+en One of the trees is found snapped on Monday. Nobody saw anything, and everyone has a name in mind.
+es El lunes uno de los árboles aparece partido. Nadie ha visto nada, y todo el mundo piensa en un nombre.
+ca Dilluns un dels arbres apareix trencat. Ningú no ha vist res, i tothom pensa en un nom.
+act y_first_leaf
+only green_yard
+tags outside good_end
+w 3
+in world
+tone relief
+rest 200d
+want 22 : chance
+if day.number>110
+do all.mood+6 all.stress-4
+en The tree they had given up for dead has leaves.
+es El árbol que daban por muerto tiene hojas.
+ca L'arbre que donaven per mort té fulles.
+act y_training
+only mediators
+tags outside mediation
+w 3
+in world
+tone relief
+rest 90d
+want 26 : chance
+if me.pupil
+pick 4
+do me.empathy+1.5 me.selfcontrol+1 me.confidence+0.8 me.belonging+4
+en {me} takes the course for mediators: to listen first, and not to say who is right.
+es {me} hace el curso de mediación: escuchar primero, y no decir quién tiene razón.
+ca {me} fa el curs de mediació: escoltar primer, i no dir qui té raó.
+act y_mediates
+only mediators
+w 3
+tags mediation calming peer_mediation
+seeing actor insult shout confront
+to pupil
+rest 5d
+if me.empathy>50
+want 0.25*me.empathy+0.15*me.helps-12 : kind
+do sit.tension-16 me.helps+1.5 me.confidence+0.6 you.stress-5 back.trust+6
+en {me} takes {you} aside and asks for the other version too.
+es {me} se lleva a {you} aparte y pide también la otra versión.
+ca {me} s'emporta {you} a part i demana també l'altra versió.
+way
+en {me} asks {you} to say what happened without saying "always" or "never".
+es {me} le pide a {you} que cuente qué ha pasado sin decir «siempre» ni «nunca».
+ca {me} demana a {you} que expliqui què ha passat sense dir «sempre» ni «mai».
+act y_failed_mediation
+only mediators
+tags outside
+w 3
+in world
+tone pressure
+rest 60d
+want 12 : chance
+if me.pupil&me.empathy>45&day.number>20
+pick 1
+do me.stress+8 me.confidence-0.8 me.mood-5
+en The two whom {me} had sat down together leave the room worse than they came in.
+es Los dos que {me} había sentado a hablar salen de la sala peor que entraron.
+ca Els dos que {me} havia assegut a parlar surten de la sala pitjor que no hi han entrat.
+act y_second_teacher
+only two_teachers
+w 2
+tags helped
+in lesson
+by teacher tutor
+to concern
+rest 4d
+want 6+0.08*me.warmth : warm
+do you.stress-6 you.attention+10 back.trust+5 you.confidence+0.6 you.homework+0.6
+en While the other teacher goes on, {me} crouches beside {you} and starts again from the beginning.
+es Mientras el otro docente sigue, {me} se agacha al lado de {you} y vuelve a empezar desde el principio.
+ca Mentre l'altre docent continua, {me} s'ajup al costat de {you} i torna a començar des del principi.
+way
+en With two teachers in the room, {me} has time to ask {you} how {you:he|she} is.
+es Con dos docentes en el aula, {me} tiene tiempo de preguntarle a {you} cómo está.
+ca Amb dos docents a l'aula, {me} té temps de preguntar a {you} com està.
+act y_two_ways
+only two_teachers
+tags outside staff_row
+w 3
+in world
+tone neutral
+rest 60d
+want 18 : chance
+by teacher
+pick 1
+if day.number>8
+do me.stress+6 all.curiosity+0.5
+en {me} and the other teacher explain the same sum in two different ways, and the group votes.
+es {me} y el otro docente explican la misma cuenta de dos maneras, y el grupo vota.
+ca {me} i l'altre docent expliquen el mateix càlcul de dues maneres, i el grup vota.
+act y_one_again
+only two_teachers
+tags outside decision
+w 3
+in world
+tone pressure
+rest 60d
+want 16 : chance
+by head
+pick 1
+if day.number>40
+do me.workload+6 me.stress+6 all.stress+2
+en {me} takes the second teacher away for two weeks to cover sick leave.
+es {me} retira al segundo docente durante dos semanas para cubrir una baja.
+ca {me} retira el segon docent durant dues setmanes per cobrir una baixa.
+act y_photo
+only fifty_years
+tags outside culture
+w 3.5
+in world
+tone relief
+rest 40d
+want 22 : chance
+if me.pupil&me.always_here
+pick 1
+do me.belonging+9 me.mood+9 all.curiosity+0.3
+en In the exhibition of old photographs, {me} finds one of the family as a pupil, in the same chair.
+es En la exposición de fotos antiguas, {me} encuentra a alguien de su familia de estudiante, en la misma silla.
+ca A l'exposició de fotos antigues, {me} troba algú de la seva família d'estudiant, a la mateixa cadira.
+way
+en {me} recognises the concierge in a photograph from 1994, with hair.
+es {me} reconoce a la persona de la conserjería en una foto de 1994, con pelo.
+ca {me} reconeix la persona de la consergeria en una foto de 1994, amb cabells.
+act y_old_pupil
+only fifty_years
+tags outside culture
+w 3
+in world
+tone relief
+rest 50d
+want 20 : chance
+do all.curiosity+0.8 all.mood+4
+en A former pupil who is a nurse now tells the group what year she had to repeat, and why.
+es Una antigua alumna que ahora es enfermera le cuenta al grupo qué curso repitió, y por qué.
+ca Una antiga alumna que ara és infermera explica al grup quin curs va repetir, i per què.
+way
+en A former pupil who drives a bus comes to the group and asks for the class list of 1988. He knows it by heart.
+es Un antiguo alumno que conduce un autobús viene al grupo y pide la lista de clase de 1988. Se la sabe de memoria.
+ca Un antic alumne que condueix un autobús ve al grup i demana la llista de classe del 1988. Se la sap de memòria.
+act y_party
+only fifty_years
+tags outside family_in good_end
+w 4.5
+in world
+tone relief
+rest 200d
+want 28 : chance
+if day.number>125
+do all.belonging+7 all.mood+9 all.stress-6
+en Fifty years: three generations dance in the yard, and the head makes a speech that nobody hears.
+es Cincuenta años: tres generaciones bailan en el patio, y la dirección da un discurso que nadie oye.
+ca Cinquanta anys: tres generacions ballen al pati, i la direcció fa un discurs que ningú no sent.
+act y_who_works
+only fifty_years
+tags outside staff_row
+w 3
+in world
+tone pressure
+rest 60d
+want 14 : chance
+by teacher
+pick 1
+if day.number>40
+do me.workload+9 me.stress+7
+en {me} asks out loud who is going to prepare the fiftieth anniversary, besides the same three as always.
+es {me} pregunta en voz alta quién va a preparar el cincuentenario, además de las tres personas de siempre.
+ca {me} pregunta en veu alta qui prepararà el cinquantenari, a més de les tres persones de sempre.

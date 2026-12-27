@@ -1,0 +1,895 @@
+
+
+look skin
+very fair | muy clara | molt clara
+fair | clara | clara
+olive | aceitunada | bruna clara
+light brown | morena clara | morena clara
+brown | morena | morena
+dark brown | negra | negra
+fair, with rosy cheeks | clara, de mejillas rosadas | clara, de galtes rosades
+golden brown | dorada | daurada
+very dark | negra oscura | negra fosca
+look hair
+blond | rubio | ros
+light brown | castaño claro | castany clar
+brown | castaño | castany
+dark brown | castaño oscuro | castany fosc
+black | negro | negre
+red | pelirrojo | pèl-roig
+ash blond | rubio ceniza | ros cendra
+dark blond | rubio oscuro | ros fosc
+chestnut with red glints | castaño rojizo | castany rogenc
+look curl
+straight | liso | llis
+wavy | ondulado | ondulat
+curly | rizado | arrissat
+tightly curled | muy rizado | molt arrissat
+look eyes
+brown | marrones | marrons
+dark brown | marrón oscuro | marró fosc
+hazel | color miel | color mel
+green | verdes | verds
+blue | azules | blaus
+grey | grises | grisos
+almost black | casi negros | gairebé negres
+grey-green | verde grisáceo | verd grisenc
+light brown with green at the edge | castaños con el borde verde | castanys amb la vora verda
+
+look style
+short | corto | curt = 1 9
+very short at the sides | muy corto por los lados | molt curt pels costats = 0.3 8
+down to the ears | hasta las orejas | fins a les orelles = 1.5 4
+to the shoulders | por los hombros | per les espatlles = 5 0.8
+long and loose | largo y suelto | llarg i deixat anar = 7 0.3
+in a ponytail | en una coleta | en una cua = 7 0.3
+in a plait | en una trenza | en una trena = 3 0.1
+in a bun | en un moño | en un monyo = 2 0.2
+in small plaits | en trencitas | en trenetes = 2 1 curl 3
+in an afro | a lo afro | a l'afro = 1.5 1.5 curl 3
+with a low fade | con degradado bajo | amb degradat baix = 0.1 7
+with a high fade and a fringe | con degradado alto y flequillo | amb degradat alt i serrell = 0.1 6
+with a parting shaved in | con la raya marcada a máquina | amb la ratlla marcada a màquina = 0.1 3
+a mullet | con la nuca larga, estilo mullet | amb el clatell llarg, estil mullet = 0.8 4
+a crew cut | rapado al dos | rapat al dos = 0.1 3
+shaved to nothing | rapado al cero | rapat al zero = 0.05 0.8
+with a mop of curls on top | con los rizos arriba y los lados cortos | amb els rínxols a dalt i els costats curts = 0.3 5 curl 2
+curls down to the shoulders | rizos hasta los hombros | rínxols fins a les espatlles = 5 1.2 curl 2
+long curls held with a clip | rizos largos recogidos con una pinza | rínxols llargs recollits amb una pinça = 4 0.1 curl 2
+a parting in the middle and two curtains | con raya en medio y cortinilla | amb ratlla al mig i cortineta = 1 5
+a straight fringe | con flequillo recto | amb serrell recte = 4 1.5
+a bob | melena corta y recta | cabells curts i rectes = 4 0.2
+in layers | en capas | en capes = 5 0.6
+in a high ponytail, very tight | en una coleta alta y muy tirante | en una cua alta i ben tibant = 4 0.1
+in two plaits | en dos trenzas | en dues trenes = 3 0.1
+in a side plait | en una trenza de lado | en una trena de costat = 1.8 0
+in two buns | en dos moñitos | en dos monyets = 1.4 0
+half up and half down | medio recogido | mig recollit = 4 0.3
+in a bun made with a pencil | en un moño hecho con un lápiz | en un monyo fet amb un llapis = 2.5 0.2
+in a small ponytail at the nape | en una coletita en la nuca | en una cueta al clatell = 0.6 1.5
+so long that it is sat on | tan largo que se sienta encima | tan llarg que s'hi asseu a sobre = 0.8 0
+in cornrows | en trenzas pegadas | en trenes arran = 2 2 curl 2
+in long braids with beads | en trenzas largas con cuentas | en trenes llargues amb granets = 2 0.1 curl 3
+in short twists | en mechones enroscados | en flocs cargolats = 1 1.8 curl 3
+in dreadlocks | con rastas | amb rastes = 0.5 0.9 curl 2
+in a short afro with a fade | afro corto con degradado | afro curt amb degradat = 0.3 2.5 curl 3
+in two puffs | en dos pompones | en dos pompons = 1.5 0 curl 3
+cut at home | cortado en casa | tallat a casa = 1 1.6
+uncombed since Monday | sin peinar desde el lunes | sense pentinar des de dilluns = 1.2 3
+wet, straight from the shower | mojado, recién salido de la ducha | moll, acabat de sortir de la dutxa = 1.5 1.8
+stiff with gel | tieso de gomina | encarcarat de gomina = 0.1 2.5
+growing out, neither short nor long | creciendo, ni corto ni largo | creixent, ni curt ni llarg = 1.5 2
+look mark
+freckles | pecas | pigues
+a small scar on one eyebrow | una cicatriz pequeña en una ceja | una cicatriu petita en una cella
+dimples | hoyuelos | clotets a les galtes
+a mole on the cheek | un lunar en la mejilla | una piga a la galta
+bitten nails | las uñas mordidas | les ungles mossegades
+a birthmark on the arm | una mancha de nacimiento en el brazo | una taca de naixement al braç
+a scar on the chin | una cicatriz en la barbilla | una cicatriu a la barbeta
+a scar on the knee, with its story | una cicatriz en la rodilla, con su historia | una cicatriu al genoll, amb la seva història
+a mark from chickenpox on the forehead | una marca de varicela en la frente | una marca de varicel·la al front
+a mole over the lip | un lunar encima del labio | una piga damunt del llavi
+three moles in a row on the neck | tres lunares en fila en el cuello | tres pigues en fila al coll
+a birthmark on the neck | una mancha de nacimiento en el cuello | una taca de naixement al coll
+a white lock since birth | un mechón blanco de nacimiento | un floc blanc de naixement
+patches of lighter skin on the hands | manchas de piel más clara en las manos | taques de pell més clara a les mans
+one eye of a slightly different colour | un ojo de un color un poco distinto | un ull d'un color una mica diferent
+freckles only in summer | pecas solo en verano | pigues només a l'estiu
+one dimple, on the left | un solo hoyuelo, en la izquierda | un sol clotet, a l'esquerra
+a crooked little finger | un meñique torcido | un dit petit tort
+a chipped tooth | un diente mellado | una dent escantellada
+dark rings under the eyes | ojeras | ulleres sota els ulls
+dry skin on the elbows | la piel de los codos seca | la pell dels colzes seca
+long eyelashes | las pestañas muy largas | les pestanyes molt llargues
+a burn on the forearm, from a pan | una quemadura en el antebrazo, de una sartén | una cremada a l'avantbraç, d'una paella
+hands always cold and red | las manos siempre frías y rojas | les mans sempre fredes i vermelles
+very big hands | las manos muy grandes | les mans molt grosses
+look colour
+black | negro | negre
+white | blanco | blanc
+grey | gris | gris
+navy blue | azul marino | blau marí
+light blue | azul claro | blau cel
+red | rojo | vermell
+green | verde | verd
+yellow | amarillo | groc
+pink | rosa | rosa
+purple | morado | lila
+orange | naranja | taronja
+beige | beis | beix
+burgundy | granate | granat
+mustard | mostaza | mostassa
+khaki | caqui | caqui
+turquoise | turquesa | turquesa
+lilac | malva | malva
+brown | marrón | marró
+mint green | verde menta | verd menta
+coral | coral | corall
+bottle green | verde botella | verd ampolla
+
+look top
+a {c} T-shirt | una camiseta de color {c} | una samarreta de color {c} = 14 40 6 8
+a {c} long-sleeved T-shirt | una camiseta de manga larga de color {c} | una samarreta de màniga llarga de color {c} = 5 22 6 5
+a {c} hoodie | una sudadera con capucha de color {c} | una dessuadora amb caputxa de color {c} = 4 21 6 8
+a {c} sweatshirt | una sudadera de color {c} | una dessuadora de color {c} = 4 20 5 5
+a {c} jumper | un jersey de color {c} | un jersei de color {c} = -5 14 4 3
+a {c} football shirt | una camiseta de fútbol de color {c} | una samarreta de futbol de color {c} = 16 40 1.5 4
+a {c} shirt | una camisa de color {c} | una camisa de color {c} = 10 32 2.5 2
+a {c} strappy top | una camiseta de tirantes de color {c} | una samarreta de tirants de color {c} = 23 40 2 0.3
+an oversized {c} T-shirt | una camiseta enorme de color {c} | una samarreta enorme de color {c} = 15 40 5 6
+a {c} basketball vest | una camiseta de baloncesto de color {c} | una samarreta de bàsquet de color {c} = 18 40 0.8 3
+a cropped {c} T-shirt | una camiseta corta de color {c} | una samarreta curta de color {c} = 17 40 3.5 0.1
+a {c} polo shirt | un polo de color {c} | un polo de color {c} = 15 34 1 2
+a checked {c} flannel shirt | una camisa de franela a cuadros de color {c} | una camisa de franel·la de quadres de color {c} = 6 19 2.5 2.5
+a {c} turtleneck | un jersey de cuello alto de color {c} | un jersei de coll alt de color {c} = -5 12 2 0.8
+a {c} cardigan with big buttons | una rebeca de color {c} con botones grandes | una rebeca de color {c} amb botons grossos = 7 19 2.5 0.2
+a {c} knitted waistcoat over a shirt | un chaleco de punto de color {c} sobre una camisa | una armilla de punt de color {c} damunt d'una camisa = 6 17 1.2 0.6
+a {c} zip-up tracksuit top | una chaqueta de chándal de color {c} | una jaqueta de xandall de color {c} = 6 20 3 6
+a {c} fleece | un forro polar de color {c} | un folre polar de color {c} = -5 12 2.5 3
+a {c} blouse | una blusa de color {c} | una brusa de color {c} = 13 32 2.5 0
+a long {c} tunic | una túnica larga de color {c} | una túnica llarga de color {c} = 9 36 1 0.3
+a {c} T-shirt over a long-sleeved one | una camiseta de color {c} encima de otra de manga larga | una samarreta de color {c} damunt d'una de màniga llarga = 7 18 2 3
+a {c} running T-shirt | una camiseta técnica de color {c} | una samarreta tècnica de color {c} = 15 40 2 4
+a {c} hoodie with the sleeves cut off | una sudadera de color {c} con las mangas cortadas | una dessuadora de color {c} amb les mànigues tallades = 14 26 0.6 1.6
+a {c} dress | un vestido de color {c} | un vestit de color {c} = 19 40 2 0
+look bottom
+jeans | vaqueros | texans = -5 27 8 8
+{c} tracksuit bottoms | pantalones de chándal de color {c} | pantalons de xandall de color {c} = -5 24 5 9
+{c} leggings | mallas de color {c} | malles de color {c} = -5 26 5 0.1
+{c} shorts | pantalones cortos de color {c} | pantalons curts de color {c} = 20 40 4 7
+a {c} skirt | una falda de color {c} | una faldilla de color {c} = 14 40 2.5 0
+{c} trousers | pantalones de color {c} | pantalons de color {c} = -5 30 4 4
+wide-legged jeans | vaqueros anchos | texans amples = -5 28 6 5
+ripped jeans | vaqueros rotos | texans estripats = 9 30 4 3
+black jeans, faded at the knees | vaqueros negros, gastados en las rodillas | texans negres, gastats als genolls = -5 27 4 4
+{c} cargo trousers | pantalones cargo de color {c} | pantalons cargo de color {c} = -5 28 3.5 5
+{c} corduroy trousers | pantalones de pana de color {c} | pantalons de pana de color {c} = -5 16 1.5 1.5
+{c} flared leggings | mallas acampanadas de color {c} | malles acampanades de color {c} = 3 26 3 0
+denim shorts | vaqueros cortos | texans curts = 20 40 4 2
+{c} football shorts | pantalones cortos de fútbol de color {c} | pantalons curts de futbol de color {c} = 18 40 0.6 4
+a pleated {c} skirt with tights | una falda plisada de color {c} con medias | una faldilla prisada de color {c} amb mitges = 4 17 1.6 0
+a long {c} skirt | una falda larga de color {c} | una faldilla llarga de color {c} = 8 40 1.8 0
+{c} dungarees | un peto de color {c} | una granota de color {c} = 8 28 1.3 0.3
+{c} linen trousers | pantalones de lino de color {c} | pantalons de lli de color {c} = 20 40 1.6 0.8
+{c} tracksuit bottoms with three buttons down the side | pantalones de chándal de color {c} con botones a los lados | pantalons de xandall de color {c} amb botons als costats = -5 24 1.5 3
+look coat
+a {c} anorak | un anorak de color {c} | un anorac de color {c} = -5 12 5 5
+a {c} puffer jacket | un plumífero de color {c} | un plomall de color {c} = -5 11 5 5
+a {c} denim jacket | una cazadora vaquera de color {c} | una caçadora texana de color {c} = 11 18 3 2
+a {c} raincoat | un chubasquero de color {c} | un impermeable de color {c} = 9 17 2 2
+a {c} bomber jacket | una cazadora bomber de color {c} | una caçadora bomber de color {c} = 4 15 3 4
+a {c} parka with a fur-edged hood | una parka de color {c} con pelo en la capucha | una parca de color {c} amb pèl a la caputxa = -5 9 3 3
+a {c} quilted gilet | un chaleco acolchado de color {c} | una armilla encoixinada de color {c} = 7 16 2 2.5
+a {c} wool coat | un abrigo de lana de color {c} | un abric de llana de color {c} = -5 11 2 0.6
+an imitation leather jacket | una cazadora de piel sintética | una caçadora de pell sintètica = 6 16 2 1.5
+a {c} windcheater | un cortavientos de color {c} | un paravent de color {c} = 7 17 2 4
+a {c} fluffy jacket | una chaqueta de borreguillo de color {c} | una jaqueta de xai de color {c} = -5 12 3 1
+the {c} anorak of a sports club | el anorak de color {c} de un club | l'anorac de color {c} d'un club = -5 12 1.5 3
+a long {c} padded coat | un plumífero largo de color {c} | un plomall llarg de color {c} = -5 8 3 1.4
+look shoes
+{c} trainers | zapatillas de color {c} | bambes de color {c} = -5 40 8 9
+{c} canvas shoes | zapatillas de lona de color {c} | sabatilles de lona de color {c} = 12 40 3 2
+{c} boots | botas de color {c} | botes de color {c} = -5 13 2.5 1.5
+{c} sandals | sandalias de color {c} | sandàlies de color {c} = 24 40 2 0.5
+{c} high-top trainers | zapatillas altas de color {c} | bambes altes de color {c} = -5 27 4 5
+{c} running shoes | zapatillas de correr de color {c} | sabatilles de córrer de color {c} = -5 40 4 6
+{c} platform trainers | zapatillas de plataforma de color {c} | bambes de plataforma de color {c} = -5 35 3.5 0.1
+{c} skate shoes | zapatillas de patinar de color {c} | sabatilles de patinar de color {c} = 0 40 1.5 3.5
+white trainers, very clean | zapatillas blancas, impecables | bambes blanques, impecables = -5 40 4 5
+white trainers that aren't white any more | zapatillas blancas que ya no lo son | bambes blanques que ja no ho són = -5 40 4 5
+{c} lace-up boots | botas de cordones de color {c} | botes de cordons de color {c} = -5 16 2.5 1
+{c} mountain boots | botas de montaña de color {c} | botes de muntanya de color {c} = -5 12 1 1.5
+{c} moccasins | mocasines de color {c} | mocassins de color {c} = 8 30 1 0.8
+{c} espadrilles | alpargatas de color {c} | espardenyes de color {c} = 21 40 1.2 0.5
+{c} rubber clogs | zuecos de goma de color {c} | esclops de goma de color {c} = 18 40 1.2 1.2
+{c} wellingtons, when it rains and when it doesn't | botas de agua de color {c}, llueva o no | botes d'aigua de color {c}, plogui o no = 3 16 0.6 0.3
+{c} futsal shoes | zapatillas de fútbol sala de color {c} | sabatilles de futbol sala de color {c} = 0 34 0.6 3
+
+look extra
+glasses | gafas | ulleres = 27 24
+small earrings | pendientes pequeños | arracades petites = 55 9
+a thread bracelet | una pulsera de hilo | una polsera de fil = 28 14
+a digital watch | un reloj digital | un rellotge digital = 14 22
+a chain round the neck | una cadena al cuello | una cadena al coll = 15 13
+a cap, which comes off in class | una gorra, que en clase se quita | una gorra, que a classe es treu = 4 20
+a ring | un anillo | un anell = 18 5
+headphones round the neck | auriculares al cuello | auriculars al coll = 12 15
+a hair band round the wrist | una goma del pelo en la muñeca | una goma dels cabells al canell = 30 2
+a hair clip | una pinza en el pelo | una pinça als cabells = 14 0.3
+a hair slide | un pasador en el pelo | una agulla als cabells = 22 1
+a school-trip wristband that has never come off | la pulsera de unas colonias, que no se ha quitado nunca | la polsera d'unes colònies, que no s'ha tret mai = 7 8
+hoop earrings | aros en las orejas | anelles a les orelles = 26 3
+one earring only | un solo pendiente | una sola arracada = 3 7
+a watch that was somebody else's | un reloj que era de otra persona | un rellotge que era d'algú altre = 6 7
+a smart watch | un reloj inteligente | un rellotge intel·ligent = 9 13
+several rings | varios anillos | uns quants anells = 12 4
+a festival wristband | la pulsera de un festival | la polsera d'un festival = 5 5
+a wooden bead bracelet | una pulsera de cuentas de madera | una polsera de granets de fusta = 8 6
+a bracelet with letters | una pulsera con letras | una polsera amb lletres = 15 2
+a half-heart pendant | un colgante de medio corazón | un penjoll de mig cor = 6 1
+a small pendant that is never taken off | un colgante pequeño que no se quita nunca | un penjoll petit que no es treu mai = 12 7
+a key round the neck | una llave colgada del cuello | una clau penjada del coll = 4 5
+a scrunchie | un coletero de tela | una goma de roba = 16 0.3
+a wide hair band | una diadema ancha | una diadema ampla = 7 0.1
+a sports hair band | una cinta de deporte en el pelo | una cinta d'esport als cabells = 5 5
+a bandana | un pañuelo de colores en la cabeza | un mocador de colors al cap = 3 2
+a badge on the jacket | una chapa en la chaqueta | una xapa a la jaqueta = 9 5
+a belt that is too long | un cinturón demasiado largo | un cinturó massa llarg = 3 6
+odd socks, on purpose | calcetines desparejados, a propósito | mitjons desaparellats, expressament = 7 5
+white socks pulled right up | calcetines blancos bien subidos | mitjons blancs ben apujats = 7 12
+socks with a pattern of avocados | calcetines con aguacates | mitjons amb alvocats = 6 4
+a fisherman's hat | un gorro de pescador | un barret de pescador = 3 5
+sunglasses on the head | gafas de sol en la cabeza | ulleres de sol al cap = 7 4
+headphones with ears | cascos con orejitas | auriculars amb orelletes = 5 0.8
+one earphone always in | siempre un auricular puesto | sempre un auricular posat = 10 13
+a bag across the chest | una riñonera cruzada en el pecho | una ronyonera creuada al pit = 4 11
+fabric patches on the jacket | parches de tela en la chaqueta | pedaços de roba a la jaqueta = 4 3
+a knee support, for the match | una rodillera, por el partido | una genollera, pel partit = 2 4
+
+look faith
+a headscarf | un pañuelo en la cabeza | un mocador al cap
+a patka | un patka | un patka
+a small cross on a chain | una cruz pequeña en una cadena | una creu petita en una cadena
+
+look need_catalan
+the Catalan notebook | la libreta de catalán | la llibreta de català
+look need_spanish
+the Spanish notebook | la libreta de castellano | la llibreta de castellà
+look need_english
+the English book | el libro de inglés | el llibre d'anglès
+look need_maths
+a calculator and a ruler | la calculadora y una regla | la calculadora i un regle
+look need_biology
+a lab coat and the biology notebook | la bata y la libreta de biología | la bata i la llibreta de biologia
+look need_physics
+safety goggles and the physics notebook | las gafas de laboratorio y la libreta de física | les ulleres de laboratori i la llibreta de física
+look need_french
+the French book | el libro de francés | el llibre de francès
+look need_german
+the German book | el libro de alemán | el llibre d'alemany
+look need_classics
+a folder with maps and myths | una carpeta con mapas y mitos | una carpeta amb mapes i mites
+look need_latin
+the Latin dictionary | el diccionario de latín | el diccionari de llatí
+look need_enterprise
+the accounts of the class company | las cuentas de la empresa de clase | els comptes de l'empresa de classe
+look need_economy
+the economics folder | la carpeta de economía | la carpeta d'economia
+look need_robotics
+a box with a circuit board | una caja con una placa | una capsa amb una placa
+look need_digital
+the laptop and its charger | el portátil y el cargador | el portàtil i el carregador
+look need_scientific
+a cutting from a newspaper | un recorte de periódico | un retall de diari
+look need_expression
+a sketchbook and charcoal | un cuaderno de bocetos y carboncillo | un quadern d'esbossos i carbonet
+look need_drama
+comfortable clothes and a script | ropa cómoda y un guion | roba còmoda i un guió
+look need_philosophy
+the philosophy notebook | la libreta de filosofía | la llibreta de filosofia
+look need_paths
+the guidance folder | la carpeta de orientación | la carpeta d'orientació
+look need_social
+an atlas | un atlas | un atles
+look need_arts
+a drawing block and coloured pencils | un bloc de dibujo y lápices de colores | un bloc de dibuix i llapis de colors
+look need_music
+a recorder | la flauta | la flauta
+look need_tech
+the workshop folder | la carpeta del taller | la carpeta del taller
+look need_values
+a folder with handouts | una carpeta con fichas | una carpeta amb fitxes
+look need_project
+the project folder | la carpeta del proyecto | la carpeta del projecte
+look need_sport
+trainers, a towel and a clean T-shirt | zapatillas, una toalla y una camiseta limpia | bambes, una tovallola i una samarreta neta
+look snack
+a sandwich wrapped in foil | un bocadillo envuelto en papel de plata | un entrepà embolicat en paper de plata
+a sandwich in a cloth wrap | un bocadillo en un envoltorio de tela | un entrepà en un embolcall de roba
+a piece of fruit | una pieza de fruta | una peça de fruita
+a packet of biscuits | un paquete de galletas | un paquet de galetes
+a pastry from the bakery on the corner | una pasta de la panadería de la esquina | una pasta del forn de la cantonada
+a box of last night's leftovers | un táper con lo que sobró anoche | una carmanyola amb el que va sobrar ahir
+flatbread rolled up with cheese | pan plano enrollado con queso | pa pla enrotllat amb formatge
+rice in a flask | arroz en un termo | arròs en un termos
+half a potato omelette | media tortilla de patatas | mitja truita de patates
+bread with tomato and ham | pan con tomate y jamón | pa amb tomàquet i pernil
+bread with chocolate | pan con chocolate | pa amb xocolata
+a bag of nuts | una bolsa de frutos secos | una bossa de fruita seca
+a cereal bar | una barrita de cereales | una barreta de cereals
+crisps, for sharing and not only for sharing | patatas de bolsa, para compartir y no solo | patates de bossa, per compartir i no només
+dates in a small box | dátiles en una cajita | dàtils en una capseta
+a pasty made at home | una empanadilla hecha en casa | una cresta feta a casa
+cut-up carrots | zanahorias cortadas | pastanagues tallades
+a yoghurt and a spoon from home | un yogur y una cuchara de casa | un iogurt i una cullera de casa
+mandarins, whose smell gives them away | mandarinas, que se huelen de lejos | mandarines, que se senten de lluny
+a corn cake | una arepa | una arepa
+sponge cake wrapped in a napkin | bizcocho envuelto en una servilleta | pa de pessic embolicat en un tovalló
+sunflower seeds | pipas | pipes
+cold pizza | pizza fría | pizza freda
+nothing, and says it isn't hungry time | nada, y dice que no es hora de tener hambre | res, i diu que no és hora de tenir gana
+
+look curio
+a set of keys with too many key rings | unas llaves con demasiados llaveros | unes claus amb massa clauers
+a pencil case with everybody's names on it | un estuche con los nombres de todos | un estoig amb els noms de tothom
+a half-finished book | un libro a medias | un llibre a mitges
+a pack of cards | una baraja | una baralla de cartes
+a rubber ball | una pelota de goma | una pilota de goma
+a photograph, inside the phone cover | una foto, dentro de la funda del móvil | una foto, dins de la funda del mòbil
+lip balm | un bálsamo labial | un bàlsam de llavis
+a small notebook nobody may open | una libreta pequeña que nadie puede abrir | una llibreta petita que ningú no pot obrir
+a hairbrush | un cepillo del pelo | un raspall dels cabells
+plasters | tiritas | tiretes
+a football sticker album | un álbum de cromos | un àlbum de cromos
+a lucky stone | una piedra de la suerte | una pedra de la sort
+a bottle with stickers | una botella con pegatinas | una ampolla amb adhesius
+an umbrella that doesn't open | un paraguas que no se abre | un paraigua que no s'obre
+a transport card with a photo from primary school | la tarjeta del autobús, con una foto de primaria | la targeta del bus, amb una foto de primària
+a marker pen, just in case | un rotulador permanente, por si acaso | un retolador permanent, per si de cas
+a deck of flashcards in two languages | un taco de tarjetas en dos lenguas | un feix de targetes en dues llengües
+an inhaler | un inhalador | un inhalador
+a folded shopping bag, for later | una bolsa de la compra doblada, para luego | una bossa de la compra plegada, per a després
+a list of things to do, from last week | una lista de cosas pendientes, de la semana pasada | una llista de coses pendents, de la setmana passada
+a small screwdriver | un destornillador pequeño | un tornavís petit
+the keys of a home that is no longer theirs | las llaves de una casa que ya no es la suya | les claus d'una casa que ja no és la seva
+a tin of beads | una lata de cuentas de colores | una llauna de granets de colors
+a tennis ball with a face drawn on it | una pelota de tenis con una cara dibujada | una pilota de tennis amb una cara dibuixada
+three pens that don't write | tres bolígrafos que no escriben | tres bolígrafs que no escriuen
+a spare pair of socks | unos calcetines de repuesto | uns mitjons de recanvi
+a harmonica | una armónica | una harmònica
+a paper with a phone number and no name | un papel con un teléfono y sin nombre | un paper amb un telèfon i sense nom
+a ticket from the first time at the cinema | la entrada de la primera vez en el cine | l'entrada de la primera vegada al cinema
+a magnifying glass | una lupa | una lupa
+a perfume sample | una muestra de colonia | una mostra de colònia
+a medal that isn't theirs | una medalla que no es suya | una medalla que no és seva
+a compass that points almost north | una brújula que señala casi al norte | una brúixola que assenyala gairebé el nord
+a pair of dice | un par de dados | un parell de daus
+a small torch | una linterna pequeña | una llanterna petita
+a sewing kit from a hotel | un costurero de hotel | un cosidor d'hotel
+a safety pin on every strap | un imperdible en cada correa | una agulla imperdible a cada corretja
+a guitar pick | una púa de guitarra | una pua de guitarra
+drumsticks | unas baquetas | unes baquetes
+a whistle | un silbato | un xiulet
+a tape measure | una cinta métrica | una cinta mètrica
+a puzzle cube with a corner missing | un cubo de colores al que le falta una esquina | un cub de colors al qual falta una cantonada
+a chess piece: always the same one | una pieza de ajedrez, siempre la misma | una peça d'escacs, sempre la mateixa
+a foreign coin | una moneda extranjera | una moneda estrangera
+sand from a beach in a film canister | arena de una playa en un botecito | sorra d'una platja en un potet
+a dried leaf between two pages | una hoja seca entre dos páginas | una fulla seca entre dues pàgines
+a feather | una pluma de pájaro | una ploma d'ocell
+a baby photograph | una foto de cuando era bebé | una foto de quan era nadó
+a letter still in its envelope | una carta que sigue en su sobre | una carta que encara és al sobre
+a list of films to see | una lista de películas por ver | una llista de pel·lícules per veure
+a notebook full of names for characters | una libreta llena de nombres para personajes | una llibreta plena de noms per a personatges
+a crossword half done | un crucigrama a medias | uns mots encreuats a mitges
+a tiny screwdriver for glasses | un destornillador diminuto para gafas | un tornavís diminut per a ulleres
+a roll of tape that solves everything | un rollo de cinta que lo arregla todo | un rotlle de cinta que ho arregla tot
+glue without its cap | pegamento sin tapón | cola sense tap
+twenty elastic bands | veinte gomas | vint gomes
+a hand cream | una crema de manos | una crema de mans
+a deodorant shared by three people | un desodorante que usan tres personas | un desodorant que fan servir tres persones
+a toothbrush | un cepillo de dientes | un raspall de dents
+a charger that only works held at an angle | un cargador que solo funciona inclinado | un carregador que només funciona inclinat
+a broken earphone, kept just in case | un auricular roto, por si acaso | un auricular trencat, per si de cas
+a library card worn thin | un carné de biblioteca gastadísimo | un carnet de biblioteca gastadíssim
+a season ticket for a third-division team | el abono de un equipo de tercera | l'abonament d'un equip de tercera
+a captain's armband | un brazalete de capitán | un braçalet de capità
+shin pads | unas espinilleras | unes canyelleres
+a swimming cap | un gorro de piscina | un casquet de piscina
+wax for a skateboard | cera para el monopatín | cera per al monopatí
+a bicycle light | una luz de bicicleta | un llum de bicicleta
+a dog lead, without the dog | una correa de perro, sin perro | una corretja de gos, sense gos
+cat hairs on everything | pelos de gato en todo | pèls de gat a tot arreu
+a bag of seeds | una bolsita de semillas | una bosseta de llavors
+an amulet from a grandmother | un amuleto de una abuela | un amulet d'una àvia
+a string of prayer beads | un rosario de cuentas | un rosari de granets
+a recipe written by hand | una receta escrita a mano | una recepta escrita a mà
+a spice in a twist of paper | una especia en un papelito doblado | una espècia en un paperet plegat
+chopsticks in their case | unos palillos en su estuche | uns bastonets al seu estoig
+an unopened packet of tissues, always | un paquete de pañuelos sin abrir, siempre | un paquet de mocadors sense obrir, sempre
+a sticker sheet for whoever deserves one | una hoja de pegatinas para quien se la merezca | un full d'adhesius per a qui se'l mereixi
+washi tape in seven colours | cinta decorativa de siete colores | cinta decorativa de set colors
+fifteen highlighters | quince subrayadores | quinze retoladors fluorescents
+one pencil three centimetres long | un lápiz de tres centímetros | un llapis de tres centímetres
+a fountain pen that leaks | una pluma que pierde tinta | una ploma que perd tinta
+a timetable from two years ago | el horario de hace dos cursos | l'horari de fa dos cursos
+a note from home, not handed in | una nota de casa, sin entregar | una nota de casa, sense lliurar
+an old exam folded in eight | un examen antiguo doblado en ocho | un examen antic plegat en vuit
+a crumpled permission slip | una autorización arrugada | una autorització arrugada
+a locker key that fits no locker | la llave de una taquilla que no existe | la clau d'una taquilla que no existeix
+a mug wrapped in a scarf | una taza envuelta en una bufanda | una tassa embolicada en una bufanda
+a baby's sock that nobody knows how it got there | un calcetín de bebé, que nadie sabe cómo llegó | un mitjó de nadó, que ningú sap com hi va arribar
+the instructions of something thrown away | las instrucciones de algo que ya se tiró | les instruccions d'una cosa que ja es va llençar
+a travel chess set | un ajedrez de viaje | uns escacs de viatge
+a wool ball and two needles | un ovillo y dos agujas | un cabdell i dues agulles
+look phone
+the phone, switched off | el móvil, apagado | el mòbil, apagat
+the phone, switched on | el móvil, encendido | el mòbil, encès
+the phone, with a cracked screen | el móvil, con la pantalla rota | el mòbil, amb la pantalla trencada
+the phone, at four per cent | el móvil, al cuatro por ciento | el mòbil, al quatre per cent
+an old phone with buttons | un móvil viejo de teclas | un mòbil vell de tecles
+the phone, face down | el móvil, boca abajo | el mòbil, de cap per avall
+
+look face
+oval | ovalada | ovalada = 5 4
+round | redonda | rodona = 4 3
+square | cuadrada | quadrada = 1.5 4
+long | alargada | allargada = 3 3
+wide at the cheekbones | ancha de pómulos | ampla de pòmuls = 3 2.5
+with a pointed chin | de barbilla fina | de barbeta fina = 3 1.5
+heart-shaped | en forma de corazón | en forma de cor = 3 1.5
+thin | fina | prima = 3 3
+broad, with a strong jaw | ancha, de mandíbula marcada | ampla, de mandíbula marcada = 1 3
+still a child's | todavía infantil | encara infantil = 2 3
+older than its years | que aparenta más años | que aparenta més anys = 1.5 1.5
+look nose
+small | pequeña | petit = 4 3
+straight | recta | recte = 5 5
+broad | ancha | ample = 3 3.5
+curved | aguileña | aquilí = 2 3
+turned up | respingona | arromangat = 2.5 1.5
+long | larga | llarg = 2 3
+snub | chata | xato = 2 2
+with a bump halfway | con un bultito a media altura | amb un gep a mig camí = 1.6 2.2
+a little crooked, from a ball | un poco torcida, por un balonazo | una mica tort, per una pilotada = 0.5 1.4
+with a wide bridge | de puente ancho | de pont ample = 2 2.2
+fine and pointed | fina y puntiaguda | fi i punxegut = 2 1.5
+look brows
+thin | finas | fines = 5 1.5
+thick | pobladas | gruixudes = 3 6
+arched | arqueadas | arquejades = 4 1.5
+straight | rectas | rectes = 3 4
+nearly joined | casi juntas | gairebé juntes = 0.6 1.5
+very fair, hardly seen | muy claras, casi no se ven | molt clares, gairebé no es veuen = 1.2 1.2
+always a little raised | siempre un poco levantadas | sempre una mica aixecades = 1.5 1.5
+one higher than the other | una más alta que la otra | una de més alta que l'altra = 1 1
+drawn with a pencil | repasadas con lápiz | repassades amb llapis = 2.5 0.1
+that meet when thinking | que se juntan al pensar | que s'ajunten en pensar = 1.5 2.5
+look mouth
+a small mouth | la boca pequeña | la boca petita = 4 3
+a wide mouth | la boca grande | la boca gran = 3 3
+full lips | los labios gruesos | els llavis gruixuts = 4 3
+thin lips | los labios finos | els llavis prims = 3 4
+a gap between the front teeth | los dientes de delante separados | les dents del davant separades = 1.2 1.2
+ears that stick out | las orejas salidas | les orelles sortides = 1 1.8
+very white teeth | los dientes muy blancos | les dents molt blanques = 2 2
+crooked lower teeth | los dientes de abajo torcidos | les dents de baix tortes = 1.8 2
+prominent canines | los colmillos salidos | els ullals sortits = 1 1
+the corners of the mouth turned up | las comisuras hacia arriba | les comissures cap amunt = 2 1.5
+the corners of the mouth turned down | las comisuras hacia abajo | les comissures cap avall = 1.5 1.5
+chapped lips | los labios cortados | els llavis tallats = 2 2.5
+a smile that goes to one side | una sonrisa que se va hacia un lado | un somriure que se'n va cap a un costat = 2 2
+
+look build
+very slight | muy delgada | molt prima
+slim | delgada | prima
+average | mediana | mitjana
+sturdy | fuerte | forta
+heavy | corpulenta | corpulenta
+look voice
+high | aguda | aguda = 4 1.5
+soft | suave | suau = 4 2.5
+clear | clara | clara = 4 3
+hoarse | ronca | ronca = 2 2.5
+deep | grave | greu = 1 4
+loud, heard from the corridor | fuerte, se oye desde el pasillo | forta, se sent des del passadís = 2.5 3
+nasal | nasal | nasal = 1 1.5
+slow and even | lenta y pareja | lenta i pareja = 2 2.5
+fast, swallowing the ends of words | rápida, comiéndose los finales | ràpida, menjant-se els finals = 3 3
+sing-song | cantarina | cantarella = 2.5 1
+so low that people ask twice | tan baja que se la hacen repetir | tan baixa que l'hi fan repetir = 3 2
+warm | cálida | càlida = 2.5 2
+broken in the middle of sentences | con gallos a media frase | amb galls a mitja frase = 0 1.5
+with a slight stammer when nervous | con un ligero tartamudeo si hay nervios | amb un lleuger quequeig si hi ha nervis = 0.8 1.4
+with a strong laugh in it | que siempre parece a punto de reír | que sempre sembla a punt de riure = 2 2
+dry | seca | seca = 1 2
+look walk
+fast, as if late | deprisa, como si llegara tarde | de pressa, com si fes tard
+dragging the feet | arrastrando los pies | arrossegant els peus
+on tiptoe | de puntillas | de puntetes
+with the hands in the pockets | con las manos en los bolsillos | amb les mans a les butxaques
+very straight | con la espalda muy recta | amb l'esquena molt recta
+looking at the ground | mirando al suelo | mirant a terra
+with long strides | a zancadas | a gambades
+close to the wall | pegándose a la pared | enganxant-se a la paret
+swaying a little | balanceándose un poco | gronxant-se una mica
+with small quick steps | a pasitos rápidos | amb passes curtes i ràpides
+hopping over the lines of the tiles | sin pisar las rayas de las baldosas | sense trepitjar les ratlles de les rajoles
+with the rucksack on one shoulder | con la mochila en un solo hombro | amb la motxilla en una sola espatlla
+hugging a folder | abrazando una carpeta | abraçant una carpeta
+as if bouncing a ball | como si botara una pelota | com si botés una pilota
+half a step behind the others | medio paso por detrás de los demás | mig pas darrere dels altres
+always in the middle of the corridor | siempre por el medio del pasillo | sempre pel mig del passadís
+turning round to talk | girándose para hablar | girant-se per parlar
+with heavy steps, heard from far off | con pasos pesados, que se oyen de lejos | amb passes pesants, que se senten de lluny
+without a sound | sin hacer ruido | sense fer soroll
+running even when there is no need | corriendo aunque no haga falta | corrent encara que no calgui
+with the shoulders up | con los hombros encogidos | amb les espatlles arronsades
+touching the wall with one finger | tocando la pared con un dedo | tocant la paret amb un dit
+with the feet turned outwards | con los pies hacia fuera | amb els peus cap enfora
+slowly, looking at everything | despacio, mirándolo todo | a poc a poc, mirant-s'ho tot
+with a slight limp when tired | cojeando un poco si hay cansancio | coixejant una mica si hi ha cansament
+arm in arm with somebody | del brazo de alguien | de bracet d'algú
+look gesture
+spins the pen between the fingers | hace girar el bolígrafo entre los dedos | fa girar el bolígraf entre els dits
+pushes the hair behind the ear | se pone el pelo detrás de la oreja | es posa els cabells darrere l'orella
+talks with the hands | habla con las manos | parla amb les mans
+covers the mouth when laughing | se tapa la boca al reír | es tapa la boca quan riu
+bites the lower lip | se muerde el labio | es mossega el llavi
+cracks the knuckles | se hace crujir los dedos | fa petar els dits
+swings one leg | balancea una pierna | gronxa una cama
+hums without noticing | tararea sin darse cuenta | taral·leja sense adonar-se'n
+rubs one eye | se frota un ojo | es frega un ull
+rests the chin on both hands | apoya la barbilla en las dos manos | recolza la barbeta a les dues mans
+pulls the sleeves down over the hands | se estira las mangas hasta tapar las manos | s'estira les mànigues fins a tapar les mans
+looks at people straight in the eye | mira a los ojos | mira als ulls
+looks to one side when talking | mira hacia un lado al hablar | mira cap a un costat quan parla
+clicks the tongue | chasquea la lengua | fa petar la llengua
+touches the nape of the neck | se toca la nuca | es toca el clatell
+taps on the table | tamborilea en la mesa | tamborina a la taula
+folds small papers | dobla papelitos | plega paperets
+sits on one foot | se sienta sobre un pie | seu damunt d'un peu
+twists a lock of hair | se enrosca un mechón | es cargola un floc de cabells
+plays with the zip | juega con la cremallera | juga amb la cremallera
+chews the cap of the pen | muerde el capuchón del boli | mossega el caputxó del boli
+chews the string of the hood | muerde el cordón de la capucha | mossega el cordó de la caputxa
+rocks on the chair | se balancea en la silla | es gronxa a la cadira
+raises one eyebrow | levanta una ceja | aixeca una cella
+wrinkles the nose | arruga la nariz | arrufa el nas
+blows the fringe out of the eyes | se sopla el flequillo | es bufa el serrell
+drums with two pens | hace batería con dos bolis | fa bateria amb dos bolis
+counts on the fingers | cuenta con los dedos | compta amb els dits
+points with the chin | señala con la barbilla | assenyala amb la barbeta
+shrugs before answering | se encoge de hombros antes de contestar | arronsa les espatlles abans de contestar
+opens the eyes wide when listening | abre mucho los ojos al escuchar | obre molt els ulls en escoltar
+nods too much | asiente demasiado | fa que sí massa vegades
+folds the arms | se cruza de brazos | plega els braços
+scratches the back of the ear | se rasca detrás de la oreja | es grata darrere l'orella
+bites the nails and then hides them | se muerde las uñas y luego las esconde | es mossega les ungles i després les amaga
+adjusts the glasses, or where they would be | se ajusta las gafas, o donde estarían | s'ajusta les ulleres, o on serien
+turns a ring round and round | da vueltas a un anillo | fa voltar un anell
+wraps up in the coat even indoors | se envuelve en el abrigo también dentro | s'embolica amb l'abric també a dins
+draws on the condensation of the window | dibuja en el vaho de la ventana | dibuixa al baf de la finestra
+makes little sounds instead of answering | contesta con ruiditos | contesta amb sorollets
+touches people's arm when talking | toca el brazo de la gente al hablar | toca el braç de la gent quan parla
+steps back when somebody comes close | da un paso atrás si alguien se acerca | fa un pas enrere si algú s'acosta
+yawns with the mouth closed | bosteza con la boca cerrada | badalla amb la boca tancada
+looks at the clock | mira el reloj | mira el rellotge
+tidies what is on the table | ordena lo que hay en la mesa | endreça el que hi ha a taula
+whispers what is being written | susurra lo que va escribiendo | xiuxiueja el que va escrivint
+sits with one leg folded under | se sienta con una pierna doblada | seu amb una cama plegada
+stretches like a cat | se estira como un gato | s'estira com un gat
+
+look acne
+some spots on the forehead | algunos granos en la frente | alguns grans al front
+spots on the cheeks | granos en las mejillas | grans a les galtes
+one spot on the chin | un grano en la barbilla | un gra a la barbeta
+spots all over the cheeks and the forehead | granos por las mejillas y la frente | grans per les galtes i el front
+marks of spots that have gone | marcas de granos que ya no están | marques de grans que ja no hi són
+a plaster over a spot | una tirita encima de un grano | una tireta damunt d'un gra
+
+look beard
+a first shadow of a moustache | una primera sombra de bigote | una primera ombra de bigoti = 13 16 5
+four hairs on the chin | cuatro pelos en la barbilla | quatre pèls a la barbeta = 14 18 2
+a short beard | barba corta | barba curta = 21 70 5
+a full beard | barba poblada | barba espessa = 24 70 2
+a goatee | perilla | bigoti i perilla = 30 70 1
+a moustache | bigote | bigoti = 35 70 0.7
+two days' stubble | barba de dos días | barba de dos dies = 20 60 3
+clean-shaven | la cara afeitada | la cara afaitada = 18 70 6
+fine fluff on the cheeks | pelusa en las mejillas | borrissol a les galtes = 13 16 4
+sideburns that have just come out | unas patillas recién salidas | unes patilles acabades de sortir = 14 18 3
+a moustache shaved badly | un bigote mal afeitado | un bigoti mal afaitat = 14 18 1.6
+a beard with grey in it | una barba con canas | una barba amb cabells blancs = 42 70 3
+long sideburns | patillas largas | patilles llargues = 24 70 0.6
+a very carefully trimmed beard | una barba muy recortada | una barba molt retallada = 22 60 3
+
+look adult_style
+short | corto | curt = 3 9
+down to the chin | hasta la barbilla | fins a la barbeta = 5 0.3
+to the shoulders | por los hombros | per les espatlles = 6 0.5
+long and loose | largo y suelto | llarg i deixat anar = 4 0.2
+in a ponytail | en una coleta | en una cua = 4 0.6
+in a bun held with a pencil | en un moño sujeto con un lápiz | en un monyo subjectat amb un llapis = 2 0.1
+shaved | rapado | rapat = 0.2 3
+thin on top | con entradas | amb entrades = 0 3 40
+hardly any | casi sin pelo | gairebé sense cabells = 0 2 45
+in a plait | en una trenza | en una trena = 1.5 0.1
+very short, almost a boy's | muy corto, a lo garçon | molt curt, a l'estil garçon = 2.5 0
+curly and loose | rizado y suelto | arrissat i deixat anar = 3 0.6
+in a low bun | en un moño bajo | en un monyo baix = 2.5 0.1
+combed back | peinado hacia atrás | pentinat enrere = 0.8 3
+with a side parting | con raya a un lado | amb ratlla a un costat = 1.5 4
+always a bit ruffled | siempre algo revuelto | sempre una mica esbullat = 2 3
+in a small ponytail | en una coletita | en una cueta = 0.4 1
+in a headband | con una cinta | amb una cinta = 1.6 0
+in dreadlocks | con rastas | amb rastes = 0.3 0.4
+dyed so that nobody notices | teñido para que no se note | tenyit perquè no es noti = 3 0.6 38
+look grey
+a few grey hairs | algunas canas | alguns cabells blancs = 32
+grey hair at the temples | canas en las sienes | cabells blancs als polsos = 40
+mostly grey hair | el pelo casi todo gris | els cabells gairebé tots grisos = 50
+white hair | el pelo blanco | els cabells blancs = 57
+look dye
+blue | azul | blau
+red | rojo | vermell
+green | verde | verd
+pink | rosa | rosa
+purple | morado | lila
+bleached blond | decolorado | descolorit
+with blond streaks | con mechas rubias | amb metxes rosses
+with two coloured strands in front | con dos mechones de color delante | amb dos flocs de color al davant
+copper | cobrizo | coure
+with the tips in blue | con las puntas azules | amb les puntes blaves
+with the tips in pink | con las puntas rosas | amb les puntes roses
+jet black | negro azabache | negre atzabeja
+half of one colour and half of another | mitad de un color y mitad de otro | meitat d'un color i meitat d'un altre
+silver | plateado | platejat
+orange, by mistake | naranja, por accidente | taronja, per accident
+burgundy | granate | granat
+with one lock bleached | con un mechón decolorado | amb un floc descolorit
+look frame
+with a thin metal frame | de montura metálica fina | de muntura metàl·lica fina
+with a black frame | de pasta negra | de pasta negra
+with a transparent frame | de montura transparente | de muntura transparent
+round | redondas | rodones
+with a tortoiseshell frame | de carey | de carei
+with a red frame | rojas | vermelles
+with a blue frame | azules | blaves
+mended with tape at the hinge | arregladas con cinta en la patilla | arreglades amb cinta a la vareta
+too big | que le van grandes | que li van grosses
+gold, square | doradas y cuadradas | daurades i quadrades
+with a thick white frame | de pasta blanca gruesa | de pasta blanca gruixuda
+without a frame | al aire | a l'aire
+with a purple frame | moradas | liles
+green, chosen in five minutes | verdes, elegidas en cinco minutos | verdes, triades en cinc minuts
+with last year's lenses | con los cristales del año pasado | amb els vidres de l'any passat
+with a cord | con cordón | amb cordó
+always smeared | siempre con huellas | sempre amb ditades
+for sport, with an elastic band | de deporte, con goma | d'esport, amb goma
+
+look aid
+a hearing aid behind the ear | un audífono detrás de la oreja | un audiòfon darrere l'orella = 4
+a glucose sensor on the arm | un sensor de glucosa en el brazo | un sensor de glucosa al braç = 4
+special insoles | plantillas especiales | plantilles especials = 25
+a wrist support | una muñequera | una canellera = 12
+a cochlear implant | un implante coclear | un implant coclear = 1.5
+a wheelchair | una silla de ruedas | una cadira de rodes = 1.6
+a crutch, some weeks | una muleta, algunas semanas | una crossa, algunes setmanes = 5
+an insulin pump on the belt | una bomba de insulina en el cinturón | una bomba d'insulina al cinturó = 2
+a medical alert bracelet | una pulsera de alerta médica | una polsera d'alerta mèdica = 7
+a splint on one leg | una férula en una pierna | una fèrula en una cama = 2
+an eye patch, until summer | un parche en un ojo, hasta el verano | un pegat en un ull, fins a l'estiu = 1.5
+ear defenders, when there is too much noise | cascos contra el ruido, cuando hay demasiado | cascos contra el soroll, quan n'hi ha massa = 6
+a back brace under the clothes | un corsé bajo la ropa | una cotilla sota la roba = 5
+a prosthetic hand | una mano ortopédica | una mà ortopèdica = 0.4
+tinted glasses for reading | gafas de color para leer | ulleres de color per llegir = 4
+look touch
+a line round the eyes | una raya en los ojos | una ratlla als ulls = 24 1.5
+nails painted black | las uñas pintadas de negro | les ungles pintades de negre = 8 3
+nails painted a different colour each | cada uña pintada de un color | cada ungla pintada d'un color = 9 0.5
+lip gloss | brillo de labios | brillantor de llavis = 20 0.5
+a drawing in pen on the hand | un dibujo a bolígrafo en la mano | un dibuix a bolígraf a la mà = 12 10
+a ring in the nose | un aro en la nariz | una arracada al nas = 6 2
+several rings in one ear | varios aros en una oreja | diverses arracades en una orella = 12 5
+a shaved line in the eyebrow | una raya afeitada en la ceja | una ratlla afaitada a la cella = 0.5 7
+red lipstick | los labios rojos | els llavis vermells = 6 0.2
+long false nails | uñas postizas largas | ungles postisses llargues = 9 0.1
+nails bitten and painted | las uñas mordidas y pintadas | les ungles mossegades i pintades = 7 1
+glitter on the eyelids | purpurina en los párpados | purpurina a les parpelles = 5 0.4
+freckles drawn on | pecas dibujadas | pigues dibuixades = 5 0.1
+a henna drawing on the hands | un dibujo de henna en las manos | un dibuix d'henna a les mans = 4 0.2
+a temporary tattoo, half gone | un tatuaje de calcomanía, medio borrado | un tatuatge de calcomania, mig esborrat = 5 6
+too much cologne | demasiada colonia | massa colònia = 7 16
+a stud in the eyebrow | un piercing en la ceja | un pírcing a la cella = 2 2
+a stud beside the lip | un piercing junto al labio | un pírcing vora el llavi = 2.5 1
+a cream that leaves the face white in summer | una crema que en verano deja la cara blanca | una crema que a l'estiu deixa la cara blanca = 4 4
+the homework written on the wrist | los deberes apuntados en la muñeca | els deures apuntats al canell = 9 9
+paint under the nails | pintura debajo de las uñas | pintura sota les ungles = 5 4
+engine grease that won't come off | grasa de motor que no sale | greix de motor que no se'n va = 1 3
+
+look pattern
+- | - | - = 30 0
+with a logo on the chest | con un logotipo en el pecho | amb un logotip al pit = 7 0
+striped | a rayas | a ratlles = 5 0
+with some letters across the back | con unas letras en la espalda | amb unes lletres a l'esquena = 4 0
+with a drawing of a planet | con un dibujo de un planeta | amb un dibuix d'un planeta = 2 0
+with a cartoon character | con un personaje de dibujos | amb un personatge de dibuixos = 3 0
+with the name of a band | con el nombre de un grupo de música | amb el nom d'un grup de música = 3 0
+tie-dyed | con aguas de colores | amb aigües de colors = 1.5 0
+from a fun run | de una carrera popular | d'una cursa popular = 2 1
+with a big number on the back | con un número grande en la espalda | amb un número gros a l'esquena = 3 0
+checked | a cuadros | de quadres = 3 0
+with small flowers | de florecitas | de floretes = 2 0
+with a joke that nobody has read | con un chiste que nadie ha leído | amb un acudit que ningú no ha llegit = 2 0
+with the shield of a team | con el escudo de un equipo | amb l'escut d'un equip = 3 0
+in two colours | de dos colores | de dos colors = 4 0
+with a tour's dates on the back | con las fechas de una gira en la espalda | amb les dates d'una gira a l'esquena = 1.5 0
+from a summer camp | de un campamento | d'un campament = 2 1
+from a shop that closed | de una tienda que cerró | d'una botiga que va tancar = 1 1.5
+with a wolf | con un lobo | amb un llop = 1.5 0
+with a map | con un mapa | amb un mapa = 1 0
+in camouflage | de camuflaje | de camuflatge = 2 0
+with drawings done by hand | con dibujos hechos a mano | amb dibuixos fets a mà = 1 0.5
+with a word in a language nobody there speaks | con una palabra en una lengua que allí nadie habla | amb una paraula en una llengua que allà ningú no parla = 1.5 0
+look state
+- | - | - = 40 0
+faded by washing | con el color comido por los lavados | amb el color menjat per les rentades = 5 5
+two sizes too big | de dos tallas más | de dues talles més = 7 2
+a little short | de una talla menos | d'una talla menys = 3 4
+that belonged to somebody older at home | de alguien mayor de casa | d'algú més gran de casa = 3 7
+worn for the first time this week | de estreno | d'estrena = 6 -4
+with a patch | con un parche | amb un pedaç = 1 2
+with the sleeves rolled up | con las mangas subidas | amb les mànigues pujades = 4 0
+with a stain that won't come out | con una mancha que no se va | amb una taca que no se'n va = 3 2
+ironed with great care | con la raya de la plancha | amb la ratlla de la planxa = 3 0
+badly creased | con muchas arrugas | amb moltes arrugues = 4 0
+with a mended elbow | con un codo zurcido | amb un colze sargit = 1 2
+with the label sticking out | con la etiqueta fuera | amb l'etiqueta a fora = 2 0
+with one button different | con un botón distinto | amb un botó diferent = 1.5 1.5
+inside out, unknowingly | del revés, sin saberlo | del revés, sense saber-ho = 0.6 0
+smelling of clean washing | con olor a ropa limpia | amb olor de roba neta = 4 0
+smelling of fried food | con olor a fritura | amb olor de fregit = 1.5 1
+covered in dog hairs | con pelos de perro | amb pèls de gos = 2 0
+bought second-hand | de segunda mano | de segona mà = 3 3
+borrowed from a friend | que es de una amistad | que és d'una amistat = 2 0.5
+with thread pulled out | con un hilo suelto | amb un fil estirat = 2 1.5
+look warm
+a {c} scarf | una bufanda de color {c} | una bufanda de color {c}
+a {c} woolly hat | un gorro de lana de color {c} | un gorro de llana de color {c}
+fingerless gloves | mitones | mitenes
+a scarf knitted at home | una bufanda tejida en casa | una bufanda teixida a casa
+a neck warmer | una braga de cuello | un tapaboques
+a {c} woollen headband | una cinta de lana de color {c} | una cinta de llana de color {c}
+{c} gloves, one of them lost by February | guantes de color {c}, uno perdido en febrero | guants de color {c}, un de perdut al febrer
+a {c} hat with a pompom | un gorro de color {c} con pompón | un gorro de color {c} amb pompó
+a very long {c} scarf | una bufanda larguísima de color {c} | una bufanda llarguíssima de color {c}
+a {c} balaclava, to the eyes | un pasamontañas de color {c}, hasta los ojos | un passamuntanyes de color {c}, fins als ulls
+the scarf of a football team | la bufanda de un equipo | la bufanda d'un equip
+ear muffs | orejeras | orelleres
+a big {c} shawl | un pañuelo grande de color {c} | un mocador gros de color {c}
+two pairs of socks | dos pares de calcetines | dos parells de mitjons
+look pack
+a {c} rucksack | una mochila de color {c} | una motxilla de color {c} = 8 8
+a {c} rucksack with badges | una mochila de color {c} con chapas | una motxilla de color {c} amb xapes = 5 2
+a {c} rucksack with one broken strap | una mochila de color {c} con un tirante roto | una motxilla de color {c} amb un tirant trencat = 2 3
+a sports bag used as a school bag | una bolsa de deporte que hace de mochila | una bossa d'esport que fa de motxilla = 1 3
+a cloth bag with a slogan | una bolsa de tela con un lema | una bossa de roba amb un lema = 4 0.5
+a {c} rucksack from primary school | una mochila de color {c}, de cuando iba a primaria | una motxilla de color {c}, de quan anava a primària = 2 2
+a {c} rucksack signed by everybody | una mochila de color {c}, firmada por todo el mundo | una motxilla de color {c}, signada per tothom = 2 2
+a rucksack with wheels | una mochila con ruedas | una motxilla amb rodes = 1 0.6
+a very small {c} rucksack in which nothing fits | una mochila mínima de color {c}, donde no cabe nada | una motxilla mínima de color {c}, on no hi cap res = 4 0.8
+an enormous {c} mountain rucksack | una mochila de montaña enorme de color {c} | una motxilla de muntanya enorme de color {c} = 1.5 2.5
+a {c} drawstring bag | una bolsa de cuerdas de color {c} | una bossa de cordes de color {c} = 2 4
+a {c} shoulder bag | una bandolera de color {c} | una bandolera de color {c} = 4 3
+a {c} rucksack covered in key rings | una mochila de color {c} llena de llaveros | una motxilla de color {c} plena de clauers = 5 1.5
+a {c} rucksack drawn on with correction fluid | una mochila de color {c} pintada con típex | una motxilla de color {c} pintada amb típex = 2 2.5
+a {c} rucksack mended with a safety pin | una mochila de color {c} arreglada con un imperdible | una motxilla de color {c} arreglada amb una imperdible = 1.5 1.8
+a new {c} rucksack | una mochila de color {c}, nueva | una motxilla de color {c}, nova = 3 3
+a cousin's old {c} rucksack | una mochila de color {c} que era de un primo | una motxilla de color {c} que era d'un cosí = 2 3
+a {c} tote bag, always too full | un bolso de tela de color {c}, siempre demasiado lleno | una bossa de roba de color {c}, sempre massa plena = 4 0.3
+a folder and nothing else | una carpeta y nada más | una carpeta i res més = 1 2
+a supermarket bag, some days | una bolsa del súper, algunos días | una bossa del súper, alguns dies = 0.6 1
+a rucksack with a skateboard strapped on | una mochila con un monopatín atado | una motxilla amb un monopatí lligat = 0.5 2
+look adult_top
+a {c} jumper | un jersey de color {c} | un jersei de color {c} = -5 16 6 6
+a {c} short-sleeved shirt | una camisa de manga corta de color {c} | una camisa de màniga curta de color {c} = 17 40 5 6
+a {c} shirt | una camisa de color {c} | una camisa de color {c} = 8 26 5 8
+a {c} T-shirt | una camiseta de color {c} | una samarreta de color {c} = 16 40 6 6
+a {c} cardigan | una chaqueta de punto de color {c} | una jaqueta de punt de color {c} = 6 19 6 2
+a {c} dress | un vestido de color {c} | un vestit de color {c} = 15 40 4 0
+a {c} polo shirt | un polo de color {c} | un polo de color {c} = 15 36 1 5
+a {c} fleece | un forro polar de color {c} | un folre polar de color {c} = -5 13 3 4
+a {c} linen shirt | una camisa de lino de color {c} | una camisa de lli de color {c} = 18 40 3 3
+a {c} turtleneck | un jersey de cuello alto de color {c} | un jersei de coll alt de color {c} = -5 12 4 2.5
+a {c} blouse | una blusa de color {c} | una brusa de color {c} = 13 34 6 0
+a checked {c} shirt | una camisa de cuadros de color {c} | una camisa de quadres de color {c} = 6 22 2 5
+a {c} sweatshirt from a trade union | una sudadera de color {c} de un sindicato | una dessuadora de color {c} d'un sindicat = 5 18 1 1
+a {c} tracksuit top | una chaqueta de chándal de color {c} | una jaqueta de xandall de color {c} = 5 20 1 2
+a {c} jacket over a T-shirt | una americana de color {c} sobre una camiseta | una americana de color {c} damunt d'una samarreta = 9 24 2.5 3
+a {c} jumper knitted at home | un jersey de color {c} tejido en casa | un jersei de color {c} teixit a casa = -5 14 1.5 0.4
+a T-shirt from a graduation of years ago | una camiseta de una graduación de hace años | una samarreta d'una graduació de fa anys = 17 40 1 1.5
+a white coat, always chalky | una bata blanca, siempre con tiza | una bata blanca, sempre amb guix = 5 25 0.8 0.8
+look adult_bottom
+jeans | vaqueros | texans = -5 32 8 9
+{c} trousers | pantalones de color {c} | pantalons de color {c} = -5 40 6 8
+{c} corduroy trousers | pantalones de pana de color {c} | pantalons de pana de color {c} = -5 14 1.5 3
+a long {c} skirt | una falda larga de color {c} | una faldilla llarga de color {c} = 10 40 3 0
+{c} linen trousers | pantalones de lino de color {c} | pantalons de lli de color {c} = 19 40 3 2.5
+black jeans | vaqueros negros | texans negres = -5 30 4 5
+{c} cargo trousers | pantalones cargo de color {c} | pantalons cargo de color {c} = -5 30 1 2.5
+{c} tracksuit bottoms | pantalones de chándal de color {c} | pantalons de xandall de color {c} = -5 30 1 1.5
+wide {c} trousers | pantalones anchos de color {c} | pantalons amples de color {c} = 3 36 4 0.8
+a {c} knee-length skirt | una falda de color {c} por la rodilla | una faldilla de color {c} fins al genoll = 13 36 2 0
+{c} bermudas | bermudas de color {c} | bermudes de color {c} = 25 40 0.6 2.5
+look adult_coat
+a {c} coat | un abrigo de color {c} | un abric de color {c} = -5 13 6 5
+a {c} jacket | una chaqueta de color {c} | una jaqueta de color {c} = 8 18 5 5
+a {c} raincoat | un impermeable de color {c} | un impermeable de color {c} = 8 17 3 3
+a motorbike jacket | una chaqueta de moto | una jaqueta de moto = -5 17 1 2
+a {c} puffer jacket | un plumífero de color {c} | un plomall de color {c} = -5 10 4 4
+a {c} parka | una parka de color {c} | una parca de color {c} = -5 12 3 4
+a leather jacket older than the pupils | una cazadora de cuero más vieja que los alumnos | una caçadora de cuir més vella que els alumnes = 6 16 1.2 2.5
+a {c} trench coat | una gabardina de color {c} | una gavardina de color {c} = 9 18 2.5 1.2
+a {c} quilted gilet | un chaleco acolchado de color {c} | una armilla encoixinada de color {c} = 8 17 1.5 2.5
+a {c} cycling jacket | una chaqueta de ciclista de color {c} | una jaqueta de ciclista de color {c} = 3 17 1 2
+look adult_shoes
+{c} trainers | zapatillas de color {c} | bambes de color {c} = -5 40 7 7
+{c} shoes | zapatos de color {c} | sabates de color {c} = -5 40 5 7
+{c} ankle boots | botines de color {c} | botins de color {c} = -5 16 6 2
+{c} sandals | sandalias de color {c} | sandàlies de color {c} = 23 40 5 1
+{c} moccasins | mocasines de color {c} | mocassins de color {c} = 8 32 3 3
+{c} mountain boots | botas de montaña de color {c} | botes de muntanya de color {c} = -5 14 1.5 3
+{c} canvas shoes | zapatillas de lona de color {c} | sabatilles de lona de color {c} = 14 40 3 3
+{c} high boots | botas altas de color {c} | botes altes de color {c} = -5 12 3 0
+{c} clogs | zuecos de color {c} | esclops de color {c} = 10 32 1.5 0.5
+{c} orthopaedic shoes | zapatos ortopédicos de color {c} | sabates ortopèdiques de color {c} = -5 40 0.6 0.6
+{c} espadrilles | alpargatas de color {c} | espardenyes de color {c} = 22 40 2 0.8
+look adult_pack
+a rucksack with a laptop | una mochila con el portátil | una motxilla amb el portàtil = 5 7
+a big bag full of exams | un bolso grande lleno de exámenes | una bossa gran plena d'exàmens = 6 1
+a cloth bag from a bookshop | una bolsa de tela de una librería | una bossa de roba d'una llibreria = 5 2
+a leather briefcase, very worn | una cartera de piel muy gastada | una cartera de pell molt gastada = 1.5 3
+a bicycle pannier | una alforja de bicicleta | una alforja de bicicleta = 1.5 2
+a trolley, because of a bad back | un carrito, por la espalda | un carretó, per l'esquena = 2 1.2
+a rucksack that has been on many school trips | una mochila que ha ido a muchas colonias | una motxilla que ha anat a moltes colònies = 3 4
+a helmet and a small bag | un casco y una bolsa pequeña | un casc i una bossa petita = 1.5 3
+three folders held with elastic bands | tres carpetas sujetas con gomas | tres carpetes subjectades amb gomes = 3 3
+nothing in the hands, ever | nunca nada en las manos | mai res a les mans = 0.6 1.6
+a supermarket bag with everybody's essays | una bolsa del súper con las redacciones | una bossa del súper amb les redaccions = 2 2
+a small case with chalk that nobody else may use | un estuche con sus propias tizas | un estoig amb els seus guixos = 1.5 1.5
+look costume
+a wizard with a paper beard | de mago con barba de papel | de mag amb barba de paper
+a skeleton | de esqueleto | d'esquelet
+a bee | de abeja | d'abella
+a washing machine made of cardboard | de lavadora de cartón | de rentadora de cartró
+a footballer from the seventies | de futbolista de los setenta | de futbolista dels setanta
+a pirate without a parrot | de pirata sin loro | de pirata sense lloro
+a bunch of grapes made of balloons | de racimo de uvas hecho de globos | de raïm fet de globus
+a grandmother | de abuela | d'àvia
+a traffic light | de semáforo | de semàfor
+a ghost with trainers | de fantasma con zapatillas | de fantasma amb bambes
+an astronaut in silver foil | de astronauta de papel de plata | d'astronauta de paper de plata
+a head of studies | de jefe de estudios | de cap d'estudis
+a painting in its frame | de cuadro con marco | de quadre amb marc
+a sandwich | de bocadillo | d'entrepà
+nothing: only a red nose | de nada: solo una nariz roja | de res: només un nas vermell
+a volcano that smokes a little | de volcán que humea un poco | de volcà que fuma una mica
+half of a two-person cow | de media vaca de dos personas | de mitja vaca de dues persones
+a vending machine | de máquina expendedora | de màquina expenedora
+a lighthouse with a torch inside | de faro con una linterna dentro | de far amb una llanterna a dins
+a mummy that comes undone | de momia que se va deshaciendo | de mòmia que es va desfent
+a snail with a rucksack for a shell | de caracol con la mochila por concha | de cargol amb la motxilla per closca
+the jack of clubs from a pack of cards | de sota de bastos | de sota de bastos
+a scarecrow | de espantapájaros | d'espantaocells
+a jellyfish made with an umbrella | de medusa hecha con un paraguas | de medusa feta amb un paraigua
+a postbox | de buzón | de bústia
+a chef with a real ladle | de cocinero con un cucharón de verdad | de cuiner amb un cullerot de debò
+a tree, in the first row | de árbol, en primera fila | d'arbre, a primera fila
+somebody else in the group | de alguien del grupo | d'algú del grup
+the headteacher's coat | del abrigo de dirección | de l'abric de direcció
+a video-game character that only three people recognise | de un personaje de videojuego que solo reconocen tres | d'un personatge de videojoc que només reconeixen tres
+a cloud with rain | de nube con lluvia | de núvol amb pluja
+a mechanic, with an uncle's overalls | de mecánico, con el mono de un tío | de mecànic, amb la granota d'un oncle
+a bat | de murciélago | de ratpenat

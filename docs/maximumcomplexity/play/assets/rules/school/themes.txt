@@ -1,0 +1,167 @@
+
+theme few_hands
+weight 2
+not steady_team
+staff workload+16 stress+9
+hands -1
+en Posts that nobody fills
+es Plazas que no se cubren
+ca Places que no es cobreixen
+theme steady_team
+weight 1
+staff stress-9 warmth+5
+hands 1
+en A team that has been together for years
+es Un equipo que lleva años junto
+ca Un equip que fa anys que està junt
+theme old_building
+weight 1.5
+favours breakdown+22
+en A building that is falling to bits
+es Un edificio que se cae a trozos
+ca Un edifici que cau a trossos
+theme restless_group
+weight 1.2
+not close_group
+pupils selfcontrol-7 answerback+8 energy+5
+favours provoke+3
+en A group that can't sit still
+es Un grupo que no para quieto
+ca Un grup que no s'està quiet
+theme close_group
+weight 1
+pupils empathy+6 belonging+10
+favours kindness+3 invited+4
+en A group that looks after its own
+es Un grupo que se cuida
+ca Un grup que es cuida
+theme wary_families
+weight 1.2
+not open_doors
+families faith-18
+en Families who have stopped trusting the school
+es Familias que han dejado de fiarse del instituto
+ca Famílies que han deixat de refiar-se de l'institut
+theme open_doors
+weight 1
+families faith+18
+favours family_in+14
+en The year of open doors to the families
+es El año de las puertas abiertas a las familias
+ca L'any de les portes obertes a les famílies
+theme big_project
+weight 1.2
+pupils curiosity+6
+staff workload+5
+favours culture+16
+en A whole-school arts project
+es Un proyecto artístico de todo el instituto
+ca Un projecte artístic de tot l'institut
+theme hard_times
+weight 1.4
+families stress+12 means-8 workload+8
+pupils means-6 duties+6
+favours home_trouble+12
+en Work is going badly in the area
+es El trabajo va mal en la zona
+ca La feina va malament a la zona
+theme everything_online
+weight 1.2
+pupils phone+12
+favours online+7 rumour+3
+en A group chat that never sleeps
+es Un grupo de chat que no duerme
+ca Un xat de grup que no dorm
+theme new_direction
+weight 1
+staff strictness+7 workload+6
+favours decision+16
+en A new headteacher with new ideas
+es Una dirección nueva con ideas nuevas
+ca Una direcció nova amb idees noves
+theme under_threat
+weight 0.8
+staff stress+6
+families faith-6
+favours protest+18
+en Talk of merging the school with another
+es Se habla de fusionar el instituto con otro
+ca Es parla de fusionar l'institut amb un altre
+theme exchange
+weight 1.2
+pupils curiosity+4
+staff workload+4
+always exchange
+en An exchange with a school abroad
+es Un intercambio con un instituto de fuera
+ca Un intercanvi amb un institut de fora
+theme newspaper
+weight 1.2
+pupils curiosity+4
+always newspaper
+en A school newspaper
+es Un periódico del instituto
+ca Un diari de l'institut
+theme heat
+weight 1.2
+pupils energy-3
+staff stress+3
+always heat
+en A building that can't keep the heat out
+es Un edificio que no protege del calor
+ca Un edifici que no protegeix de la calor
+theme works
+weight 1.2
+not green_yard
+staff stress+4
+favours provoke+2
+always works
+en Building works in the yard, all year
+es Obras en el patio, todo el año
+ca Obres al pati, tot l'any
+theme cup
+weight 1.1
+pupils belonging+3
+always cup
+en The school team goes far
+es El equipo del instituto llega lejos
+ca L'equip de l'institut arriba lluny
+theme library_back
+weight 1.1
+favours culture+4
+always library_back
+en The library opens again
+es La biblioteca vuelve a abrir
+ca La biblioteca torna a obrir
+theme green_yard
+weight 1.1
+not works
+families faith+4
+always green_yard
+en A yard with trees instead of concrete
+es Un patio con árboles en vez de cemento
+ca Un pati amb arbres en comptes de ciment
+theme mediators
+weight 1.2
+pupils empathy+3
+always mediators
+en Pupils who learn to mediate
+es Alumnos que aprenden a mediar
+ca Alumnes que aprenen a fer de mediadors
+theme two_teachers
+weight 1
+not few_hands
+pupils homework+3
+staff workload+3
+always two_teachers
+en Two teachers in each class
+es Dos docentes en cada clase
+ca Dos docents a cada classe
+theme fifty_years
+weight 1.1
+families faith+5
+staff workload+4
+always fifty_years
+en The school is fifty years old
+es El instituto cumple cincuenta años
+ca L'institut fa cinquanta anys

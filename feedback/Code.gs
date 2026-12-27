@@ -4,7 +4,7 @@
  *
  * @OnlyCurrentDoc
  */
-const GAMES = ['anotherschoolday', 'spacemagpie', 'powdermonkey', 'oddblocks', 'rollorspin'];
+const GAMES = ['anotherschoolday', 'spacemagpie', 'powdermonkey', 'oddblocks', 'rollorspin', 'maximumcomplexity'];
 const KINDS = ['comment', 'feature', 'bug'];
 const NAMES = { comment: 'Comment', feature: 'Feature request', bug: 'Bug' };
 const LANGUAGES = ['en', 'es', 'ca'];

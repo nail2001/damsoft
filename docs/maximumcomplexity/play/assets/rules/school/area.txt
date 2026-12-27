@@ -1,0 +1,251 @@
+
+
+
+act n_bus_full
+tags late
+w 1.5
+in morning
+rest 25d
+seldom 9d
+if me.by_bus
+want 9 : chance
+flag me arrives_late 6h
+do me.stress+4 me.mood-2
+en The bus goes past the stop without stopping, full. {me} watches it go, with four others.
+es El autobús pasa de largo por la parada, lleno. {me} lo ve irse, con cuatro más.
+ca L'autobús passa de llarg per la parada, ple. {me} el veu marxar, amb quatre més.
+way
+en The bus has been standing still behind a delivery van for ten minutes. {me} gets off and does the rest on foot.
+es El autobús lleva diez minutos parado detrás de una furgoneta de reparto. {me} se baja y hace el resto a pie.
+ca L'autobús fa deu minuts que està aturat darrere d'una furgoneta de repartiment. {me} baixa i fa la resta a peu.
+act n_train_late
+tags late
+w 1.5
+in morning
+rest 25d
+seldom 9d
+if me.by_train
+want 11 : chance
+flag me arrives_late 6h
+do me.stress+4
+en The train stops between two stations, and nobody says why. {me} writes to the group: "I'm coming, I think".
+es El tren se para entre dos estaciones, y nadie dice por qué. {me} escribe al grupo: «Voy, creo».
+ca El tren s'atura entre dues estacions, i ningú no diu per què. {me} escriu al grup: «Ja vinc, em penso».
+act n_slope
+w 1
+in morning
+rest 40d
+apart 20d
+if area.slope>50 & me.on_foot & me.journey>15
+want 6 : chance
+do me.energy-5 me.exercise+0.4
+en {me} counts the steps of the street this morning: a hundred and twelve, and at the top there is still a slope.
+es {me} cuenta esta mañana los escalones de la calle: ciento doce, y arriba todavía queda cuesta.
+ca {me} compta aquest matí els esglaons del carrer: cent dotze, i a dalt encara queda pujada.
+act n_level_crossing
+w 1
+in morning
+rest 40d
+apart 20d
+if area.railway>0 & me.on_foot & me.journey>15
+want 6 : chance
+do me.stress+1 me.mood+1
+en A goods train of forty-one wagons goes by, and {me} waits on the other side of the fence. {me:He|She} has counted them.
+es Pasa un mercancías de cuarenta y un vagones, y {me} espera al otro lado de la valla. Los ha contado.
+ca Passa un mercaderies de quaranta-un vagons, i {me} s'espera a l'altra banda de la tanca. Els ha comptat.
+act n_bus_talk
+w 1
+in street
+to pupil
+rest 9d
+if me.by_bus & you.by_bus
+want 9+0.1*rel.closeness : chance
+do rel.known+6 back.known+6 rel.closeness+3 back.closeness+3 me.mood+2
+en {me} and {you} take the same bus, and today they share the seat over the wheel.
+es {me} y {you} cogen el mismo autobús, y hoy comparten el asiento de encima de la rueda.
+ca {me} i {you} agafen el mateix autobús, i avui comparteixen el seient de sobre la roda.
+
+
+act n_library
+tags effort
+w 1
+in home
+rest 2d
+if area.library>0 & me.lives_near & me.quiet<48 & me.homework>35
+want 11+0.3*(48-me.quiet)+0.12*(me.homework-45) : no_place
+flag me did_homework 20h
+do me.homework+0.3 me.stress-4 me.energy-4
+en {me} does the homework in the public library, where there is a table, and heating, until eight.
+es {me} hace los deberes en la biblioteca pública, donde hay mesa y calefacción, hasta las ocho.
+ca {me} fa els deures a la biblioteca pública, on hi ha taula i calefacció, fins a les vuit.
+way
+en At the public library they already know where {me} sits, and nobody takes the place.
+es En la biblioteca pública ya saben dónde se sienta {me}, y nadie le quita el sitio.
+ca A la biblioteca pública ja saben on seu {me}, i ningú no li pren el lloc.
+act n_youth
+w 1
+in home
+rest 6d
+if area.youth>0 & me.lives_near
+want 7+0.12*(me.sociability-45)+0.12*(48-me.quiet) : habit
+do me.mood+4 me.loneliness-3 me.stress-3
+en {me} spends the afternoon at the youth centre, at the ping-pong table with the dent.
+es {me} pasa la tarde en el centro juvenil, en la mesa de ping-pong que tiene un bollo.
+ca {me} passa la tarda al casal de joves, a la taula de ping-pong que té un bony.
+way me.homework<50
+en At the youth centre there is somebody who helps with maths on Tuesdays. {me} goes for the table football and stays for the maths.
+es En el centro juvenil hay quien ayuda con las mates los martes. {me} va por el futbolín y se queda por las mates.
+ca Al casal de joves hi ha qui ajuda amb les mates els dimarts. {me} hi va pel futbolí i s'hi queda per les mates.
+act n_courts
+w 1
+in home
+rest 5d
+if area.court>0 & me.lives_near & day.rain<1
+want 6+12*me.likes_football+12*me.likes_basketball+0.08*(me.exercise-50) : fun
+do me.exercise+0.4 me.mood+3 me.stress-4 me.energy-6
+en {me} plays on the courts of the neighbourhood until somebody turns the lights off.
+es {me} juega en las pistas del barrio hasta que alguien apaga las luces.
+ca {me} juga a les pistes del barri fins que algú apaga els llums.
+way
+en On the courts there are people of thirty playing, and one is missing. {me} goes in.
+es En las pistas juegan gente de treinta años, y falta uno. Entra {me}.
+ca A les pistes juga gent de trenta anys, i en falta un. Hi entra {me}.
+act n_park
+w 0.5
+in home
+rest 8d
+apart 2d
+if area.park>0 & me.lives_near & day.rain<1
+want 11+0.08*(me.stress-30) : tired
+do me.stress-5 me.mood+2
+en {me} sits in the park with a bag of sunflower seeds, looking at nothing in particular.
+es {me} se sienta en el parque con una bolsa de pipas, sin mirar nada en concreto.
+ca {me} seu al parc amb una bossa de pipes, sense mirar res en concret.
+way
+en {me} takes the long way home, through the park.
+es {me} vuelve a casa por el camino largo, el del parque.
+ca {me} torna a casa pel camí llarg, el del parc.
+act n_sea
+w 0.5
+in home
+rest 12d
+apart 3d
+if area.sea>0 & me.lives_near
+want 11+0.08*(me.stress-30) : tired
+do me.stress-6 me.mood+2
+en {me} goes down to look at the sea for ten minutes. There are days when it helps, and days when it is just the sea.
+es {me} baja a mirar el mar diez minutos. Hay días que ayuda, y días que solo es el mar.
+ca {me} baixa a mirar el mar deu minuts. Hi ha dies que ajuda, i dies que només és el mar.
+act n_river
+w 0.5
+in home
+rest 14d
+apart 5d
+if area.river>0 & me.lives_near & day.rain<1
+want 9 : habit
+do me.stress-4 me.mood+2
+en {me} throws stones into the river from the bank. Five jumps, the best one.
+es {me} tira piedras al río desde la orilla. Cinco saltos, la mejor.
+ca {me} tira pedres al riu des de la riba. Cinc salts, la millor.
+act n_fields
+w 0.5
+in home
+rest 14d
+apart 5d
+if area.fields>0 & me.lives_near & day.rain<1
+want 9 : habit
+do me.stress-4 me.mood+2 me.exercise+0.2
+en {me} walks to where the streets end and the fields begin, and comes back with mud up to the ankles.
+es {me} va hasta donde se acaban las calles y empiezan los campos, y vuelve con barro hasta los tobillos.
+ca {me} va fins on s'acaben els carrers i comencen els camps, i torna amb fang fins als turmells.
+act n_empty_plot
+w 0.5
+in home
+rest 16d
+apart 6d
+if area.empty>0 & me.lives_near & day.rain<1
+want 8+0.06*(me.curiosity-50) : fun
+do me.mood+3
+en In the empty plot there is a sofa. {me} and half the street have already moved in.
+es En el solar hay un sofá. {me} y media calle ya se han instalado.
+ca Al solar hi ha un sofà. {me} i mig carrer ja s'hi han instal·lat.
+way
+en {me} jumps the bicycle over a mound of earth in the empty plot, eleven times. The twelfth is left for tomorrow.
+es {me} salta con la bici un montón de tierra del solar, once veces. La doce queda para mañana.
+ca {me} salta amb la bici un munt de terra del solar, onze vegades. La dotze queda per a demà.
+act n_market
+w 0.5
+in home
+rest 14d
+apart 5d
+if area.market>0 & me.lives_near & me.duties>40
+want 10 : duties_home
+do me.duties+0.2 me.mood+1
+en {me} goes to the market a quarter of an hour before it closes, when the fruit costs half.
+es {me} va al mercado un cuarto de hora antes de que cierren, cuando la fruta está a mitad de precio.
+ca {me} va al mercat un quart d'hora abans que tanquin, quan la fruita és a meitat de preu.
+act n_allotments
+w 0.5
+in home
+rest 20d
+apart 8d
+if area.allotments>0 & me.lives_near
+want 7 : habit
+do me.mood+3 me.stress-3 me.patience+0.2
+en {me} helps to water an allotment, and is paid in tomatoes.
+es {me} ayuda a regar un huerto, y le pagan en tomates.
+ca {me} ajuda a regar un hort, i li paguen amb tomàquets.
+
+
+act n_far_room
+w 0.6
+in change
+rest 14d
+apart 5d
+if school.floors>3
+want 9 : chance
+do me.energy-3
+en Four floors, thirty seconds, two doors that open the wrong way. {me} arrives at the same time as the teacher.
+es Cuatro plantas, treinta segundos, dos puertas que abren al revés. {me} llega a la vez que quien da la clase.
+ca Quatre plantes, trenta segons, dues portes que obren al revés. {me} arriba alhora que qui fa la classe.
+act n_hut
+w 0.6
+in change
+rest 14d
+apart 4d
+if school.hut
+want 13 : chance
+do me.mood-1
+en When it rains on the hut nobody hears anybody. {me} uses it to say something that won't be heard.
+es Cuando llueve encima del barracón no se oye a nadie. {me} aprovecha para decir algo que no se va a oír.
+ca Quan plou damunt del barracó no se sent ningú. {me} ho aprofita per dir una cosa que no se sentirà.
+way
+en The floor of the hut sounds hollow. {me} knows which board is the loudest.
+es El suelo del barracón suena a hueco. {me} sabe qué tabla es la que más suena.
+ca El terra del barracó sona a buit. {me} sap quina fusta és la que més sona.
+way
+en "Provisional", says the plate on the door of the hut, with a date from before {me} was born.
+es «Provisional», dice la placa de la puerta del barracón, con una fecha de antes de que {me} naciera.
+ca «Provisional», diu la placa de la porta del barracó, amb una data d'abans que {me} nasqués.
+act n_window
+w 0.6
+in change
+rest 14d
+apart 6d
+if school.floor>1
+want 9 : habit
+do me.stress-2
+en From the classroom window the whole neighbourhood can be seen. {me} looks for {me:his|her} home.
+es Desde la ventana del aula se ve todo el barrio. {me} busca su casa.
+ca Des de la finestra de l'aula es veu tot el barri. {me} busca casa seva.
+act n_motorway
+w 0.6
+in change
+rest 20d
+apart 9d
+if area.motorway>0
+want 6 : habit
+do me.stress+1
+en With the windows open the motorway comes in. {me} shuts them, and the heat stays.
+es Con las ventanas abiertas entra la autopista. {me} las cierra, y se queda el calor.
+ca Amb les finestres obertes hi entra l'autopista. {me} les tanca, i s'hi queda la calor.

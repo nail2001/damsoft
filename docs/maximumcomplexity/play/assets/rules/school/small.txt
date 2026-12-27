@@ -1,0 +1,269 @@
+
+act m_passes_4
+tags report year_end
+w 4
+in milestone
+at classroom
+do me.mood+22 me.stress-20 me.confidence+2
+en {me} has the diploma. {me:He|She} takes a photo of the sheet of paper, sends it to {me:his|her} family, and folds it in four.
+es {me} tiene el título. Le hace una foto a la hoja, se la manda a su familia, y la dobla en cuatro.
+ca {me} té el títol. Fa una foto al full, l'envia a la seva família, i el plega en quatre.
+way
+en {me} finishes compulsory school. In {me:his|her} family {me:he|she} is the first to do it with a paper that says so.
+es {me} acaba la secundaria obligatoria. En su familia nadie lo había hecho antes con un papel que lo diga.
+ca {me} acaba la secundària obligatòria. A la seva família ningú no ho havia fet abans amb un paper que ho digui.
+way
+en {me} gets the diploma and asks if {me:he|she} can keep coming to the library in September.
+es A {me} le dan el título y pregunta si en septiembre podrá seguir viniendo a la biblioteca.
+ca A {me} li donen el títol i pregunta si al setembre podrà continuar venint a la biblioteca.
+act m_passes_pending_4
+tags report year_end
+w 4
+in milestone
+at classroom
+do me.mood+14 me.stress-12
+en With two subjects failed, but {me} gets the diploma: the teaching team has voted that {me:he|she} is ready to go on.
+es Con materias suspendidas, pero {me} tiene el título: el equipo docente ha votado que está en condiciones de seguir.
+ca Amb matèries suspeses, però {me} té el títol: l'equip docent ha votat que està en condicions de continuar.
+act m_repeats_4
+tags report year_end
+w 4
+in milestone
+at classroom
+do me.mood-16 me.stress+8 me.confidence-2
+en {me} finishes fourth year without the diploma. They tell {me:him|her} the three ways that are left: to repeat, a basic training course, or the exam for adults at eighteen.
+es {me} acaba cuarto sin el título. Le explican los caminos que quedan: repetir, una formación profesional básica o la prueba para adultos a los dieciocho.
+ca {me} acaba quart sense el títol. Li expliquen els camins que queden: repetir, un programa de formació o la prova per a adults als divuit.
+way
+en There is no diploma. {me} says {me:he|she} already knew, and asks if {me:he|she} may take home the plant from the windowsill.
+es No hay título. {me} dice que ya lo sabía, y pregunta si se puede llevar la planta de la ventana.
+ca No hi ha títol. {me} diu que ja ho sabia, i pregunta si es pot endur la planta de la finestra.
+act z_window
+w 0.6
+in lesson groupwork
+rest 9d
+apart 5d
+if me.attention<50
+want 13+0.1*(me.curiosity-45) : bored
+do me.attention-6 me.stress-3
+en {me} watches a man on the roof opposite who is mending an aerial. He has been at it since Monday.
+es {me} mira a un hombre que arregla una antena en la azotea de enfrente. Lleva desde el lunes.
+ca {me} mira un home que arregla una antena al terrat del davant. Hi és des de dilluns.
+way
+en {me} counts how many red cars go past. When the bell rings there are thirty-one.
+es {me} cuenta cuántos coches rojos pasan. Cuando suena el timbre van treinta y uno.
+ca {me} compta quants cotxes vermells passen. Quan sona el timbre en van trenta-un.
+way
+en The rain draws lines on the glass, and {me} bets on one of them.
+es La lluvia dibuja líneas en el cristal, y {me} apuesta por una.
+ca La pluja dibuixa línies al vidre, i {me} aposta per una.
+way
+en {me} follows a fly over the map from Lisbon to Moscow.
+es {me} sigue a una mosca por el mapa, de Lisboa a Moscú.
+ca {me} segueix una mosca pel mapa, de Lisboa a Moscou.
+act z_desk
+w 0.6
+in lesson groupwork
+rest 9d
+apart 5d
+if me.attention<60
+want 12+0.1*(me.arts-45) : bored
+do me.stress-3
+en {me} finds a question written on the desk by somebody from another group, and answers it.
+es {me} encuentra en la mesa una pregunta escrita por alguien de otro grupo, y la contesta.
+ca {me} troba a la taula una pregunta escrita per algú d'un altre grup, i la contesta.
+way
+en {me} fills in all the o's on the page.
+es {me} rellena todas las oes de la página.
+ca {me} omple totes les os de la pàgina.
+way
+en {me} builds a very precise tower with four rubbers and a sharpener.
+es {me} levanta una torre muy precisa con cuatro gomas y un sacapuntas.
+ca {me} aixeca una torre molt precisa amb quatre gomes i una maquineta.
+way
+en {me} practises a signature. For when it is needed.
+es {me} ensaya una firma. Para cuando haga falta.
+ca {me} assaja una signatura. Per quan calgui.
+act z_lend
+tags kindness
+w 0.8
+in lesson groupwork
+rest 9d
+apart 5d
+to near
+want 11+0.15*(me.helps-40) : habit
+do back.closeness+2 back.trust+2 rel.known+2 back.known+2
+en {me} breaks a rubber in two and slides one half over to {you}.
+es {me} parte una goma por la mitad y le pasa un trozo a {you}.
+ca {me} parteix una goma per la meitat i en passa un tros a {you}.
+way
+en {you} asks {me} for a pen for the fourth day running. {me} was already holding one out.
+es {you} le pide un bolígrafo a {me} por cuarto día seguido. {me} ya lo tenía en la mano.
+ca {you} demana un bolígraf a {me} per quart dia seguit. {me} ja el tenia a la mà.
+way
+en {me} turns the book so that {you} can read it too. They touch elbows for the whole lesson.
+es {me} gira el libro para que {you} también lo lea. Se dan con el codo toda la clase.
+ca {me} gira el llibre perquè {you} també el llegeixi. Es toquen amb el colze tota la classe.
+act z_finally
+w 1
+in lesson groupwork
+rest 9d
+apart 5d
+if me.attention>55
+want 10+0.15*(me.perseverance-40) : try_hard
+do me.confidence+0.5 me.mood+5
+en Something {me} hadn't understood since October falls into place all at once. {me:He|She} looks round to see whether it shows.
+es Algo que {me} no entendía desde hacía semanas encaja de golpe. Mira alrededor por si se le nota.
+ca Una cosa que {me} no entenia des de feia setmanes encaixa de cop. Mira al voltant per si se li nota.
+way
+en {me} checks the answer on the board against {me:his|her} own twice. It is the same. Twice.
+es {me} compara dos veces el resultado de la pizarra con el suyo. Es el mismo. Las dos.
+ca {me} compara dues vegades el resultat de la pissarra amb el seu. És el mateix. Totes dues.
+act z_wrong_word
+tags laugh
+w 1
+in lesson groupwork
+rest 9d
+to adult
+want 8+0.1*(me.sociability-45) : chance
+do all.mood+3 me.stress+2 back.closeness+2
+apart 20d
+en {me} calls {you} "mum". There is a silence, and then the whole class.
+es {me} le dice «mamá» a {you}. Hay un silencio, y luego la clase entera.
+ca {me} diu «mama» a {you}. Hi ha un silenci, i després la classe sencera.
+act z_food
+tags chat
+w 0.7
+in break
+to pupil
+rest 8d
+apart 5d
+want 12+0.1*(me.sociability-45) : habit
+do rel.closeness+2 back.closeness+2 me.hunger-12 you.hunger-6
+en {me} and {you} share a bag of sunflower seeds and leave a line of shells on the wall.
+es {me} y {you} comparten una bolsa de pipas y dejan una hilera de cáscaras en el muro.
+ca {me} i {you} comparteixen una bossa de pipes i deixen una filera de closques al mur.
+way
+en {me} trades a yoghurt with {you} for the promise of a pastry on Friday.
+es {me} le cambia a {you} un yogur por la promesa de una pasta el viernes.
+ca {me} canvia a {you} un iogurt per la promesa d'una pasta divendres.
+way
+en {you} asks for "just a bite" of {me}'s sandwich. {me} measures it with a finger beforehand.
+es {you} pide «solo un bocado» del bocadillo de {me}. {me} lo mide antes con el dedo.
+ca {you} demana «només una mossegada» de l'entrepà de {me}. {me} la mesura abans amb el dit.
+act z_game
+tags chat
+w 0.8
+in break
+to pupil
+rest 8d
+apart 5d
+want 12+0.1*(me.sociability-45) : fun
+do rel.closeness+3 back.closeness+3 me.mood+4 you.mood+4
+en {me} and {you} see who can stay longest on one leg. The bell rings, and neither of them wants to be the first to put it down.
+es {me} y {you} compiten a ver quién aguanta más a la pata coja. Suena el timbre, y nadie quiere bajar el pie primero.
+ca {me} i {you} competeixen a veure qui aguanta més a peu coix. Sona el timbre, i ningú no vol abaixar el peu primer.
+way
+en {me} and {you} invent a game with a bottle top and a drain. By the end of the break it has eleven rules.
+es {me} y {you} inventan un juego con un tapón y una alcantarilla. Al acabar el recreo tiene once reglas.
+ca {me} i {you} inventen un joc amb un tap i una claveguera. En acabar l'esbarjo té onze regles.
+way
+en {me} guesses what {you} is thinking of in nine questions. It was the concierge's cat.
+es {me} adivina en nueve preguntas en qué está pensando {you}. Era el gato de conserjería.
+ca {me} endevina en nou preguntes en què pensa {you}. Era el gat de consergeria.
+act z_plan
+tags chat
+w 0.8
+in break
+to pupil
+rest 8d
+apart 5d
+if rel.closeness>40
+want 8+0.15*rel.closeness : friendship
+do rel.closeness+3 back.closeness+3 me.mood+3
+en {me} and {you} decide what they will do when they are rich. {you} only wants a room with a door.
+es {me} y {you} deciden qué harán cuando sean ricos. {you} solo quiere una habitación con puerta.
+ca {me} i {you} decideixen què faran quan siguin rics. {you} només vol una habitació amb porta.
+way
+en {me} and {you} argue about the name of a band that has no instruments yet.
+es {me} y {you} discuten el nombre de un grupo de música que aún no tiene instrumentos.
+ca {me} i {you} discuteixen el nom d'un grup de música que encara no té instruments.
+way
+en {me} teaches {you} the way to cross the yard without treading on the lines.
+es {me} le enseña a {you} cómo cruzar el patio sin pisar las líneas.
+ca {me} ensenya a {you} com travessar el pati sense trepitjar les ratlles.
+act z_home
+w 0.5
+in home
+rest 9d
+apart 4d
+want 14 : habit
+do me.stress-4
+en {me} has dinner alone with the television on, and puts the plate for the one who comes back at eleven in the microwave.
+es {me} cena con la tele puesta, y deja en el microondas el plato de quien vuelve a las once.
+ca {me} sopa amb la tele engegada, i deixa al microones el plat de qui torna a les onze.
+way
+en {me} walks the neighbour's dog for two euros and tells it the whole day.
+es {me} pasea al perro de la vecina por dos euros y le cuenta todo el día.
+ca {me} passeja el gos de la veïna per dos euros i li explica tot el dia.
+way
+en {me} learns to iron with a video. The shirt will never be the same again.
+es {me} aprende a planchar con un vídeo. La camisa no volverá a ser la misma.
+ca {me} aprèn a planxar amb un vídeo. La camisa no tornarà a ser la mateixa.
+way
+en {me} listens to the rows of the flat above, and turns up the volume.
+es {me} oye las discusiones del piso de arriba, y sube el volumen.
+ca {me} sent les discussions del pis de dalt, i apuja el volum.
+way me.small_brother>0
+en {me} plays a whole match in the corridor against {me:his|her} small brother, with a ball made of socks.
+es {me} juega un partido entero en el pasillo contra su hermano pequeño, con una pelota de calcetines.
+ca {me} juga un partit sencer al passadís contra el seu germà petit, amb una pilota de mitjons.
+way
+en {me} cooks for the first time without being told how. Everybody has seconds, out of love or hunger.
+es {me} cocina por primera vez sin que le digan cómo. Todo el mundo repite, por amor o por hambre.
+ca {me} cuina per primera vegada sense que li diguin com. Tothom repeteix, per amor o per gana.
+way
+en The lift is broken again. {me} carries the shopping of the woman on the fifth floor up as well.
+es El ascensor vuelve a estar roto. {me} sube también la compra de la señora del quinto.
+ca L'ascensor torna a estar espatllat. {me} puja també la compra de la senyora del cinquè.
+way
+en {me} counts what there is in the biscuit tin for the trainers. Fourteen euros to go.
+es {me} cuenta lo que hay en la lata de galletas para las zapatillas. Faltan catorce euros.
+ca {me} compta el que hi ha a la llauna de galetes per a les bambes. Falten catorze euros.
+act z_adult_home
+w 0.8
+in home
+rest 9d
+apart 4d
+by adult
+want 13+0.1*(me.stress-35) : worry
+do me.stress-4
+en {me} tells the day at dinner without names. At home they already recognise them all.
+es {me} cuenta el día en la cena sin decir nombres. En casa ya los reconocen a todos.
+ca {me} explica el dia al sopar sense dir noms. A casa ja els reconeixen tots.
+way
+en {me} buys coloured card, twice, with {me:his|her} own money, and doesn't keep the receipt.
+es {me} compra cartulinas, dos paquetes, con su dinero, y no guarda el tique.
+ca {me} compra cartolines, dos paquets, amb els seus diners, i no en guarda el tiquet.
+way
+en {me} goes running so as not to think about the third hour of tomorrow, and thinks about it for six kilometres.
+es {me} sale a correr para no pensar en la tercera hora de mañana, y piensa en ella seis kilómetros.
+ca {me} surt a córrer per no pensar en la tercera hora de demà, i hi pensa sis quilòmetres.
+act z_corridor
+w 0.6
+in change
+rest 9d
+apart 5d
+want 13 : habit
+do me.mood+2
+en {me} touches the same tile on the wall every time {me:he|she} goes past. It is already shiny.
+es {me} toca la misma baldosa de la pared cada vez que pasa. Ya brilla.
+ca {me} toca la mateixa rajola de la paret cada vegada que passa. Ja brilla.
+way school.floors>1
+en {me} goes down the last four stairs in one jump. {me:He|She} has been doing it since September.
+es {me} baja los cuatro últimos escalones de un salto. Lo hace desde septiembre.
+ca {me} baixa els quatre últims graons d'un salt. Ho fa des del setembre.
+way
+en {me} reads the notice board from beginning to end so as to arrive two minutes later.
+es {me} lee el tablón de anuncios de principio a fin para llegar dos minutos más tarde.
+ca {me} llegeix el tauler d'anuncis de dalt a baix per arribar dos minuts més tard.

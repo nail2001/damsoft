@@ -1,0 +1,538 @@
+
+
+
+act rf_boxes
+tags short_room
+w 1.5
+in lesson
+by teacher
+rest 25d
+apart 12d
+if sit.lacks
+want 22 : job
+do me.energy-5 me.stress+3 sit.interest+5
+en {me} arrives with two boxes of material, because at this hour the room where this should be done is taken. Handing it all out takes ten minutes.
+es {me} llega con dos cajas de material, porque a esta hora el aula donde tocaría hacer esto está ocupada. Repartirlo todo lleva diez minutos.
+ca {me} arriba amb dues capses de material, perquè a aquesta hora l'aula on tocaria fer això està ocupada. Repartir-ho tot costa deu minuts.
+way sit.tech|sit.robotics
+en {me} comes in carrying {toolbox}. The workshop is taken at this hour, and the desks will have to do.
+es {me} entra con {toolbox}. A esta hora el taller está ocupado, y tendrán que servir los pupitres.
+ca {me} entra amb {toolbox}. A aquesta hora el taller està ocupat, i hauran de servir els pupitres.
+way sit.biology|sit.physics|sit.scientific
+en {me} brings the lab in a crate: four glasses, a lamp and a bottle of vinegar. The rest of the experiment is drawn on the board.
+es {me} trae el laboratorio en una caja: cuatro vasos, una lámpara y una botella de vinagre. El resto del experimento va dibujado en la pizarra.
+ca {me} porta el laboratori en una caixa: quatre gots, un llum i una ampolla de vinagre. La resta de l'experiment va dibuixada a la pissarra.
+way sit.music|sit.drama
+en {me} brings what one person can carry: two drums and a bag of triangles. The rest mark the beat with their hands.
+es {me} trae lo que puede cargar una sola persona: dos tambores y una bolsa de triángulos. Los demás marcan el ritmo con las manos.
+ca {me} porta el que pot carregar una sola persona: dos tambors i una bossa de triangles. La resta marquen el ritme amb les mans.
+way sit.arts|sit.expression
+en {me} covers the desks with newspaper before anybody opens a pot of paint. Today the art room is for another group.
+es {me} forra los pupitres con periódicos antes de que nadie abra un bote de pintura. Hoy el aula de plástica es de otro grupo.
+ca {me} folra els pupitres amb diaris abans que ningú obri un pot de pintura. Avui l'aula de plàstica és d'un altre grup.
+act rf_only_watched
+tags short_room
+w 1.5
+in lesson
+by teacher
+rest 35d
+apart 18d
+if sit.lacks
+want 15+0.15*(me.workload-45) : overload
+do sit.interest-7 me.stress-2
+en There is nowhere to do it today, so they watch it: {me} puts on a video in which somebody else does the activity.
+es Hoy no hay dónde hacerlo, así que lo miran: {me} pone un vídeo en el que la actividad la hace otra persona.
+ca Avui no hi ha on fer-ho, així que ho miren: {me} posa un vídeo en què l'activitat la fa una altra persona.
+way sit.biology|sit.physics|sit.scientific
+en The experiment is on the screen, and it always works there. {me} stops it just before the end and asks what will happen.
+es El experimento está en la pantalla, y ahí siempre sale bien. {me} lo para justo antes del final y pregunta qué pasará.
+ca L'experiment és a la pantalla, i allà sempre surt bé. {me} l'atura just abans del final i pregunta què passarà.
+way sit.tech|sit.robotics
+en {me} explains {tool} with a photo.
+es {me} explica {tool} con una foto.
+ca {me} explica {tool} amb una foto.
+act rf_finds_a_way
+tags short_room keen
+w 2
+in lesson
+by teacher
+rest 25d
+apart 12d
+if sit.lacks
+want 10+0.3*(me.creativity-50)+0.1*(me.motivation-50) : keen
+do sit.interest+16 me.mood+5 all.mood+2
+en {me} had prepared this for another room and changes it in the corridor, one minute before going in. It works better than the original.
+es {me} lo tenía preparado para otra aula y lo cambia en el pasillo, un minuto antes de entrar. Sale mejor que el original.
+ca {me} ho tenia preparat per a una altra aula i ho canvia al passadís, un minut abans d'entrar. Surt millor que l'original.
+way sit.tech|sit.robotics
+en Without a workshop, {me} sets them something that only needs desks: {deskbuild}. Nobody looks at the clock.
+es Sin taller, {me} les propone algo que solo pide pupitres: {deskbuild}. Nadie mira el reloj.
+ca Sense taller, {me} els proposa una cosa que només demana pupitres: {deskbuild}. Ningú no mira el rellotge.
+way sit.biology|sit.physics|sit.scientific
+en {me} does without the lab: {desklab}. Those at the back stand up to see it.
+es {me} se las arregla sin laboratorio: {desklab}. Los del fondo se levantan para verlo.
+ca {me} se'n surt sense laboratori: {desklab}. Els del fons s'aixequen per veure-ho.
+way sit.music|sit.drama
+en {me} has each row tap a different rhythm on the desk. At the third attempt it sounds like something, and nobody wants to stop.
+es {me} pone a cada fila a tocar un ritmo distinto en el pupitre. Al tercer intento suena a algo, y nadie quiere parar.
+ca {me} posa cada fila a tocar un ritme diferent al pupitre. Al tercer intent sona a alguna cosa, i ningú no vol parar.
+way sit.arts|sit.expression
+en Without a sink there is no paint, so {me} makes that the exercise: only pencil, and only shadows.
+es Sin fregadero no hay pintura, y {me} lo convierte en el ejercicio: solo lápiz, y solo sombras.
+ca Sense aigüera no hi ha pintura, i {me} ho converteix en l'exercici: només llapis, i només ombres.
+act rf_pupil_asks
+tags short_room
+w 1
+in lesson
+rest 60d
+apart 20d
+if sit.lacks
+want 13+0.2*(me.curiosity-45) : curious
+do me.mood-2 sit.interest-2
+en {me} asks why they aren't in the other room, if this can't be done here. Because it is taken, says the teacher, and there aren't hours for everybody.
+es {me} pregunta por qué no están en la otra aula, si aquí esto no se puede hacer. Porque está ocupada, le contestan, y no hay horas para todo el mundo.
+ca {me} pregunta per què no són a l'altra aula, si aquí això no es pot fer. Perquè està ocupada, li responen, i no hi ha hores per a tothom.
+way sit.tech|sit.robotics
+en "Are we going to the workshop today?" {me} already has the apron on. {nottoday}.
+es {me} ya lleva la bata puesta: «¿Hoy vamos al taller?». {nottoday}.
+ca {me} ja porta la bata posada: «Avui anem al taller?». {nottoday}.
+way sit.biology|sit.physics|sit.scientific
+en {me} wants to know whether they will do the experiment some day or only copy it out.
+es {me} quiere saber si el experimento lo harán algún día o solo lo van a copiar.
+ca {me} vol saber si l'experiment el faran algun dia o només el copiaran.
+act rf_no_room_on_desk
+tags short_room mishap
+w 1
+in lesson
+rest 60d
+apart 20d
+if sit.lacks
+want 12+0.15*(50-me.tidiness) : chance
+do me.mood-3 me.stress+2 sit.noise+2
+en The material and the notebook don't both fit on {me}'s desk. {deskfull}.
+es En el pupitre de {me} no caben el material y la libreta. {deskfull}.
+ca Al pupitre de {me} no hi caben el material i la llibreta. {deskfull}.
+way sit.tech|sit.robotics|sit.arts|sit.expression
+en {deskmishap}. {me} looks at the desk, which isn't made for this, and then at the teacher.
+es {deskmishap}. {me} mira el pupitre, que no está hecho para esto, y luego a quien da la clase.
+ca {deskmishap}. {me} mira el pupitre, que no està fet per a això, i després qui fa la classe.
+way sit.biology|sit.physics|sit.scientific
+en {me} knocks a glass over. In the lab it would have gone down the sink; here it goes into the bag.
+es A {me} se le vuelca un vaso. En el laboratorio habría ido al fregadero; aquí va a la mochila.
+ca A {me} se li tomba un got. Al laboratori hauria anat a l'aigüera; aquí va a la motxilla.
+act rf_others_go
+tags short_room
+w 1.5
+in break
+to friend
+rest 60d
+apart 25d
+if me.without>0&day.number>12
+want 7+0.15*(me.curiosity-45) : common
+do me.mood-2 you.mood-1 rel.known+2
+en {me} has found out that another group has more hours in {room}. {you} says {otherhours}.
+es {me} se ha enterado de que otro grupo tiene más horas en {room}. {you} dice que {otherhours}.
+ca {me} s'ha assabentat que un altre grup té més hores a {room}. {you} diu que {otherhours}.
+
+act rf_same_hour
+tags short_room staff_split
+w 2.5
+in staff
+by teacher
+to rival
+rest 60d
+apart 25d
+want 10+0.15*(me.stress-35)+0.12*(me.demand-50) : overload
+do me.stress+5 you.stress+5 rel.tension+9 back.tension+9
+en {me} and {you} have each written down {room} for the same hour. One of the lists is out of date, and neither thinks it is their own.
+es {me} y {you} se han apuntado {room} para la misma hora. Una de las dos listas es antigua, y nadie cree que sea la suya.
+ca {me} i {you} s'han apuntat {room} per a la mateixa hora. Una de les dues llistes és antiga, i ningú no creu que sigui la seva.
+way
+en {me} asks {you} for one hour in {room} before the holidays. {you} unfolds the timetable, turns it round and lets {me:him|her} look for one.
+es {me} le pide a {you} una hora en {room} antes de las vacaciones. {you} despliega el horario, le da la vuelta y le deja buscarla.
+ca {me} demana a {you} una hora a {room} abans de les vacances. {you} desplega l'horari, li dona la volta i li deixa buscar-la.
+way you.experience>65
+en {me} tells {you} that hours in {room} aren't inherited. {you} answers that somebody had to fight for them in the first place.
+es {me} le dice a {you} que las horas en {room} no se heredan. {you} contesta que alguien tuvo que pelearlas primero.
+ca {me} diu a {you} que les hores a {room} no s'hereten. {you} respon que algú les va haver de lluitar primer.
+way school.oldest_first
+en {me} asks {you} whether the first years will ever get into {room}. "When they are in fourth", says {you}, and it isn't clear whether it is a joke.
+es {me} le pregunta a {you} si los de primero entrarán alguna vez en {room}. «Cuando estén en cuarto», dice {you}, y no queda claro si es broma.
+ca {me} pregunta a {you} si els de primer entraran mai a {room}. «Quan facin quart», diu {you}, i no queda clar si és broma.
+act rf_had_enough
+tags short_room staff_split
+w 3
+in staff
+by teacher
+to rival
+rest 150d
+apart 70d
+if rel.tension>18&me.stress>45
+want 8+0.25*(me.stress-45)+0.2*rel.tension : overload
+do me.stress+6 you.stress+9 you.mood-6 rel.tension+13 back.tension+15 back.trust-8
+thread open grudge yours 24
+en "Your groups are not the only ones in this school", says {me} to {you}, over {room}, in front of everybody. Nobody finishes their coffee.
+es «Tus grupos no son los únicos de este centro», le dice {me} a {you}, por {room}, delante de todo el mundo. Nadie se acaba el café.
+ca «Els teus grups no són els únics d'aquest centre», diu {me} a {you}, per {room}, davant de tothom. Ningú no s'acaba el cafè.
+act rf_left_like_that
+tags short_room
+w 2
+in staff
+by teacher
+to rival
+rest 70d
+apart 30d
+want 7+0.25*(me.tidiness-50) : strict
+do me.stress+3 you.stress+3 rel.tension+6 back.tension+5
+en {me} tells {you} how {room} was left the hour before: {leftmess}. With five minutes between groups, says {you}, let somebody else try.
+es {me} le cuenta a {you} cómo quedó {room} la hora anterior: {leftmess}. Con cinco minutos entre grupo y grupo, dice {you}, a ver quién puede.
+ca {me} explica a {you} com va quedar {room} l'hora anterior: {leftmess}. Amb cinc minuts entre grup i grup, diu {you}, a veure qui pot.
+act rf_gives_an_hour
+tags short_room staff_help
+w 2.5
+in staff
+by teacher
+to rival
+rest 60d
+apart 25d
+want 8+0.3*(me.warmth-48) : kind
+do you.stress-6 you.mood+6 back.closeness+7 back.trust+8 rel.tension-4 back.tension-8
+en {me} gives {you} this week's hour in {room}: "Mine have an exam to revise for anyway."
+es {me} le cede a {you} su hora de esta semana en {room}: «Total, los míos tienen que repasar para un examen».
+ca {me} cedeix a {you} la seva hora d'aquesta setmana a {room}: «Total, els meus han de repassar per a un examen».
+way
+en {me} and {you} put their two groups together in {room} for an hour. Fifty people are too many, but there are two teachers, and it can be done once.
+es {me} y {you} juntan a sus dos grupos una hora en {room}. Cincuenta son demasiados, pero hay dos docentes, y por una vez se puede.
+ca {me} i {you} ajunten els seus dos grups una hora a {room}. Cinquanta són massa, però hi ha dos docents, i per una vegada es pot.
+act rf_stops_asking
+tags short_room staff_low
+w 2
+in staff
+by teacher
+rest 120d
+apart 60d
+if me.without>1&day.number>25
+want 8+0.3*(48-me.motivation) : no_heart
+do me.motivation-1 me.mood-4 me.stress-2
+en {me} no longer asks whether there is an hour free in {room}. The projects of this term can all be done on paper.
+es {me} ya no pregunta si queda alguna hora libre en {room}. Los trabajos de este trimestre se pueden hacer todos en papel.
+ca {me} ja no pregunta si queda cap hora lliure a {room}. Els treballs d'aquest trimestre es poden fer tots en paper.
+act rf_evening
+w 1.5
+in home
+by teacher
+rest 25d
+apart 10d
+if me.without>1
+want 8+0.2*(me.motivation-50)+0.1*(me.workload-45) : keen
+do me.energy-6 me.workload+2 me.stress+2
+en {me} cuts thirty pieces on the kitchen table, so that tomorrow the group can do in the classroom what should be done in {room}.
+es {me} recorta treinta piezas en la mesa de la cocina, para que mañana el grupo pueda hacer en clase lo que tocaría hacer en {room}.
+ca {me} retalla trenta peces a la taula de la cuina, perquè demà el grup pugui fer a classe el que tocaria fer a {room}.
+
+act rf_team
+tags short_room team
+w 2
+in team
+by teacher
+rest 80d
+apart 60d
+if me.without>0&day.number>20
+want 19+0.1*(me.demand-50) : job
+do me.stress+2 me.workload+1
+en {me} reminds the team that this group has lessons that need {room} and don't get it. Everybody agrees, and it is written down again.
+es {me} recuerda al equipo que este grupo tiene clases que necesitan {room} y se quedan sin. Todo el mundo está de acuerdo, y se vuelve a apuntar.
+ca {me} recorda a l'equip que aquest grup té classes que necessiten {room} i se'n queden sense. Tothom hi està d'acord, i es torna a apuntar.
+act rf_cloister
+tags short_room cloister staff_split
+w 2.5
+in cloister
+by teacher
+to rival
+rest 200d
+apart 90d
+want 24+0.1*(me.demand-50) : overload
+do me.stress+5 you.stress+5 rel.tension+7 back.tension+7
+en Who uses {room}, and when: ten minutes, according to the agenda. After forty, {me} and {you} are still comparing how many pupils each of them has.
+es Quién usa {room}, y cuándo: diez minutos, según el orden del día. A los cuarenta, {me} y {you} aún comparan cuánto alumnado tiene cada cual.
+ca Qui fa servir {room}, i quan: deu minuts, segons l'ordre del dia. Al cap de quaranta, {me} i {you} encara comparen quant alumnat té cadascú.
+way school.oldest_first
+en {me} asks before everybody why the last years always choose first. Because they are leaving, answers {you}, and the others will have more chances. {me} asks how many.
+es {me} pregunta delante de todos por qué los últimos cursos siempre eligen primero. Porque se van, contesta {you}, y los demás tendrán más oportunidades. {me} pregunta cuántas.
+ca {me} pregunta davant de tothom per què els últims cursos sempre trien primer. Perquè se'n van, respon {you}, i els altres tindran més oportunitats. {me} pregunta quantes.
+act rf_puzzle
+tags short_room management
+w 2
+in management
+by head
+rest 90d
+apart 40d
+if school.short>0
+want 26+0.4*school.short : job
+do me.stress+5 me.workload+4
+en {me} has moved forty coloured squares to find one more hour in {room}. It appears on Friday, at the last hour, and it costs somebody else theirs.
+es {me} ha movido cuarenta cuadritos de colores para encontrar una hora más en {room}. Aparece el viernes a última hora, y a cambio alguien pierde la suya.
+ca {me} ha mogut quaranta quadradets de colors per trobar una hora més a {room}. Apareix divendres a última hora, i a canvi algú perd la seva.
+way
+en They need {n_short} hours a week in special rooms that the building hasn't got. {me} puts on the table three ways of sharing out the lack. All three have somebody against.
+es Hacen falta {n_short} horas a la semana en aulas específicas que el edificio no tiene. {me} pone sobre la mesa tres maneras de repartir la falta. Las tres tienen a alguien en contra.
+ca Fan falta {n_short} hores a la setmana en aules específiques que l'edifici no té. {me} posa sobre la taula tres maneres de repartir la manca. Totes tres tenen algú en contra.
+act rf_letter
+tags short_room paperwork
+w 2
+in desk
+by director
+rest 240d
+apart 120d
+if school.short>3
+want 16+0.5*school.short : job
+do me.stress+5 me.workload+2
+en {me} asks the Department for more space: {room} can't take in all the groups. The answer comes with a table, according to which the school is the right size for the pupils it had when it was planned.
+es {me} pide más espacio a la Administración: {room} no da para todos los grupos. La respuesta trae una tabla, según la cual el centro tiene el tamaño correcto para el alumnado que tenía cuando se proyectó.
+ca {me} demana més espai a l'Administració: {room} no dona per a tots els grups. La resposta porta una taula, segons la qual el centre té la mida correcta per a l'alumnat que tenia quan es va projectar.
+act rf_family
+tags short_room family_talk
+w 1.5
+in family
+by family
+to pupil
+rest 120d
+apart 60d
+if you.without>0&day.number>30
+want 8+0.1*(me.warmth-45) : curious
+do me.faith-1 back.closeness+1
+en {me} asks {you} what they have made this term. {you} shows {me:him|her} {termwork}.
+es {me} le pregunta a {you} qué han hecho este trimestre. {you} le enseña {termwork}.
+ca {me} pregunta a {you} què han fet aquest trimestre. {you} li ensenya {termwork}.
+
+
+plot one_workshop
+weight 5
+when school.short_workshop>0
+needs me.without>0
+en The Thursday hour
+es La hora del jueves
+ca L'hora de dijous
+cast a teacher
+cast b competitor
+cast c head
+beat wants s_one_workshop_wants 2-14 > asks talks
+beat asks s_one_workshop_asks 2-6 odds 0.45 > decides
+beat talks s_one_workshop_talks 2-6 > shares refuses
+beat shares s_one_workshop_shares 8-20 odds 0.5
+beat refuses s_one_workshop_refuses 1-5 > cold decides
+beat cold s_one_workshop_cold 10-25 odds 0.4
+beat decides s_one_workshop_decides 3-10 > accepts appeals
+beat accepts s_one_workshop_accepts 6-18 odds 0.55
+beat appeals s_one_workshop_appeals 4-12
+act s_one_workshop_wants
+tags plot
+w 3
+in milestone
+at staffroom
+do me.stress+5
+en {me} needs the workshop on Thursdays for a project that can't be done on a desk. On Thursdays the workshop is {you}'s.
+es {me} necesita el taller los jueves para un proyecto que no se puede hacer en un pupitre. Los jueves, el taller es de {you}.
+ca {me} necessita el taller els dijous per a un projecte que no es pot fer en un pupitre. Els dijous, el taller és de {you}.
+act s_one_workshop_asks
+tags plot
+w 2.5
+in milestone
+at headroom
+do me.stress+3 you.stress+7 back.tension+9 back.trust-6
+en {me} doesn't talk to {you} but to {x}, who runs the timetable. {you} hears about it at the photocopier.
+es {me} no habla con {you}, sino con {x}, que lleva los horarios. {you} se entera en la fotocopiadora.
+ca {me} no parla amb {you}, sinó amb {x}, que porta els horaris. {you} se n'assabenta a la fotocopiadora.
+act s_one_workshop_talks
+tags plot
+w 2.5
+in milestone
+at staffroom
+do rel.known+6 back.known+6
+en {me} explains the project to {you}, with drawings, and asks for the Thursday hour. {you} asks what {you:his|her} own groups would do meanwhile.
+es {me} le explica el proyecto a {you}, con dibujos, y le pide la hora del jueves. {you} pregunta qué harían mientras tanto sus grupos.
+ca {me} explica el projecte a {you}, amb dibuixos, i li demana l'hora de dijous. {you} pregunta què farien mentrestant els seus grups.
+act s_one_workshop_shares
+tags plot staff_help good_end
+w 3
+in milestone
+at workshop
+do me.stress-8 you.stress-3 me.mood+8 you.mood+5 rel.closeness+9 back.closeness+8 rel.trust+8 back.trust+7
+en For three weeks the two groups work in the workshop at the same time, half inside and half in the corridor, with {me} at one end and {you} at the other. They have already agreed to do it again next year, earlier.
+es Durante tres semanas los dos grupos trabajan a la vez en el taller, mitad dentro y mitad en el pasillo, con {me} en una punta y {you} en la otra. Ya han quedado en repetirlo el curso que viene, con más tiempo.
+ca Durant tres setmanes els dos grups treballen alhora al taller, meitat a dins i meitat al passadís, amb {me} en una punta i {you} a l'altra. Ja han quedat que ho repetiran el curs vinent, amb més temps.
+act s_one_workshop_refuses
+tags plot staff_split
+w 2.5
+in milestone
+at staffroom
+do me.stress+7 you.stress+4 rel.tension+10 back.tension+6
+en {you} says no. {you:His|Her} groups already have one hour fewer than they should, and {you:he|she} isn't going to be the one to tell them it is now two. {me} can't say it isn't true.
+es {you} dice que no. Sus grupos ya tienen una hora menos de la que tocaría, y no piensa decirles que ahora serán dos. {me} no puede decir que no sea verdad.
+ca {you} diu que no. Els seus grups ja tenen una hora menys de la que tocaria, i no pensa dir-los que ara en seran dues. {me} no pot dir que no sigui veritat.
+act s_one_workshop_cold
+tags plot staff_split bad_end
+w 3
+in milestone
+at staffroom
+do me.motivation-2 me.mood-8 rel.tension+9 back.tension+9 rel.closeness-6 back.closeness-6
+en The project is left for another year. {me} and {you} still greet each other, but whatever has to be settled between their departments goes by e-mail now, with {x} copied in.
+es El proyecto queda para otro año. {me} y {you} se siguen saludando, pero lo que hay que acordar entre los dos departamentos va ahora por correo, con copia a {x}.
+ca El projecte queda per a un altre any. {me} i {you} encara se saluden, però el que cal acordar entre els dos departaments va ara per correu, amb còpia a {x}.
+act s_one_workshop_decides
+tags plot
+w 2.5
+in milestone
+at headroom
+do me.stress+2 you.stress+4 me.workload+1
+en {x} sits {me} and {you} down with the timetable in the middle and decides: alternate Thursdays, until the project is finished.
+es {x} sienta a {me} y a {you} con el horario en medio, y decide: jueves alternos, hasta que acabe el proyecto.
+ca {x} asseu {me} i {you} amb l'horari al mig, i decideix: dijous alterns, fins que s'acabi el projecte.
+act s_one_workshop_accepts
+tags plot mixed_end
+w 3
+in milestone
+at workshop
+do me.stress-5 me.mood+4 rel.tension-3 back.tension-3
+en With one Thursday out of two, {me}'s group finishes the project a month late and without painting it. {you}'s has skipped one unit. According to {x}, it is the fairest that could be done with what there is, and both think so too, on the days when they aren't tired.
+es Con un jueves de cada dos, el grupo de {me} acaba el proyecto un mes tarde y sin pintarlo. El de {you} se ha saltado un tema. Según {x}, es lo más justo que se podía hacer con lo que hay, y {me} y {you} también lo creen, los días en que el cansancio les deja.
+ca Amb un dijous de cada dos, el grup de {me} acaba el projecte un mes tard i sense pintar-lo. El de {you} s'ha saltat un tema. Segons {x}, és el més just que es podia fer amb el que hi ha, i {me} i {you} també ho creuen, els dies que el cansament els deixa.
+act s_one_workshop_appeals
+tags plot staff_split mixed_end
+w 3
+in milestone
+at staffroom
+do you.stress+6 you.mood-5 me.stress+5 back.tension+8 back.trust-5
+en {you} takes it to the staff meeting, and there it stops being about a Thursday. A commission is set up to write down who goes first and why. {me} and {you} are both on it.
+es {you} lo lleva al claustro, y allí deja de ser cosa de un jueves. Se crea una comisión para poner por escrito quién va primero y por qué. {me} y {you} forman parte de ella.
+ca {you} ho porta al claustre, i allà deixa de ser cosa d'un dijous. Es crea una comissió per posar per escrit qui va primer i per què. {me} i {you} en formen part.
+plot behind_the_boxes
+weight 3
+when school.short>3
+needs me.without>0
+en Behind the boxes
+es Detrás de las cajas
+ca Darrere les caixes
+cast a teacher : 0.4*me.motivation
+cast b concierge
+cast c secretary
+beat finds s_behind_the_boxes_finds 2-20 > asks
+beat asks s_behind_the_boxes_asks 2-8 > clears waits
+beat clears s_behind_the_boxes_clears 5-15 odds 0.6 > opens inspected
+beat waits s_behind_the_boxes_waits 15-40
+beat opens s_behind_the_boxes_opens 8-20 odds 0.6
+beat inspected s_behind_the_boxes_inspected 8-25
+act s_behind_the_boxes_finds
+tags plot
+w 3
+in milestone
+at corridor
+do me.mood+6
+en {you} opens a storeroom to look for a lamp, and {me} sees what is behind the boxes: a sink, a window and two sockets. Twelve could work here.
+es {you} abre un almacén para buscar una lámpara, y {me} ve lo que hay detrás de las cajas: un fregadero, una ventana y dos enchufes. Aquí podrían trabajar doce.
+ca {you} obre un magatzem per buscar un llum, i {me} veu el que hi ha darrere les caixes: una aigüera, una finestra i dos endolls. Aquí hi podrien treballar dotze.
+act s_behind_the_boxes_asks
+tags plot paperwork
+w 2.5
+in milestone
+at office
+do me.stress+3 you.workload+1
+en {me} asks {x} for the storeroom. {x} asks where the boxes would go, who pays for the paint and who answers if something happens. They are good questions, and {me} takes them down.
+es {me} le pide el almacén a {x}, que pregunta adónde irían las cajas, quién paga la pintura y quién responde si pasa algo. Son buenas preguntas, y {me} se las apunta.
+ca {me} demana el magatzem a {x}, que pregunta on anirien les caixes, qui paga la pintura i qui respon si passa alguna cosa. Són bones preguntes, i {me} se les apunta.
+act s_behind_the_boxes_clears
+tags plot staff_help
+w 2.5
+in milestone
+at corridor
+do me.energy-8 you.energy-6 rel.closeness+7 back.closeness+7 me.mood+5
+en On two afternoons {me} and {you} empty the storeroom. Eleven overhead projectors, a flag, and the minutes of 1994 come out.
+es En dos tardes, {me} y {you} vacían el almacén. Salen once retroproyectores, una bandera y las actas de 1994.
+ca En dues tardes, {me} i {you} buiden el magatzem. En surten onze retroprojectors, una bandera i les actes del 1994.
+act s_behind_the_boxes_waits
+tags plot mixed_end
+w 2.5
+in milestone
+at office
+do me.mood-5 me.stress+2
+en The boxes hold files that must be kept until 2031. {x} has asked for a cabinet for them, and {me} for the cabinet to be bought this year. Neither has an answer yet.
+es En las cajas hay expedientes que se han de guardar hasta 2031. {x} ha pedido un armario para guardarlos, y {me}, que lo compren este curso. De momento no hay respuesta.
+ca A les caixes hi ha expedients que s'han de guardar fins al 2031. {x} ha demanat un armari per desar-los, i {me}, que el comprin aquest curs. De moment no hi ha resposta.
+act s_behind_the_boxes_opens
+tags plot staff_help good_end
+w 3
+in milestone
+at corridor
+do me.mood+10 me.stress-6 me.motivation+2 you.mood+6 rel.trust+6 back.trust+6
+en The storeroom is now called "the little one" and takes twelve at a time, when somebody can stay with the other half. It doesn't solve the timetable. This month four groups have used it.
+es El almacén ahora se llama «el pequeño», y caben doce a la vez, cuando alguien puede quedarse con la otra mitad. No arregla el horario. Este mes lo han usado cuatro grupos.
+ca El magatzem ara es diu «el petit», i hi caben dotze alhora, quan algú es pot quedar amb l'altra meitat. No arregla l'horari. Aquest mes l'han fet servir quatre grups.
+act s_behind_the_boxes_inspected
+tags plot bad_end
+w 3
+in milestone
+at corridor
+do me.mood-9 me.motivation-1 me.stress+5 you.mood-3
+en Whoever comes to check the risks measures the only door and shakes their head: with pupils inside it would need another way out. {me} understands the reason. The boxes go back in, in better order than before.
+es Quien viene a revisar los riesgos mide la única puerta y niega con la cabeza: con alumnado dentro haría falta otra salida. {me} entiende el motivo. Las cajas vuelven a entrar, más ordenadas que antes.
+ca Qui ve a revisar els riscos mesura l'única porta i fa que no amb el cap: amb alumnat a dins caldria una altra sortida. {me} entén el motiu. Les caixes tornen a entrar, més endreçades que abans.
+plot letter_for_a_room
+weight 3
+needs me.without>0
+when school.short>2
+en A letter from the group
+es Una carta del grupo
+ca Una carta del grup
+cast a pupil : 0.4*me.curiosity+0.3*me.confidence
+cast b friend
+cast c director
+beat idea s_letter_for_a_room_idea 2-20 > signs alone
+beat signs s_letter_for_a_room_signs 2-8 odds 0.65 > hour explains
+beat alone s_letter_for_a_room_alone 3-10
+beat hour s_letter_for_a_room_hour 6-18 odds 0.5
+beat explains s_letter_for_a_room_explains 4-12
+act s_letter_for_a_room_idea
+tags plot
+w 2.5
+in milestone
+at classroom
+do me.mood+4
+en {me} has counted how many times the group has been in {room} this year, and tells {you}. They begin a letter on the back page of a notebook.
+es {me} ha contado cuántas veces ha estado el grupo en {room} este curso, y se lo dice a {you}. Empiezan una carta en la última hoja de una libreta.
+ca {me} ha comptat quantes vegades ha estat el grup a {room} aquest curs, i ho diu a {you}. Comencen una carta a l'última pàgina d'una llibreta.
+act s_letter_for_a_room_signs
+tags plot claim
+w 2.5
+in milestone
+at classroom
+do me.confidence+1 me.belonging+4 you.belonging+3
+en Almost the whole group signs the letter to {x}. Some sign without having read it, and {me} makes them read it.
+es Casi todo el grupo firma la carta para {x}. Hay quien firma sin leerla, y {me} se la hace leer.
+ca Gairebé tot el grup signa la carta per a {x}. Hi ha qui signa sense llegir-la, i {me} la hi fa llegir.
+act s_letter_for_a_room_alone
+tags plot mixed_end
+w 2
+in milestone
+at classroom
+do me.mood-4 rel.closeness+3
+en Nobody else sees the point, and the letter stays in the notebook. {you} says that at least it was well written. {me} asks the teacher directly, and gets a date for one of the experiments {me:he|she} had on the list.
+es Nadie más le ve sentido, y la carta se queda en la libreta. {you} dice que al menos estaba bien escrita. {me} se lo pide directamente a quien les da clase, y consigue fecha para una de las prácticas de su lista.
+ca Ningú més no hi veu sentit, i la carta es queda a la llibreta. {you} diu que almenys estava ben escrita. {me} ho demana directament a qui els fa classe, i aconsegueix data per a una de les pràctiques de la seva llista.
+act s_letter_for_a_room_hour
+tags plot pride good_end
+w 3
+in milestone
+at headroom
+do me.confidence+2 me.mood+8 me.faith+3 you.mood+5
+en {x} calls {me} and {you} and tells them the truth: there aren't hours for everybody. But there will be a whole morning in {room} for each group that has been left short, starting with those who can explain what they want it for.
+es {x} llama a {me} y a {you} y les dice la verdad: no hay horas para todos. Pero cada grupo que se ha quedado corto tendrá una mañana entera en {room}, empezando por quien sepa explicar para qué la quiere.
+ca {x} crida {me} i {you} i els diu la veritat: no hi ha hores per a tothom. Però cada grup que s'ha quedat curt tindrà un matí sencer a {room}, començant per qui sàpiga explicar per a què el vol.
+act s_letter_for_a_room_explains
+tags plot mixed_end
+w 3
+in milestone
+at headroom
+do me.mood-2 me.faith+1 you.mood-2
+en {x} shows {me} and {you} the timetable of {room}, with every hour full, and asks which group they would take one from. They talk about it for a good while. The letter goes to the Department with another one from the school on top.
+es {x} les enseña a {me} y a {you} el horario de {room}, con todas las horas llenas, y pregunta a qué grupo le quitarían una. Lo hablan un buen rato. La carta sale hacia la Administración con otra del centro encima.
+ca {x} ensenya a {me} i a {you} l'horari de {room}, amb totes les hores plenes, i pregunta a quin grup n'hi traurien una. En parlen una bona estona. La carta surt cap a l'Administració amb una altra del centre al damunt.

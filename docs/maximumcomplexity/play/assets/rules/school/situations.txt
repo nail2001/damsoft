@@ -1,0 +1,436 @@
+
+
+act sit_poem
+tags pride
+w 3
+in lesson
+rest 60d
+seldom 45d
+if me.sensitivity>50
+want 0.2*(me.sensitivity-40)+4 : easy
+do me.confidence+1.5 all.attention+6
+en {me} reads a poem in {me:his|her} own way, without knowing how it is supposed to be read, and it is better like that.
+es {me} lee un poema a su manera, sin saber cómo se supone que se lee, y así es mejor.
+ca {me} llegeix un poema a la seva manera, sense saber com se suposa que es llegeix, i així és millor.
+act sit_corrects
+w 3
+in lesson
+rest 50d
+seldom 45d
+talk 50
+if me.confidence>50&me.attention>55
+want 0.25*(me.confidence-45)+3 : sure
+do me.confidence+1 me.mood+4
+en {me} finds a mistake on the board. The teacher looks, thanks {me:him|her}, and rubs it out.
+es {me} encuentra un error en la pizarra. Quien da la clase lo mira, le da las gracias y lo borra.
+ca {me} troba un error a la pissarra. Qui fa la classe s'ho mira, li dona les gràcies i l'esborra.
+act sit_debate
+tags defended
+w 3
+in lesson
+rest 40d
+seldom 45d
+talk 58
+if me.confidence>45
+want 0.2*(me.confidence-40)+0.15*(me.perseverance-40) : sure
+do me.confidence+1 all.attention+4
+en They are talking about {topic}. {me} is alone against all the rest, and doesn't back down.
+es Se habla sobre {topic}. {me} está contra el resto de la clase, y no da su brazo a torcer.
+ca Es parla sobre {topic}. {me} té tota la classe en contra, i no fa marxa enrere.
+act sit_changes_mind
+w 3
+in lesson
+rest 80d
+seldom 45d
+talk 55
+if me.empathy>50
+want 0.2*(me.empathy-40)+2 : curious
+do me.empathy+0.5 me.mood+3
+en They are talking about {topic}. {me} says aloud: "I thought the opposite this morning".
+es Se habla sobre {topic}. {me} dice en voz alta: «Esta mañana yo pensaba lo contrario».
+ca Es parla sobre {topic}. {me} diu en veu alta: «Aquest matí jo pensava el contrari».
+act sit_dictionary
+w 2
+in lesson
+rest 30d
+seldom 45d
+if me.language<62
+want 0.2*(66-me.language)+3 : try_hard
+do me.language+0.3
+en {me} looks a word up in the paper dictionary, and stays there for ten more words.
+es {me} busca una palabra en el diccionario de papel, y se queda leyendo diez más.
+ca {me} busca una paraula al diccionari de paper, i s'hi queda llegint-ne deu més.
+act sit_window
+w 2
+in lesson
+rest 25d
+seldom 45d
+if me.attention<45
+want 0.2*(55-me.attention)+2 : bored
+do me.attention-6 me.mood+3
+en A dog has got into the yard. {me} follows it through the window until it leaves.
+es Se ha colado un perro en el patio. {me} lo sigue por la ventana hasta que se va.
+ca S'ha colat un gos al pati. {me} el segueix per la finestra fins que se'n va.
+way
+en They are pruning the trees in the street. {me} knows by now which branch comes next.
+es Están podando los árboles de la calle. {me} ya sabe qué rama toca después.
+ca Estan podant els arbres del carrer. {me} ja sap quina branca toca després.
+act sit_explains_home
+tags pride
+w 3
+in lesson
+rest 90d
+seldom 45d
+talk 48
+if me.arrived_late|me.language<70
+want 9 : easy
+do me.belonging+5 me.confidence+1 all.curiosity+0.3
+en In class they get to a map, and {me} shows where the river {me:he|she} used to swim in goes.
+es En clase sale un mapa, y {me} enseña por dónde pasa el río donde se bañaba.
+ca A classe surt un mapa, i {me} ensenya per on passa el riu on es banyava.
+act sit_hiccups
+w 2
+in lesson
+rest 90d
+seldom 45d
+want 5 : chance
+do sit.noise+10 all.mood+2
+en {me} has the hiccups. After the ninth nobody can go on with the lesson.
+es {me} tiene hipo. A partir del noveno ya no hay quien siga la clase.
+ca {me} té singlot. A partir del novè ja no hi ha qui segueixi la classe.
+act sit_wasp
+w 2
+in lesson
+rest 120d
+seldom 45d
+want 4 : chance
+do sit.noise+16 all.attention-6
+en A wasp comes in. {me} opens the window calmly while the rest are on top of the tables.
+es Entra una avispa. {me} abre la ventana con calma mientras el resto está encima de las mesas.
+ca Entra una vespa. {me} obre la finestra amb calma mentre la resta és damunt de les taules.
+act sit_exam_help
+tags kindness
+w 3
+in exam
+to near
+rest 60d
+seldom 45d
+want 0.2*(me.empathy-45)+2 : kind
+do back.closeness+5 back.trust+4
+en {you}'s pen gives out halfway through the exam. {me} passes over another without a word.
+es A {you} se le acaba el boli a mitad del examen. {me} le pasa otro sin decir nada.
+ca A {you} se li acaba el bolígraf a mig examen. {me} n'hi passa un altre sense dir res.
+act sit_exam_first
+w 2
+in exam
+rest 40d
+seldom 45d
+want 0.2*(me.confidence-55)+2 : sure
+do me.stress-4
+en {me} hands the exam in first. In the corridor {me:he|she} remembers the back page.
+es {me} entrega el examen antes que nadie. En el pasillo se acuerda de la cara de atrás.
+ca {me} lliura l'examen abans que ningú. Al passadís es recorda de la cara del darrere.
+act sit_goal
+tags pride
+w 3
+in break
+rest 40d
+seldom 45d
+want 0.25*(me.sport-45)+2 : easy
+do me.mood+9 me.belonging+4 me.confidence+0.8
+en {me} scores from so far away that both teams ask how.
+es {me} marca desde tan lejos que los dos equipos preguntan cómo.
+ca {me} marca des de tan lluny que els dos equips pregunten com.
+act sit_own_goal
+tags laugh
+w 3
+in break
+rest 60d
+seldom 45d
+want 0.1*(60-me.sport)+3 : chance
+do me.mood-6 me.confidence-0.8
+en {me} scores in {me:his|her} own goal, in front of everyone.
+es {me} marca en su propia portería, delante de todo el mundo.
+ca {me} marca a la seva pròpia porteria, davant de tothom.
+act sit_ball_over
+w 2
+in break
+rest 40d
+seldom 45d
+want 5 : chance
+do me.mood-2
+en {me} kicks the ball over the wall. It is the third this month, and the neighbour has them all.
+es {me} manda la pelota al otro lado del muro. Es la tercera este mes, y las tiene todas la vecina.
+ca {me} llança la pilota a l'altra banda del mur. És la tercera aquest mes, i les té totes la veïna.
+act sit_dance
+tags kindness
+w 3
+in break
+to friend
+rest 40d
+seldom 45d
+want 0.2*(me.sociability-50)+2 : sociable
+do rel.closeness+4 back.closeness+4 me.mood+6 you.mood+6
+en {me} and {you} are rehearsing eight steps of a dance {corner}. At the fifth they always get lost.
+es {me} y {you} ensayan ocho pasos de un baile {corner}. En el quinto se pierden siempre.
+ca {me} i {you} assagen vuit passos d'un ball {corner}. Al cinquè es perden sempre.
+act sit_cards
+tags kindness
+w 2
+in break
+to pupil
+rest 20d
+seldom 45d
+want 0.15*(me.sociability-40)+4 : sociable
+do rel.known+5 back.known+5 rel.closeness+2 back.closeness+2
+en {me} teaches {you} a card game whose rules seem to change whenever {you} is winning.
+es {me} le enseña a {you} un juego de cartas cuyas reglas parecen cambiar cuando gana {you}.
+ca {me} ensenya a {you} un joc de cartes que sembla que canvia de regles quan guanya {you}.
+act sit_first_talk
+tags kindness
+w 3
+in break change
+to pupil
+rest 20d
+seldom 45d
+talk 45
+if rel.known<25
+want 0.2*(me.sociability-35)+3 : curious
+do rel.known+12 back.known+12 rel.closeness+5 back.closeness+5
+en {me} and {you} have been in the same class for months, and today they talk for the first time. The topic: {topic}.
+es {me} y {you} llevan meses en la misma clase, y hoy hablan por primera vez. El tema: {topic}.
+ca {me} i {you} fa mesos que són a la mateixa classe, i avui parlen per primera vegada. El tema: {topic}.
+act sit_umbrella
+tags kindness
+w 3
+in street
+to pupil
+rest 40d
+seldom 45d
+want 0.2*(me.empathy-40)+2 : kind
+do rel.closeness+5 back.closeness+6 back.trust+3
+en {me} walks {you} to the corner, even though it is the other way. Neither of them says so.
+es {me} acompaña a {you} hasta la esquina, aunque no le pille de camino. Nadie lo menciona.
+ca {me} acompanya {you} fins a la cantonada, encara que no li vagi de camí. Ningú no ho esmenta.
+act sit_lost_bus
+w 2
+in street
+rest 40d
+seldom 45d
+if me.by_bus
+want 8 : chance
+do me.energy-4 me.stress+3
+en The bus leaves with {me} two metres from the door.
+es El autobús arranca con {me} a dos metros de la puerta.
+ca L'autobús arrenca amb {me} a dos metres de la porta.
+act sit_shop_queue
+tags duty
+w 2
+in street
+rest 40d
+seldom 45d
+if me.duties>40
+want 0.1*(me.duties-20) : duties_home
+do me.energy-3 me.confidence+0.4
+en {me} does the shopping on the way home, with the list, the exact money and a bag that is about to break.
+es {me} hace la compra de camino a casa, con la lista, el dinero justo y una bolsa a punto de romperse.
+ca {me} fa la compra de camí a casa, amb la llista, els diners justos i una bossa a punt de trencar-se.
+act sit_waits_brother
+tags duty
+w 2
+in street
+rest 45d
+seldom 45d
+if me.duties>45&me.small_sister>0
+want 0.1*(me.duties-25) : duties_home
+do me.energy-3
+en {me} can't stay: at five {me:he|she} has to be at the gate of another school, for {me:his|her} little sister.
+es {me} no se puede quedar: a las cinco tiene que estar en la puerta de otra escuela, por su hermana pequeña.
+ca {me} no es pot quedar: a les cinc ha de ser a la porta d'una altra escola, per la seva germana petita.
+act sit_eats_together
+tags kindness
+w 3
+in lunch
+to pupil
+rest 40d
+seldom 45d
+if you.friends<2
+want 0.25*(me.empathy-42)+2 : kind
+do you.belonging+7 you.mood+7 back.closeness+7 rel.closeness+3
+en {me} sits down opposite {you}, who was eating alone, as if that had always been the place.
+es {me} se sienta delante de {you}, que comía sin compañía, como si ese hubiera sido siempre su sitio.
+ca {me} seu davant de {you}, que menjava sense companyia, com si aquell hagués estat sempre el seu lloc.
+act sit_spill
+tags laugh
+w 2
+in lunch
+rest 50d
+seldom 45d
+want 4 : chance
+do me.mood-4 me.stress+3
+en The tray slips out of {me}'s hands. The whole canteen claps.
+es A {me} se le resbala la bandeja. El comedor entero aplaude.
+ca A {me} li rellisca la safata. Tot el menjador aplaudeix.
+act sit_takes_bread
+w 3
+in lunch
+rest 25d
+seldom 45d
+if me.means<38
+want 0.2*(42-me.means)+2 : hungry
+do me.energy+3 me.stress+2
+en {me} puts two bread rolls in a pocket. The cook sees it, and puts a third on the tray.
+es {me} se guarda dos panecillos en el bolsillo. Quien sirve lo ve, y le pone un tercero en la bandeja.
+ca {me} es guarda dos panets a la butxaca. Qui serveix ho veu, i li'n posa un tercer a la safata.
+act sit_power_cut
+w 3
+in home
+rest 90d
+seldom 45d
+if me.means<45
+want 5 : chance
+do me.stress+5 me.homework-1
+en The power goes at {me}'s home. {me} finishes the exercise with the torch of the phone, until that goes too.
+es Se va la luz en casa de {me}. Termina el ejercicio con la linterna del móvil, hasta que también se apaga.
+ca Se'n va el llum a casa de {me}. Acaba l'exercici amb la llanterna del mòbil, fins que també s'apaga.
+act sit_cooks
+tags duty
+w 2
+in home
+rest 30d
+seldom 45d
+if me.duties>40
+want 0.1*(me.duties-20)+1 : duties_home
+do me.confidence+0.5 me.energy-3
+en {me} makes dinner for everybody. The rice sticks, and nobody says anything.
+es {me} hace la cena para toda la familia. El arroz se pega, y nadie dice nada.
+ca {me} fa el sopar per a tota la família. L'arròs s'enganxa, i ningú no diu res.
+act sit_mirror
+w 2
+in morning
+rest 45d
+seldom 45d
+if me.sensitivity>50
+want 0.15*(me.sensitivity-40) : nervous
+do me.stress+3
+en {me} changes clothes three times and leaves in the first ones.
+es {me} se cambia de ropa tres veces y sale con lo primero que se había puesto.
+ca {me} es canvia de roba tres vegades i surt amb la primera que s'havia posat.
+act sit_can_sleep
+w 2
+in home
+rest 30d
+seldom 45d
+if me.stress>55
+want 0.2*(me.stress-45) : nervous
+do me.energy-7
+en It is two in the morning, and {me} is thinking about something {me:he|she} said in October.
+es Son las dos de la mañana, y {me} piensa en algo que dijo hace mucho.
+ca Són les dues de la matinada, i {me} pensa en una cosa que va dir fa molt.
+act sit_video_family
+tags kindness
+w 2
+in home
+rest 45d
+seldom 45d
+want 5 : easy
+do me.mood+5
+en {me} teaches {me:his|her} grandmother to send voice messages. The first lasts eleven minutes.
+es {me} le enseña a su abuela a mandar audios. El primero dura once minutos.
+ca {me} ensenya la seva àvia a enviar àudios. El primer dura onze minuts.
+act sit_reads_on
+tags pride
+w 3
+in home
+rest 60d
+seldom 45d
+if me.language>50
+want 0.2*(me.curiosity-45)+1 : curious
+do me.curiosity+0.8 me.mood+5 me.energy-3
+en {me} opens the class book to read the compulsory chapter, and turns out the light at the seventh.
+es {me} abre el libro de clase para leer el capítulo obligatorio, y apaga la luz en el séptimo.
+ca {me} obre el llibre de classe per llegir el capítol obligatori, i apaga el llum al setè.
+act sit_teacher_wrong
+tags staff_low
+w 3
+in lesson
+by teacher
+rest 60d
+seldom 45d
+want 0.2*(me.stress-30)+2 : overload
+do me.stress+3 all.mood+2
+en {me} has been explaining the lesson of another year for ten minutes. Nobody had dared to say so.
+es {me} lleva diez minutos explicando la lección de otro curso. Nadie se había atrevido a decirlo.
+ca {me} fa deu minuts que explica la lliçó d'un altre curs. Ningú no s'havia atrevit a dir-ho.
+act sit_teacher_sorry
+tags apology
+w 3
+in lesson
+by teacher
+rest 70d
+seldom 45d
+want 0.2*(me.warmth-45)+1 : warm
+do all.mood+4 all.stress-2 me.stress-4
+en {me} begins the lesson by saying that yesterday's exam was too hard, and that it was {me:his|her} fault.
+es {me} empieza la clase diciendo que el último examen era demasiado difícil, y que la culpa es suya.
+ca {me} comença la classe dient que l'últim examen era massa difícil, i que la culpa és seva.
+act sit_teacher_voice
+tags staff_low
+w 2
+in lesson
+by teacher
+rest 60d
+seldom 45d
+if me.energy<70
+want 0.15*(75-me.energy)+2 : overload
+do sit.noise-10 me.energy-3
+en {me} has lost {me:his|her} voice and gives the lesson by writing. It is the quietest of the term.
+es {me} se ha quedado sin voz y da la clase por escrito. Es la más silenciosa del trimestre.
+ca {me} s'ha quedat sense veu i fa la classe per escrit. És la més silenciosa del trimestre.
+act sit_teacher_outside
+w 3
+in lesson
+by teacher
+rest 70d
+seldom 45d
+want 0.2*(me.warmth-45)+1 : warm
+do all.mood+6 all.attention+8 me.mood+5
+en {me} takes them out to measure the shadow of the building. Nobody asks if it is for the exam.
+es {me} los saca a medir la sombra del edificio. Nadie pregunta si entra en el examen.
+ca {me} els fa sortir a mesurar l'ombra de l'edifici. Ningú no pregunta si entra a l'examen.
+act sit_photocopier
+w 2
+in staff
+by teacher tutor
+rest 40d
+seldom 45d
+want 6 : overload
+do me.stress+5
+en The photocopier swallows {me}'s exam eight minutes before it begins. It will be dictated.
+es La fotocopiadora se traga el examen de {me} ocho minutos antes de empezar. Lo dictará.
+ca La fotocopiadora s'empassa l'examen de {me} vuit minuts abans de començar. El dictarà.
+act sit_cake
+tags staff_help
+w 2
+in staff
+by adult
+rest 60d
+seldom 45d
+want 0.1*me.warmth : warm
+do me.mood+5 me.stress-4
+en {me} leaves a cake in the staff room, with a note: "For surviving". It lasts nine minutes.
+es {me} deja un bizcocho en la sala de profesores, con una nota: «Por haber sobrevivido». Dura nueve minutos.
+ca {me} deixa un pa de pessic a la sala de professors, amb una nota: «Per haver sobreviscut». Dura nou minuts.
+act sit_same_pupil
+tags staff_help
+w 2.5
+in staff
+by teacher
+to adult
+rest 40d
+seldom 45d
+want 0.12*me.warmth+1 : warm
+do rel.closeness+4 back.closeness+4 me.stress-3 you.stress-3
+en {me} asks {you} how {you:he|she} manages that hour with the group. {you} doesn't: {you:he|she} just hides it better.
+es {me} le pregunta a {you} cómo consigue llevar esa hora con el grupo. {you} no lo consigue: lo disimula mejor.
+ca {me} pregunta a {you} com s'ho fa per portar aquella hora amb el grup. {you} no se'n surt: ho dissimula millor.

@@ -1,0 +1,707 @@
+
+
+act sb_ca_word
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.catalan&me.language>60
+want 13+0.2*(me.words-45) : curious
+do me.k_catalan+0.6 me.mood+3
+en {me} finds a word in the poem that only {me:his|her} grandmother says. Now it turns out to be literature.
+es {me} encuentra en el poema una palabra que solo dice su abuela. Ahora resulta que es literatura.
+ca {me} troba al poema una paraula que només diu la seva àvia. Ara resulta que és literatura.
+way
+en {me} reads {me:his|her} text aloud in Catalan without stopping. Until today {me:he|she} always asked to go last.
+es {me} lee su texto en voz alta en catalán sin pararse. Hasta hoy siempre pedía ser de los últimos.
+ca {me} llegeix el seu text en veu alta sense aturar-se. Fins avui sempre demanava ser dels últims.
+way
+en {me} argues for ten minutes about where the pronoun goes, and is right.
+es {me} discute diez minutos sobre dónde va el pronombre, y tiene razón.
+ca {me} discuteix deu minuts sobre on va el pronom, i té raó.
+act sb_ca_learning
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.catalan&me.language<62
+want 15+0.2*(me.perseverance-45) : try_hard
+do me.language+0.5 me.k_catalan+0.6 me.confidence+0.4
+en {me} writes {me:his|her} first whole page in Catalan. There are nineteen corrections, and a "very good" that weighs more.
+es {me} escribe su primera página entera en catalán. Tiene diecinueve correcciones, y un «muy bien» que pesa más.
+ca {me} escriu la seva primera pàgina sencera en català. Té dinou correccions, i un «molt bé» que pesa més.
+way
+en {me} keeps a list at the back of the notebook with the words that nobody explains because "everyone knows them".
+es {me} lleva al final de la libreta una lista de las palabras que nadie explica porque «las sabe todo el mundo».
+ca {me} porta al final de la llibreta una llista de les paraules que ningú no explica perquè «les sap tothom».
+act sb_es_story
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.spanish
+want 14+0.2*(me.words-45) : curious
+do me.k_spanish+0.6 me.mood+4
+en {me}'s story is about a lift that only goes down. When {me:he|she} finishes reading it, somebody asks for the second part.
+es El cuento de {me} va de un ascensor que solo baja. Cuando acaba de leerlo, alguien pide la segunda parte.
+ca El conte de {me} va d'un ascensor que només baixa. Quan acaba de llegir-lo, algú demana la segona part.
+way
+en {me} finds the syllable that was one too many in the sonnet, counting on {me:his|her} fingers.
+es {me} encuentra la sílaba que sobraba en el soneto, contando con los dedos.
+ca {me} troba la síl·laba que sobrava al sonet, comptant amb els dits.
+way
+en They read a play, a character each. {me} gets the ghost, with one line, and says it as if it were the main part.
+es Leen una obra, un personaje cada uno. A {me} le toca el fantasma, con una sola frase, y la dice como si fuera el protagonista.
+ca Llegeixen una obra, un personatge cadascú. A {me} li toca el fantasma, amb una sola frase, i la diu com si fos el protagonista.
+way me.year>2
+en "So they killed each other over what people would say", sums up {me}. It goes on the board, word for word.
+es «O sea, que se mataron por el qué dirán», resume {me}. Va a la pizarra, palabra por palabra.
+ca «O sigui, que es van matar pel què diran», resumeix {me}. Va a la pissarra, paraula per paraula.
+act sb_en_talk
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+to near
+if sit.english
+want 13+0.15*(me.sociability-45)+0.1*(me.words-45) : fun
+do me.k_english+0.5 you.k_english+0.4 rel.known+4 back.known+4
+en In the dialogue {me} is a waiter and {you} asks {me:him|her} for a boiled shoe. They carry on in English.
+es En el diálogo {me} hace de camarero y {you} le pide un zapato hervido. Siguen en inglés.
+ca Al diàleg {me} fa de cambrer i {you} li demana una sabata bullida. Continuen en anglès.
+way
+en {me} and {you} practise asking for the way. At the end neither of them knows where they are, but they say it very well.
+es {me} y {you} practican cómo preguntar por una calle. Al final nadie sabe dónde está, pero lo dicen muy bien.
+ca {me} i {you} practiquen com preguntar per un carrer. Al final ningú no sap on és, però ho diuen molt bé.
+act sb_en_song
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.english
+want 13+0.15*(me.curiosity-45) : curious
+do me.k_english+0.6 me.mood+4
+en {me} discovers what the song {me:he|she} has been singing for two years really says. {me:He|She} stops singing it.
+es {me} descubre qué dice en realidad la canción que lleva dos años cantando. Deja de cantarla.
+ca {me} descobreix què diu de debò la cançó que fa dos anys que canta. Deixa de cantar-la.
+way
+en {me} corrects the pronunciation of a character in the video. The whole class turns round.
+es {me} le corrige la pronunciación a un personaje del vídeo. Se gira toda la clase.
+ca {me} corregeix la pronunciació a un personatge del vídeo. Es gira tota la classe.
+act sb_fr
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.french
+want 16+0.15*(me.words-45) : fun
+do me.k_french+0.8 me.mood+4
+en {me} says the r of French so well that {me:he|she} frightens the first row.
+es {me} dice tan bien la erre francesa que asusta a la primera fila.
+ca {me} diu tan bé la erra francesa que espanta la primera fila.
+way
+en {me} counts in French up to seventy, and discovers that from there on it is mental arithmetic.
+es {me} cuenta en francés hasta setenta, y descubre que a partir de ahí es cálculo mental.
+ca {me} compta en francès fins a setanta, i descobreix que a partir d'allà és càlcul mental.
+way
+en {me} speaks French with an aunt every Sunday. Today is the first day {me:he|she} mentions it.
+es {me} habla francés con una tía todos los domingos. Hoy es el primer día que lo dice.
+ca {me} parla francès amb una tieta cada diumenge. Avui és el primer dia que ho diu.
+act sb_de
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.german
+want 16+0.15*(me.words-45) : curious
+do me.k_german+0.8 me.mood+4
+en {me} learns a word of thirty-one letters and uses it all morning for everything.
+es {me} aprende una palabra de treinta y una letras y la usa toda la mañana para todo.
+ca {me} aprèn una paraula de trenta-una lletres i la fa servir tot el matí per a tot.
+way
+en {me} asks why the table is a he and the girl is an it. "Very good question", and nothing else.
+es {me} pregunta por qué la mesa es masculina y la chica es neutra. «Muy buena pregunta», y nada más.
+ca {me} pregunta per què la taula és masculina i la noia és neutra. «Molt bona pregunta», i res més.
+act sb_latin
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.latin
+want 16+0.2*(me.curiosity-45) : curious
+do me.k_latin+0.9 me.k_spanish+0.2
+en {me} translates a two-thousand-year-old insult written on a wall. It could be from last week.
+es {me} traduce un insulto de hace dos mil años escrito en una pared. Podría ser de la semana pasada.
+ca {me} tradueix un insult de fa dos mil anys escrit en una paret. Podria ser de la setmana passada.
+way
+en {me} realises that half of the words of the biology exam were Latin. Nobody had told {me:him|her}.
+es {me} se da cuenta de que la mitad de las palabras del examen de biología eran latín. No se lo había dicho nadie.
+ca {me} s'adona que la meitat de les paraules de l'examen de biologia eren llatí. No li ho havia dit ningú.
+act sb_classics
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.classics
+want 16+0.2*(me.curiosity-45) : curious
+do me.k_classics+0.9 me.mood+4
+en {me} defends the monster of the labyrinth: nobody asked it if it wanted to live there.
+es {me} defiende al monstruo del laberinto: nadie le preguntó si quería vivir allí.
+ca {me} defensa el monstre del laberint: ningú no li va preguntar si hi volia viure.
+way
+en {me} draws the family tree of the gods. It needs a second sheet, and then a third.
+es {me} dibuja el árbol genealógico de los dioses. Necesita una segunda hoja, y luego una tercera.
+ca {me} dibuixa l'arbre genealògic dels déus. Necessita un segon full, i després un tercer.
+
+act sb_ma_sees
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.maths
+want 11+0.3*(me.numbers-50) : easy
+do me.k_maths+0.7 me.confidence+0.4
+en {me} gets to the answer by a way that isn't in the book. It takes the whole class a while to see that it is right.
+es {me} llega al resultado por un camino que no está en el libro. La clase tarda un rato en ver que está bien.
+ca {me} arriba al resultat per un camí que no és al llibre. La classe triga una estona a veure que està bé.
+way
+en {me} says the answer before the question is finished, and then can't explain how.
+es {me} dice el resultado antes de que acabe la pregunta, y luego no sabe explicar cómo.
+ca {me} diu el resultat abans que s'acabi la pregunta, i després no sap explicar com.
+way me.year=4
+en "What is it for?", somebody asks. {me} turns round and tells them how a loan is paid off, with the figures of {me:his|her} home.
+es «¿Y esto para qué sirve?», pregunta alguien. {me} se gira y explica cómo se paga un préstamo, con las cifras de su casa.
+ca «I això per a què serveix?», pregunta algú. {me} es gira i explica com es paga un préstec, amb les xifres de casa seva.
+act sb_ma_lost
+tags distress
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.maths&me.k_maths<42
+want 13+0.25*(48-me.numbers) : hard
+do me.stress+5 me.attention-6 me.confidence-0.4
+en {me} got lost with the minus sign on Tuesday, and since then copies the board as if it were a drawing.
+es {me} se perdió el martes con el signo menos, y desde entonces copia la pizarra como quien copia un dibujo.
+ca {me} es va perdre dimarts amb el signe menys, i des de llavors copia la pissarra com qui copia un dibuix.
+way
+en "Letters too, now?", says {me} at the first x.
+es «¿Ahora también letras?», dice {me} ante la primera equis.
+ca «Ara també lletres?», diu {me} davant la primera ics.
+way
+en {me} rubs out the same sum until there is a hole in the paper.
+es {me} borra la misma cuenta hasta que hace un agujero en el papel.
+ca {me} esborra el mateix compte fins que fa un forat al paper.
+act sb_bio
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.biology
+want 14+0.2*(me.science-45) : curious
+do me.k_biology+0.7 me.mood+3
+en {me} sees {me:his|her} own cheek cells through the microscope, and calls everybody.
+es {me} ve por el microscopio las células de su propia mejilla, y llama a todo el mundo.
+ca {me} veu pel microscopi les cèl·lules de la seva pròpia galta, i crida tothom.
+way
+en {me} gives a name to the lentil that is growing in cotton wool. By Friday it is the tallest.
+es {me} le pone nombre a la lenteja que crece en el algodón. El viernes es la más alta.
+ca {me} posa nom a la llentia que creix al cotó. Divendres és la més alta.
+way me.year>2
+en They cut open a sheep's heart. {me}, who was going to faint, is the one who ends up holding it.
+es Abren un corazón de cordero. {me}, que se iba a desmayar, es quien acaba sosteniéndolo.
+ca Obren un cor de xai. {me}, que estava a punt de desmaiar-se, és qui l'acaba aguantant.
+way
+en {me} asks whether what {me:his|her} grandfather has is passed on. The answer waits until the end of the lesson, without the rest.
+es {me} pregunta si lo que tiene su abuelo se hereda. La respuesta espera al final de la clase, sin los demás.
+ca {me} pregunta si el que té el seu avi s'hereta. La resposta espera al final de la classe, sense els altres.
+act sb_phy
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.physics
+want 14+0.2*(me.science-45) : curious
+do me.k_physics+0.7 me.mood+3
+en {me} mixes two transparent liquids and gets a pink one. {me:He|She} looks at {me:his|her} hands as if it had been them.
+es {me} mezcla dos líquidos transparentes y le sale uno rosa. Se mira las manos como si hubieran sido ellas.
+ca {me} barreja dos líquids transparents i en surt un de rosa. Es mira les mans com si haguessin estat elles.
+way
+en {me} drops a notebook and a sheet of paper at the same time. Then crumples the sheet, and drops them again.
+es {me} deja caer a la vez una libreta y una hoja. Luego hace una bola con la hoja, y las vuelve a dejar caer.
+ca {me} deixa caure alhora una llibreta i un full. Després fa una bola amb el full, i els torna a deixar caure.
+way
+en {me} knows the periodic table by heart as far as iron, sung.
+es {me} se sabe la tabla periódica de memoria hasta el hierro, cantada.
+ca {me} se sap la taula periòdica de memòria fins al ferro, cantada.
+act sb_lab_breaks
+tags trouble
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if room.lab&(sit.biology|sit.physics)
+want 4+0.25*(48-me.selfcontrol) : impulse
+do me.stress+6 sit.noise+8
+en {me} breaks a test tube and hides the pieces in {me:his|her} pencil case. It is found by the first finger that looks for a pen.
+es {me} rompe un tubo de ensayo y esconde los trozos en el estuche. Los encuentra el primer dedo que busca un bolígrafo.
+ca {me} trenca un tub d'assaig i amaga els trossos a l'estoig. Els troba el primer dit que busca un bolígraf.
+way
+en {me} lights the burner two lessons before being told how.
+es {me} enciende el mechero dos clases antes de que le expliquen cómo.
+ca {me} encén el bec dues classes abans que li expliquin com.
+act sb_scientific
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.scientific
+want 16+0.2*(me.curiosity-45) : curious
+do me.k_scientific+0.9
+en {me} brings a miracle cure from the internet and takes it to pieces, claim by claim. {me:His|Her} mother had bought it.
+es {me} trae un remedio milagroso de internet y lo desmonta, frase por frase. Lo había comprado su madre.
+ca {me} porta un remei miraculós d'internet i el desmunta, frase per frase. L'havia comprat la seva mare.
+way
+en {me} asks how many people that "study" was done with. Eleven.
+es {me} pregunta con cuánta gente se hizo ese «estudio». Con once personas.
+ca {me} pregunta amb quanta gent es va fer aquell «estudi». Amb onze persones.
+act sb_tech
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.tech
+want 14+0.2*(me.curiosity-45) : fun
+do me.k_tech+0.7 me.mood+4 me.confidence+0.3
+en {me}'s bridge of spaghetti holds four dictionaries. The fifth is asked for by the whole class.
+es El puente de espaguetis de {me} aguanta cuatro diccionarios. El quinto lo pide la clase entera.
+ca El pont d'espaguetis de {me} aguanta quatre diccionaris. El cinquè el demana tota la classe.
+way
+en {me} mends the classroom's pencil sharpener with a spring from a pen.
+es {me} arregla el sacapuntas de la clase con el muelle de un bolígrafo.
+ca {me} arregla la maquineta de la classe amb la molla d'un bolígraf.
+way
+en {me} saws straight for the first time and passes the piece round so that the rest can touch it.
+es {me} sierra recto por primera vez y pasa la pieza para que la toquen los demás.
+ca {me} serra recte per primera vegada i passa la peça perquè la toquin els altres.
+act sb_robotics
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+to near
+if sit.robotics
+want 15+0.2*(me.numbers-45) : try_hard
+do me.k_robotics+0.9 you.k_robotics+0.6 rel.closeness+3 back.closeness+3
+en {me} and {you}'s robot has to go round the table. It throws itself off, three times, with great determination.
+es El robot de {me} y {you} tiene que dar la vuelta a la mesa. Se tira al suelo, tres veces, con mucha decisión.
+ca El robot de {me} i {you} ha de fer la volta a la taula. Es llança a terra, tres vegades, amb molta decisió.
+way
+en {me} finds the mistake in {you}'s program: a comma. They had been at it for forty minutes.
+es {me} encuentra el error del programa de {you}: una coma. Llevaban cuarenta minutos.
+ca {me} troba l'error del programa de {you}: una coma. Hi portaven quaranta minuts.
+act sb_digital
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.digital
+want 15+0.2*(me.numbers-45) : curious
+do me.k_digital+0.9
+en {me} looks {me:himself|herself} up on the internet and finds a photo from when {me:he|she} was seven, on a page {me:he|she} doesn't know.
+es {me} se busca en internet y encuentra una foto de cuando tenía siete años, en una página que no conoce.
+ca {me} es busca a internet i troba una foto de quan tenia set anys, en una pàgina que no coneix.
+way
+en {me} spends the lesson choosing the colour of the title. The page still says nothing else.
+es {me} pasa la clase eligiendo el color del título. La página aún no dice nada más.
+ca {me} es passa la classe triant el color del títol. La pàgina encara no diu res més.
+way me.means<35
+en At home there is no computer. {me} asks for the room to be left open at break, and writes everything there.
+es En casa no hay ordenador. {me} pide que dejen el aula abierta en el recreo, y lo escribe todo allí.
+ca A casa no hi ha ordinador. {me} demana que deixin l'aula oberta a l'esbarjo, i ho escriu tot allà.
+
+act sb_social
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.social
+want 13+0.2*(me.social-45) : curious
+do me.k_social+0.7 me.mood+3
+en {me} finds on the map the village of {me:his|her} grandparents, where there is no road now.
+es {me} encuentra en el mapa el pueblo de sus abuelos, al que ya no llega ninguna carretera.
+ca {me} troba al mapa el poble dels seus avis, on ja no arriba cap carretera.
+way
+en "And what did women do meanwhile?", asks {me}. In the book there are four lines.
+es «¿Y mientras tanto, las mujeres qué hacían?», pregunta {me}. En el libro hay cuatro líneas.
+ca «I mentrestant, les dones què feien?», pregunta {me}. Al llibre hi ha quatre línies.
+way me.year>3
+en They study a war that {me}'s great-grandfather fought. {me} brings his military card, in a plastic sleeve.
+es Estudian una guerra en la que estuvo el bisabuelo de {me}. {me} trae su cartilla militar, en una funda de plástico.
+ca Estudien una guerra on va ser el besavi de {me}. {me} porta la seva cartilla militar, en una funda de plàstic.
+act sb_social_argue
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+to pupil
+talk 55
+if sit.social&me.year>1
+want 7+0.2*(me.confidence-45)+0.1*(me.answerback-45) : sure
+do me.k_social+0.4 you.k_social+0.4 back.tension+3 rel.tension+3 rel.known+6 back.known+6
+en {me} and {you} argue about whether the king should have run away. They are still at it in the corridor.
+es {me} y {you} discuten si el rey tenía que haber huido. Siguen con ello en el pasillo.
+ca {me} i {you} discuteixen si el rei havia d'haver fugit. Encara hi són al passadís.
+way
+en {me} says that whoever is poor is poor because they want to be. {you} asks {me:him|her} whom {me:he|she} means.
+es {me} dice que quien es pobre lo es porque quiere. {you} le pregunta por quién lo dice.
+ca {me} diu que qui és pobre ho és perquè vol. {you} li pregunta per qui ho diu.
+act sb_values
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.values
+want 15+0.2*(me.empathy-45) : kind
+do me.k_values+0.8 me.empathy+0.3
+en They have to choose whom to leave out of the lifeboat. {me} refuses to choose, and that starts the real debate.
+es Tienen que elegir a quién dejan fuera del bote salvavidas. {me} se niega a elegir, y ahí empieza el debate de verdad.
+ca Han de triar qui deixen fora del bot salvavides. {me} es nega a triar, i aquí comença el debat de debò.
+way
+en {me} changes {me:his|her} mind halfway through the debate, and says so. Nobody knows what to do with that.
+es {me} cambia de opinión a mitad del debate, y lo dice. Nadie sabe qué hacer con eso.
+ca {me} canvia d'opinió a mig debat, i ho diu. Ningú no sap què fer-ne.
+act sb_religion
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.religion
+want 15+0.15*(me.curiosity-45) : curious
+do me.k_religion+0.7
+en {me} explains how a feast is celebrated at home. Three classmates celebrate another one with the same cakes.
+es {me} cuenta cómo se celebra una fiesta en su casa. Otros tres celebran una distinta con los mismos dulces.
+ca {me} explica com se celebra una festa a casa seva. Tres companys en celebren una altra amb els mateixos dolços.
+way
+en {me} says that in {me:his|her} home they don't believe in anything. "That's something too", answers a voice from the back.
+es {me} dice que en su casa no creen en nada. «Eso también es algo», contesta una voz desde atrás.
+ca {me} diu que a casa seva no creuen en res. «Això també és alguna cosa», respon una veu des del darrere.
+way
+en In the alternative hour they are watching a film in pieces. {me} has been waiting since last week to know if the dog lives.
+es En la hora alternativa ven una película a trozos. {me} lleva desde la semana pasada esperando saber si el perro vive.
+ca A l'hora alternativa veuen una pel·lícula a trossos. {me} espera des de la setmana passada saber si el gos viu.
+act sb_enterprise
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.enterprise
+want 15+0.2*(me.sociability-45) : fun
+do me.k_enterprise+0.9 me.confidence+0.5
+en {me}'s company sells bookmarks at the door. It has made eleven euros and has two people who want to be the boss.
+es La empresa de {me} vende puntos de libro en la puerta. Ha ganado once euros y tiene a dos personas que quieren mandar.
+ca L'empresa de {me} ven punts de llibre a la porta. Ha guanyat onze euros i té dues persones que volen manar.
+way
+en {me} works out that, counting the hours, they are paying themselves thirty cents each.
+es {me} calcula que, contando las horas, se están pagando treinta céntimos cada uno.
+ca {me} calcula que, comptant les hores, s'estan pagant trenta cèntims cadascú.
+act sb_economy
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.economy
+want 15+0.2*(me.numbers-45) : curious
+do me.k_economy+0.9
+en They make the budget of an imaginary family. {me} doesn't need to imagine it.
+es Hacen el presupuesto de una familia imaginaria. A {me} no le hace falta imaginársela.
+ca Fan el pressupost d'una família imaginària. A {me} no li cal imaginar-se-la.
+way
+en {me} discovers what "interest" means on the phone that is being paid for at home in twenty-four months.
+es {me} descubre qué quiere decir «interés» en el móvil que están pagando en casa en veinticuatro meses.
+ca {me} descobreix què vol dir «interès» en el mòbil que paguen a casa en vint-i-quatre mesos.
+act sb_philosophy
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.philosophy
+want 15+0.2*(me.curiosity-45) : curious
+do me.k_philosophy+0.9 me.confidence+0.3
+en "And if all this is somebody's dream?", says {me}. The bell rings, and nobody gets up.
+es «¿Y si todo esto lo está soñando alguien?», dice {me}. Suena el timbre, y nadie se levanta.
+ca «I si tot això ho està somiant algú?», diu {me}. Sona el timbre, i ningú no s'aixeca.
+way
+en {me} says that being free is not having to ask for permission. Twenty minutes later {me:he|she} isn't so sure.
+es {me} dice que ser libre es no tener que pedir permiso. Veinte minutos después ya no lo ve tan claro.
+ca {me} diu que ser lliure és no haver de demanar permís. Vint minuts després ja no ho veu tan clar.
+act sb_paths
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.paths
+want 16+0.15*(me.sensitivity-45) : unsure
+do me.k_paths+0.9 me.homework+0.4
+en {me} fills in a test about jobs. It comes out that {me:he|she} should be a forester. {me:He|She} has never seen a forester.
+es {me} rellena un test de profesiones. Le sale que debería ser guarda forestal. No ha visto nunca a ninguno.
+ca {me} omple un test de professions. Li surt que hauria de fer de guarda forestal. No n'ha vist mai cap.
+way me.small_brother>0
+en {me} writes {me:his|her} first CV. Under "experience" {me:he|she} puts: looking after a small brother for six years.
+es {me} escribe su primer currículum. En «experiencia» pone: cuidar de un hermano pequeño durante seis años.
+ca {me} escriu el seu primer currículum. A «experiència» hi posa: tenir cura d'un germà petit durant sis anys.
+way
+en They rehearse a job interview. "Tell me a fault." {me} says a real one.
+es Ensayan una entrevista de trabajo. «Dígame un defecto.» {me} dice uno de verdad.
+ca Assagen una entrevista de feina. «Digui'm un defecte.» {me} en diu un de debò.
+
+act sb_arts
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.arts
+want 14+0.25*(me.arts-48) : easy
+do me.k_arts+0.8 me.stress-5 me.mood+4
+en {me} draws {me:his|her} own hand holding the pencil that is drawing it.
+es {me} dibuja su propia mano sosteniendo el lápiz que la dibuja.
+ca {me} dibuixa la seva pròpia mà aguantant el llapis que la dibuixa.
+way
+en {me} runs out of blue and paints the sea orange. It is hung in the corridor.
+es A {me} se le acaba el azul y pinta el mar naranja. Lo cuelgan en el pasillo.
+ca A {me} se li acaba el blau i pinta el mar taronja. El pengen al passadís.
+way
+en {me} finishes the clay head. It looks like the head of studies. {me:He|She} swears it isn't.
+es {me} acaba la cabeza de barro. Se parece a quien lleva la jefatura de estudios. Jura que no es.
+ca {me} acaba el cap de fang. S'assembla a qui porta la direcció d'estudis. Jura que no ho és.
+act sb_expression
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.expression
+want 15+0.2*(me.arts-45) : try_hard
+do me.k_expression+0.9 me.stress-5 me.confidence+0.5
+en {me} covers a whole wall with a portrait made of bus tickets. Close up they are tickets; from the door, it is {me:his|her} mother.
+es {me} cubre una pared entera con un retrato hecho de billetes de autobús. De cerca son billetes; desde la puerta, es su madre.
+ca {me} cobreix tota una paret amb un retrat fet de bitllets de bus. De prop són bitllets; des de la porta, és la seva mare.
+way
+en {me} tears up the drawing that everybody liked, and starts another one.
+es {me} rompe el dibujo que le gustaba a todo el mundo, y empieza otro.
+ca {me} estripa el dibuix que agradava a tothom, i en comença un altre.
+act sb_music
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.music
+want 14+0.2*(me.arts-45) : fun
+do me.k_music+0.8 me.mood+5 all.mood+1
+en For eight bars, by accident, the whole class plays in time. {me} looks round, astonished.
+es Durante ocho compases, por casualidad, toda la clase toca a la vez. {me} mira alrededor con asombro.
+ca Durant vuit compassos, per casualitat, tota la classe toca alhora. {me} mira al voltant amb astorament.
+way
+en {me} teaches the class a rhythm from home, clapping. By the third round they have it.
+es {me} le enseña a la clase un ritmo de su casa, con palmas. A la tercera vuelta les sale.
+ca {me} ensenya a la classe un ritme de casa seva, picant de mans. A la tercera volta els surt.
+way
+en {me} moves {me:his|her} lips in the choir. {me:He|She} has been doing it since October.
+es {me} mueve los labios en el coro. Lo hace desde octubre.
+ca {me} mou els llavis al cor. Ho fa des de l'octubre.
+act sb_drama
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.drama
+want 15+0.15*(me.sociability-45) : fun
+do me.k_drama+0.9 me.confidence+0.6 me.stress-4
+en {me}, who hardly speaks, has to play somebody who shouts. The first shout surprises everybody, {me:him|her} most of all.
+es {me}, que casi no habla, tiene que hacer de alguien que grita. El primer grito sorprende a todos, y a {me} más que a nadie.
+ca {me}, que gairebé no parla, ha de fer d'algú que crida. El primer crit sorprèn tothom, i {me} més que ningú.
+way
+en They have to fall backwards and let the rest catch them. {me} takes three lessons to do it.
+es Tienen que dejarse caer de espaldas y que los demás los recojan. {me} tarda tres clases en hacerlo.
+ca S'han de deixar caure d'esquena i que els altres els agafin. {me} triga tres classes a fer-ho.
+act sb_pe_effort
+w 1.5
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.sport
+want 13+0.15*(me.perseverance-45) : try_hard
+do me.k_sport+0.7 me.mood+5 me.confidence+0.3
+en {me} gets over the bar at the fourth try and stays lying on the mat, looking at the ceiling, happy.
+es {me} pasa el listón al cuarto intento y se queda en la colchoneta mirando al techo, feliz.
+ca {me} passa el llistó al quart intent i es queda al matalàs mirant el sostre, feliç.
+way
+en Nobody had seen {me} run until today.
+es Hasta hoy nadie había visto correr a {me}.
+ca Fins avui ningú no havia vist córrer {me}.
+way
+en {me} invents a rule so that everybody touches the ball. The game goes better.
+es {me} inventa una regla para que todos toquen el balón. El juego sale mejor.
+ca {me} inventa una regla perquè tothom toqui la pilota. El joc surt millor.
+act sb_pe_note
+tags trouble
+w 2
+in lesson groupwork
+rest 12d
+apart 9d
+if sit.sport
+want 5+0.25*(45-me.sport)+0.1*(me.sensitivity-50) : unsure
+do me.stress-3 me.k_sport-0.2
+en {me} has a note from home so as not to do PE. It is the third, and the handwriting is {me:his|her} own.
+es {me} trae un justificante para no hacer Educación Física. Es el tercero, y la letra es suya.
+ca {me} porta un justificant per no fer Educació Física. És el tercer, i la lletra és seva.
+way
+en {me} asks to change in the toilets, not in the changing room. {me:He|She} is always the last to come out.
+es {me} pide cambiarse en los baños, y no en el vestuario. Siempre tarda más que nadie en salir.
+ca {me} demana de canviar-se als lavabos, i no al vestidor. Sempre triga més que ningú a sortir.
+
+act sb_project
+w 1.5
+in lesson groupwork
+rest 12d
+if sit.project&me.year<4
+want 13+0.15*(me.curiosity-45) : curious
+do me.k_project+0.7 me.mood+3 me.belonging+2
+apart 6d
+en {me}'s table is measuring how much water the taps waste. They have put a bucket and a sign, and now nobody dares to touch them.
+es La mesa de {me} mide cuánta agua pierden los grifos. Han puesto un cubo y un cartel, y ahora nadie se atreve a tocarlos.
+ca La taula de {me} mesura quanta aigua perden les aixetes. Hi han posat una galleda i un cartell, i ara ningú no gosa tocar-les.
+way
+en {me} interviews the owner of the shop on the corner for the project. It was going to be ten minutes, and it was the whole life.
+es {me} entrevista para el proyecto al dueño de la tienda de la esquina. Iban a ser diez minutos, y ha sido la vida entera.
+ca {me} entrevista per al projecte l'amo de la botiga de la cantonada. Havien de ser deu minuts, i ha estat la vida sencera.
+way
+en {me} builds a model of the neighbourhood out of milk cartons. {me:He|She} puts a park where there isn't one.
+es {me} hace una maqueta del barrio con cartones de leche. Pone un parque donde no lo hay.
+ca {me} fa una maqueta del barri amb cartrons de llet. Hi posa un parc on no n'hi ha.
+way
+en The day before handing it in, {me}'s table discovers that everybody thought somebody else was doing the conclusions.
+es El día antes de entregarlo, la mesa de {me} descubre que cada uno creía que las conclusiones las hacía otro.
+ca El dia abans de lliurar-lo, la taula de {me} descobreix que cadascú es pensava que les conclusions les feia un altre.
+act sb_research
+w 2
+in lesson groupwork
+rest 12d
+if sit.project&me.year=4
+want 15+0.2*(me.perseverance-45) : try_hard
+do me.k_project+1 me.confidence+0.6 me.stress+2
+apart 8d
+en For the research project {me} counts the empty shops of the neighbourhood, street by street. There are forty-three.
+es Para el proyecto de investigación, {me} cuenta los locales vacíos del barrio, calle por calle. Hay cuarenta y tres.
+ca Per al projecte de recerca, {me} compta els locals buits del barri, carrer per carrer. N'hi ha quaranta-tres.
+way
+en {me} has to change the question of the research because the answer was already in the first book.
+es {me} tiene que cambiar la pregunta de la investigación porque la respuesta ya estaba en el primer libro.
+ca {me} ha de canviar la pregunta de la recerca perquè la resposta ja era al primer llibre.
+way
+en {me} rehearses in front of the group the presentation of the research. {me:His|Her} voice shakes for two minutes, and then it doesn't.
+es {me} ensaya ante el grupo la presentación de la investigación. Le tiembla la voz dos minutos, y luego ya no.
+ca {me} assaja davant del grup la presentació de la recerca. Li tremola la veu dos minuts, i després ja no.
+act sb_service
+tags kindness
+w 2.5
+in home
+rest 20d
+apart 15d
+if me.year>2&day.number>25&day.number<150
+want 11+0.2*(me.empathy-45) : kind
+do me.empathy+0.6 me.confidence+0.7 me.belonging+3 me.mood+5
+en In the community service {me} helps small children with their homework. One of them has learnt to say {me:his|her} name.
+es En el servicio comunitario {me} ayuda a niños pequeños con los deberes. Uno ya ha aprendido a decir su nombre.
+ca Al servei comunitari {me} ajuda nens petits amb els deures. Un ja ha après a dir el seu nom.
+way
+en {me} spends two afternoons a week at the day centre. A woman there calls {me:him|her} by her grandson's name, and {me} lets her.
+es {me} pasa dos tardes por semana en el centro de día. Una señora {me:lo|la} llama por el nombre de su nieto, y {me} no la corrige.
+ca {me} passa dues tardes per setmana al centre de dia. Una senyora li diu pel nom del seu net, i {me} no la corregeix.
+way
+en {me} was going to do the ten hours of service and leave. It is hour seventeen.
+es {me} iba a hacer las diez horas de servicio e irse. Va por la diecisiete.
+ca {me} havia de fer les deu hores de servei i marxar. Ja va per la disset.
+act sb_service_no
+w 2
+in home
+rest 20d
+apart 15d
+if me.year>2&day.number>25&day.number<150&me.small_sister>0
+want 6+0.2*(48-me.homework) : overload
+do me.stress+4
+en {me} hasn't signed up for any community service yet. Everything was at the hour when {me:he|she} has to pick up {me:his|her} sister.
+es {me} aún no se ha apuntado a ningún servicio comunitario. Todos eran a la hora en que tiene que recoger a su hermana.
+ca {me} encara no s'ha apuntat a cap servei comunitari. Tots eren a l'hora en què ha de recollir la seva germana.
+
+act st_maths_street
+w 1.5
+in lesson
+by teacher
+rest 20d
+apart 14d
+if sit.maths
+want 12+0.2*(me.motivation-45) : job
+do sit.interest+9 all.k_maths+0.3
+en {me} takes the class out to measure the height of the building with a stick and a shadow.
+es {me} saca a la clase a medir la altura del edificio con un palo y una sombra.
+ca {me} treu la classe a mesurar l'alçada de l'edifici amb un pal i una ombra.
+way
+en {me} puts yesterday's supermarket offer on the board. Three for two turns out to be a trap.
+es {me} pone en la pizarra la oferta de ayer del supermercado. El tres por dos resulta ser una trampa.
+ca {me} posa a la pissarra l'oferta d'ahir del supermercat. El tres per dos resulta que és un parany.
+act st_language_reads
+w 1.5
+in lesson
+by teacher
+rest 20d
+apart 14d
+if sit.catalan|sit.spanish
+want 12+0.2*(me.warmth-45) : warm
+do sit.interest+6 sit.order+5 all.stress-3
+en {me} closes the book and reads aloud, only for the sake of it, for the last ten minutes. Nobody puts their things away.
+es {me} cierra el libro y los diez últimos minutos lee en voz alta, solo porque sí. Nadie recoge.
+ca {me} tanca el llibre i els deu últims minuts llegeix en veu alta, només perquè sí. Ningú no recull.
+way
+en {me} gives each one a first sentence and seven minutes. There are twenty-five different stories, and one about zombies four times.
+es {me} da a cada uno una primera frase y siete minutos. Salen veinticinco historias distintas, y cuatro son de zombis.
+ca {me} dona a cadascú una primera frase i set minuts. En surten vint-i-cinc històries diferents, i quatre són de zombis.
+act st_science_try
+w 1.5
+in lesson
+by teacher
+rest 20d
+apart 14d
+if sit.biology|sit.physics
+want 12+0.2*(me.motivation-45) : job
+do sit.interest+11 sit.noise+6 all.mood+3
+en {me}'s experiment doesn't work. "This is science too", {me:he|she} says, and they spend the hour finding out why.
+es El experimento de {me} no sale. «Esto también es ciencia», dice, y pasan la hora averiguando por qué.
+ca L'experiment de {me} no surt. «Això també és ciència», diu, i es passen l'hora esbrinant per què.
+way me.workload>45
+en Twenty-five in a laboratory for sixteen. {me} does the experiment alone, in front, and the rest look on.
+es Veinticinco en un laboratorio para dieciséis. {me} hace el experimento delante, y los demás miran.
+ca Vint-i-cinc en un laboratori per a setze. {me} fa l'experiment al davant, i els altres miren.
+act st_social_news
+w 1.5
+in lesson
+by teacher
+rest 20d
+apart 14d
+if sit.social|sit.values
+want 12+0.2*(me.motivation-45) : job
+do sit.interest+8 all.k_social+0.3
+en {me} begins with the front page of today's paper. The lesson that was planned is for another day.
+es {me} empieza por la portada del periódico de hoy. La clase que tocaba queda para otro día.
+ca {me} comença per la portada del diari d'avui. La classe que tocava queda per a un altre dia.
+act st_level
+w 2
+in lesson
+by teacher
+rest 20d
+apart 14d
+if sit.maths|sit.english|sit.catalan|sit.spanish
+want 13+0.15*(me.stress-35) : overload
+do me.stress+4 me.workload+2
+en In the same class {me} has one who reads like an adult and three who are learning to read. {me:He|She} has prepared four different sheets.
+es En la misma clase {me} tiene a quien lee como un adulto y a tres que están aprendiendo a leer. Ha preparado cuatro fichas distintas.
+ca A la mateixa classe {me} té qui llegeix com un adult i tres que estan aprenent a llegir. Ha preparat quatre fitxes diferents.

@@ -1,0 +1,744 @@
+
+
+
+story broken_secret 7
+step confide a b
+step betrayal b c linked
+within 25
+en {a} trusted {b} with something, and {b} told {c}.
+es {a} le confió algo a {b}, y {b} se lo contó a {c}.
+ca {a} va confiar una cosa a {b}, i {b} ho va explicar a {c}.
+story secret_out 10
+step confide a b
+step betrayal b c linked
+step warned_friend c a linked
+within 30
+en {a}'s secret goes from {b} to {c}, and {c} ends up telling {a}.
+es El secreto de {a} pasa de {b} a {c}, y {c} acaba diciéndoselo a {a}.
+ca El secret de {a} passa de {b} a {c}, i {c} acaba dient-l'hi a {a}.
+story friends_break 8
+step friends a b either
+step apart a b either
+within 45
+en {a} and {b} became friends, and it didn't last.
+es {a} y {b} se hicieron amig{both:os|as}, y no duró.
+ca {a} i {b} es van fer ami{both:cs|gues}, i no va durar.
+story enemies_friends 10
+step insult a b either
+step friends a b either
+within 45
+en {a} and {b} began by insulting each other and ended up friends.
+es {a} y {b} empezaron insultándose y acabaron siendo amig{both:os|as}.
+ca {a} i {b} van començar insultant-se i van acabar sent ami{both:cs|gues}.
+story long_grudge 7
+step insult a b either
+step confront a b either
+not makeup a b either
+step shove a b either
+within 25
+en What there was between {a} and {b} ended in blows.
+es Lo que había entre {a} y {b} acabó a empujones.
+ca El que hi havia entre {a} i {b} va acabar a empentes.
+story made_up 4
+step confront a b either
+step makeup a b either
+within 12
+en {a} and {b} had it out, and then made up.
+es {a} y {b} se enfrentaron, y luego hicieron las paces.
+ca {a} i {b} es van enfrontar, i després van fer les paus.
+story defended 7
+step left_out a b
+step standup c b linked
+within 6
+en When {a} left {b} out, {c} stood up for {b}.
+es Cuando {a} dejó de lado a {b}, {c} dio la cara por {b}.
+ca Quan {a} va deixar de banda {b}, {c} va plantar cara per {b}.
+story defended_friend 9
+step mock a b
+step standup c b linked
+step friends b c either
+within 30
+en {c} stood up for {b} once, and they ended up friends.
+es {c} dio la cara por {b} una vez, y acabaron siendo ami{pair:gos|gas}.
+ca {c} va plantar cara per {b} un cop, i van acabar sent ami{pair:cs|gues}.
+story invited_friend 5
+step invited a b
+step friends a b either
+within 30
+en It began when {a} asked {b} to sit with them; now they are friends.
+es Empezó cuando {a} invitó a {b} a sentarse con ellos; ahora son amig{both:os|as}.
+ca Va començar quan {a} va convidar {b} a seure amb ells; ara són ami{both:cs|gues}.
+story vanishing 9
+step left_out a b
+step truancy b - linked
+within 12
+en {a} left {b} out, and one morning {b} didn't come.
+es {a} dejó de lado a {b}, y una mañana {b} no vino.
+ca {a} va deixar de banda {b}, i un matí {b} no va venir.
+story asked_help 7
+step left_out a b
+step asked_for_help b c linked
+within 20
+en {b} was being left out by {a}, and dared to tell {c}.
+es {a} dejaba de lado a {b}, que se atrevió a contárselo a {c}.
+ca {a} deixava de banda {b}, que es va atrevir a explicar-ho a {c}.
+story trust_adult 7
+step sent_out a b
+step support c b
+within 12
+en {a} sent {b} out of class, and it was {c} who sat down to listen.
+es {a} expulsó de clase a {b}, y fue {c} quien se sentó a escuchar.
+ca {a} va expulsar de classe {b}, i va ser {c} qui es va asseure a escoltar.
+story comeback 8
+step badmark a -
+step helped b a
+step goodmark a -
+within 35
+en {a} failed, {b} sat down to help, and {a} ended up passing.
+es {a} suspendió, {b} se sentó a ayudar, y {a} acabó aprobando.
+ca {a} va suspendre, {b} es va asseure a ajudar, i {a} va acabar aprovant.
+story false_blame 10
+step suspicion a b
+step cleared a b linked
+within 15
+en {a} suspected {b}, and was wrong.
+es {a} sospechó de {b}, y se equivocaba.
+ca {a} va sospitar de {b}, i s'equivocava.
+story chain_rumour 7
+step rumour a b
+step rumour b c same
+step warned_friend c d linked
+within 6
+en Something went from {a} to {b} and from {b} to {c}, until {d} found out.
+es Algo pasó de {a} a {b} y de {b} a {c}, hasta que {d} se enteró.
+ca Una cosa va passar de {a} a {b} i de {b} a {c}, fins que {d} se'n va assabentar.
+story online 8
+step online a b
+step standup c b linked
+within 3
+en {a} made fun of {b} in the chat, and {c} was the one who answered.
+es {a} se burló de {b} en el chat, y fue {c} quien contestó.
+ca {a} es va burlar de {b} al xat, i va ser {c} qui va contestar.
+story crush_told 10
+step crush a b
+step confide a c linked
+step betrayal c d linked
+within 35
+en {a} told {c} who {a} liked, and {c} couldn't keep it quiet.
+es {a} le contó a {c} quién le gustaba, y {c} no supo callárselo.
+ca {a} va explicar a {c} qui li agradava, i {c} no va saber callar.
+story first_love 9
+step asked_out a b
+step couple b a linked
+step breakup a b either
+within 40
+en {a} asked {b} out, and {b} said yes. It didn't last.
+es {a} le pidió salir a {b}, y {b} dijo que sí. No duró.
+ca {a} va demanar per sortir a {b}, i {b} va dir que sí. No va durar.
+story refused 8
+step crush a b
+step asked_out a b
+step refused b a linked
+within 35
+en {a} had liked {b} for days. {b} said no.
+es A {a} le gustaba {b} desde hacía días. {b} le dijo que no.
+ca A {a} li agradava {b} des de feia dies. {b} li va dir que no.
+story hurt_seen 7
+step left_out a b
+step distress b -
+step support c b
+within 30
+en {a} left {b} out; {b} hid from everyone, and {c} went to look for {b:him|her}.
+es {a} dejó de lado a {b}; {b} se escondió de todos, y {c} fue a buscar{b:lo|la}.
+ca {a} va deixar de banda {b}; {b} es va amagar de tothom, i {c} va anar a buscar-lo.
+story back_to_school 10
+step absence_meeting b a
+step absence_back c a
+within 60
+en {a} had stopped coming. {b} sat down with the family, and {c} was waiting at the door.
+es {a} había dejado de venir. {b} se sentó con la familia, y {c} esperaba en la puerta.
+ca {a} havia deixat de venir. {b} va seure amb la família, i {c} esperava a la porta.
+story plot_help 9
+step home_trouble a -
+step asked_for_help a -
+step good_end a -
+within 70
+en Something went wrong for {a}; {a:he|she} dared to say so, and it ended well.
+es A {a} se le torcieron las cosas; se atrevió a decirlo, y acabó bien.
+ca A {a} se li van torçar les coses; es va atrevir a dir-ho, i va acabar bé.
+story silence 9
+step home_trouble a -
+step kept_home a -
+step it_shows a -
+within 50
+en {a} had trouble at home and told nobody; it ended up showing.
+es {a} tenía problemas en casa y no se lo dijo a nadie; se acabó notando.
+ca {a} tenia problemes a casa i no ho va dir a ningú; es va acabar notant.
+story home_row_peace 4
+step home_row a b
+step home_talk a b
+within 12
+en {a} and {b} argued at home, and made up.
+es {a} y {b} discutieron en casa, e hicieron las paces.
+ca {a} i {b} van discutir a casa, i van fer les paus.
+story teacher_held 7
+step staff_low a -
+step staff_help b a
+within 30
+en {a} could take no more, and {b} noticed.
+es {a} no podía más, y {b} se dio cuenta.
+ca {a} no podia més, i {b} se'n va adonar.
+story staff_split 6
+step staff_row a b either
+step staff_help a b either
+within 20
+en {a} and {b} argued in front of everyone, and later helped each other.
+es {a} y {b} discutieron delante de todos, y más tarde se echaron una mano.
+ca {a} i {b} van discutir davant de tothom, i més tard es van donar un cop de mà.
+story bad_then_good 9
+step bad_report a -
+step report a -
+within 110
+en {a}'s report was bad, and there was another one still to come.
+es El boletín de {a} fue malo, y todavía quedaba otro.
+ca L'informe de {a} va ser dolent, i encara en quedava un altre.
+story dared 7
+step dare a b
+step dared b - linked
+within 2
+en {a} dared {b}, and {b} did it.
+es {a} retó a {b}, y {b} lo hizo.
+ca {a} va reptar {b}, i {b} ho va fer.
+story file_repair 9
+step file a b
+step repair_harm c b
+within 30
+en {a} opened a file on {b}; {c} turned it into something useful.
+es {a} abrió un expediente a {b}; {c} lo convirtió en algo útil.
+ca {a} va obrir un expedient a {b}; {c} ho va convertir en alguna cosa útil.
+story newcomer_friend 10
+step arrival a -
+step friends a b either
+within 90
+en {a} arrived with the year begun, and found {b}.
+es {a} llegó con el curso empezado, y encontró a {b}.
+ca {a} va arribar amb el curs començat, i va trobar {b}.
+story complaint_thanks 10
+step family_complaint a b
+step family_thanks a b
+within 200
+en {a} wrote to {b} to complain and, months later, to say thank you.
+es {a} le escribió a {b} para quejarse y, meses después, para dar las gracias.
+ca {a} va escriure a {b} per queixar-se i, mesos després, per donar les gràcies.
+story debt_paid 8
+step asks_food a b
+step asks_back b a
+step pays_back a b
+within 40
+en {b} had to ask {a} for the money back, and {a} paid.
+es {b} tuvo que reclamarle el dinero a {a}, y {a} pagó.
+ca {b} va haver de reclamar els diners a {a}, i {a} va pagar.
+story debt_sour 8
+step asks_back a b
+step insult|confront a b either
+within 10
+en It began with some coins that {b} owed {a}, and ended in harsh words.
+es Empezó por unas monedas que {b} le debía a {a}, y acabó en malas palabras.
+ca Va començar per unes monedes que {b} devia a {a}, i va acabar en males paraules.
+story left_waiting 8
+step forgets_friend a b
+step says_sorry a b
+within 15
+en {a} left {b} waiting, and later said sorry.
+es {a} dejó plantad{b:o|a} a {b}, y luego le pidió perdón.
+ca {a} va deixar planta{b:t|da} {b}, i després li va demanar perdó.
+story waiting_twice 8
+step forgets_friend a b
+step forgets_friend a b
+within 14
+en {a} left {b} waiting, and it wasn't the only time.
+es {a} dejó plantad{b:o|a} a {b}, y no fue la única vez.
+ca {a} va deixar planta{b:t|da} {b}, i no va ser l'única vegada.
+story couple_costs 8
+step couple a b either
+step couple_forgets_friends a c
+within 25
+en Since going out with {b}, {a} no longer has time for {c}.
+es Desde que sale con {b}, {a} ya no tiene tiempo para {c}.
+ca Des que surt amb {b}, {a} ja no té temps per a {c}.
+story friend_after_love 11
+step couple_forgets_friends a c
+step breakup a b either
+step chat|makeup|kindness c a either
+within 45
+en {a} had forgotten {c} because of {b}. When it ended, {c} was still there.
+es {a} se había olvidado de {c} por {b}. Cuando se acabó, {c} seguía ahí.
+ca {a} s'havia oblidat de {c} per {b}. Quan es va acabar, {c} encara hi era.
+story jealous_end 9
+step jealousy a b
+step breakup a b either
+within 30
+en {a} wanted explanations from {b} too often, and it came to an end.
+es {a} le pedía demasiadas explicaciones a {b}, y se terminó.
+ca {a} demanava massa explicacions a {b}, i es va acabar.
+story broken_heart 9
+step breakup a b
+step heartbroken b -
+step support|kindness c b
+within 6
+en {a} left {b}. {c} stayed beside {b:him|her}.
+es {a} dejó a {b}. {c} se quedó a su lado.
+ca {a} va deixar {b}. {c} es va quedar al seu costat.
+story refused_then_other 9
+step refused a b
+step couple b c either
+within 90
+en {a} said no to {b}. Later, {b} was going out with {c}.
+es {a} le dijo que no a {b}. Más tarde, {b} salía con {c}.
+ca {a} va dir que no a {b}. Més tard, {b} sortia amb {c}.
+story crush_silent 8
+step crush a b
+step crush_sees_other a b
+within 45
+en {a} liked {b} and saw {b:him|her} with somebody else before having said anything.
+es A {a} le gustaba {b}, y {b:lo|la} vio con otra persona antes de haber dicho nada.
+ca A {a} li agradava {b}, i {b:el|la} va veure amb una altra persona abans d'haver dit res.
+story friends_then_love 10
+step friends a b either
+step couple a b either
+within 120
+en {a} and {b} became friends first. Then it was something more.
+es {a} y {b} primero se hicieron amig{both:os|as}. Luego fue algo más.
+ca {a} i {b} primer es van fer ami{both:cs|gues}. Després va ser alguna cosa més.
+story mock_sorry 8
+step mock a b
+step apology a b
+within 6
+en {a} laughed at {b}, and later said sorry.
+es {a} se rio de {b}, y más tarde le pidió perdón.
+ca {a} es va riure de {b}, i més tard li va demanar perdó.
+story mock_then_help 8
+step mock_answer a b
+step help_neighbour|shares_material a b
+within 45
+en {a} laughed at {b} for not knowing an answer; another time it was {a} who lent a hand in class.
+es {a} se rio de {b} por no saber una respuesta; con el tiempo, fue {a} quien le echó una mano en clase.
+ca {a} es va riure de {b} per no saber una resposta; amb el temps, va ser {a} qui li va donar un cop de mà a classe.
+story dared_again 7
+step answer_wrong a -
+step whispers_answer b a
+step answer_right a -
+within 1
+en {a} got it wrong in front of everyone, {b} whispered that it didn't matter, and {a} put up a hand again.
+es {a} falló delante de la clase, {b} le susurró que no pasaba nada, y {a} volvió a levantar la mano.
+ca {a} va fallar davant de la classe, {b} li va xiuxiuejar que no passava res, i {a} va tornar a aixecar la mà.
+story team_pass 8
+step gym_picked_last a b
+step gym_passes a b
+within 90
+en {a} left {b} for last when picking the team. Later on, it was {a} who passed {b:him|her} the ball.
+es {a} eligió a {b} al final para el equipo. Más adelante, fue {a} quien le pasó el balón.
+ca {a} va triar {b} al final per a l'equip. Més endavant, va ser {a} qui li va passar la pilota.
+story not_alone_at_lunch 8
+step lunch_alone a -
+step by_beside|invites b a
+step lunch_talks a b either
+within 14
+en {a} used to have lunch alone, until {b} sat down beside {a:him|her}.
+es {a} comía sin compañía, hasta que {b} se sentó a su lado.
+ca {a} dinava sense companyia, fins que {b} va seure al seu costat.
+story library_two 8
+step library_hides a -
+step library_together a b either
+within 5
+en {a} was hiding in the library. {b} sat down at the same table.
+es {a} se escondía en la biblioteca. {b} se sentó en la misma mesa.
+ca {a} s'amagava a la biblioteca. {b} va seure a la mateixa taula.
+story blows_and_peace 9
+step shove a b either
+step makeup a b either
+within 20
+en {a} and {b} came to blows, and days later made up.
+es {a} y {b} llegaron a las manos, y días después hicieron las paces.
+ca {a} i {b} van arribar a les mans, i dies després van fer les paus.
+story in_between 9
+step insult|shout|shove|confront a b either
+step broke_up c a linked
+step makeup a b either
+within 12
+en {c} stopped {a} in time, and {a} and {b} ended up talking.
+es {c} frenó a tiempo a {a}, y {a} y {b} acabaron hablando.
+ca {c} va frenar a temps {a}, i {a} i {b} van acabar parlant.
+story ran_for_help 8
+step fi_fetches c a
+step stopped d a
+within 1
+en {c} ran to get somebody, and {d} arrived in time.
+es {c} fue corriendo a buscar a alguien, y {d} llegó a tiempo.
+ca {c} va córrer a buscar algú, i {d} va arribar a temps.
+story frozen 8
+step fi_freezes a -
+step support|adult_talk b a
+within 3
+en {a} froze in front of a fight. {b} noticed, and didn't leave {a:him|her} alone.
+es {a} se quedó sin poder moverse ante una pelea. {b} se dio cuenta, y no {a:lo|la} dejó a solas.
+ca {a} es va quedar sense poder-se moure davant d'una baralla. {b} se'n va adonar, i no {a:el|la} va deixar a soles.
+story wrong_side 9
+step takes_side a b
+step apart a b either
+within 45
+en {a} took sides against {b}, and the friendship didn't get over it.
+es {a} se puso en contra de {b}, y la amistad no lo superó.
+ca {a} es va posar en contra de {b}, i l'amistat no ho va superar.
+story side_sorry 8
+step takes_side a b
+step apology a b
+within 20
+en {a} took sides against {b}, thought better of it and said sorry.
+es {a} se puso en contra de {b}, se lo pensó mejor y pidió perdón.
+ca {a} es va posar en contra de {b}, s'ho va pensar millor i va demanar perdó.
+story changed_sides 11
+step joined_in a b
+step standup a c
+within 120
+en {a} had joined in with {b} against another. Months later, {a} stood up to {c}.
+es {a} le había seguido el juego a {b} contra otra persona. Con el tiempo, le plantó cara a {c}.
+ca {a} havia seguit el joc a {b} contra una altra persona. Amb el temps, va plantar cara a {c}.
+story from_laughing 10
+step by_laughs a b
+step by_stands|by_takes_away|by_tells a c
+within 90
+en {a} had laughed when {b} made fun of someone. Another day, {a} did something about it.
+es {a} se había reído cuando {b} se burlaba de alguien. Otro día, {a} sí hizo algo.
+ca {a} havia rigut quan {b} es burlava d'algú. Un altre dia, {a} sí que va fer alguna cosa.
+story found_the_voice 10
+step by_wishes a b
+step by_stands a b
+within 60
+en {a} had wanted to say something to {b} and hadn't dared. This time {a:he|she} did.
+es {a} había querido decirle algo a {b}, y no se atrevió. Esta vez, sí.
+ca {a} havia volgut dir alguna cosa a {b}, i no s'hi va atrevir. Aquesta vegada, sí.
+story both_ways 8
+step confides a b
+step confides b a
+within 8
+en {a} trusted {b} with what was worrying {a:him|her}, and {b} did the same.
+es {a} le contó a {b} lo que le preocupaba, y {b} hizo lo mismo.
+ca {a} va explicar a {b} el que {a:el|la} preocupava, i {b} va fer el mateix.
+story friend_then_adult 9
+step confides a b
+step asks_adult a c
+within 15
+en {a} told {b} first, and afterwards dared to tell {c}.
+es {a} se lo contó primero a {b}, y después se atrevió a contárselo a {c}.
+ca {a} ho va explicar primer a {b}, i després es va atrevir a explicar-ho a {c}.
+story told_to_face 8
+step warned_friend c a
+step confront a b
+within 4
+en {c} told {a} what was being said, and {a} went to ask {b} face to face.
+es {c} le contó a {a} lo que se decía, y {a} fue a preguntárselo a {b} a la cara.
+ca {c} va explicar a {a} el que es deia, i {a} ho va anar a preguntar a {b} a la cara.
+story favour_back 6
+step help_neighbour a b
+step help_neighbour b a
+within 2
+en {a} explained an exercise to {b}, and soon it was the other way round.
+es {a} le explicó un ejercicio a {b}, y al poco fue al revés.
+ca {a} va explicar un exercici a {b}, i al cap de poc va ser a l'inrevés.
+story birthday_peace 11
+step birthday a -
+step makeup a b either
+within 1
+en On {a}'s birthday, {a} and {b} made up.
+es El día del cumpleaños de {a}, {a} y {b} hicieron las paces.
+ca El dia de l'aniversari de {a}, {a} i {b} van fer les paus.
+story birthday_row 9
+step birthday a -
+step family_row b a
+within 1
+en {a}'s birthday ended with an argument at home.
+es El cumpleaños de {a} acabó con una discusión en casa.
+ca L'aniversari de {a} va acabar amb una discussió a casa.
+story from_home_to_yard 8
+step family_row a b
+step insult|shout|shove b c
+within 2
+en {b} had argued at home, and {c} paid for it.
+es {b} había discutido en casa, y lo pagó {c}.
+ca {b} havia discutit a casa, i ho va pagar {c}.
+story from_home_to_class 8
+step family_row a b
+step answer_back|refuses b c
+within 2
+en {b} came to class after an argument at home, and answered {c} badly.
+es {b} llegó a clase después de una discusión en casa, y {c} se llevó una mala respuesta.
+ca {b} va arribar a classe després d'una discussió a casa, i {c} es va endur una mala resposta.
+story from_yard_to_home 8
+step insult|shove b c either
+step family_row a b
+within 1
+en {b} came home having quarrelled with {c}, and ended up arguing with {a} too.
+es {b} volvió a casa después de pelearse con {c}, y acabó discutiendo también con {a}.
+ca {b} va tornar a casa després de barallar-se amb {c}, i va acabar discutint també amb {a}.
+story someone_asked 8
+step family_row a b
+step support|adult_talk c b
+within 2
+en {b} had argued at home, and {c} found a moment to talk.
+es {b} había discutido en casa, y {c} encontró un momento para hablar.
+ca {b} havia discutit a casa, i {c} va trobar un moment per parlar-ne.
+story good_news_home 9
+step calls_family_well c b
+step family_proud|family_peace|family_asks a b
+within 3
+en {c} rang home with good news of {b}, and that week {a} looked at {b:him|her} differently.
+es {c} llamó a casa de {b} con buenas noticias, y {a} {b:lo|la} miró de otra manera.
+ca {c} va trucar a casa de {b} amb bones notícies, i {a} {b:el|la} va mirar d'una altra manera.
+story call_and_row 7
+step calls_family c b
+step family_row a b
+within 4
+en {c} rang {b}'s home, and those days there were arguments with {a}.
+es {c} llamó a casa de {b}, y esos días hubo discusiones con {a}.
+ca {c} va trucar a casa de {b}, i aquells dies hi va haver discussions amb {a}.
+story call_and_talk 8
+step calls_family c b
+step family_peace|home_talks|family_homework a b
+within 8
+en {c} rang {b}'s home, and {a} sat down with {b:him|her}.
+es {c} llamó a casa de {b}, y {a} se sentó a su lado.
+ca {c} va trucar a casa de {b}, i {a} va seure al seu costat.
+story phone_away 7
+step phone_class b -
+step family_phone_away a b
+within 1
+en {b} was on the phone in class, and {a} took it away at night.
+es {b} estuvo con el móvil en clase, y {a} se lo quitó por la noche.
+ca {b} va estar amb el mòbil a classe, i {a} l'hi va prendre a la nit.
+story covered_up 8
+step stays_in_bed|skips_day b -
+step family_covers a b
+within 5
+en {b} didn't come to school, and {a} signed that {b:he|she} was ill.
+es {b} no fue a clase, y {a} firmó que había sido por enfermedad.
+ca {b} no va anar a classe, i {a} va signar que havia estat per malaltia.
+story night_shift 8
+step family_shift a b
+step asleep b -
+within 7
+en {a} worked at night and {b} was in charge at home. One of those days {b} fell asleep in class.
+es {a} trabajaba de noche, y {b} se quedó a cargo de la casa. Uno de esos días se durmió en clase.
+ca {a} treballava de nit, i {b} es va quedar a càrrec de la casa. Un d'aquells dies es va adormir a classe.
+story kitchen_table 9
+step badmark b -
+step family_homework a b
+step goodmark b -
+within 45
+en {b} failed, {a} sat down at the kitchen table, and {b} passed.
+es {b} suspendió, {a} se sentó a su lado en la mesa de la cocina, y {b} aprobó.
+ca {b} va suspendre, {a} va seure al seu costat a la taula de la cuina, i {b} va aprovar.
+story lost_translation 9
+step family_translates a b
+step calls_family c b
+within 30
+en {b} was the one who translated between {a} and the school. {c} ended up ringing home.
+es {b} era quien traducía entre {a} y el instituto. {c} acabó llamando a casa.
+ca {b} era qui traduïa entre {a} i l'institut. {c} va acabar trucant a casa.
+story work_again 11
+step w_job_lost a -
+step w_job_found a -
+within 220
+en {a} lost {a:his|her} job, and after a time found another.
+es {a} se quedó sin trabajo, y al cabo de un tiempo encontró otro.
+ca {a} es va quedar sense feina, i al cap d'un temps en va trobar una altra.
+story copied_then_alone 9
+step caught b a
+step goodmark a -
+within 25
+en {b} caught {a} copying. {a} later passed without help.
+es {b} pilló a {a} copiando. Más adelante, {a} aprobó sin copiar.
+ca {b} va enxampar {a} copiant. Més endavant, {a} va aprovar sense copiar.
+story blank_overcome 9
+step exam_blank a -
+step goodmark a -
+within 30
+en {a} went blank in an exam, and in another it went well.
+es {a} se quedó en blanco en un examen, y en otro le fue bien.
+ca {a} es va quedar en blanc en un examen, i en un altre li va anar bé.
+story hidden_mark_home 8
+step hides_mark a -
+step family_homework b a
+within 6
+en {a} hid a mark at school. That week {b} sat down with {a:him|her} at the kitchen table.
+es {a} escondió una nota en clase. Aquella semana, {b} se sentó a su lado en la mesa de la cocina.
+ca {a} va amagar una nota a classe. Aquella setmana, {b} va seure al seu costat a la taula de la cuina.
+story patience_back 6
+step loses_patience a -
+step teacher_joke a -
+within 2
+en {a} lost patience with the class, and soon after made them laugh.
+es {a} perdió la paciencia con la clase, y poco después les hizo reír.
+ca {a} va perdre la paciència amb la classe, i poc després els va fer riure.
+story still_keen 9
+step staff_low a -
+step keen a -
+within 30
+en {a} had doubted whether any of this was worth it. Later, {a:he|she} was looking forward to a lesson again.
+es {a} había dudado de que esto sirviera de algo. Más adelante, volvía a preparar una clase con ganas.
+ca {a} havia dubtat que això servís d'alguna cosa. Més endavant, tornava a preparar una classe amb ganes.
+story new_teacher_advised 9
+step unsure_teacher a -
+step staff_help b a
+within 10
+en {a} didn't know how to handle the class, and {b} lent a hand.
+es {a} no sabía cómo llevar la clase, y {b} le echó una mano.
+ca {a} no sabia com portar la classe, i {b} li va donar un cop de mà.
+story out_twice 8
+step sends_out a b
+step sends_out c b
+within 2
+en {a} and {c} sent {b} out of class, almost one after the other.
+es {a} y {c} echaron a {b} de clase, casi seguido.
+ca {a} i {c} van fer fora de classe {b}, gairebé seguit.
+story errand_instead 10
+step sends_out a b
+step errand_chance|sends_errand a b
+within 45
+en {a} had sent {b} out of class. Now, before it comes to that, {a} sends {b:him|her} on an errand.
+es {a} había echado a {b} de clase. Ahora, antes de llegar a eso, le manda un recado.
+ca {a} havia fet fora de classe {b}. Ara, abans d'arribar a això, l'envia a buscar alguna cosa.
+story later_kept 7
+step refuses b a
+step talks_later a b
+step helped|praise a b
+within 6
+en {b} shut the book, {a} left it for later, and later came.
+es {b} cerró el libro, {a} lo dejó para luego, y ese luego llegó.
+ca {b} va tancar el llibre, {a} ho va deixar per més tard, i aquest més tard va arribar.
+story backchat_to_good 9
+step answer_back b a
+step calls_family_well|praises a b
+within 30
+en {b} had answered {a} back. In time, {a} had something good to say about {b:him|her}.
+es {b} le había contestado mal a {a}. Con el tiempo, {a} tuvo algo bueno que decirle.
+ca {b} havia respost malament a {a}. Amb el temps, {a} va tenir alguna cosa bona a dir-li.
+story page_then_person 9
+step te_distance a b
+step break_talk|private_talk a b
+within 90
+en {a} had cut {b} short once. Another day, {a} sat down to listen.
+es {a} había cortado a {b} una vez. Otro día, se sentó a escuchar.
+ca {a} havia tallat {b} una vegada. Un altre dia, va seure a escoltar.
+story two_ways_material 7
+step notes_material a b
+step lends_material|shares_material c b
+within 4
+en {b} came without material: {a} wrote it down, and {c} lent {b:him|her} some.
+es {b} iba sin material: {a} lo apuntó, y {c} se lo dejó.
+ca {b} anava sense material: {a} ho va apuntar, i {c} l'hi va deixar.
+story hand_up_seen 8
+step sh_hand_up a b
+step helps_at_desk a b
+within 6
+en {a} hadn't got to {b}'s raised hand. The next time, {a} went there first.
+es {a} no había llegado a la mano levantada de {b}. Poco después, se sentó a su lado.
+ca {a} no havia arribat a la mà aixecada de {b}. Poc després, va seure al seu costat.
+story tomorrow_kept 9
+step sh_not_now a b
+step private_talk|break_talk|sh_makes_time|guidance_talk b a
+within 5
+en {b} told {a} "tomorrow, without fail", and kept to it.
+es {b} le dijo a {a} «mañana sin falta», y cumplió.
+ca {b} va dir a {a} «demà sense falta», i ho va complir.
+story suspicion_sorry 11
+step suspicion a b
+step apology a b
+within 60
+en {a} had suspected {b}, and said sorry for it.
+es {a} había sospechado de {b}, y le pidió perdón.
+ca {a} havia sospitat de {b}, i li va demanar perdó.
+story first_words 11
+step arrival a -
+step right_answer a -
+within 90
+en {a} arrived with the year begun, and one day answered aloud in class.
+es {a} llegó con el curso empezado, y un día contestó en voz alta en clase.
+ca {a} va arribar amb el curs començat, i un dia va respondre en veu alta a classe.
+story back_from_ill 8
+step illness a -
+step help_neighbour|shares_material b a
+within 6
+en {a} had been ill, and {b} helped {a:him|her} to catch up.
+es {a} había estado enferm{a:o|a}, y {b} {a:lo|la} ayudó a ponerse al día.
+ca {a} havia estat malalt{a:|a}, i {b} {a:el|la} va ajudar a posar-se al dia.
+story door_knows 9
+step concierge_knows|guidance_observes|canteen_table a b
+step private_talk|guidance_talk|psych_session|out_walk|sh_makes_time c b
+within 10
+en {a} noticed that something was wrong with {b}, and {c} made time to listen.
+es {a} notó que a {b} le pasaba algo, y {c} sacó tiempo para escuchar.
+ca {a} va notar que a {b} li passava alguna cosa, i {c} va trobar temps per escoltar.
+story trays 8
+step lunch_alone a -
+step canteen_table|canteen_eats b a
+within 6
+en {a} was having lunch alone, and {b} noticed from behind the counter.
+es {a} comía sin compañía, y {b} se dio cuenta desde el otro lado del mostrador.
+ca {a} dinava sense companyia, i {b} se'n va adonar des de l'altra banda del taulell.
+story vaper_home 9
+step vape_found a b
+step family_row c b
+within 7
+en {a} found the vaper on {b}, and that week there were arguments at home with {c}.
+es {a} le encontró el vapeador a {b}, y aquella semana en casa hubo discusiones con {c}.
+ca {a} va trobar el vapejador a {b}, i aquella setmana a casa hi va haver discussions amb {c}.
+story dare_refused 8
+step dare a b
+step dare_no b a
+within 2
+en {a} dared {b}, and {b} said no. Nothing happened.
+es {a} retó a {b}, y {b} dijo que no. No pasó nada.
+ca {a} va reptar {b}, i {b} va dir que no. No va passar res.
+story fridge_door 8
+step pride a -
+step family_proud b a
+within 6
+en {a} did something well at school, and at home {b} was proud of it.
+es A {a} le salió algo bien en el instituto, y en casa {b} presumió de ello.
+ca A {a} li va sortir bé una cosa a l'institut, i a casa {b} en va presumir.
+story substitute_tested 8
+step tries_it_on a b
+step su_holds|su_likes b a
+within 15
+en {a} put {b}, who was new, to the test, and {b} didn't take the bait.
+es {a} puso a prueba a {b}, recién llegad{b:o|a}, y {b} no cayó en la trampa.
+ca {a} va posar a prova {b}, acaba{b:t|da} d'arribar, i {b} no hi va caure.
+story friends_again 11
+step apart a b either
+step friends a b either
+within 200
+en {a} and {b} stopped being friends, and with time became friends again.
+es {a} y {b} dejaron de ser amig{both:os|as}, y con el tiempo volvieron a serlo.
+ca {a} i {b} van deixar de ser ami{both:cs|gues}, i amb el temps van tornar a ser-ho.
+story insult_then_care 10
+step insult a b
+step toilets_comforts|out_water|by_takes_away|chat_defends a b
+within 60
+en {a} had insulted {b}. When {b} was in a bad way, it was {a} who stayed.
+es {a} había insultado a {b}. Cuando {b} lo pasaba mal, fue {a} quien se quedó.
+ca {a} havia insultat {b}. Quan {b} ho passava malament, va ser {a} qui s'hi va quedar.
+story room_after_all 8
+step excludes a b
+step invites a b
+within 45
+en {a} hadn't wanted to make room for {b}. Later, it was {a} who called {b:him|her} over.
+es {a} no había querido hacerle sitio a {b}. Más adelante, fue {a} quien {b:lo|la} llamó.
+ca {a} no havia volgut fer lloc a {b}. Més endavant, va ser {a} qui {b:el|la} va cridar.
+story other_door 10
+step left_out a b
+step friends b c either
+within 20
+en {a} left {b} out, and in those same days {b} found {c}.
+es {a} dejó de lado a {b}, y por esos días {b} encontró a {c}.
+ca {a} va deixar de banda {b}, i per aquells dies {b} va trobar {c}.

@@ -1,0 +1,32 @@
+
+
+
+support asked_for_help+0.04
+patience provoke-0.05 outburst-0.08 backchat-0.06 walked_out-0.05 explaining+0.06 support_mate+0.05 calming+0.06 shout-0.05
+optimism laugh+0.05 distress-0.05 pride+0.04 protest-0.03 plan+0.05 crying-0.05
+courage standup+0.10 defended+0.08 warned_adults+0.05 confide+0.03 cheers-0.04 asks_out+0.08 dared+0.06
+leadership plan+0.08 calming+0.05 standup+0.05 protest+0.06 joined_in-0.04 team+0.05
+honesty cheat-0.12 excuse-0.08 repair_harm+0.05 apology+0.05 secret_kept-0.03 rumour-0.04
+generosity kindness+0.07 helped+0.06 borrowed+0.05 freeride-0.06 support+0.03
+jealousy envy+0.040 jealousy+0.040 rumour+0.020 reproach+0.06 left_out+0.012
+temper outburst+0.036 confront+0.020 insult+0.020 shove+0.024 shout+0.07 backchat+0.05 calming-0.05
+forgiveness apology+0.08 makeup+0.10 payback-0.10 reproach-0.05 reversed+0.03
+creativity good_question+0.05 plan+0.04 keen+0.04 culture+0.04
+memory right_answer+0.05 blank-0.06 good_question+0.03
+tidiness no_homework-0.06 unready-0.08 late-0.04 excuse-0.04
+independence asked_for_help-0.04 joined_in-0.07 confide-0.03 cheers-0.05
+rivalry provoke+0.016 dare+0.07 match+0.06 right_answer+0.04 envy+0.020
+adaptability settling+0.06 joined_in+0.03 protest-0.03 distress-0.03
+worrying distress+0.05 unready+0.03 warned_friend+0.05 truancy-0.04 dare-0.05 asked+0.03
+trusting confide+0.07 suspicion-0.08 asked_for_help+0.05 secret_kept-0.04 rumour-0.02
+openness kindness+0.03 joined_in+0.04 culture+0.07 left_out-0.05 mock-0.04 invited+0.05
+daring tries_it_on+0.08 dare+0.08 truancy+0.06 walked_out+0.05 vaped+0.05 trouble+0.01
+teamwork team+0.06 freeride-0.08 helped+0.04 explaining+0.04 support_mate+0.05
+selfrespect joined_in-0.04 standup+0.05 cheers-0.04 apology-0.02 goodmark+0.03
+shyness chat-0.05 laugh-0.03 right_answer-0.05 question-0.06 asks_out-0.08 plan-0.04 backchat-0.04 invited-0.04
+frankness confide+0.03 confront+0.016 reproach+0.05 rumour-0.03 protest+0.05 secret_kept-0.05
+fairness standup+0.06 protest+0.07 defended+0.06 warned_adults+0.04 left_out-0.05 mock-0.05
+screens online+0.02 chat+0.01
+listening heard_out+0.08 with_pupil+0.05 told_off-0.05 adult_talk+0.03
+presence shout-0.06 told_off+0.02 calming+0.04
+technical paperwork+0.03
