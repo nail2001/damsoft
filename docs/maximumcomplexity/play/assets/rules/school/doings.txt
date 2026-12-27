@@ -1541,7 +1541,7 @@ says waits in case a class has nobody | espera por si algún grupo se queda sin 
 doing staff_lunch
 in staffroom
 by adult
-if day.hour>14
+if day.hour>13
 want 38
 lasts 12-22
 rest 200
@@ -1940,7 +1940,7 @@ lasts 5-12
 pose lie
 says asks for five more minutes | pide cinco minutos más | demana cinc minuts més
 doing helps_small
-in morning afternoon
+in morning afternoon midday
 if me.younger>0
 want 8+0.2*(me.duties-40)
 lasts 8-20
@@ -1956,7 +1956,7 @@ pose sit
 holds cup
 says drinks a coffee before everyone gets up | se toma un café antes de que se levanten todos | es pren un cafè abans que es llevin tots
 doing lunch_home
-in afternoon
+in afternoon midday
 by pupil
 if day.hour<17
 before eats_lunch
@@ -1967,7 +1967,7 @@ pose sit
 holds food
 says has lunch at home | come en casa | dina a casa
 doing homework_home
-in afternoon evening
+in afternoon evening midday
 want 14+0.24*(me.homework-50)+0.08*(me.support-50)-0.06*(50-me.quiet)
 lasts 20-55
 rest 40
@@ -1983,14 +1983,14 @@ pose sit
 holds book
 says studies in {me:his|her} room | estudia en su cuarto | estudia a la seva habitació
 doing housework
-in afternoon dayoff evening
+in afternoon dayoff evening midday
 want 8+0.24*(me.duties-40)
 lasts 15-40
 rest 90
 pose stand
 says does {me:his|her} share of the housework | hace su parte de las tareas de casa | fa la seva part de les feines de casa
 doing screens_home
-in afternoon evening dayoff absent
+in afternoon evening dayoff absent midday
 want 17+0.2*(me.screens-50)
 lasts 20-70
 pose sit
@@ -2004,7 +2004,7 @@ lasts 30-80
 pose sit
 says plays online | juega en línea | juga en línia
 doing messages_home
-in afternoon evening dayoff
+in afternoon evening dayoff midday
 want 13+0.12*(me.sociability-50)
 lasts 10-30
 rest 40
@@ -2212,7 +2212,7 @@ rest 300
 pose walk
 says takes the dog out | saca al perro | treu el gos a passejar
 doing rests_home
-in afternoon dayoff absent
+in afternoon dayoff absent midday
 by pupil adult family
 want 12-0.12*(me.energy-60)
 lasts 15-45
@@ -2259,14 +2259,14 @@ lasts 60-240
 pose stand
 says is at work ({job}) | está trabajando ({job}) | és a la feina ({job})
 doing home_family
-in morning afternoon evening dayoff
+in morning afternoon evening dayoff midday
 by family adult
 want 15
 lasts 20-60
 pose stand
 says sees to the house | se ocupa de la casa | s'ocupa de la casa
 doing shops_family
-in afternoon dayoff morning
+in afternoon dayoff morning midday
 by family adult
 if day.hour>9
 want 13
@@ -2283,7 +2283,7 @@ lasts 20-60
 pose sit
 says sits down for a while | se sienta un rato | seu una estona
 doing marks_home
-in afternoon evening dayoff
+in afternoon evening dayoff midday
 by teacher
 want 14+0.16*(me.workload-50)
 lasts 40-90
@@ -2331,7 +2331,7 @@ rest 60
 pose sit
 says watches a series | ve una serie | mira una sèrie
 doing cooks_adult
-in afternoon evening dayoff
+in afternoon evening dayoff midday
 by adult family
 if (day.hour>19 & day.hour<21) | (day.hour>12 & day.hour<14)
 want 26
@@ -2340,7 +2340,7 @@ rest 200
 pose stand
 says cooks | cocina | cuina
 doing phones_adult
-in afternoon evening dayoff
+in afternoon evening dayoff midday
 by adult family
 want 11+0.1*(me.sociability-50)
 lasts 10-30
@@ -2358,7 +2358,7 @@ rest 400
 pose walk
 says goes for a walk | sale a caminar | surt a caminar
 doing hobby_adult
-in afternoon evening dayoff
+in afternoon evening dayoff midday
 by adult family
 want 12+0.1*(me.creativity-50)
 lasts 30-90
@@ -2366,7 +2366,7 @@ rest 400
 pose sit
 says spends a while on what {me:he|she} likes | dedica un rato a lo que le gusta | dedica una estona al que li agrada
 doing cares_adult
-in afternoon dayoff morning
+in afternoon dayoff morning midday
 by adult family
 if day.hour>9
 want 10

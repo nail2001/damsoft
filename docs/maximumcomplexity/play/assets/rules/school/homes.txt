@@ -1,28 +1,28 @@
 
 
 
-home home_both 34 parent 60 = lives with both parents | vive con sus padres | viu amb els seus pares
-home home_mother 13 parent 100 = lives with {me:his|her} mother | vive con su madre | viu amb la seva mare
-home home_father 4 parent 0 = lives with {me:his|her} father | vive con su padre | viu amb el seu pare
-home home_two 9 parent 55 = goes between two homes | alterna entre dos casas | alterna entre dues cases
-home home_big 6 parent 60 = lives with {me:his|her} parents and several brothers and sisters | vive con sus padres y varios hermanos | viu amb els pares i uns quants germans
-home home_grand 3 grand 65 = lives with {me:his|her} grandparents | vive con sus abuelos | viu amb els avis
-home home_foster 2 foster 65 = lives with a foster family | vive con una familia de acogida | viu amb una família d'acollida
-home home_blended 7 parent 100 = lives with {me:his|her} mother and her partner | vive con su madre y la pareja de ella | viu amb la seva mare i la parella d'ella
-home home_blended_father 2 parent 0 = lives with {me:his|her} father and his partner | vive con su padre y la pareja de él | viu amb el seu pare i la parella d'ell
-home home_step 3 parent 70 = lives in a home put together from two, with children of each | vive en una casa hecha de dos, con hijos de cada parte | viu en una casa feta de dues, amb fills de cada part
-home home_three 5 parent 65 = lives with {me:his|her} parents and grandparents | vive con sus padres y sus abuelos | viu amb els pares i els avis
-home home_two_mothers 1 parent 100 = lives with {me:his|her} two mothers | vive con sus dos madres | viu amb les seves dues mares
-home home_two_fathers 0.7 parent 0 = lives with {me:his|her} two fathers | vive con sus dos padres | viu amb els seus dos pares
-home home_shared 3 parent 90 = lives with {me:his|her} mother in a rented room of a shared flat | vive con su madre en una habitación alquilada de un piso compartido | viu amb la seva mare en una habitació llogada d'un pis compartit
-home home_away_father 3 parent 100 = lives with both parents, though {me:his|her} father works away for weeks | vive con sus padres, aunque su padre trabaja fuera durante semanas | viu amb els pares, tot i que el pare treballa fora durant setmanes
-home home_away_mother 1.5 parent 0 = lives with {me:his|her} father, and {me:his|her} mother works in another country | vive con su padre, y su madre trabaja en otro país | viu amb el seu pare, i la seva mare treballa en un altre país
-home home_widow 1.5 parent 50 = lives with one parent; the other died some years ago | vive con uno de sus padres; el otro murió hace años | viu amb un dels pares; l'altre va morir fa anys
-home home_adopted 1.2 parent 60 = was adopted, and lives with {me:his|her} parents | {me:es adoptado, y vive|es adoptada, y vive} con sus padres | {me:és adoptat, i viu|és adoptada, i viu} amb els pares
-home home_aunt 1.5 aunt 65 = lives with an aunt and uncle | vive con unos tíos | viu amb uns oncles
-home home_sibling 0.6 sibling 55 = lives with a grown-up brother or sister | vive con un hermano mayor de edad | viu amb un germà gran, major d'edat
-home home_centre 1.2 centre 60 = lives in a children's home | vive en un centro de acogida | viu en un centre d'acollida
-home home_near 2 parent 60 = lives with {me:his|her} parents, on the same landing as {me:his|her} grandparents | vive con sus padres, en el mismo rellano que sus abuelos | viu amb els pares, al mateix replà que els avis
+home home_both 34 parent 60 mother father = lives with both parents | vive con sus padres | viu amb els seus pares
+home home_mother 13 parent 100 mother = lives with {me:his|her} mother | vive con su madre | viu amb la seva mare
+home home_father 4 parent 0 father = lives with {me:his|her} father | vive con su padre | viu amb el seu pare
+home home_two 9 parent 55 mother_own father_own = goes between two homes | alterna entre dos casas | alterna entre dues cases
+home home_big 6 parent 60 mother father = lives with {me:his|her} parents and several brothers and sisters | vive con sus padres y varios hermanos | viu amb els pares i uns quants germans
+home home_grand 3 grand 65 grandmother grandfather = lives with {me:his|her} grandparents | vive con sus abuelos | viu amb els avis
+home home_foster 2 foster 65 foster_mother foster_father = lives with a foster family | vive con una familia de acogida | viu amb una família d'acollida
+home home_blended 7 parent 100 mother partner = lives with {me:his|her} mother and her partner | vive con su madre y la pareja de ella | viu amb la seva mare i la parella d'ella
+home home_blended_father 2 parent 0 father partner = lives with {me:his|her} father and his partner | vive con su padre y la pareja de él | viu amb el seu pare i la parella d'ell
+home home_step 3 parent 70 parent partner = lives in a home put together from two, with children of each | vive en una casa hecha de dos, con hijos de cada parte | viu en una casa feta de dues, amb fills de cada part
+home home_three 5 parent 65 mother father grandmother grandfather = lives with {me:his|her} parents and grandparents | vive con sus padres y sus abuelos | viu amb els pares i els avis
+home home_two_mothers 1 parent 100 mother mother = lives with {me:his|her} two mothers | vive con sus dos madres | viu amb les seves dues mares
+home home_two_fathers 0.7 parent 0 father father = lives with {me:his|her} two fathers | vive con sus dos padres | viu amb els seus dos pares
+home home_shared 3 parent 90 mother = lives with {me:his|her} mother in a rented room of a shared flat | vive con su madre en una habitación alquilada de un piso compartido | viu amb la seva mare en una habitació llogada d'un pis compartit
+home home_away_father 3 parent 100 mother father_away = lives with both parents, though {me:his|her} father works away for weeks | vive con sus padres, aunque su padre trabaja fuera durante semanas | viu amb els pares, tot i que el pare treballa fora durant setmanes
+home home_away_mother 1.5 parent 0 father mother_away = lives with {me:his|her} father, and {me:his|her} mother works in another country | vive con su padre, y su madre trabaja en otro país | viu amb el seu pare, i la seva mare treballa en un altre país
+home home_widow 1.5 parent 50 parent = lives with one parent; the other died some years ago | vive con uno de sus padres; el otro murió hace años | viu amb un dels pares; l'altre va morir fa anys
+home home_adopted 1.2 parent 60 mother father = was adopted, and lives with {me:his|her} parents | {me:es adoptado, y vive|es adoptada, y vive} con sus padres | {me:és adoptat, i viu|és adoptada, i viu} amb els pares
+home home_aunt 1.5 aunt 65 aunt uncle = lives with an aunt and uncle | vive con unos tíos | viu amb uns oncles
+home home_sibling 0.6 sibling 55 sibling = lives with a grown-up brother or sister | vive con un hermano mayor de edad | viu amb un germà gran, major d'edat
+home home_centre 1.2 centre 60 educator = lives in a children's home | vive en un centro de acogida | viu en un centre d'acollida
+home home_near 2 parent 60 mother father = lives with {me:his|her} parents, on the same landing as {me:his|her} grandparents | vive con sus padres, en el mismo rellano que sus abuelos | viu amb els pares, al mateix replà que els avis
 
 job 8 40 = whatever comes up, while they look for work | lo que va saliendo, mientras se busca trabajo | el que va sortint, mentre es busca feina
 job 10 62 = work by the day, when there is any | trabajos por días, cuando salen | feines per dies, quan en surten
