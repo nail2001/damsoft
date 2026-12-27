@@ -196,7 +196,7 @@ in_love = is thinking about somebody | piensa en alguien | pensa en algú
 faded = no longer feels the same | ya no siente lo mismo | ja no sent el mateix
 
 
-look_born = born on | nacimiento: | naixement:
+look_age = age | edad | edat
 look_skin = skin: | piel: | pell:
 look_hair = hair: | pelo: | cabells:
 look_eyes = eyes: | ojos: | ulls:
