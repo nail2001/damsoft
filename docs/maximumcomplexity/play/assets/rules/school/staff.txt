@@ -1,0 +1,462 @@
+
+act desk_routine
+w 0
+in desk
+by adult
+want 25 : job
+do me.workload-4
+act fixes_something
+tags repair
+w 1
+in desk
+by concierge
+rest 3h
+want 26 : job
+do me.workload+1
+en {me} goes up a ladder to mend a blind, with the phone ringing downstairs.
+es {me} se sube a una escalera a arreglar una persiana, con el teléfono sonando abajo.
+ca {me} puja a una escala a arreglar una persiana, amb el telèfon sonant a baix.
+act copies_jam
+tags breakdown_small
+w 1
+in desk
+by concierge
+rest 6d
+want 19 : chance
+do me.stress+7
+en The photocopier jams with two teachers waiting, and {me} opens it once more.
+es La fotocopiadora se atasca con dos profesores esperando, y {me} la abre una vez más.
+ca La fotocopiadora s'encalla amb dos professors esperant, i {me} l'obre un cop més.
+act late_slip
+tags noticed
+w 1.5
+in desk
+by concierge
+to pupil
+rest 4h
+if you.punctual<45
+want 22+0.1*me.warmth : job
+do back.trust+3 back.closeness+2 you.punctual+0.6
+en {me} writes {you} another slip for being late, and asks if {you:he|she} has had breakfast.
+es {me} le hace a {you} otro papel de retraso, y le pregunta si ha desayunado.
+ca {me} fa a {you} un altre paper de retard, i li pregunta si ha esmorzat.
+act concierge_plaster
+tags care
+w 1.5
+in desk
+by concierge
+to pupil
+rest 2d
+want 17+0.1*me.warmth : kind
+do back.trust+4 back.closeness+3 you.stress-3
+en {me} puts a plaster on {you}'s knee and lets {you:him|her} sit in the lodge for a while.
+es {me} le pone una tirita a {you} en la rodilla y le deja sentarse un rato en conserjería.
+ca {me} posa una tireta a {you} al genoll i {you:el|la} deixa seure una estona a consergeria.
+act concierge_knows
+tags warned_adults noticed
+w 2
+in desk
+by concierge
+to concern
+rest 3d
+want 14+0.2*me.warmth : kind
+do back.trust+4 you.stress-3
+en {me}, who sees everyone come in, notices that something is wrong with {you}.
+es {me}, que ve entrar a todo el mundo, se da cuenta de que a {you} le pasa algo.
+ca {me}, que veu entrar tothom, s'adona que a {you} li passa alguna cosa.
+act office_papers
+tags paperwork
+w 1
+in desk
+by office
+rest 5h
+want 26 : job
+do me.workload+3
+en {me} has a queue of three families, two enrolments and a form that has changed again.
+es {me} tiene una cola de tres familias, dos matrículas y un impreso que ha vuelto a cambiar.
+ca {me} té una cua de tres famílies, dues matrícules i un imprès que ha tornat a canviar.
+act office_substitute
+tags paperwork
+w 1.5
+in desk
+by office
+rest 5d
+want 22 : job
+do me.workload+3 me.stress+4
+en {me} asks the department for a substitute again: there is still nobody.
+es {me} vuelve a pedir un sustituto al departamento: sigue sin haber nadie.
+ca {me} torna a demanar un substitut al departament: encara no hi ha ningú.
+act office_translates
+tags family_in
+w 2
+in desk
+by office
+to family
+rest 6d
+if you.language<45
+want 16+0.2*me.warmth : kind
+do you.faith+9 back.trust+8 me.workload+3
+en {me} helps {you} to fill in a form, half in words and half in signs.
+es {me} ayuda a {you} a rellenar un impreso, medio con palabras y medio con gestos.
+ca {me} ajuda {you} a omplir un imprès, mig amb paraules i mig amb gestos.
+act welcome_class
+tags helped
+w 1.5
+in desk
+by welcome
+to pupil
+rest 3h
+if you.newcomer
+want 34 : job
+do you.language+1.6 you.confidence+0.6 back.trust+5 back.closeness+4 you.stress-5 you.mood+3
+en {me} works with {you} in the reception class: today, how to ask for things.
+es {me} trabaja con {you} en el aula de acogida: hoy, cómo pedir las cosas.
+ca {me} treballa amb {you} a l'aula d'acollida: avui, com demanar les coses.
+act welcome_story
+tags support
+w 3
+in desk
+by welcome
+to pupil
+rest 12d
+if you.newcomer&back.trust>58
+want 27+0.1*me.warmth : warm
+do you.belonging+7 you.mood+6 back.closeness+8 you.stress-8
+en {you} tells {me} what {you:his|her} street was like before coming here, and draws it on the board.
+es {you} le cuenta a {me} cómo era su calle antes de venir aquí, y la dibuja en la pizarra.
+ca {you} explica a {me} com era el seu carrer abans de venir aquí, i el dibuixa a la pissarra.
+act guidance_observes
+tags noticed
+w 2
+in desk
+by guidance psychologist
+to concern
+rest 4d
+want 27 : job
+do me.workload+3 you.stress-2
+en {me} sits at the back of a lesson to see how {you} works.
+es {me} se sienta al fondo de una clase para ver cómo trabaja {you}.
+ca {me} seu al fons d'una classe per veure com treballa {you}.
+act guidance_talk
+tags adult_talk support
+w 3
+in desk
+by guidance psychologist
+to concern
+rest 2d
+want 20+0.15*me.warmth : job
+do you.stress-10 you.mood+5 back.trust+7 you.askhelp+1.2 me.workload+4
+thread close worry theirs
+en {me} gives {you} time to say what is wrong, without writing anything down.
+es {me} le da tiempo a {you} para contar qué le pasa, sin apuntar nada.
+ca {me} dona temps a {you} per explicar què li passa, sense apuntar res.
+act nurse_visit
+tags adult_talk care
+w 2.5
+in desk
+by nurse
+to pupil
+rest 5d
+if you.stress>45|you.energy<40
+want 30 : job
+do you.stress-8 you.energy+4 back.trust+6
+en {you} drops by to see {me}, the nurse who comes one morning a week, "just for a headache".
+es {you} pasa a ver a {me}, que atiende la enfermería una mañana a la semana, "solo por un dolor de cabeza".
+ca {you} passa a veure {me}, que atén la infermeria un matí a la setmana, "només per un mal de cap".
+act educator_street
+tags adult_talk
+w 2.5
+in desk
+by educator
+to concern
+rest 2d
+want 24+0.15*me.warmth : warm
+do back.trust+8 back.closeness+6 you.mood+4 you.attends+1
+en {me} goes for a walk round the yard with {you}, and they talk about football before talking about anything else.
+es {me} da una vuelta por el patio con {you}, y hablan de fútbol antes de hablar de nada más.
+ca {me} fa un tomb pel pati amb {you}, i parlen de futbol abans de parlar de res més.
+act tis_corridor
+tags adult_talk
+w 2
+in desk
+by integration
+to concern
+rest 3h
+want 27 : job
+do you.stress-6 back.trust+5 me.workload+2
+en {me} finds {you} in the corridor in the middle of a lesson, and instead of telling {you:him|her} off, walks {you:him|her} back.
+es {me} se encuentra a {you} en el pasillo en plena clase y, en vez de reñir, {you:lo|la} acompaña de vuelta.
+ca {me} es troba {you} al passadís en plena classe i, en comptes de renyar, l'acompanya de tornada.
+act tis_no_show
+tags no_show
+w 1.5
+in desk
+by integration
+rest 4d
+want 24 : job
+do me.mood-4 me.workload+2
+en {me} waits forty minutes for a family that doesn't come.
+es {me} espera cuarenta minutos a una familia que no viene.
+ca {me} espera quaranta minuts una família que no ve.
+act coordinator_timetable
+tags paperwork
+w 1
+in desk
+by head
+rest 1d
+want 27 : job
+do me.workload+3
+en {me} moves three lessons to cover one that nobody can take.
+es {me} mueve tres clases para cubrir una que nadie puede dar.
+ca {me} mou tres classes per cobrir-ne una que ningú pot fer.
+act director_report
+tags paperwork
+w 1
+in desk
+by director
+rest 2d
+want 27 : job
+do me.workload+4 me.stress+2
+en {me} closes the door to finish a report that was due yesterday.
+es {me} cierra la puerta para acabar un informe que era para ayer.
+ca {me} tanca la porta per acabar un informe que era per ahir.
+act director_corridor
+tags care
+w 1.5
+in desk
+by director
+to pupil
+rest 2d
+want 12+0.2*me.warmth : warm
+do you.belonging+3 back.trust+4 you.mood+3
+en {me} stops {you} in the corridor, calls {you:him|her} by name and asks about {you:his|her} family.
+es {me} para a {you} en el pasillo, {you:lo|la} llama por su nombre y le pregunta por la familia.
+ca {me} atura {you} al passadís, li diu pel seu nom i li pregunta per la família.
+act cleaner_finds
+tags noticed
+w 1.5
+in desk
+by cleaner
+rest 6d
+want 20 : chance
+do me.mood-2
+en {me} finds a name scratched on a toilet door, and rubs it out before anyone else sees it.
+es {me} encuentra un nombre rayado en una puerta de los lavabos, y lo borra antes de que lo vea nadie más.
+ca {me} troba un nom ratllat en una porta dels lavabos, i l'esborra abans que el vegi ningú més.
+act cleaner_kind
+tags care
+w 1.5
+in desk
+by cleaner
+to concern
+rest 8d
+want 12+0.2*me.warmth : kind
+do you.mood+5 back.closeness+4
+en {me} finds {you} crying at the end of the corridor, and sits down beside {you:him|her} with the mop across {me:his|her} knees.
+es {me} encuentra a {you} llorando al fondo del pasillo, y se sienta a su lado con la fregona en las rodillas.
+ca {me} troba {you} plorant al fons del passadís, i seu al seu costat amb el pal de fregar als genolls.
+act teacher_doubts
+tags staff_low
+w 2
+in staff
+by teacher
+to adult
+rest 9d
+if me.stress>48
+want 0.5*(me.stress-40) : overload
+do me.stress-9 rel.closeness+5 back.closeness+4
+en {me} tells {you} that some days {me:he|she} doesn't know if any of this helps.
+es {me} le dice a {you} que hay días que no sabe si todo esto sirve de algo.
+ca {me} diu a {you} que hi ha dies que no sap si tot això serveix d'alguna cosa.
+act teacher_disagree
+tags staff_row
+w 2.5
+in staff
+by adult
+to adult
+rest 18d
+if me.strictness>you.warmth+4
+want 0.3*(me.strictness-you.warmth) : strict
+want 0.2*(me.stress-40) : overload
+do rel.tension+12 back.tension+12 me.stress+5 you.stress+5
+en {me} and {you} disagree in front of everyone about how much should be let pass.
+es {me} y {you} discuten delante de todos sobre cuánto se puede dejar pasar.
+ca {me} i {you} discuteixen davant de tothom sobre quant es pot deixar passar.
+way
+en "That isn't what we agreed", says {me} to {you} in the meeting.
+es «Eso no es lo que acordamos», le dice {me} a {you} en la reunión.
+ca «Això no és el que vam acordar», diu {me} a {you} a la reunió.
+way
+en {me} thinks that {you} raises {you:his|her} voice too much. {you} thinks that {me} never does.
+es {me} cree que {you} levanta demasiado la voz. {you} cree que {me} no la levanta nunca.
+ca {me} creu que {you} aixeca massa la veu. {you} creu que {me} no l'aixeca mai.
+way
+en {me} says it is a matter of rules, and {you} that it is a matter of breakfast.
+es {me} dice que es cuestión de normas, y {you} que es cuestión de desayuno.
+ca {me} diu que és qüestió de normes, i {you} que és qüestió d'esmorzar.
+way
+en {me} asks {you} not to correct {me:him|her} in front of the pupils. {you} says the same.
+es {me} le pide a {you} que no le corrija delante de los alumnos. {you} le pide lo mismo.
+ca {me} demana a {you} que no el corregeixi davant dels alumnes. {you} li demana el mateix.
+act teacher_shares
+tags staff_help
+w 2
+in staff
+by teacher
+to adult
+rest 5d
+want 0.25*(me.warmth-30)+0.1*(60-me.workload) : kind
+do you.workload-6 you.stress-6 back.closeness+7 rel.closeness+4 me.workload+2
+en {me} gives {you} the material {me:he|she} has made, so that {you:he|she} needn't start from nothing.
+es {me} le pasa a {you} el material que ha preparado, para que no empiece de cero.
+ca {me} passa a {you} el material que ha preparat, perquè no comenci de zero.
+way
+en {me} leaves a folder in {you}'s pigeonhole, with a note: "this one works".
+es {me} deja una carpeta en el casillero de {you}, con una nota: «esta funciona».
+ca {me} deixa una carpeta a la casella de {you}, amb una nota: «aquesta funciona».
+way
+en {me} and {you} prepare a lesson together, on the only computer that works.
+es {me} y {you} preparan una clase entre {both:los dos|las dos}, en el único ordenador que funciona.
+ca {me} i {you} preparen una classe entre {both:tots dos|totes dues}, a l'únic ordinador que funciona.
+way
+en {me} leaves a folder on {you}'s table: "Third term. Change whatever you like".
+es {me} deja una carpeta en la mesa de {you}: «Tercer trimestre. Cambia lo que quieras».
+ca {me} deixa una carpeta a la taula de {you}: «Tercer trimestre. Canvia el que vulguis».
+way
+en {me} tells {you} which seat plan works with that group. It took {me:him|her} two months.
+es {me} le pasa a {you} la distribución de mesas que funciona con ese grupo. Le costó dos meses.
+ca {me} passa a {you} la distribució de taules que funciona amb aquell grup. Li va costar dos mesos.
+act canteen_serves
+w 0
+in lunch
+by monitor
+want 34 : job
+act canteen_eats
+tags care
+w 2
+in lunch
+by monitor
+to pupil
+rest 2d
+if you.means<45
+want 18+0.15*me.warmth : kind
+do you.mood+4 back.trust+4
+en {me} fills {you}'s plate again without asking anything.
+es {me} le llena otra vez el plato a {you} sin preguntar nada.
+ca {me} torna a omplir el plat a {you} sense preguntar res.
+way
+en {me} remembers that {you} doesn't like lentils, and says there is something else.
+es {me} se acuerda de que a {you} no le gustan las lentejas, y le dice que hay otra cosa.
+ca {me} recorda que a {you} no li agraden les llenties, i li diu que hi ha una altra cosa.
+way
+en {me} sits down at the table where {you} is, tray and all.
+es {me} se sienta a la mesa de {you}, con bandeja y todo.
+ca {me} s'asseu a la taula de {you}, amb safata i tot.
+way
+en {me} sees that {you} is putting bread away in a pocket, and leaves two more pieces within reach.
+es {me} ve que {you} se guarda pan en el bolsillo, y le deja dos trozos más a mano.
+ca {me} veu que {you} es guarda pa a la butxaca, i li deixa dos trossos més a mà.
+way
+en "Did you have breakfast?", {me} asks {you}. "Yes", says {you}. {me} gives {you:him|her} the biggest piece.
+es «¿Has desayunado?», le pregunta {me} a {you}. «Sí», dice {you}. {me} le da el trozo más grande.
+ca «Has esmorzat?», pregunta {me} a {you}. «Sí», diu {you}. {me} li dona el tros més gros.
+act canteen_table
+tags noticed kindness
+w 2
+in lunch
+by monitor
+to concern
+rest 2d
+want 20+0.15*me.warmth : kind
+do you.belonging+4 you.mood+3
+en {me} asks {you} to help with the trays, so that {you:he|she} isn't on {you:his|her} own.
+es {me} le pide a {you} que ayude con las bandejas, para que no esté {you:solo|sola}.
+ca {me} demana a {you} que ajudi amb les safates, perquè no estigui {you:sol|sola}.
+
+
+act secretary_accounts
+tags paperwork
+w 1
+in desk
+by secretary
+rest 3d
+want 27 : job
+do me.workload+3
+en {me} goes over the bills one by one: this month there is enough for toner or for footballs.
+es {me} repasa las facturas una por una: este mes llega para tóner o para balones.
+ca {me} repassa les factures una per una: aquest mes n'hi ha prou per a tòner o per a pilotes.
+act secretary_minutes
+tags paperwork
+w 1
+in desk
+by secretary
+rest 6d
+want 25 : job
+do me.workload+3
+en {me} writes out the minutes, the certificates and the inventory, and looks for a projector that only exists on paper.
+es {me} pasa a limpio las actas, los certificados y el inventario, y busca un proyector que solo existe en el papel.
+ca {me} passa a net les actes, els certificats i l'inventari, i busca un projector que només existeix al paper.
+act secretary_trip_fund
+tags kindness support
+w 2.5
+in desk
+by secretary
+to concern
+rest 15d
+if you.means<35
+want 18+0.2*me.warmth : kind
+do you.belonging+4 you.stress-3 me.workload+2
+en {me} finds the money for {you}'s outings in a line of the budget called "sundries". Nobody else has to know.
+es {me} encuentra el dinero para las salidas de {you} en una partida que se llama «varios». Nadie más tiene por qué saberlo.
+ca {me} troba els diners per a les sortides de {you} en una partida que es diu «diversos». Ningú més no ho ha de saber.
+act psych_session
+tags adult_talk support
+w 3
+in desk
+by psychologist
+to concern
+rest 1d
+want 26+0.1*me.warmth : job
+do you.stress-12 you.mood+5 back.trust+8 you.askhelp+2 me.workload+4
+en {you} spends an hour with {me}. For the first half they say nothing about what brought {you:him|her} there.
+es {you} pasa una hora con {me}. Durante la primera mitad no hablan de lo que le ha traído.
+ca {you} passa una hora amb {me}. Durant la primera meitat no parlen del que l'ha dut allà.
+act psych_tests
+tags noticed
+w 2
+in desk
+by psychologist
+to concern
+rest 9d
+if you.fails>2
+want 24 : job
+do you.stress+2 me.workload+4
+en {me} goes through some tests with {you}: puzzles, words, numbers backwards. It isn't an exam, though {you} asks what mark it was.
+es {me} le pasa unas pruebas a {you}: rompecabezas, palabras, números al revés. No es un examen, pero {you} pregunta qué nota ha sacado.
+ca {me} passa unes proves a {you}: trencaclosques, paraules, números al revés. No és un examen, però {you} pregunta quina nota ha tret.
+act tis_services
+tags referral
+w 2
+in desk
+by integration
+to concern
+rest 5d
+if you.missed>12|you.means<35
+want 24 : job
+do me.workload+4 you.belonging+1
+en {me} is on the phone to social services about {you}: the person who had the case has changed, and it has to be told again from the beginning.
+es {me} habla con servicios sociales por {you}: ha cambiado quien llevaba el caso, y hay que contarlo todo desde el principio.
+ca {me} parla amb serveis socials per {you}: ha canviat qui portava el cas, i s'ha d'explicar tot des del principi.
+act tis_afternoons
+tags referral support
+w 2.5
+in desk
+by integration
+to concern
+rest 9d
+if you.belonging<50
+want 23 : job
+do you.belonging+4 you.mood+3 me.workload+3
+en {me} gets {you} a place in an afternoon activity, {afternoon}, and goes along on the first day.
+es {me} le consigue a {you} una plaza en una actividad de tarde, {afternoon}, y {you:lo|la} acompaña el primer día.
+ca {me} aconsegueix a {you} una plaça en una activitat de tarda, {afternoon}, i l'acompanya el primer dia.

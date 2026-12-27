@@ -1,0 +1,1163 @@
+
+act v_sets_off
+tags outside outing
+w 3
+in milestone
+at trip
+do all.mood+7 all.stress-7 all.belonging+2 all.energy-3
+en {me} counts them on the pavement, counts them again on the coach, and they leave for {visit}.
+es {me} los cuenta en la acera, los vuelve a contar en el autocar, y salen hacia {visit}.
+ca {me} els compta a la vorera, els torna a comptar a l'autocar, i surten cap a {visit}.
+way
+en Twenty minutes late, because somebody was in the toilet, {me} gets everyone on the coach: {visit}.
+es Con veinte minutos de retraso, porque había alguien en el baño, {me} los sube a todos al autocar: {visit}.
+ca Amb vint minuts de retard, perquè hi havia algú al lavabo, {me} els fa pujar tots a l'autocar: {visit}.
+way
+en {me} has the list, the first-aid kit, the paid forms and somebody's inhaler. Now they can go: {visit}.
+es {me} lleva la lista, el botiquín, los papeles pagados y el inhalador de alguien. Ya pueden salir: {visit}.
+ca {me} porta la llista, la farmaciola, els papers pagats i l'inhalador d'algú. Ja poden sortir: {visit}.
+way
+en By public transport, in two lines and three carriages, {me} takes them all to {visit}.
+es En transporte público, en dos filas y tres vagones, {me} los lleva a todos: {visit}.
+ca En transport públic, en dues files i tres vagons, {me} els porta tots: {visit}.
+act v_left_behind
+tags distress
+w 2.5
+in milestone
+at school
+do me.mood-7 me.belonging-5
+en The others have gone on the visit. {me} stays in the library, without the signed permission.
+es El resto se ha ido de visita. {me} se queda en la biblioteca, sin la autorización firmada.
+ca La resta se n'ha anat de visita. {me} es queda a la biblioteca, sense l'autorització signada.
+act v_not_allowed
+tags distress
+w 3
+in milestone
+at school
+do me.mood-9 me.belonging-7 me.stress+4
+en The teachers have decided that {me} isn't going on the visit, because of these last weeks. {me:He|She} says {me:he|she} didn't want to go anyway.
+es El equipo docente ha decidido que {me} no va a la visita, por cómo han ido las últimas semanas. Dice que tampoco quería ir.
+ca L'equip docent ha decidit que {me} no va a la visita, per com han anat les últimes setmanes. Diu que tampoc no hi volia anar.
+act v_covers
+tags covering
+w 1
+in milestone
+at classroom
+do me.workload+3 me.stress+2
+en {you} isn't here today. {me} takes the class, with the exercises left on the desk.
+es Hoy {you} no está. {me} se queda con la clase y con los ejercicios que había en la mesa.
+ca Avui {you} no hi és. {me} es queda amb la classe i amb els exercicis que hi havia a la taula.
+act vi_seat
+tags chat
+w 1.5
+in break
+at trip
+to pupil
+rest 5d
+apart 12m
+if sit.coach&rel.closeness<45
+want 17+0.15*(me.sociability-50) : near
+do rel.known+10 back.known+10 rel.closeness+6 back.closeness+6 me.mood+3
+en On the coach {me} ends up next to {you}. They talk about {topic} until they arrive.
+es En el autocar, {me} acaba al lado de {you}. Hablan de {topic} hasta que llegan.
+ca A l'autocar, {me} acaba al costat de {you}. Parlen de {topic} fins que hi arriben.
+way
+en {me} offers {you} one earphone on the coach.
+es {me} le ofrece a {you} un auricular en el autocar.
+ca {me} ofereix a {you} un auricular a l'autocar.
+act vi_alone
+tags distress
+w 2
+in break
+at trip
+rest 20d
+apart 1d
+if sit.coach&me.belonging<42
+want 20+0.3*(42-me.belonging) : lonely
+do me.mood-7 me.belonging-4
+en Everybody has found somebody to sit with on the coach. {me} sits behind the driver.
+es En el autocar todo el mundo tiene con quién sentarse. {me} se sienta detrás del conductor.
+ca A l'autocar tothom té amb qui seure. {me} seu darrere del conductor.
+act vi_sick
+w 1.5
+in break
+at trip
+rest 40d
+apart 60d
+if sit.coach
+want -3+0.15*(me.sensitivity-50) : chance
+do me.mood-6 me.energy-10 me.stress+5
+en {me} gets sick on the coach. Somebody finds a bag just in time.
+es {me} se marea en el autocar. Alguien encuentra una bolsa justo a tiempo.
+ca {me} es mareja a l'autocar. Algú troba una bossa just a temps.
+act vi_back_row
+tags laugh provoke
+w 1.5
+in break
+at trip
+rest 5d
+apart 30d
+if sit.coach
+want 9+0.25*(me.sociability-55)+0.2*(50-me.selfcontrol) : fun
+do sit.noise+18 me.mood+5
+en {me} starts a song in the back row, and by the second verse half the coach is in it.
+es {me} empieza una canción en la última fila, y en la segunda estrofa ya canta medio autocar.
+ca {me} comença una cançó a l'última fila, i a la segona estrofa ja canta mig autocar.
+act vi_asks
+tags good_question
+w 2
+in break
+at trip
+rest 25d
+apart 4h
+if sit.guided
+want 15+0.3*(me.curiosity-50) : curious
+do me.confidence+0.5 me.curiosity+0.5 me.mood+4
+en {me} asks the guide something that isn't in the script. The guide puts down the script.
+es {me} pregunta algo que no está en el guion. Quien guía la visita deja el guion.
+ca {me} pregunta una cosa que no és al guió. Qui guia la visita deixa el guió.
+way sit.museum|sit.gallery|sit.memory
+en {me} stays behind to read a small card that nobody reads.
+es {me} se queda atrás leyendo un cartelito que no lee nadie.
+ca {me} es queda enrere llegint un cartellet que no llegeix ningú.
+way sit.works|sit.science
+en {me} works out what the machine is for before it is explained, and says it in a low voice.
+es {me} deduce para qué sirve la máquina antes de que la expliquen, y lo dice en voz baja.
+ca {me} dedueix per a què serveix la màquina abans que l'expliquin, i ho diu en veu baixa.
+way
+en "Who paid for all this?", asks {me}. It turns out to be the best question of the morning.
+es «¿Y esto quién lo pagó?», pregunta {me}. Resulta ser la mejor pregunta de la mañana.
+ca «I això qui ho va pagar?», pregunta {me}. Resulta que és la millor pregunta del matí.
+way
+en {me} asks something, and the guide says that nobody had ever asked that. It is true: it goes into a notebook.
+es {me} pregunta algo, y quien guía dice que eso no lo había preguntado nunca nadie. Es verdad: se lo apunta en una libreta.
+ca {me} pregunta una cosa, i qui guia diu que això no ho havia preguntat mai ningú. És veritat: s'ho apunta en una llibreta.
+way
+en {me} walks next to the guide the whole way, and the guide ends up explaining things to only one person.
+es {me} va todo el rato al lado de quien guía, que acaba explicándoselo todo a una sola persona.
+ca {me} va tota l'estona al costat de qui guia, que acaba explicant-ho tot a una sola persona.
+way
+en {me} asks how one gets to work here. The answer is: by insisting.
+es {me} pregunta cómo se llega a trabajar aquí. La respuesta es: insistiendo.
+ca {me} pregunta com s'arriba a treballar aquí. La resposta és: insistint.
+way
+en The guide asks who knows what this is. {me} knows, and looks at the others before saying it.
+es Quien guía pregunta quién sabe qué es esto. {me} lo sabe, y mira a los demás antes de decirlo.
+ca Qui guia pregunta qui sap què és això. {me} ho sap, i mira els altres abans de dir-ho.
+act vi_touches
+tags trouble
+w 2
+in break
+at trip
+rest 60d
+apart 70d
+if sit.guided&(sit.museum|sit.gallery|sit.science|sit.history)
+want 5+0.3*(50-me.selfcontrol) : impulse
+do me.stress+4 me.mood+1
+en {me} touches what it says not to touch, and an alarm goes off.
+es {me} toca lo que pone que no se toque, y salta una alarma.
+ca {me} toca el que hi diu que no es toqui, i salta una alarma.
+way
+en {me} leans on a rope that wasn't for leaning. Four posts fall, one after another.
+es {me} se apoya en un cordón que no era para apoyarse. Caen cuatro postes, uno detrás de otro.
+ca {me} es recolza en un cordó que no era per recolzar-s'hi. Cauen quatre pals, un darrere l'altre.
+way
+en {me} presses the only button that had a sign over it.
+es {me} aprieta el único botón que tenía un cartel encima.
+ca {me} prem l'únic botó que tenia un cartell a sobre.
+way
+en "One finger, only one", says {me} afterwards. The attendant has gone to look for a cloth.
+es «Un dedo, solo uno», dice {me} después. La vigilante ha ido a buscar un trapo.
+ca «Un dit, només un», diu {me} després. La vigilant ha anat a buscar un drap.
+act vi_bored
+w 1
+in break
+at trip
+rest 25d
+apart 5h
+if sit.guided&me.curiosity<55
+want 12+0.2*(50-me.curiosity) : bored
+do me.mood-3 sit.noise+4
+en {me} sits down on the floor and asks what time they eat.
+es {me} se sienta en el suelo en la segunda sala y pregunta a qué hora se come.
+ca {me} seu a terra a la segona sala i pregunta a quina hora es dina.
+way
+en {me} counts the lamps in the ceiling. There are forty-two.
+es {me} cuenta las lámparas del techo. Hay cuarenta y dos.
+ca {me} compta els llums del sostre. N'hi ha quaranta-dos.
+way
+en {me} asks how much is left. An hour. {me:He|She} asks again after four minutes.
+es {me} pregunta cuánto queda. Una hora. Lo vuelve a preguntar a los cuatro minutos.
+ca {me} pregunta quant falta. Una hora. Ho torna a preguntar al cap de quatre minuts.
+way
+en {me} listens to the whole explanation with {me:his|her} hood up and one earphone in.
+es {me} escucha toda la explicación con la capucha puesta y un auricular.
+ca {me} escolta tota l'explicació amb la caputxa posada i un auricular.
+way
+en {me} finds the only plug in the building, and sits down beside it.
+es {me} encuentra el único enchufe del edificio, y se sienta al lado.
+ca {me} troba l'únic endoll de l'edifici, i hi seu al costat.
+way
+en {me} fills in the whole worksheet in the first five minutes, from the leaflet.
+es {me} rellena toda la ficha en los cinco primeros minutos, copiando del folleto.
+ca {me} omple tota la fitxa en els cinc primers minuts, copiant del fullet.
+act vi_wanders
+tags trouble lost_from_group
+w 3.5
+in break
+at trip
+rest 40d
+apart 60d
+if !sit.coach
+want -6+0.2*(50-me.selfcontrol)+0.1*(me.curiosity-50) : curious
+do me.stress+9
+en The group goes on, and {me} isn't in it. It is some minutes before anybody notices.
+es El grupo sigue, y {me} no va con él. Pasan unos minutos hasta que alguien se da cuenta.
+ca El grup continua, i {me} no hi és. Passen uns minuts fins que algú se n'adona.
+way
+en {me} stops to tie a lace, and when {me:he|she} looks up there is nobody {me:he|she} knows.
+es {me} se para a atarse un cordón, y cuando levanta la cabeza no hay nadie que conozca.
+ca {me} s'atura a cordar-se la sabata, i quan aixeca el cap no hi ha ningú que conegui.
+way
+en {me} has gone with another school, whose jackets were the same colour.
+es {me} se ha ido con otro instituto, que llevaba las chaquetas del mismo color.
+ca {me} se n'ha anat amb un altre institut, que duia les jaquetes del mateix color.
+act vi_finds
+tags adult_talk
+w 3
+seeing actor lost_from_group
+by adult
+to pupil
+want 38 : job
+do me.stress+9 you.stress-6 back.trust+3
+en {me} finds {you} sitting on a bench at the exit. First {me:he|she} breathes, and then {me:he|she} tells {you:him|her} off.
+es {me} encuentra a {you} en un banco de la salida. Primero respira, y luego le riñe.
+ca {me} troba {you} en un banc de la sortida. Primer respira, i després el renya.
+act vi_lunch
+tags kindness invited
+w 2.5
+in break
+at trip
+to pupil
+rest 40d
+apart 20d
+if !sit.coach&!sit.guided
+want 10+0.2*(me.empathy-50)+0.1*(50-you.means) : kind
+do you.mood+7 you.belonging+6 rel.closeness+4 back.closeness+7 back.trust+4 you.hunger-25
+en {me} breaks the sandwich in two before {you} has to say that there isn't one in {you:his|her} bag.
+es {me} parte el bocadillo en dos antes de que {you} tenga que decir que no lleva.
+ca {me} parteix l'entrepà en dos abans que {you} hagi de dir que no en porta.
+way
+en {me} says {me:he|she} isn't hungry, and leaves the other half next to {you}.
+es {me} dice que no tiene hambre, y deja la otra mitad al lado de {you}.
+ca {me} diu que no té gana, i deixa l'altra meitat al costat de {you}.
+way
+en {me} says that at home they always put in one too many, and holds it out to {you}.
+es {me} dice que en casa siempre le ponen uno de más, y se lo alarga a {you}.
+ca {me} diu que a casa sempre n'hi posen un de més, i l'allarga a {you}.
+way
+en {you} says {you:he|she} has left {you:his|her} lunch on the coach. {me} doesn't ask, and cuts the omelette in half.
+es {you} dice que se ha dejado la comida en el autocar. {me} no pregunta, y parte la tortilla por la mitad.
+ca {you} diu que s'ha deixat el dinar a l'autocar. {me} no pregunta, i parteix la truita per la meitat.
+act vi_shop
+tags trouble took
+w 4
+in break
+at trip
+rest 60d
+apart 120d
+if !sit.coach&!sit.guided&!sit.nature&!sit.walk&!sit.snow&!sit.water&me.selfcontrol<48
+want 4+0.25*(45-me.selfcontrol)+0.1*(me.approval-50) : impulse
+do me.stress+8
+en {me} comes out of the shop with a key ring that {me:he|she} hasn't paid for.
+es {me} sale de la tienda con un llavero que no ha pagado.
+ca {me} surt de la botiga amb un clauer que no ha pagat.
+way
+en {me} has a magnet in {me:his|her} pocket, and there isn't any receipt.
+es {me} lleva un imán en el bolsillo, y no hay ningún tique.
+ca {me} porta un imant a la butxaca, i no hi ha cap tiquet.
+act vi_shop_seen
+tags second_chance
+w 3.5
+seeing actor took
+by adult
+to pupil
+want 32 : job
+do me.stress+7 you.stress+10 you.selfcontrol+1
+en {me} doesn't say anything on the street. {me:He|She} goes back in with {you}, and {you} puts it on the counter.
+es {me} no dice nada en la calle. Vuelve a entrar con {you}, y {you} deja el llavero en el mostrador.
+ca {me} no diu res al carrer. Torna a entrar amb {you}, i {you} deixa el clauer al taulell.
+act vi_others
+tags trouble
+w 3
+in break
+at trip
+rest 20d
+apart 90d
+if !sit.coach&!sit.guided
+want 3+0.25*(50-me.selfcontrol)+0.15*(me.answerback-50) : impulse
+do me.stress+8 all.stress+3
+en {me} answers something that a pupil from another school has said, and two groups stand up at the same time.
+es {me} responde a algo que ha dicho alguien de otro instituto, y dos grupos se levantan a la vez.
+ca {me} respon a una cosa que ha dit algú d'un altre institut, i dos grups s'aixequen alhora.
+way
+en There is another school in the same queue. In half a minute {me} is already squaring up to somebody.
+es Hay otro instituto en la misma cola. En medio minuto {me} ya se ha encarado con alguien.
+ca Hi ha un altre institut a la mateixa cua. En mig minut {me} ja s'ha encarat amb algú.
+act vi_photo
+tags invited
+w 2
+in break
+at trip
+to pupil
+rest 40d
+apart 1d
+if !sit.coach
+want 13+0.2*(me.sociability-50) : friendship
+do rel.closeness+4 back.closeness+4 you.belonging+4 me.mood+4
+en {me} pulls {you} into the photo at the last second. It will be the one on everybody's phone.
+es {me} mete a {you} en la foto en el último segundo. Será la que tendrá todo el mundo.
+ca {me} fica {you} a la foto a l'últim segon. Serà la que tindrà tothom.
+way sit.museum|sit.gallery|sit.city
+en {me} takes twenty photos of {you} making the same face as a statue. {you} asks for all twenty.
+es {me} le hace veinte fotos a {you} poniendo la misma cara que una estatua. {you} pide las veinte.
+ca {me} fa vint fotos a {you} posant la mateixa cara que una estàtua. {you} demana totes vint.
+way
+en {me} hands {you} the phone to take the photo, and then says: "No, you too. Come here".
+es {me} le da el móvil a {you} para que haga la foto, y luego dice: «No, tú también. Ven».
+ca {me} dona el mòbil a {you} perquè faci la foto, i després diu: «No, tu també. Vine».
+way
+en In every photo of the day {me} and {you} are pulling the same face.
+es En todas las fotos del día {me} y {you} ponen la misma cara.
+ca A totes les fotos del dia {me} i {you} fan la mateixa cara.
+way
+en {me} takes a photo of {you} without {you:him|her} noticing, looking into the distance. {you} asks for it: {you:he|she} has none like that.
+es {me} le hace una foto a {you} sin que se entere, mirando a lo lejos. {you} se la pide: no tiene ninguna así.
+ca {me} fa una foto a {you} sense que se n'adoni, mirant lluny. {you} l'hi demana: no en té cap així.
+way
+en {me} asks a lady to take a photo of the whole group. She cuts off all the heads.
+es {me} le pide a una señora que haga una foto de todo el grupo. Les corta la cabeza a todos.
+ca {me} demana a una senyora que faci una foto de tot el grup. Els talla el cap a tots.
+act va_counts
+w 1.5
+in break
+at trip
+by adult
+rest 40m
+apart 100m
+want 26+0.2*(me.stress-35) : job
+do me.stress+3
+en {me} counts heads. One missing. {me:He|She} counts again.
+es {me} cuenta cabezas. Falta una. Vuelve a contar.
+ca {me} compta caps. En falta un. Torna a comptar.
+way
+en {me} walks last, so that nobody else does.
+es {me} va al final, para que no se quede nadie atrás.
+ca {me} va al final, perquè no es quedi ningú enrere.
+act va_other_side
+tags adult_talk
+w 3
+in break
+at trip
+by adult
+to pupil
+rest 6h
+want 17+0.2*(me.warmth-45) : warm
+do back.trust+8 rel.trust+4 back.closeness+4 you.mood+5 me.stress-3
+en Away from the classroom {you} talks to {me} for half an hour. {me} hadn't heard {you} say so many words together.
+es Fuera del aula, {you} habla con {me} media hora. {me} no le había oído tantas palabras seguidas.
+ca Fora de l'aula, {you} parla amb {me} mitja hora. {me} no li havia sentit mai tantes paraules seguides.
+way
+en {me} turns out to be from the same neighbourhood as {you}'s grandparents. They talk about it all the way.
+es Resulta que {me} es del mismo barrio que los abuelos de {you}. Hablan de eso todo el camino.
+ca Resulta que {me} és del mateix barri que els avis de {you}. En parlen tot el camí.
+
+act vk_museum_case
+tags question
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.museum
+want 15+0.25*(me.curiosity-50) : curious
+do me.mood+3 me.k_biology+0.2 me.k_social+0.2
+en {me} stands in front of one glass case until the group is two rooms ahead.
+es {me} se queda delante de una vitrina hasta que el grupo va dos salas por delante.
+ca {me} es queda davant d'una vitrina fins que el grup va dues sales endavant.
+way
+en "And how do they know it's true?", asks {me} in front of a bone. The answer takes ten minutes, and nobody gets bored.
+es «¿Y cómo saben que es verdad?», pregunta {me} delante de un hueso. La respuesta dura diez minutos, y nadie se aburre.
+ca «I com saben que és veritat?», pregunta {me} davant d'un os. La resposta dura deu minuts, i ningú no s'avorreix.
+way
+en {me} finds a mistake in the date on a label. The guide writes it down.
+es {me} encuentra un error en la fecha de un cartel. Quien guía se lo apunta.
+ca {me} troba un error a la data d'un rètol. Qui guia s'ho apunta.
+act vk_gallery_like
+tags chat
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+to pupil
+if sit.guided&sit.gallery
+want 16+0.2*(me.arts-50) : curious
+do rel.closeness+4 back.closeness+4 me.k_arts+0.4
+en {me} tells {you} that one of the pictures looks like the view from {me:his|her} kitchen.
+es {me} le dice a {you} que uno de los cuadros se parece a lo que se ve desde su cocina.
+ca {me} diu a {you} que un dels quadres s'assembla al que es veu des de la seva cuina.
+way
+en "I could do that", says {you}. "But you haven't", says {me}, and they stay looking at it.
+es «Eso lo hago yo», dice {you}. «Pero no lo has hecho», dice {me}, y se quedan mirándolo.
+ca «Això ho faig jo», diu {you}. «Però no ho has fet», diu {me}, i es queden mirant-ho.
+way
+en {me} and {you} sit on the bench of the last room and invent what the people in the picture are saying.
+es {me} y {you} se sientan en el banco de la última sala e inventan qué dicen los del cuadro.
+ca {me} i {you} seuen al banc de l'última sala i inventen què diuen els del quadre.
+act vk_theatre_dark
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.theatre
+want 16+0.2*(me.sensitivity-50) : curious
+do me.mood+5 me.stress-5
+en The lights go down. {me}, who has never been inside a theatre, holds on to the arms of the seat.
+es Se apagan las luces. {me}, que no había entrado nunca en un teatro, se agarra a los brazos de la butaca.
+ca S'apaguen els llums. {me}, que no havia entrat mai en un teatre, s'agafa als braços de la butaca.
+way
+en At the end {me} is the first to stand up and clap, and then looks round in case nobody else has.
+es Al final {me} se levanta antes que nadie a aplaudir, y luego mira por si nadie más lo ha hecho.
+ca Al final {me} s'aixeca abans que ningú a aplaudir, i després mira per si ningú més no ho ha fet.
+way
+en {me} hadn't understood half of the words, and tells the whole plot on the way out.
+es {me} no había entendido la mitad de las palabras, y a la salida cuenta el argumento entero.
+ca {me} no havia entès la meitat de les paraules, i a la sortida explica tot l'argument.
+act vk_theatre_noise
+tags trouble
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.theatre
+want 6+0.3*(48-me.selfcontrol) : bored
+do me.stress+5 sit.noise+8
+en In the middle of the silence {me} opens a bag of crisps. One of the actors looks at the third row.
+es En mitad del silencio {me} abre una bolsa de patatas. Uno de los actores mira hacia la tercera fila.
+ca Enmig del silenci {me} obre una bossa de patates. Un dels actors mira cap a la tercera fila.
+way
+en {me}'s phone rings in the saddest scene.
+es A {me} le suena el móvil en la escena más triste.
+ca A {me} li sona el mòbil a l'escena més trista.
+act vk_concert_song
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.concert
+want 16+0.2*(me.arts-50) : curious
+do me.mood+6 me.k_music+0.4
+en {me} watches only the hands of whoever plays the double bass.
+es {me} solo mira las manos de quien toca el contrabajo.
+ca {me} només mira les mans de qui toca el contrabaix.
+way
+en The conductor asks for a volunteer. {me} has the baton in {me:his|her} hand before thinking about it.
+es Quien dirige pide alguien voluntario. {me} tiene la batuta en la mano antes de pensárselo.
+ca Qui dirigeix demana algú voluntari. {me} té la batuta a la mà abans de pensar-s'ho.
+act vk_ruins_stone
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.ruins
+want 17+0.2*(me.curiosity-50) : curious
+do me.mood+4 me.k_social+0.4
+en {me} puts a hand on a wall two thousand years old. "Somebody put this stone here", {me:he|she} says.
+es {me} pone la mano en un muro de hace dos mil años. «Esta piedra la puso alguien», dice.
+ca {me} posa la mà en un mur de fa dos mil anys. «Aquesta pedra la va posar algú», diu.
+way
+en {me} asks where the toilets were. It is what everybody wanted to know.
+es {me} pregunta dónde estaban los baños. Es lo que quería saber todo el mundo.
+ca {me} pregunta on eren els lavabos. És el que volia saber tothom.
+act vk_city_map
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+to pupil
+if sit.guided&sit.city
+want 16+0.2*(me.confidence-50) : fun
+do rel.known+10 back.known+10 rel.closeness+4 back.closeness+4
+en {me} and {you} hold the map the wrong way round for three streets, and find a square that isn't on the route.
+es {me} y {you} llevan el mapa al revés durante tres calles, y encuentran una plaza que no está en la ruta.
+ca {me} i {you} porten el mapa al revés durant tres carrers, i troben una plaça que no és a la ruta.
+way
+en {me} asks an old woman for the way. She walks with {me:him|her} and {you} to the door, telling them about the war.
+es {me} pregunta el camino a una señora mayor. Acompaña a {me} y a {you} hasta la puerta, contándoles la guerra.
+ca {me} pregunta el camí a una senyora gran. Acompanya {me} i {you} fins a la porta, explicant-los la guerra.
+act vk_city_home
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.city
+want 12+0.15*(me.sociability-40) : proud
+do me.mood+6 me.confidence+0.5 me.belonging+4
+en "My father works there", says {me}, pointing at a scaffold. For once it is {me} who does the explaining.
+es «Mi padre trabaja ahí», dice {me}, y señala un andamio. Por una vez es {me} quien explica.
+ca «El meu pare treballa allà», diu {me}, i assenyala una bastida. Per una vegada és {me} qui explica.
+act vk_memory
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.memory
+want 17+0.2*(me.empathy-45) : kind
+do me.mood-3 me.empathy+0.6 me.k_social+0.5
+en Down there the light goes out for one minute, as it did then. Nobody jokes. {me} looks for somebody's sleeve.
+es Allí abajo se apaga la luz un minuto, como entonces. Nadie bromea. {me} busca la manga de alguien.
+ca Allà baix s'apaga el llum un minut, com llavors. Ningú no fa broma. {me} busca la màniga d'algú.
+way
+en {me} reads aloud a letter from somebody of {me:his|her} age. {me:He|She} has to stop before the end.
+es {me} lee en voz alta una carta de alguien de su edad. Tiene que parar antes del final.
+ca {me} llegeix en veu alta una carta d'algú de la seva edat. Ha de parar abans del final.
+way
+en "My grandparents left like that too", says {me}, quietly. The guide asks from where.
+es «Mis abuelos también se fueron así», dice {me} en voz baja. Quien guía le pregunta de dónde.
+ca «Els meus avis també van marxar així», diu {me} en veu baixa. Qui guia li pregunta d'on.
+act vk_library
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.library
+want 16+0.2*(me.words-50) : curious
+do me.mood+5 me.k_spanish+0.3
+en {me} comes out with three books and a card with {me:his|her} name on it.
+es {me} sale con tres libros y un carné con su nombre.
+ca {me} surt amb tres llibres i un carnet amb el seu nom.
+way
+en {me} finds {me:his|her} own street on a map from 1890. It was a stream.
+es {me} encuentra su calle en un mapa de 1890. Era un arroyo.
+ca {me} troba el seu carrer en un mapa del 1890. Era una riera.
+way
+en {me} spends the whole hour reading on the floor between two shelves.
+es {me} se pasa la hora entera leyendo en el suelo, entre dos estanterías.
+ca {me} es passa l'hora sencera llegint a terra, entre dues prestatgeries.
+act vk_institution
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.institution
+want 14+0.25*(me.confidence-45) : sure
+do me.confidence+0.8 me.mood+5
+en {me} raises a hand and asks why the rents in the neighbourhood have gone up so much. The answer is long and says little.
+es {me} levanta la mano y pregunta por qué han subido tanto los alquileres del barrio. La respuesta es larga y dice poco.
+ca {me} aixeca la mà i pregunta per què han pujat tant els lloguers del barri. La resposta és llarga i diu poc.
+way
+en {me} sits in the big chair for the photo, and doesn't want to get up.
+es {me} se sienta en el sillón grande para la foto, y no quiere levantarse.
+ca {me} seu a la butaca grossa per a la foto, i no se'n vol aixecar.
+way
+en "And who can vote?", asks {me}. Doing the sums, {me:he|she} still has some years to go.
+es «¿Y quién puede votar?», pregunta {me}. Echando cuentas, aún le quedan unos años.
+ca «I qui pot votar?», pregunta {me}. Fent comptes, encara li falten uns anys.
+act vk_media
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.media
+want 15+0.2*(me.sociability-45) : fun
+do me.mood+7 me.confidence+0.5
+en They let {me} read the weather in front of the green wall. {me:His|Her} green sweatshirt disappears, and only a head is left.
+es A {me} le dejan dar el tiempo delante de la pared verde. La sudadera verde desaparece, y queda solo la cabeza.
+ca A {me} li deixen fer el temps davant de la paret verda. La dessuadora verda desapareix, i només en queda el cap.
+way
+en {me} says {me:his|her} name into the microphone and doesn't recognise the voice that comes back.
+es {me} dice su nombre al micrófono y no reconoce la voz que vuelve.
+ca {me} diu el seu nom al micròfon i no reconeix la veu que en torna.
+act vk_works
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.works
+want 15+0.2*(me.curiosity-50) : curious
+do me.k_tech+0.3 me.mood+3
+en {me} asks how much those who work there earn. Whoever guides them looks to both sides, and says it.
+es {me} pregunta cuánto ganan los que trabajan allí. Quien guía mira a los lados, y lo dice.
+ca {me} pregunta quant guanyen els qui hi treballen. Qui guia mira a banda i banda, i ho diu.
+way
+en The noise is so loud that {me} explains everything to the rest by signs.
+es Hay tanto ruido que {me} se lo explica todo por señas a los demás.
+ca Hi ha tant soroll que {me} ho explica tot per signes als altres.
+way
+en {me} stays looking at a machine that repeats the same movement, and works out how many times it does it in a day.
+es {me} se queda mirando una máquina que repite el mismo movimiento, y calcula cuántas veces lo hace en un día.
+ca {me} es queda mirant una màquina que repeteix el mateix moviment, i calcula quantes vegades ho fa en un dia.
+act vk_campus
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.campus
+want 16+0.2*(me.curiosity-45) : curious
+do me.homework+0.8 me.mood+4 me.confidence+0.4
+en In a workshop somebody only four years older shows {me} how to weld. {me} asks what marks are needed to get in.
+es En un taller, alguien que solo tiene cuatro años más le enseña a {me} a soldar. {me} pregunta qué nota piden para entrar.
+ca En un taller, algú que només té quatre anys més ensenya a {me} a soldar. {me} pregunta quina nota demanen per entrar-hi.
+way
+en {me} fills a bag with leaflets. On the way home {me:he|she} keeps only one.
+es {me} llena una bolsa de folletos. De vuelta a casa solo se queda uno.
+ca {me} omple una bossa de fullets. De tornada a casa només se'n queda un.
+way me.means<40
+en "And how much does it cost?", asks {me}, before asking anything else.
+es «¿Y cuánto cuesta?», pregunta {me}, antes que ninguna otra cosa.
+ca «I quant costa?», pregunta {me}, abans que cap altra cosa.
+act vk_stars
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.stars
+want 17+0.2*(me.science-45) : curious
+do me.stress-6 me.mood+6 me.k_physics+0.4
+en Lying back in the dark, {me} counts the stars that can't be seen from {me:his|her} street: all of them.
+es Con el asiento echado hacia atrás, a oscuras, {me} cuenta las estrellas que no se ven desde su calle: todas.
+ca Amb el seient tirat enrere, a les fosques, {me} compta les estrelles que no es veuen des del seu carrer: totes.
+way me.energy<55
+en {me} falls asleep under the Milky Way. {me:He|She} says it was the best hour of the week.
+es {me} se duerme bajo la Vía Láctea. Dice que ha sido la mejor hora de la semana.
+ca {me} s'adorm sota la Via Làctia. Diu que ha estat la millor hora de la setmana.
+act vk_cave
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if sit.guided&sit.cave
+want 15+0.2*(me.sensitivity-45) : nervous
+do me.stress+6
+en At the entrance of the tunnel {me} says {me:he|she} is staying outside to look after the bags.
+es En la entrada del túnel {me} dice que se queda fuera, a cuidar de las mochilas.
+ca A l'entrada del túnel {me} diu que es queda a fora, a vigilar les motxilles.
+way
+en The guide turns off the lamp. {me} can't see {me:his|her} own hand, and laughs so as not to be afraid.
+es Quien guía apaga la lámpara. {me} no se ve ni la mano, y se ríe para no tener miedo.
+ca Qui guia apaga el llum. {me} no es veu ni la mà, i riu per no tenir por.
+act vk_cave_hand
+tags kindness
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+to pupil
+if sit.guided&sit.cave&you.stress>38
+want 13+0.25*(me.empathy-45) : kind
+do you.stress-9 back.trust+7 back.closeness+6 rel.closeness+4
+en {me} walks in front of {you} through the narrow part, telling {you:him|her} where to put each foot.
+es {me} pasa delante de {you} por la parte estrecha, y le va diciendo dónde poner cada pie.
+ca {me} passa davant de {you} per la part estreta, i li va dient on posar cada peu.
+act vk_nature_find
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.nature
+want 15+0.25*(me.curiosity-50) : curious
+do me.mood+5 me.k_biology+0.5
+en {me} turns over a stone. There is a whole city underneath, and {me:he|she} puts it back slowly.
+es {me} levanta una piedra. Debajo hay una ciudad entera, y la vuelve a poner despacio.
+ca {me} aixeca una pedra. A sota hi ha tota una ciutat, i la torna a posar a poc a poc.
+way
+en {me} knows the names of all the birds. Nobody in the group had any idea.
+es {me} se sabe el nombre de todos los pájaros. En el grupo nadie tenía ni idea.
+ca {me} sap el nom de tots els ocells. Al grup ningú no en tenia ni idea.
+way
+en {me} spends the morning with one boot full of mud and without telling anybody.
+es {me} se pasa la mañana con una bota llena de barro y sin decírselo a nadie.
+ca {me} es passa el matí amb una bota plena de fang i sense dir-ho a ningú.
+act vk_walk_last
+tags distress
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.walk
+want 12+0.25*(45-me.sport)+0.1*(50-me.energy) : tired
+do me.energy-8 me.stress+4 me.mood-3
+en {me} is last on the slope, with the wrong shoes, saying {me:he|she} is fine.
+es {me} va en último lugar en la cuesta, con un calzado que no era, diciendo que va bien.
+ca {me} va al darrere de tot a la pujada, amb un calçat que no era, dient que va bé.
+way
+en {me} sits down on a rock and says that {me:he|she} is staying there to live.
+es {me} se sienta en una roca y dice que se queda a vivir allí.
+ca {me} seu en una roca i diu que s'hi queda a viure.
+act vk_walk_wait
+tags support
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+to pupil
+if !sit.coach&sit.walk&you.sport<50
+want 13+0.25*(me.empathy-45) : kind
+do you.mood+7 you.energy+5 back.closeness+7 rel.closeness+4 rel.known+8
+en {me}, who could be the first at the top, goes up at {you}'s pace.
+es {me}, que podría llegar arriba antes que nadie, sube al paso de {you}.
+ca {me}, que podria arribar a dalt abans que ningú, puja al pas de {you}.
+way
+en {me} carries {you}'s bag on the last stretch, one on the back and one in front.
+es {me} lleva la mochila de {you} en el último tramo, una a la espalda y otra delante.
+ca {me} porta la motxilla de {you} a l'últim tram, una a l'esquena i una al davant.
+act vk_farm
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.farm
+want 16+0.2*(me.empathy-45) : curious
+do me.mood+7 me.stress-6
+en {me} brushes an animal bigger than {me:him|her}, first with one finger and then with the whole arm.
+es {me} cepilla a un animal enorme, primero con un dedo y luego con todo el brazo.
+ca {me} raspalla un animal enorme, primer amb un dit i després amb tot el braç.
+way sit.nature
+en A goat eats the exercise sheet that {me} was filling in. It is accepted as an excuse.
+es Una cabra se come la ficha que estaba rellenando {me}. Se le acepta como excusa.
+ca Una cabra es menja la fitxa que estava omplint {me}. Se li accepta com a excusa.
+way
+en An old dog lays its head on {me}'s knee. {me} doesn't move for twenty minutes.
+es Un perro viejo apoya la cabeza en la rodilla de {me}. {me} no se mueve en veinte minutos.
+ca Un gos vell recolza el cap al genoll de {me}. {me} no es mou en vint minuts.
+way sit.nature
+en {me} learns to tell a tomato plant from a pepper plant, and explains it to everybody who passes.
+es {me} aprende a distinguir una tomatera de un pimiento, y se lo explica a todo el que pasa.
+ca {me} aprèn a distingir una tomaquera d'un pebroter, i ho explica a tothom qui passa.
+act vk_solidarity
+tags kindness
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.solidarity
+want 17+0.2*(me.empathy-45) : kind
+do me.mood+7 me.empathy+0.7 me.confidence+0.5
+en An old man teaches {me} to play dominoes, and cheats. {me} pretends not to see it.
+es Un señor mayor le enseña a {me} a jugar al dominó, y hace trampas. {me} hace como que no lo ve.
+ca Un senyor gran ensenya a {me} a jugar al dòmino, i fa trampes. {me} fa veure que no ho veu.
+way me.means<32
+en {me} recognises the boxes. They are the same as those that come home on Thursdays. {me:He|She} sorts tins faster than anybody.
+es {me} reconoce las cajas. Son las mismas que llegan a su casa los jueves. Clasifica latas más deprisa que nadie.
+ca {me} reconeix les capses. Són les mateixes que arriben a casa seva els dijous. Classifica llaunes més de pressa que ningú.
+way
+en {me} asks whether {me:he|she} can come back another day, alone.
+es {me} pregunta si puede volver otro día, por su cuenta.
+ca {me} pregunta si pot tornar un altre dia, pel seu compte.
+act vk_sport_win
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.sport
+want 14+0.25*(me.sport-50) : proud
+do me.mood+8 me.confidence+0.6 me.belonging+4
+en {me} comes third out of two hundred. {me:He|She} sleeps with the medal on.
+es {me} queda en tercer lugar entre doscientos. Duerme con la medalla puesta.
+ca {me} queda en tercer lloc entre dos-cents. Dorm amb la medalla posada.
+way
+en {me} runs the last lap shouting the name of the school, and those who are watching join in.
+es {me} corre la última vuelta gritando el nombre del instituto, y los que miran se suman.
+ca {me} fa l'última volta cridant el nom de l'institut, i els qui miren s'hi afegeixen.
+act vk_sport_out
+tags left_out
+w 3
+in break
+at trip
+rest 20d
+apart 25d
+to pupil
+if !sit.coach&sit.sport&you.sport<45&rel.closeness<35
+want 4+0.2*(48-me.empathy) : impulse
+do you.mood-8 you.belonging-6 back.tension+7
+en When they make teams, {me} says it aloud: "{you}, no, or we'll lose".
+es Al hacer los equipos, {me} lo dice en voz alta: «{you} no, que perdemos».
+ca En fer els equips, {me} ho diu en veu alta: «{you} no, que perdrem».
+act vk_heights
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.heights
+want 16+0.15*(me.sensitivity-45) : nervous
+do me.stress-4 me.confidence+0.9 me.mood+8
+en Halfway up {me} freezes. For five minutes nobody hurries {me:him|her}. Then {me:he|she} touches the top.
+es A media pared {me} se queda sin poder moverse. Durante cinco minutos nadie le mete prisa. Después toca arriba.
+ca A mitja paret {me} no es pot moure. Durant cinc minuts ningú no li dona pressa. Després toca a dalt.
+way
+en {me} doesn't want to jump. {me:He|She} goes back down the ladder, in front of everybody, and that is braver.
+es {me} no quiere saltar. Vuelve a bajar por la escalera, delante de todo el mundo, y eso es más valiente.
+ca {me} no vol saltar. Torna a baixar per l'escala, davant de tothom, i això és més valent.
+act vk_ice
+tags laugh
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.ice
+want 18 : fun
+do me.mood+7 all.mood+2 me.energy-6
+en {me} falls eleven times. {me:He|She} keeps count aloud.
+es {me} se cae once veces. Lleva la cuenta en voz alta.
+ca {me} cau onze vegades. En porta el compte en veu alta.
+way
+en {me} goes round the whole rink holding on to the wall, and says that is {me:his|her} style.
+es {me} da la vuelta entera a la pista agarrándose a la valla, y dice que es su estilo.
+ca {me} fa tota la volta a la pista agafant-se a la tanca, i diu que és el seu estil.
+act vk_ice_hand
+tags chat
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+to pupil
+if !sit.coach&sit.ice&rel.closeness>20
+want 13+0.15*rel.closeness : friendship
+do rel.closeness+6 back.closeness+6 you.mood+6 me.mood+4
+en {me} and {you} hold on to each other so as not to fall, and they fall together.
+es {me} y {you} se agarran para no caerse, y se caen a la vez.
+ca {me} i {you} s'agafen per no caure, i cauen alhora.
+act vk_water
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.water
+want 16+0.15*(me.sociability-45) : fun
+do me.mood+7 me.stress-5
+en {me} sees the sea up close for the first time in years, and takes off {me:his|her} shoes without asking for permission.
+es {me} ve el mar de cerca por primera vez en años, y se quita los zapatos sin pedir permiso.
+ca {me} veu el mar de prop per primera vegada en anys, i es treu les sabates sense demanar permís.
+way
+en {me} rows in circles for a quarter of an hour. "It's on purpose."
+es {me} rema en círculos durante un cuarto de hora. «Es a propósito.»
+ca {me} rema en cercles durant un quart d'hora. «Ho faig expressament.»
+way
+en {me} tells whoever is in charge, away from the rest, that {me:he|she} can't swim. They find {me:him|her} a job on the shore.
+es {me} le dice a quien lleva la actividad, aparte, que no sabe nadar. Le buscan una tarea en la orilla.
+ca {me} diu a qui porta l'activitat, a part, que no sap nedar. Li busquen una feina a la vora.
+act vk_pool
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.pool
+want 15+0.25*(me.sensitivity-48) : unsure
+do me.stress+7 me.mood-3
+en {me} doesn't take off the T-shirt all morning, and says the sun is bad for {me:his|her} skin.
+es {me} no se quita la camiseta en toda la mañana, y dice que el sol le va mal para la piel.
+ca {me} no es treu la samarreta en tot el matí, i diu que el sol no li va bé per a la pell.
+way
+en {me} stays by the bar with a book, dressed, looking at the water now and then.
+es {me} se queda junto al bar con un libro y con la ropa puesta, mirando el agua de vez en cuando.
+ca {me} es queda al costat del bar amb un llibre i amb la roba posada, mirant l'aigua de tant en tant.
+act vk_pool_jump
+tags laugh
+w 1.5
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.pool
+want 15+0.2*(me.sociability-45) : fun
+do me.mood+7 all.mood+2 sit.noise+8
+en {me} jumps in with {me:his|her} knees up and soaks the three teachers who were dry.
+es {me} se tira en bomba y empapa a los tres profesores que estaban secos.
+ca {me} es tira de bomba i deixa xops els tres professors que estaven secs.
+act vk_rides
+w 2
+in break
+at trip
+rest 20d
+apart 25d
+to pupil
+if !sit.coach&sit.rides
+want 16+0.15*(me.sociability-45) : fun
+do rel.closeness+5 back.closeness+5 me.mood+8 you.mood+6
+en An hour's queue for two minutes of roller coaster. {me} and {you} have never talked so much.
+es Una hora de cola para dos minutos de montaña rusa. {me} y {you} no habían hablado nunca tanto.
+ca Una hora de cua per a dos minuts de muntanya russa. {me} i {you} no havien parlat mai tant.
+way
+en {me} screams from the first metre to the last. {you} has it on video.
+es {me} grita desde el primer metro hasta el último. {you} lo tiene grabado.
+ca {me} crida des del primer metre fins a l'últim. {you} ho té gravat.
+act vk_rides_money
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+if !sit.coach&sit.rides&me.means<38
+want 18+0.3*(38-me.means) : unsure
+do me.mood-5 me.belonging-4 me.hunger+8
+en Lunch in the park costs eighteen euros. {me} says {me:he|she} has eaten on the coach.
+es Comer en el parque cuesta dieciocho euros. {me} dice que ya ha comido en el autocar.
+ca Dinar al parc costa divuit euros. {me} diu que ja ha menjat a l'autocar.
+act vk_contest
+w 2.5
+in break
+at trip
+rest 20d
+apart 25d
+to pupil
+if !sit.coach&sit.contest
+want 17+0.2*(me.numbers-48) : try_hard
+do rel.closeness+5 back.closeness+5 rel.known+8 back.known+8 me.confidence+0.6 me.stress+3
+en {me} and {you} solve the last problem with thirty seconds left, and hug each other without remembering that they hardly speak.
+es {me} y {you} resuelven el último problema a falta de treinta segundos, y se abrazan sin acordarse de que casi no se hablan.
+ca {me} i {you} resolen l'últim problema quan falten trenta segons, i s'abracen sense recordar que gairebé no es parlen.
+way
+en {me} and {you}'s idea doesn't work when it is their turn. It worked at school. They laugh about it, but later.
+es Lo de {me} y {you} no funciona cuando les toca. En el instituto funcionaba. Se ríen, pero más tarde.
+ca El de {me} i {you} no funciona quan els toca. A l'institut funcionava. En riuen, però més tard.
+act vk_snow
+w 2.5
+in break
+at trip
+rest 20d
+if sit.snow
+want 18 : fun
+do me.mood+8 me.energy-6
+apart 1d
+en {me} touches snow for the first time in {me:his|her} life. {me:He|She} puts some in {me:his|her} pocket.
+es {me} toca la nieve por primera vez en su vida. Se guarda un poco en el bolsillo.
+ca {me} toca la neu per primera vegada a la vida. Se'n guarda una mica a la butxaca.
+way
+en {me} learns to brake on the second day. Until then {me:he|she} stopped against the rest.
+es {me} aprende a frenar el segundo día. Hasta entonces se paraba contra los demás.
+ca {me} aprèn a frenar el segon dia. Fins llavors s'aturava contra els altres.
+way me.means<40
+en The boots are lent, the trousers are lent and the gloves are lent. {me} goes down the slope as fast as anyone.
+es Las botas son prestadas, los pantalones son prestados y los guantes son prestados. {me} baja la cuesta tan deprisa como cualquiera.
+ca Les botes són deixades, els pantalons són deixats i els guants són deixats. {me} baixa la pista tan de pressa com qualsevol.
+act vk_camp_table
+w 1.5
+in break
+at trip
+rest 20d
+if sit.camp
+want 16+0.15*(me.empathy-45) : habit
+do me.belonging+4
+apart 5h
+en It is {me}'s turn to lay the tables for sixty. {me:He|She} puts the forks on the wrong side, all sixty.
+es A {me} le toca poner la mesa para sesenta. Pone los tenedores en el lado que no es, los sesenta.
+ca A {me} li toca parar taula per a seixanta. Posa les forquilles al costat que no és, totes seixanta.
+way
+en {me} asks for seconds of the lentils that at home {me:he|she} won't even look at.
+es {me} repite de unas lentejas que en casa no quiere ni ver.
+ca {me} repeteix d'unes llenties que a casa no vol ni veure.
+way
+en {me} loses at table football against the cook, five times.
+es {me} pierde al futbolín contra la cocinera, cinco veces.
+ca {me} perd al futbolí contra la cuinera, cinc vegades.
+way
+en {me} hangs the wet socks from the window. In the afternoon one is missing.
+es {me} tiende los calcetines mojados en la ventana. Por la tarde falta uno.
+ca {me} estén els mitjons molls a la finestra. A la tarda en falta un.
+act vk_camp_game
+w 2
+in break
+at trip
+rest 20d
+to pupil
+if sit.camp
+want 16+0.15*(me.sociability-45) : fun
+do rel.known+10 back.known+10 rel.closeness+5 back.closeness+5
+apart 5h
+en In the night game {me} and {you} hide so well that nobody finds them, not even when it is over.
+es En el juego de noche {me} y {you} se esconden tan bien que nadie los encuentra, ni cuando ya se ha acabado.
+ca Al joc de nit {me} i {you} s'amaguen tan bé que ningú no els troba, ni quan ja s'ha acabat.
+way
+en {me} and {you} share a bowl because there is one missing, and by the second meal nobody asks for another.
+es {me} y {you} comparten cuenco porque falta uno, y a la segunda comida nadie pide otro.
+ca {me} i {you} comparteixen bol perquè en falta un, i al segon àpat ningú no en demana un altre.
+way
+en {me} teaches {you} to make a fire. {you} teaches {me} to make coffee in it.
+es {me} le enseña a {you} a encender un fuego. {you} le enseña a {me} a hacer café en él.
+ca {me} ensenya a {you} a encendre un foc. {you} ensenya a {me} a fer-hi cafè.
+act vk_travel
+w 2.5
+in break
+at trip
+rest 20d
+to pupil
+if sit.travel
+want 17+0.15*(me.sociability-45) : friendship
+do rel.closeness+6 back.closeness+6 me.mood+7 you.mood+7 me.belonging+4
+apart 5h
+en {me} and {you} get lost on purpose in a street with washing hanging out, and come back twenty minutes late.
+es {me} y {you} se pierden aposta por una calle con ropa tendida, y vuelven veinte minutos tarde.
+ca {me} i {you} es perden expressament per un carrer amb roba estesa, i tornen vint minuts tard.
+way
+en Sitting on some steps, {me} tells {you} what {me:he|she} wants to do next year. {me:He|She} hadn't told anybody.
+es En unas escaleras, {me} le cuenta a {you} qué quiere hacer el año que viene. No se lo había contado a nadie.
+ca En unes escales, {me} explica a {you} què vol fer l'any que ve. No ho havia explicat a ningú.
+way
+en {me} and {you} buy the same ugly magnet, and swear to keep it all their lives.
+es {me} y {you} se compran el mismo imán feo, y juran guardarlo toda la vida.
+ca {me} i {you} es compren el mateix imant lleig, i juren guardar-lo tota la vida.
+way
+en {me} asks {you} to take a photo of {me:him|her} for {me:his|her} grandmother, who has never seen that city.
+es {me} le pide a {you} una foto para su abuela, que no ha visto nunca esa ciudad.
+ca {me} demana a {you} una foto per a la seva àvia, que no ha vist mai aquella ciutat.
+act vk_exchange
+w 2.5
+in break
+at trip
+if sit.exchange
+want 20 : curious
+do me.k_french+1.5 me.k_english+1 me.confidence+0.8 me.mood+4
+apart 5h
+rest 2d
+en {me} has dinner at six with a family {me:he|she} doesn't know, and says "very good" to everything.
+es {me} cena a las seis con una familia que no conoce, y a todo dice «muy bueno».
+ca {me} sopa a les sis amb una família que no coneix, i a tot diu «molt bo».
+way
+en {me} understands a joke in the other language. {me:He|She} laughs three seconds late and doesn't mind.
+es {me} entiende un chiste en la otra lengua. Se ríe tres segundos tarde y le da igual.
+ca {me} entén un acudit en l'altra llengua. Riu tres segons tard i tant se li'n fa.
+way
+en At the station the mother of the house gives {me} a jar of jam for {me:his|her} family, and hugs {me:him|her}.
+es En la estación, la madre de la casa le da a {me} un tarro de mermelada para su familia, y un abrazo.
+ca A l'estació, la mare de la casa dona a {me} un pot de melmelada per a la seva família, i una abraçada.
+act vk_works_sleepy
+tags chat
+w 1
+in break
+at trip
+to pupil
+if sit.guided&!sit.sport
+want 11+0.1*(me.sociability-45) : bored
+do rel.closeness+3 back.closeness+3
+apart 5h
+rest 5d
+en At the back, {me} and {you} play at guessing what the guide will say next.
+es Al final del grupo, {me} y {you} juegan a adivinar qué va a decir quien guía.
+ca Al final del grup, {me} i {you} juguen a endevinar què dirà qui guia.
+way
+en {me} asks {you} in a low voice how long is left. "The same as before."
+es {me} le pregunta a {you} en voz baja cuánto falta. «Lo mismo que antes.»
+ca {me} pregunta a {you} en veu baixa quant falta. «El mateix que abans.»
+way
+en {me} and {you} share a pair of headphones hidden under the hood.
+es {me} y {you} comparten unos auriculares escondidos bajo la capucha.
+ca {me} i {you} comparteixen uns auriculars amagats sota la caputxa.
+act vk_lunch_swap
+w 1.5
+in break
+at trip
+to pupil
+if !sit.coach&!sit.guided
+want 14+0.1*(me.sociability-45) : friendship
+do rel.closeness+4 back.closeness+4 me.hunger-15 you.hunger-15
+apart 9d
+rest 10d
+en {me} swaps half an omelette sandwich for half of what {you} has brought, which has a name {me:he|she} can't say.
+es {me} cambia medio bocadillo de tortilla por la mitad de lo que ha traído {you}, que tiene un nombre que no sabe decir.
+ca {me} canvia mig entrepà de truita per la meitat del que ha portat {you}, que té un nom que no sap dir.
+way
+en The pigeons take {me}'s sandwich. {you} gives {me:him|her} the biscuits.
+es Las palomas se llevan el bocadillo de {me}. {you} le da las galletas.
+ca Els coloms s'emporten l'entrepà de {me}. {you} li dona les galetes.
+way
+en {me} and {you} spend the free hour lying on the grass without saying anything.
+es {me} y {you} se pasan la hora libre echados en el césped sin decir nada.
+ca {me} i {you} es passen l'hora lliure estirats a la gespa sense dir res.
+act vk_bus_sleep
+w 1
+in break
+at trip
+if sit.coach
+want 11+0.2*(55-me.energy) : tired
+do me.energy+5
+apart 7d
+rest 20d
+en {me} falls asleep against the window before the first roundabout.
+es {me} se duerme contra la ventanilla antes de la primera rotonda.
+ca {me} s'adorm contra la finestreta abans de la primera rotonda.
+way
+en {me} sleeps on the coach with {me:his|her} mouth open. There are nine photos.
+es {me} duerme en el autocar con la boca abierta. Hay nueve fotos.
+ca {me} dorm a l'autocar amb la boca oberta. Hi ha nou fotos.
+act va_guide_thanks
+tags praise
+w 2.5
+in break
+at trip
+rest 20d
+by adult
+if sit.guided
+want 14+0.1*(me.warmth-45) : proud
+do all.mood+4 all.belonging+3 me.mood+6
+apart 15d
+en "They aren't always like this", {me} begins to say, by habit. And then: "Well. They are".
+es «No siempre son así», empieza a decir {me}, por costumbre. Y luego: «Bueno. Sí que lo son».
+ca «No sempre són així», comença a dir {me}, per costum. I després: «Bé. Sí que ho són».
+way
+en Whoever has guided them tells {me} that it has been the best group of the month. {me} asks them to say it louder.
+es Quien los ha guiado le dice a {me} que ha sido el mejor grupo del mes. {me} le pide que lo diga más alto.
+ca Qui els ha guiat diu a {me} que ha estat el millor grup del mes. {me} li demana que ho digui més fort.
+act va_short_hands
+tags unmet
+w 2.5
+in break
+at trip
+by adult
+if !sit.coach&me.workload>40
+want 9+0.15*(me.workload-45) : overload
+do me.stress+7 me.workload+2
+apart 40d
+rest 60d
+en {me} has one with a nosebleed, one who has lost the ticket and one crying. {me:He|She} has two hands.
+es {me} tiene a uno que sangra por la nariz, a otra que ha perdido la entrada y a otro llorando. Tiene dos manos.
+ca {me} en té un que sagna pel nas, una que ha perdut l'entrada i un altre que plora. Té dues mans.
+act v_not_paid
+tags distress
+w 3
+in milestone
+at school
+do me.mood-7 me.belonging-6 me.stress+4
+en {me} says {me:he|she} didn't feel like going on the visit. Nobody has said that it could be paid in three parts, or not paid.
+es {me} dice que no le apetecía ir a la visita. Nadie le ha dicho que se podía pagar en tres veces, o no pagar.
+ca {me} diu que no li venia de gust anar a la visita. Ningú no li ha dit que es podia pagar en tres vegades, o no pagar.
+way
+en {me} has kept the visit's payment slip in {me:his|her} bag for two weeks. Today {me:he|she} is in the library.
+es {me} ha llevado dos semanas el papel del pago de la visita en la mochila. Hoy está en la biblioteca.
+ca {me} ha dut dues setmanes el paper del pagament de la visita a la motxilla. Avui és a la biblioteca.

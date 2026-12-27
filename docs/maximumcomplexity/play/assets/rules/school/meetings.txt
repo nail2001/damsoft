@@ -1,0 +1,767 @@
+
+
+
+
+act open_routine
+w 1
+in opening
+by teacher
+want 12+0.3*(me.strictness-40)+0.15*(me.warmth-40) : job
+do sit.order+16 sit.interest+3
+en {me} begins as every day: date on the board, five minutes in silence, and then the lesson.
+es {me} empieza como cada día: la fecha en la pizarra, cinco minutos en silencio, y después la clase.
+ca {me} comença com cada dia: la data a la pissarra, cinc minuts en silenci, i després la classe.
+act open_board
+w 0.5
+in opening
+by teacher
+want 22 : job
+do sit.interest-6 sit.order+4
+en {me} explains at the board, and the group listens, more or less.
+es {me} explica en la pizarra, y el grupo escucha, más o menos.
+ca {me} explica a la pissarra, i el grup escolta, més o menys.
+act open_hands
+w 1
+in opening
+by teacher
+want 8+0.25*(me.energy-50)+0.2*(me.warmth-40) : warm
+do sit.interest+18 sit.order-9 me.energy-6 me.workload+1
+en {me} gives out material and has them do it before explaining it.
+es {me} reparte material y les hace probarlo antes de explicarlo.
+ca {me} reparteix material i els ho fa provar abans d'explicar-ho.
+act open_quiz
+w 1
+in opening
+by teacher
+rest 2d
+want 6+0.2*(me.energy-50)+0.2*(me.warmth-45) : warm
+do sit.interest+21 sit.order-13 me.energy-4
+en {me} divides the class into two teams: whoever answers most won't have homework.
+es {me} divide la clase en dos equipos: quien más acierte no tendrá deberes.
+ca {me} divideix la classe en dos equips: qui més encerti no tindrà deures.
+act open_talk
+w 1
+in opening
+by teacher
+rest 3d
+want 4+0.3*(me.warmth-45) : warm
+do sit.interest+15 sit.order-6 all.belonging+1
+en {me} asks the group what they think about {topic}, and it takes a while to get back to the lesson.
+es {me} pregunta al grupo qué opina sobre {topic}, y cuesta un rato volver a la clase.
+ca {me} pregunta al grup què en pensa, sobre {topic}, i costa una estona tornar a la classe.
+act open_copy
+w 1
+in opening
+by teacher
+if me.stress>42|me.energy<50
+want 0.35*(me.stress-34)+0.2*(55-me.energy) : overload
+do sit.interest-19 sit.order+6 me.stress-3 me.energy+3
+en {me} has them copy the exercises from page {page}. Today there is no strength for more.
+es {me} les manda copiar los ejercicios de la página {page}. Hoy no hay fuerzas para más.
+ca {me} els fa copiar els exercicis de la pàgina {page}. Avui no hi ha forces per a més.
+act open_film
+w 1
+in opening
+by teacher
+rest 12d
+if me.stress>45|me.workload>65
+want 0.25*(me.workload-40) : overload
+do sit.interest-2 sit.order-2 me.stress-6 me.workload-4
+en {me} puts a documentary on and marks exams at the back.
+es {me} pone un documental y corrige exámenes al fondo.
+ca {me} posa un documental i corregeix exàmens al fons.
+act open_shout
+w 1.5
+tags outburst
+in opening
+by teacher
+rest 3d
+if me.stress>52
+want 0.35*(me.stress-46) : overload
+do sit.order-8 sit.interest-9 all.stress+4 all.mood-3
+en {me} comes in shouting before anybody has done anything.
+es {me} entra gritando antes de que nadie haya hecho nada.
+ca {me} entra cridant abans que ningú hagi fet res.
+
+
+act else_plain
+w 0
+in elsewhere
+by teacher
+want 20 : job
+act else_fight
+tags staff_low
+w 1.5
+in elsewhere
+by teacher
+rest 9d
+want 22 : chance
+do me.stress+13 me.energy-8 me.mood-5
+en {me} has just separated two pupils of another group, and comes in with {me:his|her} hands shaking.
+es {me} acaba de separar a dos de otro grupo, y entra con las manos temblando.
+ca {me} acaba de separar dos d'un altre grup, i entra amb les mans tremolant.
+act else_good
+w 1.5
+in elsewhere
+by teacher
+rest 9d
+want 21 : chance
+do me.mood+10 me.stress-7 me.energy+4
+en In another group a lesson has gone well at last, and {me} comes in smiling.
+es En otro grupo por fin ha salido bien una clase, y {me} entra sonriendo.
+ca En un altre grup per fi ha sortit bé una classe, i {me} entra somrient.
+act else_five
+w 1.5
+in elsewhere
+by teacher
+rest 12d
+if me.others>4
+want 14+1.3*me.others : overload
+do me.energy-9 me.stress+5
+en It is {me}'s fourth group in a row, and for a moment {me:he|she} doesn't know which one this is.
+es Es el cuarto grupo seguido de {me}, y por un momento no sabe cuál es este.
+ca És el quart grup seguit de {me}, i per un moment no sap quin és aquest.
+act else_calls
+w 1.5
+in elsewhere
+by teacher
+rest 12d
+want 19 : overload
+do me.workload+4 me.stress+4
+en {me} has spent the free hour on the phone to a family of another group, and hasn't been to the toilet since eight.
+es {me} ha pasado la hora libre al teléfono con una familia de otro grupo, y no ha ido al baño desde las ocho.
+ca {me} ha passat l'hora lliure al telèfon amb una família d'un altre grup, i no ha anat al lavabo des de les vuit.
+act else_marks
+w 1.5
+in elsewhere
+by teacher
+rest 14d
+want 15+1.2*me.others : overload
+do me.workload+6 me.energy-5
+en {me} carries the exams of another group under one arm: {many} of them, for Thursday.
+es {me} lleva bajo el brazo los exámenes de otro grupo: {many}, para el jueves.
+ca {me} porta sota el braç els exàmens d'un altre grup: {many}, per dijous.
+
+
+act team_goes_through
+tags noticed team
+w 2
+in team
+by adult
+to concern
+rest 6d
+want 26 : job
+do you.stress-1 me.workload+1
+hook team_knows
+en At the team meeting they go through {you}'s week, each with a different piece of it.
+es En la reunión del equipo repasan la semana de {you}, cada cual con un trozo distinto.
+ca A la reunió de l'equip repassen la setmana de {you}, cadascú amb un tros diferent.
+way
+en "With me {you:he|she} doesn't say a word", says {me} about {you}. "With me {you:he|she} doesn't stop", says somebody else.
+es «Conmigo no dice ni una palabra», dice {me} de {you}. «Conmigo no calla», dice otra persona.
+ca «Amb mi no diu ni una paraula», diu {me} de {you}. «Amb mi no calla», diu algú altre.
+way you.missed>14
+en {me} puts {you}'s absences on the table: always the same day, always the first hour.
+es {me} pone sobre la mesa las faltas de {you}: siempre el mismo día, siempre a primera hora.
+ca {me} posa sobre la taula les faltes de {you}: sempre el mateix dia, sempre a primera hora.
+way you.fails>3
+en {me} asks how many subjects {you} is failing. Nobody had added them up.
+es {me} pregunta cuántas materias lleva suspendidas {you}. Nadie las había sumado.
+ca {me} pregunta quantes matèries porta suspeses {you}. Ningú no les havia sumat.
+way you.mood<40
+en {me} says that {you} no longer laughs. Three others had noticed too, each on their own.
+es {me} dice que {you} ya no se ríe. Tres personas más lo habían notado, cada una por su cuenta.
+ca {me} diu que {you} ja no riu. Tres persones més ho havien notat, cadascuna pel seu compte.
+act team_contact
+tags support team measure
+w 3
+in team
+by teacher
+to concern
+rest 25d
+if !you.has_contact
+want 9+0.2*me.warmth : warm
+flag you has_contact 60d
+do rel.closeness+6 back.trust+8 you.askhelp+3 you.stress-5 me.workload+4
+en The team decides that {you} needs one adult of {you:his|her} own. {me} puts up a hand.
+es El equipo decide que a {you} le hace falta una persona adulta de referencia. {me} levanta la mano.
+ca L'equip decideix que {you} necessita una persona adulta de referència. {me} aixeca la mà.
+act team_home
+tags team measure
+w 3
+in team
+by tutor integration
+to concern
+rest 30d
+if you.stress>50&!you.eased
+want 24 : job
+flag you eased 25d
+do you.stress-7 you.homework+1
+en {me} tells the team that things are hard at {you}'s home, without details. They agree not to insist about the homework for a while.
+es {me} cuenta al equipo que en casa de {you} lo están pasando mal, sin detalles. Acuerdan no insistir con los deberes una temporada.
+ca {me} explica a l'equip que a casa de {you} ho estan passant malament, sense detalls. Acorden no insistir amb els deures una temporada.
+act team_extra
+tags team measure helped
+w 3
+in team
+by teacher
+to pupil
+rest 20d
+if you.fails>2&!you.extra
+want 18+2*you.fails : job
+flag you extra 60d
+do you.homework+3 you.confidence+1 me.workload+3
+mark you askhelp+3
+en {me} will stay with {you} on Tuesdays, half an hour, in the subject where it is worst.
+es {me} se quedará con {you} los martes, media hora, en la materia que peor lleva.
+ca {me} es quedarà amb {you} els dimarts, mitja hora, en la matèria que porta pitjor.
+act team_same_line
+tags team measure
+w 3
+in team
+by tutor coordinator
+rest 40d
+if day.pressure>30&!day.same_line
+want 0.7*(day.pressure-24) : job
+raise same_line 28d
+do me.workload+3
+en The team spends the whole meeting on the group: always the same corner, always after the break. From Monday they will all do the same.
+es El equipo dedica la reunión entera al grupo: siempre el mismo rincón, siempre después del recreo. Desde el lunes harán todos lo mismo.
+ca L'equip dedica la reunió sencera al grup: sempre el mateix racó, sempre després de l'esbarjo. Des de dilluns faran tots el mateix.
+act team_two
+tags team measure
+w 3
+in team
+by coordinator tutor
+rest 60d
+if day.pressure>32&!day.two_in_class
+want 0.5*(day.pressure-24) : job
+raise two_in_class 30d
+do me.workload+6
+en {me} finds a way for two teachers to be in class during the hardest hours. It costs moving eleven timetables.
+es {me} consigue que haya dos docentes en clase en las horas más difíciles. Cuesta mover once horarios.
+ca {me} aconsegueix que hi hagi dos docents a classe a les hores més difícils. Costa moure onze horaris.
+act team_proposes
+tags team
+w 2
+in team cloister
+by adult
+rest 45d
+if day.norm
+want 24+0.15*me.strictness : job
+hook propose
+en {me} says that talking isn't enough: something has to change for everyone.
+es {me} dice que con hablar no basta: algo tiene que cambiar para todos.
+ca {me} diu que amb parlar no n'hi ha prou: alguna cosa ha de canviar per a tothom.
+act team_row
+tags team staff_row
+w 2.5
+in team board
+by teacher
+to adult
+rest 30d
+if me.strictness>you.warmth
+want 0.25*(me.strictness-you.warmth)+0.2*(me.stress-40) : strict
+do rel.tension+10 back.tension+10 me.stress+4 you.stress+4
+en "And the other twenty-four?", asks {me}. {you} takes a while to answer.
+es «¿Y los otros veinticuatro?», pregunta {me}. {you} tarda en contestar.
+ca «I els altres vint-i-quatre?», pregunta {me}. {you} triga a contestar.
+way
+en {me} says that {you} always finds an excuse for them. {you} says that somebody has to.
+es {me} dice que {you} siempre encuentra una excusa para ellos. {you} dice que alguien tiene que hacerlo.
+ca {me} diu que {you} sempre els troba una excusa. {you} diu que algú ho ha de fer.
+act team_good
+tags team good_call
+w 2
+in team
+by teacher
+to pupil
+rest 15d
+if you.confidence>1
+want 6+0.2*(me.warmth-35) : warm
+do me.mood+4 rel.closeness+5 back.closeness+2
+en {me} asks for two minutes at the meeting for something good: {you}. They aren't used to it.
+es {me} pide dos minutos en la reunión para algo bueno: {you}. No hay costumbre.
+ca {me} demana dos minuts a la reunió per a una cosa bona: {you}. No hi ha costum.
+act team_no_time
+tags team
+w 2
+in team inclusion
+by adult
+to concern
+rest 12d
+want 13+0.12*me.workload : overload
+do me.stress+4
+en The hour ends with four names left on the list. {you}'s is one of them.
+es Se acaba la hora con cuatro nombres por tratar. Uno es el de {you}.
+ca S'acaba l'hora amb quatre noms per tractar. Un és el de {you}.
+way
+en They get to {you} with the coats already on. "Next Wednesday, first of all."
+es Llegan a {you} con los abrigos ya puestos. «El miércoles que viene, lo primero.»
+ca Arriben a {you} amb els abrics ja posats. «Dimecres que ve, el primer de tot.»
+act team_paper
+w 1
+in team inclusion board cloister council
+by adult
+rest 10d
+want 8+0.08*me.workload : overload
+do me.workload+3
+en Half the meeting goes on a form that has to be in by Friday.
+es Media reunión se va en un impreso que hay que entregar el viernes.
+ca Mitja reunió se'n va en un imprès que s'ha de lliurar divendres.
+
+
+act inc_first
+tags noticed measure
+w 3
+in inclusion
+by coordinator guidance psychologist integration educator welcome
+to concern
+rest 13d
+want 26 : job
+do you.stress-3 me.workload+3
+hook team_knows
+flag you extra 45d
+en The inclusion team puts {you} first on the list. Before that, somebody has to come off it.
+es El equipo de inclusión pone a {you} en lo alto de la lista. Para eso, alguien tiene que bajar.
+ca L'equip d'inclusió posa {you} al capdamunt de la llista. Per fer-ho, algú ha de baixar.
+act inc_psychologist
+tags noticed
+w 2.5
+in inclusion
+by psychologist guidance
+to concern
+rest 25d
+want 23 : job
+do me.workload+3 you.stress-2
+en The district's specialist comes two hours a fortnight, for nine names. {me} asks for one of them to be {you}'s.
+es Del equipo psicopedagógico vienen dos horas cada quince días, para nueve nombres. {me} pide que uno sea el de {you}.
+ca De l'equip psicopedagògic vénen dues hores cada quinze dies, per a nou noms. {me} demana que un sigui el de {you}.
+act inc_timetable
+tags measure
+w 3
+in inclusion
+by integration educator
+to concern
+rest 40d
+if you.conduct>0.6|you.missed>20
+want 27 : job
+do you.stress-8 you.attends+3 back.trust+6 me.workload+4
+mark you answerback-4
+en They change {you}'s timetable: two mornings a week, workshop with {me} instead of sitting down.
+es Le cambian el horario a {you}: dos mañanas por semana, taller con {me} en vez de estar en la silla.
+ca Canvien l'horari a {you}: dos matins per setmana, taller amb {me} en comptes de seure a la cadira.
+act inc_outside
+tags referral
+w 2.5
+in inclusion
+by integration
+to concern
+rest 25d
+if you.means<45
+want 24 : job
+do you.mood+3 you.belonging+3 me.workload+3
+en {me} finds {you} a place at the neighbourhood's afternoon centre: homework, tea and somebody to talk to.
+es {me} le encuentra a {you} una plaza en el centro abierto del barrio: deberes, merienda y alguien con quien hablar.
+ca {me} troba a {you} una plaça al centre obert del barri: deures, berenar i algú amb qui parlar.
+act inc_waits
+tags no_show
+w 2.5
+in inclusion
+by guidance coordinator psychologist
+to concern
+rest 30d
+want 19 : overload
+do me.stress+5 you.stress+1
+en The answer about {you}'s case has arrived: more documents are needed. It was sent in {month}.
+es Ha llegado la respuesta sobre el caso de {you}: faltan documentos. Se envió en {month}.
+ca Ha arribat la resposta sobre el cas de {you}: falten documents. Es va enviar el mes de {month}.
+
+
+act board_raises
+tags second_chance board
+w 3
+in board
+by teacher
+to pupil
+rest 2h
+if you.homework>40
+want 18+0.2*(me.warmth-40)+0.15*(you.homework-40) : warm
+do rel.closeness+2 you.stress-1
+hook benefit
+en {you} is one tenth short in {me}'s subject. {me} looks at the list again and says: "Pass."
+es A {you} le falta una décima en la materia de {me}. {me} vuelve a mirar la lista y dice: «Aprueba».
+ca A {you} li falta una dècima a la matèria de {me}. {me} torna a mirar la llista i diu: «Aprova».
+way
+en "If {you:he|she} isn't {you:himself|herself} this term, it is for a reason", says {me} about {you}, and the mark goes up.
+es «Si este trimestre no parece {you:el mismo|la misma}, es por algo», dice {me} de {you}, y la nota sube.
+ca «Si aquest trimestre no sembla {you:el mateix|la mateixa}, és per alguna cosa», diu {me} de {you}, i la nota puja.
+act board_firm
+tags board
+w 2.5
+in board
+by teacher
+to pupil
+rest 2h
+if you.homework<45
+want 17+0.2*(me.strictness-40) : strict
+do me.stress+2
+en Five teachers ask {me} to think again about {you}. {me} doesn't move the mark.
+es Cinco docentes le piden a {me} que se lo piense con {you}. {me} no mueve la nota.
+ca Cinc docents demanen a {me} que s'ho repensi amb {you}. {me} no mou la nota.
+act board_long
+tags board
+w 2
+in board
+by adult
+rest 40d
+want 24 : overload
+do me.energy-8
+en Twenty-six names in two hours: four and a half minutes each, and there is always one that takes twenty.
+es Veintiséis nombres en dos horas: cuatro minutos y medio cada uno, y siempre hay uno que se lleva veinte.
+ca Vint-i-sis noms en dues hores: quatre minuts i mig cadascun, i sempre n'hi ha un que se n'emporta vint.
+act board_sees
+tags board noticed
+w 3
+in board
+by coordinator guidance tutor
+to concern
+rest 30d
+want 21 : job
+do you.stress-3
+hook team_knows
+en Seen all together on the board, {you}'s marks tell something that nobody saw in their own subject.
+es Vistas todas juntas en la pantalla, las notas de {you} cuentan algo que nadie veía en su materia.
+ca Vistes totes juntes a la pantalla, les notes de {you} expliquen una cosa que ningú no veia a la seva matèria.
+
+
+act all_first
+tags cloister
+w 2
+in cloister
+by director head
+rest 60d
+want 24 : job
+do me.workload+3
+en {me} reads out the figures for the term. Nobody looks up until the one about sick leave.
+es {me} lee los datos del trimestre. Nadie levanta la vista hasta el de las bajas.
+ca {me} llegeix les dades del trimestre. Ningú no aixeca la vista fins a la de les baixes.
+act all_tired
+tags cloister staff_low
+w 2.5
+in cloister
+by teacher
+rest 60d
+if me.stress>42
+want 0.4*(me.stress-32) : overload
+do me.stress-8
+en {me} asks for the floor and says in front of everyone that {me:he|she} can't keep up. Several look down. One claps.
+es {me} pide la palabra y dice delante de todos que no puede más. Varios bajan la vista. Alguien aplaude.
+ca {me} demana la paraula i diu davant de tothom que no pot més. Diversos abaixen la vista. Algú aplaudeix.
+act all_thanks
+tags cloister staff_help
+w 2.5
+in cloister
+by adult
+to adult
+rest 60d
+want 7+0.25*(me.warmth-40) : warm
+do you.stress-9 you.mood+9 back.closeness+8
+en Before finishing, {me} thanks {you} in front of everyone for something that nobody had seen.
+es Antes de acabar, {me} le agradece a {you} delante de todos algo que nadie había visto.
+ca Abans d'acabar, {me} agraeix a {you} davant de tothom una cosa que ningú no havia vist.
+act council_money
+tags council
+w 2
+in council
+by secretary
+rest 60d
+want 22 : job
+do me.workload+3
+en At the school council there is money for the roof or for the outings. They vote: the {choice}.
+es En el consejo escolar hay dinero para el tejado o para las salidas. Votan: {choice}.
+ca Al consell escolar hi ha diners per a la teulada o per a les sortides. Voten: {choice}.
+act council_pupil
+tags council pride
+w 2.5
+in council
+by director head tutor
+to pupil
+rest 60d
+if you.sociability>45&you.confidence>40
+want 20+0.1*you.sociability : warm
+do you.confidence+2 you.mood+6 you.belonging+6
+en {you} speaks at the school council for the pupils, reading from a sheet. {you:He|She} asks for soap in the toilets, and gets it.
+es {you} habla en el consejo escolar por el alumnado, leyendo de una hoja. Pide jabón en los baños, y lo consigue.
+ca {you} parla al consell escolar per l'alumnat, llegint d'un full. Demana sabó als lavabos, i l'aconsegueix.
+
+
+act assembly_circle
+tags assembly
+w 1.5
+in assembly
+by tutor
+rest 12d
+want 20+0.1*me.warmth : warm
+do all.belonging+3 all.empathy+0.2 sit.noise+5
+en {me} has them move the tables and sit in a circle. It takes ten minutes, and it is worth it.
+es {me} les hace apartar las mesas y sentarse en círculo. Se tarda diez minutos, y vale la pena.
+ca {me} els fa apartar les taules i seure en rotllana. Es triga deu minuts, i val la pena.
+act assembly_left_out
+tags assembly support
+w 3
+in assembly
+by tutor
+to concern
+rest 25d
+if theirs.exclusion|you.belonging<32
+want 20+0.15*me.warmth : warm
+do you.belonging+7 you.stress-4 all.empathy+0.4
+thread close exclusion theirs
+en {me} talks to the group about being left out, without saying any name. {you} doesn't look up. Two others do.
+es {me} habla al grupo de quedarse fuera, sin decir ningún nombre. {you} no levanta la vista. Hay quien sí.
+ca {me} parla al grup de quedar-se fora, sense dir cap nom. {you} no aixeca la vista. N'hi ha que sí.
+act assembly_silence
+tags assembly
+w 1.5
+in assembly
+by tutor
+rest 25d
+want 17 : job
+do me.stress+3
+en {me} asks what is going on in the group. Silence. After the bell, three of them wait by the door.
+es {me} pregunta qué está pasando en el grupo. Silencio. Al tocar el timbre, tres esperan junto a la puerta.
+ca {me} pregunta què està passant al grup. Silenci. Quan toca el timbre, tres s'esperen al costat de la porta.
+act assembly_asks
+tags assembly
+w 2.5
+in assembly
+by tutor
+rest 45d
+if day.norm
+want 26 : job
+do all.belonging+2
+hook propose
+en The group asks for a change, with reasons and in writing. {me} promises to take it to the staff.
+es El grupo pide un cambio, con razones y por escrito. {me} promete llevarlo al claustro.
+ca El grup demana un canvi, amb raons i per escrit. {me} promet portar-ho al claustre.
+act assembly_plan
+tags assembly
+w 1.5
+in assembly
+by tutor
+rest 25d
+want 17 : job
+do all.homework+0.8 all.stress-2
+en {me} has them write down what they have to do this week, and for when. Some do it for the first time.
+es {me} les hace apuntar qué tienen que hacer esta semana, y para cuándo. Hay quien lo hace por primera vez.
+ca {me} els fa apuntar què han de fer aquesta setmana, i per quan. N'hi ha que ho fan per primera vegada.
+act assembly_thanks
+tags assembly kindness
+w 2
+in assembly
+by tutor
+to pupil
+rest 30d
+want 8+0.2*(me.warmth-40) : warm
+do you.belonging+6 you.mood+6 all.mood+2
+en Each writes something good about another on a piece of paper. {you} keeps {you:his|hers} inside the phone case.
+es Cada cual escribe algo bueno de otra persona en un papel. {you} se guarda el suyo en la funda del móvil.
+ca Cadascú escriu una cosa bona d'una altra persona en un paper. {you} es guarda el seu a la funda del mòbil.
+
+
+norm phone_boxes
+en leaving the phones in a box at the classroom door
+es dejar los móviles en una caja a la puerta del aula
+ca deixar els mòbils en una capsa a la porta de l'aula
+against phone_class toilets_phone 97
+bias phone_class-14 toilets_phone+3 whisper+2
+upkeep 3
+norm late_library
+en having those who arrive late wait in the library until the next lesson
+es que quien llegue tarde espere en la biblioteca hasta la clase siguiente
+ca que qui arribi tard s'esperi a la biblioteca fins a la classe següent
+against late 17
+bias comes_late-6 skips_day+1
+upkeep 2
+norm fixed_seats
+en having the same fixed seats in every subject
+es tener los mismos sitios fijos en todas las materias
+ca tenir els mateixos llocs fixos a totes les matèries
+against throws_paper joke_aloud 540
+bias throws_paper-5 joke_aloud-3 whisper-4
+upkeep 1
+pupils mood-4
+norm corridors
+en having somebody in each corridor between lessons
+es que haya alguien en cada pasillo entre clase y clase
+ca que hi hagi algú a cada passadís entre classe i classe
+against insult confront shove 42
+bias insult-4 confront-7 shove-7 hides_case-6
+upkeep 5
+norm calm_room
+en opening a room to calm down in, instead of sending them to the corridor
+es abrir un aula donde calmarse, en vez de mandarlos al pasillo
+ca obrir una aula on calmar-se, en comptes d'enviar-los al passadís
+against sent_out 8
+bias sends_out-7 talks_later+8
+upkeep 4
+norm chat_ten
+en closing the class chat at ten at night, agreed with the families
+es cerrar el chat de clase a las diez de la noche, de acuerdo con las familias
+ca tancar el xat de classe a les deu de la nit, d'acord amb les famílies
+against online 4
+bias group_chat_mock-12 home_late-3
+upkeep 1
+norm yard_corner
+en having games and somebody in charge at one end of the yard
+es que haya juegos y alguien a cargo en una punta del patio
+ca que hi hagi jocs i algú a càrrec en una punta del pati
+against left_out alone 20
+bias excludes-5 invites+5 alone-8 forgets_friend-3
+upkeep 4
+pupils mood+3
+norm group_pays
+en taking the break away from the whole group when nobody owns up
+es dejar sin recreo a todo el grupo cuando nadie reconoce lo que ha hecho
+ca deixar sense esbarjo tot el grup quan ningú no reconeix el que ha fet
+against throws_paper hides_case 52
+bias throws_paper-4 group_reproach+7 complains+5 excludes+3
+upkeep 2
+pupils mood-7 stress+5 belonging-4
+norm points
+en a card with points that are lost, and that can be earned back
+es un carné con puntos que se pierden y que se pueden recuperar
+ca un carnet amb punts que es perden i que es poden recuperar
+against refusal backchat 28
+bias refuses-4 answer_back-4
+upkeep 4
+act n_proposed
+tags rule
+w 2.5
+in norm
+by adult
+en {me} proposes {norm}. It will be voted.
+es {me} propone {norm}. Se votará.
+ca {me} proposa {norm}. Es votarà.
+act n_voted
+tags rule
+w 3
+in norm
+by director
+en The staff vote on {norm}: it passes, after an hour of discussion.
+es El claustro vota {norm}: sale adelante, tras una hora de discusión.
+ca El claustre vota {norm}: tira endavant, després d'una hora de discussió.
+act n_rejected
+tags rule
+w 3
+in norm
+by director
+en The staff vote on {norm}: it doesn't pass. "And who would look after it?"
+es El claustro vota {norm}: no sale. «¿Y quién se encargaría?»
+ca El claustre vota {norm}: no surt. «I qui se n'encarregaria?»
+act n_starts
+tags rule
+w 3
+in norm
+by head
+en From today it begins: {norm}. {me} has put up a notice on every door.
+es Desde hoy se empieza: {norm}. {me} ha puesto un aviso en cada puerta.
+ca Des d'avui es comença: {norm}. {me} ha posat un avís a cada porta.
+act n_kept
+tags rule
+w 3
+in norm
+by head
+en Six weeks later {me} counts: it has been of some use. They will go on with {norm}.
+es Seis semanas después {me} hace cuentas: de algo ha servido. Seguirán con lo de {norm}.
+ca Sis setmanes després {me} fa comptes: d'alguna cosa ha servit. Continuaran amb això de {norm}.
+act n_dropped
+tags rule
+w 3
+in norm
+by head
+en Six weeks later {me} counts: it hasn't changed anything. They give up {norm}.
+es Seis semanas después {me} hace cuentas: no ha cambiado nada. Se deja lo de {norm}.
+ca Sis setmanes després {me} fa comptes: no ha canviat res. Es deixa això de {norm}.
+act n_forgotten
+tags rule
+w 2.5
+in norm
+by head
+en Nobody has abolished it, but nobody remembers it any more: {norm}. The notice is still on the door.
+es Nadie lo ha derogado, pero ya nadie se acuerda: {norm}. El aviso sigue en la puerta.
+ca Ningú no ho ha derogat, però ja ningú no se'n recorda: {norm}. L'avís encara és a la porta.
+
+
+act man_week
+tags management
+w 1.5
+in management
+by head
+rest 6d
+want 24 : job
+do me.workload+3
+en {me} goes over the week: who is missing, which groups have had trouble, and who will be in the corridors after the break.
+es {me} repasa la semana: quién falta, qué grupos han tenido problemas y quién estará en los pasillos después del recreo.
+ca {me} repassa la setmana: qui falta, quins grups han tingut problemes i qui serà als passadissos després de l'esbarjo.
+act man_money
+tags management paperwork
+w 1.5
+in management
+by secretary
+rest 12d
+want 25 : job
+do me.workload+3 me.stress+2
+en {me} has the accounts on the table: the paper, the boiler and three broken windows. The money from the department arrives in {month}.
+es {me} trae las cuentas: el papel, la caldera y tres cristales rotos. El dinero del departamento llega en {month}.
+ca {me} porta els comptes: el paper, la caldera i tres vidres trencats. Els diners del departament arriben el {month}.
+act man_case
+tags management noticed
+w 2.5
+in management
+by coordinator
+to concern
+rest 10d
+want 26 : job
+do you.stress-2 me.workload+3
+flag you extra 30d
+en {me} asks for ten minutes for {you}: what is being done isn't enough, and the social team has a proposal.
+es {me} pide diez minutos para {you}: lo que se está haciendo no basta, y el equipo social tiene una propuesta.
+ca {me} demana deu minuts per a {you}: el que s'està fent no n'hi ha prou, i l'equip social té una proposta.
+act man_decides
+tags management
+w 2
+in management
+by director
+rest 15d
+want 25 : job
+do me.workload+2 me.stress+4
+en They have been round it three times and there are good reasons on both sides: the {choice}. {me} listens to them all, decides, and signs.
+es Le han dado tres vueltas y hay buenas razones en los dos lados: {choice}. {me} escucha a todos, decide y firma.
+ca Hi han donat tres voltes i hi ha bones raons a totes dues bandes: {choice}. {me} escolta tothom, decideix i signa.
+act man_staff
+tags management care
+w 2
+in management
+by director head
+rest 20d
+if me.warmth>45
+want 23 : warm
+do me.workload+2
+en "We are asking too much of the same people", says {me}, with the list of substitutions in hand.
+es «Siempre se lo pedimos a los mismos», dice {me}, con la lista de sustituciones en la mano.
+ca «Sempre ho demanem als mateixos», diu {me}, amb la llista de substitucions a la mà.
+act man_discipline
+tags management measure
+w 2.5
+in management
+by head
+to concern
+rest 14d
+if you.conduct>0.7
+want 28 : job
+do me.workload+3
+en {me} brings the reports on {you}: five in two weeks, and all of them from the last hour. Punishing isn't going to be the first thing.
+es {me} trae los partes de {you}: cinco en dos semanas, y todos de última hora. Castigar no va a ser lo primero.
+ca {me} porta els informes de {you}: cinc en dues setmanes, i tots de l'última hora. Castigar no serà el primer.

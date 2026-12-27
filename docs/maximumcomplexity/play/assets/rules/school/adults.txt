@@ -1,0 +1,405 @@
+
+act calls_on
+tags asked
+w 1
+in lesson
+by teacher
+to pupil
+rest 10m
+want 22 : job
+want 0.1*(60-you.attention) : strict
+do you.attention+8
+en {me} asks {you} a question.
+es {me} le hace una pregunta a {you}.
+ca {me} fa una pregunta a {you}.
+act praises
+tags praise
+w 2
+in lesson
+by teacher
+to pupil
+rest 35m
+if you.attention>55
+want 0.25*(me.warmth-20) : warm
+want 0.12*(60-you.confidence) : warm
+do you.mood+7 you.confidence+1.6 back.trust+4 back.closeness+3 you.perseverance+0.5
+en {me} tells {you} that {nice}.
+es {me} le dice a {you} que {nice}.
+ca {me} diu a {you} que {nice}.
+way you.confidence<40
+en {me} tells {you} in a low voice, so as not to embarrass {you:him|her}, that it is very good.
+es {me} le dice a {you} en voz baja, para no poner{you:lo|la} en un apuro, que está muy bien.
+ca {me} diu a {you} en veu baixa, per no fer-li passar vergonya, que està molt bé.
+way
+en {me} reads {you}'s work aloud as an example.
+es {me} lee en voz alta el trabajo de {you} como ejemplo.
+ca {me} llegeix en veu alta el treball de {you} com a exemple.
+way
+en {me} writes to {you} in the margin: "This, exactly this".
+es {me} le escribe a {you} en el margen: «Esto, justo esto».
+ca {me} escriu a {you} al marge: «Això, just això».
+way
+en {me} tells {you} that a month ago {you:he|she} couldn't have done it.
+es {me} le dice a {you} que hace un mes no lo habría sabido hacer.
+ca {me} diu a {you} que fa un mes no ho hauria sabut fer.
+way
+en "That was good", {me} says to {you}. {you} looks behind to see who it was for.
+es «Eso ha estado bien», le dice {me} a {you}. {you} mira detrás, a ver a quién se lo dice.
+ca «Això ha estat bé», diu {me} a {you}. {you} mira darrere, a veure a qui l'hi diu.
+act warns_pupil
+tags warned
+w 1.5
+in lesson
+by teacher
+to pupil
+rest 8m
+if you.attention<50
+want 0.3*(me.strictness-10)+0.3*(50-you.attention) : strict
+want 0.3*sit.noise-4 : noise_up
+do sit.noise-12 you.attention+6 you.stress+3 back.tension+2
+en {me} calls {you} to attention.
+es {me} le llama la atención a {you}.
+ca {me} crida l'atenció a {you}.
+act moves_seat
+tags moved
+w 2
+in lesson
+by teacher
+to pupil
+rest 2d
+if sit.noise>35&you.attention<50
+want 0.2*(me.strictness-30)+0.2*sit.noise : noise_up
+do sit.noise-15 you.mood-3 you.attention+8
+hook seat
+en {me} changes {you}'s seat.
+es {me} cambia de sitio a {you}.
+ca {me} canvia {you} de lloc.
+act helps_at_desk
+tags helped
+w 2
+in lesson groupwork
+by teacher
+to pupil
+rest 25m
+want 0.2*(me.warmth-30)+0.1*(55-you.confidence)+0.1*(50-you.language) : warm
+want 0.1*(50-me.workload) : job
+do you.attention+12 back.trust+4 you.askhelp+0.8 you.confidence+0.5 you.stress-4
+en {me} sits down beside {you} to look at it together.
+es {me} se sienta al lado de {you} para verlo juntos.
+ca {me} seu al costat de {you} per mirar-ho junts.
+way you.stress>55
+en {me} tells {you} to forget the sheet for a moment, and draws it.
+es {me} le dice a {you} que se olvide un momento de la ficha, y se lo dibuja.
+ca {me} diu a {you} que s'oblidi un moment de la fitxa, i l'hi dibuixa.
+way you.language<50
+en {me} explains it to {you} with gestures, a drawing and three words.
+es {me} se lo explica a {you} con gestos, un dibujo y tres palabras.
+ca {me} ho explica a {you} amb gestos, un dibuix i tres paraules.
+way
+en {me} crouches down beside {you} and asks where it got difficult.
+es {me} se agacha al lado de {you} y pregunta dónde se ha puesto difícil.
+ca {me} s'ajup al costat de {you} i pregunta on s'ha fet difícil.
+way
+en {me} does the first one with {you}. {you} does the second one alone.
+es {me} hace el primero con {you}. El segundo lo hace {you} sin ayuda.
+ca {me} fa el primer amb {you}. El segon el fa {you} sense ajuda.
+way
+en {me} draws it for {you}, with apples. {you} says it isn't necessary, and looks at the apples.
+es {me} se lo dibuja a {you}, con manzanas. {you} dice que no hace falta, y mira las manzanas.
+ca {me} l'hi dibuixa a {you}, amb pomes. {you} diu que no cal, i mira les pomes.
+act good_lesson
+tags good_lesson
+w 2
+in lesson
+by teacher
+rest 7d
+want 0.16*(100-me.workload)+0.15*(me.warmth-40)+4 : warm
+do all.attention+14 all.mood+3 sit.noise-10 me.mood+5
+en {me} puts the book aside, tells them something nobody expected, and the class goes quiet.
+es {me} deja el libro, les cuenta algo que nadie esperaba, y la clase se queda en silencio.
+ca {me} deixa el llibre, els explica una cosa que ningú esperava, i la classe queda en silenci.
+way
+en {me} asks a question that nobody can answer, and they are still arguing about it at the break.
+es {me} hace una pregunta que nadie sabe responder, y en el recreo siguen discutiéndola.
+ca {me} fa una pregunta que ningú no sap respondre, i a l'esbarjo encara la discuteixen.
+way
+en The bell goes in {me}'s lesson, and it takes them a moment to get up.
+es Suena el timbre en la clase de {me}, y tardan un momento en levantarse.
+ca Sona el timbre a la classe de {me}, i triguen un moment a aixecar-se.
+way me.warmth>60
+en {me} tells them how {me:he|she} failed that same subject at their age.
+es {me} les cuenta cómo suspendió esa misma asignatura a su edad.
+ca {me} els explica com va suspendre aquella mateixa assignatura a la seva edat.
+way
+en {me} brings a box from home, and lets them guess what it is for.
+es {me} trae una caja de casa, y deja que adivinen para qué sirve.
+ca {me} porta una capsa de casa, i deixa que endevinin per a què serveix.
+way
+en In {me}'s lesson they talk about {topic}, and nobody looks at the clock.
+es En la clase de {me} se habla sobre {topic}, y nadie mira el reloj.
+ca A la classe de {me} es parla sobre {topic}, i ningú no mira el rellotge.
+way
+en {me} tells them how {me:he|she} failed this same subject at their age.
+es {me} les cuenta cómo suspendió esta misma asignatura a su edad.
+ca {me} els explica com va suspendre aquesta mateixa assignatura a la seva edat.
+way
+en The bell rings and nobody gets up: {me} hasn't finished the story.
+es Suena el timbre y nadie se levanta: {me} no ha terminado la historia.
+ca Sona el timbre i ningú no s'aixeca: {me} no ha acabat la història.
+way
+en {me} lets them be the ones who explain it today.
+es {me} deja que hoy lo expliquen ellos.
+ca {me} deixa que avui ho expliquin ells.
+way
+en {me} tells how {me:he|she} failed this same thing at their age. For once the bell bothers them.
+es {me} cuenta cómo suspendió esto mismo a su edad. Por una vez el timbre les molesta.
+ca {me} explica com va suspendre això mateix a la seva edat. Per una vegada el timbre els fa nosa.
+way
+en {me} asks one question and waits. They argue about it among themselves for half an hour.
+es {me} hace una sola pregunta y espera. La discuten entre ellos media hora.
+ca {me} fa una sola pregunta i espera. La discuteixen entre ells mitja hora.
+way
+en {me} brings an object in a bag and lets them guess. The lesson was about that.
+es {me} trae un objeto en una bolsa y deja que lo adivinen. La clase iba de eso.
+ca {me} porta un objecte en una bossa i deixa que l'endevinin. La classe anava d'això.
+act loses_patience
+tags outburst
+w 3
+in lesson
+by teacher
+rest 4d
+if sit.noise>24&me.stress>42
+want 0.3*(me.stress-45)+0.2*sit.noise : overload
+do all.stress+5 all.mood-4 sit.noise-30 me.stress-6
+en {me} loses patience and shouts at the whole class.
+es {me} pierde la paciencia y le grita a toda la clase.
+ca {me} perd la paciència i crida a tota la classe.
+way
+en {me} bangs the book on the table. There is silence, but not of the good kind.
+es {me} da un golpe en la mesa con el libro. Se hace el silencio, pero no del bueno.
+ca {me} pica a la taula amb el llibre. Es fa silenci, però no del bo.
+way
+en {me} asks for silence for the ninth time, and the ninth is a shout.
+es {me} pide silencio por novena vez, y la novena es un grito.
+ca {me} demana silenci per novena vegada, i la novena és un crit.
+way
+en "That's enough!", shouts {me}. It can be heard in the classroom next door.
+es «¡Basta ya!», grita {me}. Se oye en el aula de al lado.
+ca «Prou!», crida {me}. Se sent a l'aula del costat.
+act teaches
+w 0
+in lesson
+by teacher
+want 34 : job
+do all.attention+2 sit.noise-3
+act teacher_waits
+w 0
+in groupwork exam
+by adult
+want 34 : job
+act on_duty
+w 0
+in break street change
+by adult
+want 34 : job
+
+act sends_out
+tags sent_out
+w 5
+after backchat refusal
+by teacher
+to pupil
+rest 60m
+want 0.25*(me.strictness-35) : strict
+want 0.2*(me.stress-45) : overload
+want 0.3*rel.tension-4 : grudge
+want -3*you.eased : strict
+do back.tension+10 you.stress+8 all.stress+2 me.workload+4
+flag you sent_out 40m
+hook out
+en {me} sends {you} out of the class.
+es {me} expulsa de clase a {you}.
+ca {me} expulsa de classe {you}.
+way
+en "Out", says {me}, and holds the door until {you} has gone through it.
+es «Fuera», dice {me}, y sujeta la puerta hasta que {you} sale.
+ca «Fora», diu {me}, i aguanta la porta fins que {you} surt.
+way
+en {me} fills in the slip without raising {me:his|her} voice. {you} picks up the rucksack and goes out.
+es {me} rellena el parte sin levantar la voz. {you} recoge la mochila y sale.
+ca {me} omple el full sense aixecar la veu. {you} recull la motxilla i surt.
+way
+en At the third warning {me} points at the door. {you} takes as long as possible to get there.
+es Al tercer aviso {me} señala la puerta. {you} tarda todo lo que puede en llegar.
+ca Al tercer avís {me} assenyala la porta. {you} triga tant com pot a arribar-hi.
+act talks_later
+tags second_chance
+w 3
+after backchat refusal
+by teacher
+to pupil
+want 0.3*(me.warmth-35) : warm
+do back.tension-6 back.trust+6 you.stress-5 you.answerback-0.8 me.workload+3
+en {me} lowers {me:his|her} voice and tells {you} that they'll talk about it later.
+es {me} baja la voz y le dice a {you} que luego lo hablan.
+ca {me} abaixa la veu i diu a {you} que després en parlen.
+act stops_it
+tags stopped
+w 3
+seeing actor insult confront shove shout
+by adult
+to pupil
+want 30 : job
+do sit.tension-40 you.stress+4 me.stress+5 me.workload+3
+end
+en {me} steps between {you} and {x} and stops it.
+es {me} se pone entre {you} y {x} y lo corta.
+ca {me} es posa entre {you} i {x} i ho atura.
+act catches_copying
+tags caught
+w 4
+seeing actor cheat
+by teacher
+to pupil
+want 0.25*(me.strictness-30)+6 : strict
+do you.stress+14 you.mood-10 back.trust-4
+thread open worry theirs 28
+en {me} sees {you} copying and takes the exam away.
+es {me} ve que {you} está copiando y le retira el examen.
+ca {me} veu que {you} està copiant i li retira l'examen.
+way
+en {me} stops beside {you}, holds out a hand, and waits for the slip of paper.
+es {me} se para al lado de {you}, tiende la mano y espera a que le dé la chuleta.
+ca {me} s'atura al costat de {you}, allarga la mà i espera que li doni la xuleta.
+way
+en The same mistake in two exams, word for word. {me} calls {you} to the desk.
+es El mismo error en dos exámenes, palabra por palabra. {me} llama a {you} a su mesa.
+ca El mateix error en dos exàmens, paraula per paraula. {me} crida {you} a la seva taula.
+way
+en {me} moves {you} to the front row in the middle of the exam, and doesn't say why. Everybody knows.
+es {me} cambia a {you} a la primera fila en mitad del examen, y no dice por qué. Todo el mundo lo sabe.
+ca {me} canvia {you} a la primera fila a mig examen, i no diu per què. Tothom ho sap.
+act misses_it
+w 0
+seeing actor cheat insult shout backchat refusal
+by adult
+want 18+0.15*me.workload : overload
+
+act break_talk
+tags adult_talk
+w 3
+in break
+by integration tutor
+to concern
+rest 25m
+want 0.25*me.warmth+0.12*(60-you.mood) : warm
+do you.stress-7 you.mood+4 back.trust+7 back.closeness+4
+en {me} finds a moment to ask {you} how things are going.
+es {me} encuentra un momento para preguntarle a {you} cómo está.
+ca {me} troba un moment per preguntar a {you} com està.
+act private_talk
+tags adult_talk support
+w 4
+in staff
+by integration tutor
+to concern
+rest 20h
+want 0.25*me.warmth+4 : warm
+want 14*you.asked_help : job
+do you.stress-14 you.mood+7 back.trust+10 you.askhelp+2.5 you.confidence+1 me.workload+5
+thread close worry theirs
+en {me} talks with {you} in private for half an hour.
+es {me} habla a solas con {you} durante media hora.
+ca {me} parla a soles amb {you} durant mitja hora.
+act mediates
+tags mediation
+w 4
+in staff
+by integration tutor head
+to concern
+rest 20h
+about conflict
+want 0.2*me.warmth+10 : job
+do you.stress-6 me.workload+6
+hook mediated
+en {me} sits {you} and {x} down to talk it over.
+es {me} sienta a {you} y a {x} a hablarlo.
+ca {me} fa seure {you} i {x} a parlar-ne.
+act calls_family_well
+tags good_call
+w 3
+in staff
+by tutor
+to pupil
+rest 2d
+if you.confidence<55&you.mood<65
+want 0.25*(me.warmth-35) : warm
+want 0.15*(60-me.workload) : warm
+do you.mood+10 you.confidence+2 back.trust+8 you.homework+2 me.workload+3
+en {me} calls {you}'s home just to say that {you:he|she} is doing well.
+es {me} llama a casa de {you} solo para decir que va bien.
+ca {me} truca a casa de {you} només per dir que va bé.
+act calls_family
+tags family_call
+w 3
+in staff
+by tutor
+to concern
+rest 20h
+want 18 : job
+want 0.1*(50-me.workload) : job
+do you.punctual+3 you.homework+2 you.stress+6 me.workload+5
+en {me} calls {you}'s family to talk about how things are going.
+es {me} llama a la familia de {you} para hablar de cómo van las cosas.
+ca {me} truca a la família de {you} per parlar de com van les coses.
+act colleague_talk
+tags warned_adults
+w 2
+in staff
+by adult
+to adult
+rest 1d
+want 12+0.15*me.workload : overload
+do me.stress-7 rel.closeness+2 back.closeness+2
+hook shares
+en {me} and {you} talk over a coffee about {group}.
+es {me} y {you} hablan tomando un café: {group}.
+ca {me} i {you} parlen prenent un cafè: {group}.
+way me.stress>45
+en {me} says to {you}, by the photocopier, that this week has been too much.
+es {me} le dice a {you}, junto a la fotocopiadora, que esta semana ha sido demasiado.
+ca {me} diu a {you}, al costat de la fotocopiadora, que aquesta setmana ha estat massa.
+way
+en {me} asks {you} what works with the group on Monday mornings.
+es {me} le pregunta a {you} qué funciona con el grupo los lunes a primera hora.
+ca {me} pregunta a {you} què funciona amb el grup els dilluns a primera hora.
+way
+en {me} and {you} compare notes: with one, a pupil never speaks; with the other, never stops.
+es {me} y {you} comparan: hay quien con una persona nunca habla y con otra no para.
+ca {me} i {you} comparen: hi ha qui amb una persona no parla mai i amb una altra no calla.
+way you.stress>45
+en {me} brings {you} a coffee without being asked.
+es {me} le trae un café a {you} sin que se lo pida.
+ca {me} porta un cafè a {you} sense que l'hi demani.
+way
+en {me} makes {you} laugh in the four minutes between two lessons.
+es {me} hace reír a {you} en los cuatro minutos entre dos clases.
+ca {me} fa riure {you} en els quatre minuts entre dues classes.
+way
+en {you} asks {me} how {me:he|she} manages with {group}. "I don't", says {me}.
+es {you} le pregunta a {me} cómo lo hace con {group}. «No lo hago», dice {me}.
+ca {you} pregunta a {me} com s'ho fa amb {group}. «No m'ho faig», diu {me}.
+way
+en {me} and {you} share one biscuit and two theories about {group}.
+es {me} y {you} comparten una galleta y dos teorías sobre {group}.
+ca {me} i {you} comparteixen una galeta i dues teories sobre {group}.
+way
+en {me} and {you} have five minutes, and one subject: {staffmatter}.
+es {me} y {you} tienen cinco minutos y un tema: {staffmatter}.
+ca {me} i {you} tenen cinc minuts i un tema: {staffmatter}.
+act marks_work
+w 0
+in staff
+by adult
+want 26 : job
+do me.workload-7 me.energy-3

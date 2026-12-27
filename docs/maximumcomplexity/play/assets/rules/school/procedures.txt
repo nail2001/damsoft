@@ -1,0 +1,507 @@
+
+
+procedure absence
+en Absence
+es Absentismo
+ca Absentisme
+opens me.missed>26
+closes me.missed<7
+urgent 20
+again 25
+other family
+step c_abs_talk 1d
+step c_abs_call 3d
+step c_abs_meeting 7d
+step c_abs_commission 12d if me.missed>22
+step c_abs_services 20d if me.missed>25
+step c_abs_return 6d
+procedure bullying
+en Possible bullying
+es Posible acoso
+ca Possible assetjament
+opens me.hurt>13
+urgent 40
+again 35
+other hurtby
+step c_hurt_listens 1d
+step c_hurt_watch 1d
+step c_hurt_other 2d
+step c_hurt_families 2d
+step c_hurt_review 14d
+procedure conduct
+en Disciplinary file
+es Expediente disciplinario
+ca Expedient disciplinari
+opens me.conduct>1
+urgent 30
+again 30
+other family
+step c_cond_agree 1d if x.faith>42&me.conduct<1.35
+step c_cond_opens 1d if !me.agreed
+step c_cond_hears 3d if me.file_open
+step c_cond_suspends 2d if me.file_open&me.conduct>0.6
+step c_cond_task 3d if !me.sent_home&me.file_open
+step c_sus_agrees 1d if me.sent_home&x.faith>48&x.workload<66
+step c_sus_alone 1d if me.sent_home&!(x.faith>48&x.workload<66)
+step c_cond_back 6d if me.file_open
+step c_sus_changes 12d if me.suspended_well
+step c_sus_same 12d if me.suspended_badly
+procedure arrival
+en Welcome of a new pupil
+es Acogida de un alumno nuevo
+ca Acollida d'un alumne nou
+opens me.newcomer>0
+urgent 18
+again 400
+other family
+step c_new_family 1d
+step c_new_level 2d
+step c_new_guide 1d
+step c_new_plan 15d
+step c_new_review 60d
+procedure support
+en Learning support
+es Apoyo al aprendizaje
+ca Suport a l'aprenentatge
+opens me.fails>4
+urgent 10
+again 60
+other family
+step c_sup_team 3d
+step c_sup_family 5d
+step c_sup_plan 8d
+step c_sup_small_group 6d
+procedure grant
+en Canteen and books grant
+es Beca de comedor y libros
+ca Beca de menjador i llibres
+opens me.means<30&day.number>3
+urgent 8
+again 400
+other family
+step c_grant_notices 4d
+step c_grant_form 6d
+step c_grant_missing 14d if x.language<45
+step c_grant_yes 30d
+procedure distress
+en Emotional distress
+es Malestar emocional
+ca Malestar emocional
+opens self.worry>42&me.stress>64
+closes me.stress<34
+urgent 32
+again 40
+other family
+step c_dis_listens 1d
+step c_dis_family 3d
+step c_dis_referral 5d if me.stress>52
+step c_dis_visit 40d
+
+act c_abs_talk
+tags with_pupil adult_talk case
+w 3
+in case
+at talkroom
+by tutor integration
+do you.attends+0.9 back.trust+5 you.stress-3 you.homework+1
+en {me} asks {you} what makes it so hard to come in the morning, and listens.
+es {me} le pregunta a {you} qué se le hace tan cuesta arriba por la mañana, y escucha.
+ca {me} pregunta a {you} què li costa tant al matí, i escolta.
+act c_abs_call
+tags family_call case
+w 3
+in case
+at office
+by tutor integration
+do you.attends+0.9 x.stress+5 x.faith-1
+en {me} calls {x}: {you} has missed too many days.
+es {me} llama a {x}: {you} ha faltado demasiados días.
+ca {me} truca a {x}: {you} ha faltat massa dies.
+act c_abs_meeting
+tags family_in absence_meeting case
+w 3
+in case
+at talkroom
+by integration educator
+do you.attends+1.5 x.faith+7 x.stress-4 you.stress+3 me.workload+3
+en {me} meets {x} at a time that suits the shift, and they write down what each one will do.
+es {me} se reúne con {x} a una hora que cuadra con el turno, y apuntan qué hará cada cual.
+ca {me} es reuneix amb {x} a una hora que quadra amb el torn, i apunten què farà cadascú.
+act c_abs_commission
+tags referral case
+w 3
+in case
+at headroom
+by coordinator
+do me.workload+4
+en {me} takes {you}'s case to the social commission: nine names on the list and one hour.
+es {me} lleva el caso de {you} a la comisión social: nueve nombres en la lista y una hora.
+ca {me} porta el cas de {you} a la comissió social: nou noms a la llista i una hora.
+act c_abs_services
+tags referral case
+w 5
+in case
+at headroom
+by integration director
+do you.attends+1.2 x.stress+10 x.faith-8 me.stress+4
+en {me} signs the letter that tells social services about {you}'s absences.
+es {me} firma el escrito que informa a servicios sociales de las faltas de {you}.
+ca {me} signa l'escrit que informa els serveis socials de les faltes de {you}.
+act c_abs_return
+tags with_pupil support case welcome_back absence_back
+w 4
+in case
+at classroom
+by tutor integration educator
+do you.attends+2.4 you.belonging+7 you.mood+6 you.stress-6 back.trust+7
+en {me} has everything ready for {you} to come back: a timetable in steps, and somebody waiting at the door.
+es {me} lo tiene todo listo para que {you} vuelva: un horario por pasos, y alguien esperando en la puerta.
+ca {me} ho té tot a punt perquè {you} torni: un horari per passos, i algú esperant a la porta.
+act c_hurt_listens
+tags with_pupil support adult_talk case
+w 4
+in case
+at talkroom
+by integration guidance psychologist tutor
+do you.stress-12 back.trust+11 you.mood+4 you.askhelp+2
+en {me} closes the door, and {you} tells it from the beginning.
+es {me} cierra la puerta, y {you} lo cuenta desde el principio.
+ca {me} tanca la porta, i {you} ho explica des del principi.
+act c_hurt_watch
+tags protected case
+w 3
+in case
+at headroom
+by coordinator guidance
+flag you protected 21d
+do me.workload+5
+en {me} opens the protocol for {you}: who watches, where and when.
+es {me} abre el protocolo por {you}: quién vigila, dónde y cuándo.
+ca {me} obre el protocol per {you}: qui vigila, on i quan.
+act c_hurt_other
+tags told_off case
+w 4
+in case
+at headroom
+by head
+do x.stress+14 x.mood-8 x.empathy+0.8 yx.tension-10 me.workload+4
+hook talked_to
+en {me} speaks with {x} about what {x:he|she} has been doing to {you}, and about how to put it right.
+es {me} habla con {x} de lo que le ha estado haciendo a {you}, y de cómo repararlo.
+ca {me} parla amb {x} del que ha estat fent a {you}, i de com reparar-ho.
+act c_hurt_families
+tags family_call case
+w 3
+in case
+at office
+by tutor head
+do you.stress-3 me.stress+6 me.workload+5
+hook talked_to
+en {me} calls the two families, {you}'s and {x}'s, one after the other. The second call is the long one.
+es {me} llama a las dos familias, la de {you} y la de {x}, una detrás de otra. La segunda llamada es la larga.
+ca {me} truca a les dues famílies, la de {you} i la de {x}, l'una darrere l'altra. La segona trucada és la llarga.
+act c_hurt_review
+tags with_pupil adult_talk case
+w 3
+in case
+at talkroom
+by integration tutor guidance
+do you.belonging+5 you.mood+6 you.confidence+1.2 back.trust+5
+en {me} asks {you} again, two weeks later, how the breaks are now.
+es {me} vuelve a preguntarle a {you}, dos semanas después, cómo son ahora los recreos.
+ca {me} torna a preguntar a {you}, dues setmanes després, com són ara els esbarjos.
+act c_cond_agree
+tags family_in case
+w 3
+in case
+at headroom
+by head tutor
+do you.stress+6 x.stress+6 x.faith+2 me.workload+4
+flag you agreed 15d
+en {you} admits it in front of {me} and {x}, and all three sign what is going to be done about it. There is no need for a file.
+es {you} lo reconoce delante de {me} y de {x}, y firman entre los tres lo que se va a hacer. No hace falta expediente.
+ca {you} ho reconeix davant de {me} i de {x}, i signen entre tots tres el que es farà. No cal expedient.
+act c_cond_opens
+tags file case
+w 4
+in case
+at headroom
+by head
+do you.stress+10 x.stress+8 me.workload+6
+flag you file_open 40d
+en {me} opens a file on {you} and names a teacher to look into it.
+es {me} abre un expediente a {you} y nombra a un docente para instruirlo.
+ca {me} obre un expedient a {you} i nomena un docent per instruir-lo.
+act c_cond_hears
+tags with_pupil adult_talk case
+w 3
+in case
+at talkroom
+by teacher head
+do you.stress-3 back.trust+5 x.faith+3 me.workload+6
+en {me} hears {you}'s side, and then {x}'s, and writes it all down.
+es {me} escucha la versión de {you}, y después la de {x}, y lo apunta todo.
+ca {me} escolta la versió de {you}, i després la de {x}, i ho apunta tot.
+act c_cond_task
+tags with_pupil repair_harm case
+w 4
+in case
+at library
+by integration educator concierge
+do you.answerback-2.5 you.selfcontrol+0.8 you.belonging+3 back.trust+7 back.closeness+5 me.workload+3
+en Instead of staying at home, {you} spends the afternoons mending library books with {me}.
+es En vez de quedarse en casa, {you} pasa las tardes arreglando libros de la biblioteca con {me}.
+ca En comptes de quedar-se a casa, {you} passa les tardes arreglant llibres de la biblioteca amb {me}.
+act c_cond_suspends
+tags suspended case
+w 6
+in case
+at headroom
+by director
+do you.belonging-8 you.mood-8 x.faith-9 x.stress+10 you.attends-3
+hook suspended
+flag you sent_home 20d
+en {me} signs it: {you} can't come to school for three days.
+es {me} lo firma: {you} no puede venir al instituto en tres días.
+ca {me} ho signa: {you} no pot venir a l'institut en tres dies.
+act c_cond_back
+tags with_pupil adult_talk case welcome_back
+w 3
+in case
+at classroom
+by tutor
+do you.belonging+5 you.stress-5 back.trust+6
+en {me} saves {you} a minute at the door: "today we start again".
+es {me} le guarda a {you} un minuto en la puerta: "hoy empezamos de nuevo".
+ca {me} guarda a {you} un minut a la porta: "avui tornem a començar".
+act c_new_family
+tags family_in case
+w 3
+in case
+at office
+by welcome guidance
+do x.faith+10 x.stress-6 you.stress-4 me.workload+4
+en {me} shows {x} and {you} round the school, with an interpreter on the phone.
+es {me} les enseña el instituto a {x} y a {you}, con un intérprete al teléfono.
+ca {me} ensenya l'institut a {x} i a {you}, amb un intèrpret al telèfon.
+act c_new_level
+tags with_pupil case
+w 2
+in case
+at reception
+by welcome
+do back.trust+6 you.stress+2 you.confidence+0.6
+en {me} finds out what {you} already knows: more than the papers say.
+es {me} averigua lo que {you} ya sabe: más de lo que dicen los papeles.
+ca {me} esbrina el que {you} ja sap: més del que diuen els papers.
+act c_new_guide
+tags with_pupil case
+w 3
+in case
+at classroom
+by tutor
+hook guide
+do you.belonging+5
+en {me} asks somebody in the group to go with {you} everywhere during the first weeks.
+es {me} le pide a alguien del grupo que acompañe a {you} a todas partes las primeras semanas.
+ca {me} demana a algú del grup que acompanyi {you} a tot arreu les primeres setmanes.
+act c_new_plan
+tags plan case
+w 3
+in case
+at staffroom
+by guidance coordinator
+do you.confidence+1 you.homework+1.5 you.stress-5 me.workload+6
+flag you plan 200d
+en {me} finishes {you}'s individual plan: what is asked of {you:him|her} this year, and how.
+es {me} termina el plan individual de {you}: qué se le pide este curso, y cómo.
+ca {me} acaba el pla individual de {you}: què se li demana aquest curs, i com.
+act c_new_review
+tags with_pupil case
+w 2
+in case
+at reception
+by welcome
+do you.confidence+1.2 you.mood+6
+en {me} plays {you} the recording of {you:his|her} first day here. Neither of them can believe it.
+es {me} le pone a {you} la grabación de su primer día aquí. No se lo creen.
+ca {me} posa a {you} la gravació del seu primer dia aquí. No s'ho creuen.
+act c_sup_team
+tags case
+w 2
+in case
+at staffroom
+by coordinator tutor
+do me.workload+3
+en {me} puts {you}'s name first on the team's list: too many subjects not achieved.
+es {me} pone el nombre de {you} el primero en la lista del equipo: demasiadas materias sin lograr.
+ca {me} posa el nom de {you} el primer a la llista de l'equip: massa matèries sense assolir.
+act c_sup_family
+tags family_call case
+w 2.5
+in case
+at talkroom
+by tutor
+do x.faith+3 x.stress+5 you.homework+2 you.stress+4 me.workload+3
+en {me} explains the report to {x}, line by line.
+es {me} le explica el boletín a {x}, línea por línea.
+ca {me} explica l'informe a {x}, línia per línia.
+act c_sup_plan
+tags plan case
+w 3
+in case
+at staffroom
+by guidance
+do you.confidence+1 you.stress-4 me.workload+6
+flag you plan 200d
+en {me} and the teachers agree on a plan for {you}: less copying, more time, and clear steps.
+es {me} y el profesorado acuerdan un plan para {you}: menos copiar, más tiempo y pasos claros.
+ca {me} i el professorat acorden un pla per a {you}: menys copiar, més temps i passos clars.
+act c_sup_small_group
+tags with_pupil helped case
+w 3
+in case
+at library
+by teacher
+do you.perseverance+1 you.confidence+1.4 you.homework+2 back.trust+5 me.workload+4
+en {you} starts going to the small group with {me}, and asks the question {you:he|she} never asked in class.
+es {you} empieza a ir al grupo pequeño con {me}, y hace la pregunta que nunca hacía en clase.
+ca {you} comença a anar al grup petit amb {me}, i fa la pregunta que mai no feia a classe.
+act c_grant_notices
+tags with_pupil noticed case
+w 2
+in case
+at canteen
+by educator tutor integration
+do back.trust+4
+en {me} notices that {you} never brings anything for the break.
+es {me} se da cuenta de que {you} nunca trae nada para el recreo.
+ca {me} s'adona que {you} mai no porta res per a l'esbarjo.
+act c_grant_form
+tags family_in paperwork case
+w 2
+in case
+at office
+by office secretary integration
+do x.faith+5 me.workload+4
+en {me} fills in the grant application with {x}: eleven documents, one of them expired.
+es {me} rellena la solicitud de beca con {x}: once documentos, uno de ellos caducado.
+ca {me} omple la sol·licitud de beca amb {x}: onze documents, un d'ells caducat.
+act c_grant_missing
+tags paperwork case
+w 2
+in case
+at office
+by office
+do x.stress+7 me.workload+3
+en The application comes back: a paper is missing. {me} calls {x} again.
+es La solicitud vuelve: falta un papel. {me} llama otra vez a {x}.
+ca La sol·licitud torna: falta un paper. {me} torna a trucar a {x}.
+act c_grant_yes
+tags granted case
+w 4
+in case
+at office
+by office
+hook canteen
+do you.mood+9 you.stress-6 x.faith+10 x.stress-9 you.means+8
+en {me} gives the news {me:himself|herself}: {you} has the grant.
+es {me} da la noticia en persona: {you} tiene la beca.
+ca {me} dona la notícia en persona: {you} té la beca.
+way
+en The list is out, and {you} is on it. {me} has rung {x} before putting it up.
+es Ha salido la lista, y {you} está. {me} ha llamado a {x} antes de colgarla.
+ca Ha sortit la llista, i {you} hi és. {me} ha trucat a {x} abans de penjar-la.
+way
+en {x} asks {me} to repeat it, to be sure: yes, {you} has the grant.
+es {x} le pide a {me} que lo repita, por si acaso: sí, {you} tiene la beca.
+ca {x} demana a {me} que ho repeteixi, per si de cas: sí, {you} té la beca.
+act c_dis_listens
+tags with_pupil support adult_talk case
+w 4
+in case
+at talkroom
+by psychologist guidance nurse integration
+do you.stress-11 you.mood+4 back.trust+9 you.askhelp+2
+en {me} doesn't ask {you} to explain anything. After a while, {you} does.
+es {me} no le pide a {you} que explique nada. Al cabo de un rato, {you} lo explica.
+ca {me} no demana a {you} que expliqui res. Al cap d'una estona, {you} ho explica.
+act c_dis_family
+tags family_in case
+w 3
+in case
+at talkroom
+by psychologist guidance tutor
+do x.stress+6 x.faith+5 you.stress-5
+en {me} talks with {x}, who had noticed too and didn't know whom to ask.
+es {me} habla con {x}, que también lo había notado y no sabía a quién preguntar.
+ca {me} parla amb {x}, que també ho havia notat i no sabia a qui preguntar.
+act c_dis_referral
+tags referral case
+w 3
+in case
+at office
+by psychologist guidance
+do me.workload+4 me.stress+3
+en {me} asks for an appointment for {you} at the children's mental health centre. The first one is in six weeks.
+es {me} pide cita para {you} en el centro de salud mental infantil y juvenil. La primera es dentro de seis semanas.
+ca {me} demana hora per a {you} al centre de salut mental infantil i juvenil. La primera és d'aquí a sis setmanes.
+act c_dis_visit
+tags case
+w 3
+in case
+at talkroom
+by psychologist integration
+do you.stress-9 you.mood+7 you.confidence+1
+en {me} asks {you} how the first visits are going, and {you} says it helps to have somebody from outside.
+es {me} le pregunta a {you} cómo van las primeras visitas, y {you} dice que ayuda tener a alguien de fuera.
+ca {me} pregunta a {you} com van les primeres visites, i {you} diu que ajuda tenir algú de fora.
+act c_sus_agrees
+tags family_call case
+w 3
+in case
+at office
+by tutor integration educator
+do x.faith+5 x.stress+3 you.stress+3 me.workload+4
+flag you suspended_well 40d
+mark you answerback-9 selfcontrol+5 homework+4
+en {x} and {me} agree on what the three days are for: work in the morning, no screen, and a talk at the table every night.
+es {x} y {me} acuerdan para qué serán los tres días: trabajo por la mañana, nada de pantallas, y hablarlo cada noche en la mesa.
+ca {x} i {me} acorden per a què seran els tres dies: feina al matí, res de pantalles, i parlar-ne cada nit a taula.
+act c_sus_alone
+tags family_call case
+w 3
+in case
+at office
+by tutor integration educator
+do x.stress+5 you.mood+3 you.energy+8 me.workload+3
+flag you suspended_badly 40d
+mark you attends-4 answerback+12 selfcontrol-5 homework-5
+en {me} calls on the second day. {you} is alone at home with the console: somebody has to work.
+es {me} llama el segundo día. {you} está en casa a solas con la consola: alguien tiene que trabajar.
+ca {me} truca el segon dia. {you} és a casa a soles amb la consola: algú ha de treballar.
+way x.faith<40
+en {me} calls on the second day. {x} says that if the school doesn't want {you}, the school will know why.
+es {me} llama el segundo día. {x} dice que si el centro no quiere a {you}, el centro sabrá por qué.
+ca {me} truca el segon dia. {x} diu que si el centre no vol {you}, el centre sabrà per què.
+act c_sus_changes
+tags family_in case adult_talk with_pupil
+w 3
+in case
+at talkroom
+by tutor integration educator
+do you.confidence+1.5 you.mood+6 x.faith+6 back.trust+6
+mark you answerback-4 selfcontrol+2
+en These two weeks have gone better than the ones before. {me} says it to {you} and calls {x} to say it too.
+es Estas dos semanas han ido mejor que las de antes. {me} se lo dice a {you} y llama a {x} para decírselo también.
+ca Aquestes dues setmanes han anat millor que les d'abans. {me} ho diu a {you} i truca a {x} per dir-li-ho també.
+act c_sus_same
+tags case adult_talk with_pupil
+w 3
+in case
+at corridor
+by tutor integration educator
+do me.stress+3 you.stress+2
+en {me} meets {you} in the corridor again, at the same hour as before the suspension. The three days haven't changed anything.
+es {me} vuelve a encontrarse a {you} en el pasillo, a la misma hora que antes de la expulsión. Los tres días no han cambiado nada.
+ca {me} torna a trobar-se {you} al passadís, a la mateixa hora que abans de l'expulsió. Els tres dies no han canviat res.

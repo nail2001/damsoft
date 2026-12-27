@@ -1,0 +1,584 @@
+
+
+detail topic
+whether homework is any use | si los deberes sirven para algo | si els deures serveixen per a res
+what they would take to a desert island | qué se llevarían a una isla desierta | què s'endurien a una illa deserta
+the price of a flat | el precio de un piso | el preu d'un pis
+whether a machine can lie | si una máquina puede mentir | si una màquina pot mentir
+last night's storm | la tormenta de anoche | la tempesta d'ahir a la nit
+who decides the rules | quién decide las normas | qui decideix les normes
+whether animals dream | si los animales sueñan | si els animals somien
+what their grandparents worked at | en qué trabajaban sus abuelos | de què treballaven els seus avis
+the match on Sunday | el partido del domingo | el partit de diumenge
+why the sky is blue | por qué el cielo es azul | per què el cel és blau
+whether it is ever right to break a promise | si alguna vez está bien romper una promesa | si alguna vegada està bé trencar una promesa
+the bus that never comes | el autobús que no llega nunca | l'autobús que no arriba mai
+what they would do with a million | qué harían con un millón | què farien amb un milió
+the heat in the classrooms | el calor en las aulas | la calor a les aules
+detail plan
+the park by the river | el parque del río | el parc del riu | near river
+the cinema, if there is money | el cine, si hay dinero | el cinema, si hi ha diners
+the football pitch behind the station | el campo de fútbol de detrás de la estación | el camp de futbol de darrere de l'estació | near station
+the market, to look at trainers | el mercadillo, a mirar zapatillas | el mercat, a mirar bambes | near market
+the library, because there is air conditioning | la biblioteca, porque hay aire acondicionado | la biblioteca, perquè hi ha aire condicionat | near library
+the shopping centre, to walk about | el centro comercial, a dar vueltas | el centre comercial, a fer voltes
+the skate park | la pista de patinaje | la pista de patinatge
+the square with the fountain | la plaza de la fuente | la plaça de la font | near square
+a cousin's birthday | el cumpleaños de una prima | l'aniversari d'una cosina
+the beach, even if it is cold | la playa, aunque haga frío | la platja, encara que faci fred | near sea
+the park, with a ball | el parque, con un balón | el parc, amb una pilota | near park
+a film at somebody's home | una película en casa de alguien | una pel·lícula a casa d'algú
+a video-game tournament | un torneo de videojuegos | un torneig de videojocs
+detail food
+a yoghurt for an orange | un yogur por una naranja | un iogurt per una taronja
+the bread for the salad | el pan por la ensalada | el pa per l'amanida
+two croquettes for a custard | dos croquetas por unas natillas | dues croquetes per unes natilles
+the soup for the pasta | la sopa por la pasta | la sopa per la pasta
+half an apple for half a pear | media manzana por media pera | mitja poma per mitja pera
+the chickpeas for the rice | los garbanzos por el arroz | els cigrons per l'arròs
+the fish for anything at all | el pescado por cualquier cosa | el peix per qualsevol cosa
+the biscuit for a sip of juice | la galleta por un trago de zumo | la galeta per un glop de suc
+the peas for the potatoes | los guisantes por las patatas | els pèsols per les patates
+the whole second course for the fruit | el segundo plato entero por la fruta | el segon plat sencer per la fruita
+a chicken wing for the rest of the cheese | un ala de pollo por el resto del queso | una ala de pollastre per la resta del formatge
+the olives for the sweetcorn | las aceitunas por el maíz | les olives pel blat de moro
+the lentils for a promise | las lentejas por una promesa | les llenties per una promesa
+detail find
+a coin from another country | una moneda de otro país | una moneda d'un altre país
+a key without a door | una llave sin puerta | una clau sense porta
+a card from ten years ago | un cromo de hace diez años | un cromo de fa deu anys
+a stone with a hole in it | una piedra con un agujero | una pedra amb un forat
+a feather | una pluma de pájaro | una ploma d'ocell
+a bus ticket with a palindrome | un billete de autobús capicúa | un bitllet d'autobús capicua
+a screw that fits nothing | un tornillo que no encaja en nada | un cargol que no encaixa enlloc
+a stamp from a shoebox | un sello de una caja de zapatos | un segell d'una capsa de sabates
+an old photograph of the school | una foto antigua del instituto | una foto antiga de l'institut
+detail bet
+finish the page | acabar la página | acabar la pàgina
+get to the door | llegar a la puerta | arribar a la porta
+go a minute without breathing | aguantar un minuto sin respirar | aguantar un minut sense respirar
+do it without the calculator | hacerlo sin calculadora | fer-ho sense calculadora
+throw the paper into the bin from here | encestar el papel desde aquí | encistellar el paper des d'aquí
+say the alphabet backwards | decir el abecedario al revés | dir l'abecedari al revés
+eat the whole sandwich in three bites | comerse el bocadillo en tres bocados | menjar-se l'entrepà en tres mossegades
+get a better mark on Friday | sacar mejor nota el viernes | treure més bona nota divendres
+detail tale
+a dog as big as a sofa | un perro grande como un sofá | un gos gran com un sofà
+the summer of the shark | el verano del tiburón | l'estiu del tauró
+an uncle who met the president | un tío que conoció al presidente | un oncle que va conèixer el president
+a lift stuck for six hours | un ascensor parado seis horas | un ascensor aturat sis hores
+the time it snowed inside the house | la vez que nevó dentro de casa | la vegada que va nevar dins de casa
+a goal from the other end of the pitch | un gol de portería a portería | un gol de porteria a porteria
+a ghost on the fourth floor | un fantasma en el cuarto piso | un fantasma al quart pis
+the snake in the garage | la serpiente del garaje | la serp del garatge
+a scar that has had three explanations | una cicatriz que ya lleva tres explicaciones | una cicatriu que ja porta tres explicacions
+detail recall
+the exam a cousin had | el examen que tenía su prima | l'examen que tenia la seva cosina
+the cat's operation | la operación del gato | l'operació del gat
+the name of an old teacher | cómo se llamaba una maestra de antes | com es deia una mestra d'abans
+a birthday at home | un cumpleaños en casa | un aniversari a casa
+the driving test at home | el examen de conducir de casa | l'examen de conduir de casa
+a tooth that hurt | una muela que dolía | un queixal que feia mal
+the match two weeks ago | el partido de hace dos semanas | el partit de fa dues setmanes
+the trip they were going to make | el viaje que iban a hacer | el viatge que havien de fer
+the grandmother who was coming | la abuela que iba a venir | l'àvia que havia de venir
+detail why
+minus times minus is plus | menos por menos da más | menys per menys fa més
+the capital isn't the biggest city | la capital no es la ciudad más grande | la capital no és la ciutat més gran
+nobody wrote about the women | nadie escribió sobre las mujeres | ningú no va escriure sobre les dones
+this has to be learnt by heart | esto hay que aprenderlo de memoria | això s'ha d'aprendre de memòria
+glass lets light through | el cristal deja pasar la luz | el vidre deixa passar la llum
+the maps are always that way up | los mapas siempre están así puestos | els mapes sempre estan posats així
+that word has an h | esa palabra lleva hache | aquesta paraula porta hac
+they lost the war | perdieron la guerra | van perdre la guerra
+the moon can be seen by day | la luna se ve de día | la lluna es veu de dia
+detail word
+rubber | goma | goma
+tomorrow | mañana | demà
+me neither | yo tampoco | jo tampoc
+it's my turn | me toca | em toca
+borrow | prestar | deixar
+to be fed up | estar harto | estar tip
+queue | cola | cua
+never mind | da igual | tant se val
+stairs | escalera | escala
+let's go | vámonos | anem
+crisps | patatas fritas | patates xips
+quiet | silencio | silenci
+detail page
+47 | 47 | 47
+62 | 62 | 62
+18 | 18 | 18
+103 | 103 | 103
+31 | 31 | 31
+76 | 76 | 76
+detail many
+fifty-four | cincuenta y cuatro | cinquanta-quatre
+twenty-eight | veintiocho | vint-i-vuit
+eighty-one | ochenta y uno | vuitanta-un
+fifty-six | cincuenta y seis | cinquanta-sis
+twenty-seven | veintisiete | vint-i-set
+detail month
+September | septiembre | setembre
+October | octubre | octubre
+June | junio | juny
+detail choice
+roof | el tejado | la teulada
+outings | las salidas | les sortides
+detail group
+the seating plan | la distribución de los sitios | la distribució dels llocs
+the last hour on Fridays | la última hora de los viernes | l'última hora dels divendres
+who works with whom | quién trabaja con quién | qui treballa amb qui
+the two who no longer talk | dos que ya no se hablan | dos que ja no es parlen
+the ones who never ask | los que nunca preguntan | els que no pregunten mai
+the exam that nobody passed | el examen que no aprobó nadie | l'examen que no va aprovar ningú
+the noise after the break | el ruido de después del recreo | el soroll de després de l'esbarjo
+who hasn't had breakfast | quién no ha desayunado | qui no ha esmorzat
+the trip and who can't pay for it | la excursión y quién no la puede pagar | l'excursió i qui no la pot pagar
+how long they can sit still | cuánto rato aguantan sentados | quanta estona aguanten asseguts
+detail nice
+the idea is good, and so is the handwriting | la idea es buena, y la letra también | la idea és bona, i la lletra també
+nobody else had seen it | no lo había visto nadie más | no ho havia vist ningú més
+the second paragraph is the best in the class | el segundo párrafo es el mejor de la clase | el segon paràgraf és el millor de la classe
+the mistake is a clever one | el error es de los inteligentes | l'error és dels intel·ligents
+it shows that it took time | se nota que le ha dedicado tiempo | es nota que hi ha dedicat temps
+this is how it is done | así es como se hace | així és com es fa
+detail material
+the atlas in the staff room | el atlas de la sala de profesores | l'atles de la sala de professors
+photocopies | unas fotocopias | unes fotocòpies
+chalk | tiza | guix
+the projector's remote control | el mando del proyector | el comandament del projector
+the key of the cupboard | la llave del armario | la clau de l'armari
+the box of rulers | la caja de reglas | la capsa de regles
+a mop | una fregona | un pal de fregar
+detail camp
+a house among pine woods | una casa entre pinares | una casa entre pinedes
+an old farmhouse with sixty bunks | una masía con sesenta literas | una masia amb seixanta lliteres
+a house near the sea, out of season | una casa cerca del mar, fuera de temporada | una casa a prop del mar, fora de temporada
+a mountain hostel | un albergue de montaña | un alberg de muntanya
+detail afternoon
+theatre | teatro | teatre
+the neighbourhood's athletics club | el club de atletismo del barrio | el club d'atletisme del barri
+a radio workshop | un taller de radio | un taller de ràdio
+the choir | el coro | el cor
+bicycle repair | reparación de bicicletas | reparació de bicicletes
+detail counted
+the hooks behind the door: thirty, for twenty-seven coats | los colgadores de detrás de la puerta: treinta, para veintisiete abrigos | els penjadors de darrere de la porta: trenta, per a vint-i-set abrics
+the cars that go by before a red one comes | los coches que pasan hasta que llega uno rojo | els cotxes que passen fins que n'arriba un de vermell
+the times the teacher touches the glasses | las veces que en la pizarra se tocan las gafas | les vegades que a la pissarra es toquen les ulleres
+the windows of the building opposite | las ventanas del edificio de enfrente | les finestres de l'edifici del davant
+the lines left on the page | las líneas que le quedan a la página | les línies que queden a la pàgina
+the people who have come with a coat today | la gente que ha venido hoy con abrigo | la gent que avui ha vingut amb abric
+the holes in the blind | los agujeros de la persiana | els forats de la persiana
+the seconds between one cough and the next | los segundos entre una tos y la siguiente | els segons entre una tos i la següent
+the coins in a pocket, without taking them out | las monedas del bolsillo, sin sacarlas | les monedes de la butxaca, sense treure-les
+the pigeons on the aerial | las palomas de la antena | els coloms de l'antena
+the letters of the longest word on the board | las letras de la palabra más larga de la pizarra | les lletres de la paraula més llarga de la pissarra
+the weeks until the end of term | las semanas que faltan para acabar el trimestre | les setmanes que falten per acabar el trimestre
+detail drawing
+a cat asleep on a radiator | un gato dormido en un radiador | un gat adormit en un radiador
+the plan of a house with a room for each person | el plano de una casa con una habitación para cada persona | el plànol d'una casa amb una habitació per a cada persona
+a motorbike with too many wheels | una moto con demasiadas ruedas | una moto amb massa rodes
+the same eye, eleven times | el mismo ojo, once veces | el mateix ull, onze vegades
+the tree in the yard without its leaves | el árbol del patio sin hojas | l'arbre del pati sense fulles
+a football shirt with an invented name | una camiseta de fútbol con un nombre inventado | una samarreta de futbol amb un nom inventat
+a city seen from above | una ciudad vista desde arriba | una ciutat vista des de dalt
+letters that look like bricks | letras que parecen ladrillos | lletres que semblen maons
+a spaceship with a clothes line | una nave espacial con tendedero | una nau espacial amb estenedor
+the hands of whoever sits in front | las manos de quien se sienta delante | les mans de qui seu al davant
+a dragon with a cold | un dragón resfriado | un drac refredat
+a map of an island with a bus stop | el mapa de una isla con parada de autobús | el mapa d'una illa amb parada d'autobús
+detail sign
+the rules of the lift, which hasn't worked for months | las normas del ascensor, que lleva meses sin funcionar | les normes de l'ascensor, que fa mesos que no funciona
+the opening hours of an office that is always closed | el horario de una ventanilla que siempre está cerrada | l'horari d'una finestreta que sempre és tancada
+"Do not lean on the glass" | «No se apoyen en el cristal» | «No us repengeu al vidre»
+the menu for the whole week | el menú de toda la semana | el menú de tota la setmana
+the poster on washing one's hands, with all its steps | el cartel de cómo lavarse las manos, con todos los pasos | el cartell de com rentar-se les mans, amb tots els passos
+the label of the fire hose | la etiqueta de la manguera de incendios | l'etiqueta de la mànega d'incendis
+the names on an old class photograph | los nombres de una orla antigua | els noms d'una orla antiga
+the plate that says who opened the building | la placa que dice quién inauguró el edificio | la placa que diu qui va inaugurar l'edifici
+an advert for private lessons, telephone included | un anuncio de clases particulares, con el teléfono incluido | un anunci de classes particulars, amb el telèfon inclòs
+the lost property list | la lista de objetos perdidos | la llista d'objectes perduts
+what somebody has scratched on the door of the toilets | lo que alguien ha rayado en la puerta del baño | el que algú ha ratllat a la porta del lavabo
+the timetable of the library, in three languages | el horario de la biblioteca, en tres lenguas | l'horari de la biblioteca, en tres llengües
+detail noticed
+two who always sit together haven't today | dos que siempre se sientan al lado hoy no lo han hecho | dos que sempre seuen de costat avui no ho han fet
+somebody is wearing yesterday's clothes | alguien lleva la ropa de ayer | algú porta la roba d'ahir
+the ball always goes to the same three people | la pelota siempre va a las mismas tres personas | la pilota sempre va a les mateixes tres persones
+somebody laughs without having heard the joke | alguien se ríe sin haber oído el chiste | algú riu sense haver sentit l'acudit
+one teacher crosses the yard faster on Mondays | hay quien cruza más deprisa el patio cuando le toca guardia | hi ha qui travessa més de pressa el pati quan li toca guàrdia
+a sandwich has gone into the bin whole | un bocadillo ha ido entero a la papelera | un entrepà ha anat sencer a la paperera
+there is a new couple, and they think nobody knows | hay una pareja nueva, y creen que nadie lo sabe | hi ha una parella nova, i es pensen que ningú no ho sap
+the bench by the wall has changed owners | el banco del muro ha cambiado de dueños | el banc del mur ha canviat d'amos
+somebody is walking round and round with a phone that isn't ringing | alguien da vueltas con un móvil que no suena | algú fa voltes amb un mòbil que no sona
+somebody has mended the gate at last | por fin han arreglado la verja | per fi han arreglat la reixa
+the first years have stopped running | los de primero ya no corren | els de primer ja no corren
+somebody new is looking for the toilets and won't ask | alguien nuevo busca el baño y no lo pregunta | algú nou busca el lavabo i no ho pregunta
+detail plant
+has got two new leaves | ha sacado dos hojas nuevas | ha tret dues fulles noves
+leans towards the window more each day | se inclina más hacia la ventana cada día | s'inclina més cap a la finestra cada dia
+needs a bigger pot | necesita un tiesto más grande | necessita un test més gros
+has greenfly | tiene pulgón | té pugó
+has survived the long weekend | ha sobrevivido al fin de semana | ha sobreviscut al cap de setmana
+is a cutting from another that died | es un esqueje de otra que se murió | és un esqueix d'una altra que es va morir
+doesn't like the radiator | no se lleva bien con el radiador | no s'avé amb el radiador
+is going to flower | va a florecer | està a punt de florir
+has a name, and it is a secret | tiene un nombre, y es secreto | té un nom, i és secret
+has been knocked over and is all right | se ha caído y está bien | ha caigut i està bé
+detail fidget
+clicks the pen again and again | aprieta el botón del bolígrafo una y otra vez | prem el botó del bolígraf una vegada i una altra
+unscrews the pencil sharpener | desmonta el sacapuntas | desmunta la maquineta
+goes to the bin with one shaving at a time | va a la papelera con las virutas de una en una | va a la paperera amb les encenalls d'un en un
+swings the bag from the hook | balancea la mochila colgada | fa balancejar la motxilla penjada
+ties a shoelace, unties it and ties it again | se ata un cordón, lo desata y lo vuelve a atar | es lliga un cordó, el deslliga i el torna a lligar
+builds a tower with three rubbers | hace una torre con tres gomas | fa una torre amb tres gomes
+offers to hand out the sheets, to clean the board and to close the door | se ofrece para repartir las hojas, borrar la pizarra y cerrar la puerta | s'ofereix per repartir els fulls, esborrar la pissarra i tancar la porta
+turns round to see what time it is, and it is a minute later | se gira a ver qué hora es, y ha pasado un minuto | es gira a veure quina hora és, i ha passat un minut
+rolls a pencil down the table until it falls | hace rodar un lápiz por la mesa hasta que se cae | fa rodar un llapis per la taula fins que cau
+peels the edge of the desk | despega el canto de la mesa | desenganxa el cantell de la taula
+stretches an elastic band until it breaks | estira una goma elástica hasta que se rompe | estira una goma elàstica fins que es trenca
+asks to go to the toilet for the second time | pide permiso para ir al baño por segunda vez | demana permís per anar al lavabo per segona vegada
+detail cover
+looks for something at the bottom of the bag | busca algo en el fondo de la mochila | busca alguna cosa al fons de la motxilla
+says that it is very hot in here | dice que aquí hace mucho calor | diu que aquí fa molta calor
+pretends to cough | finge que tose | fa veure que tus
+bends down to tie a shoelace that was tied | se agacha a atarse un cordón que ya estaba atado | s'ajup a lligar-se un cordó que ja estava lligat
+reads the same line with great interest | lee la misma línea con mucho interés | llegeix la mateixa línia amb molt d'interès
+drinks water until there is none left | bebe agua hasta que no queda | beu aigua fins que no en queda
+lets the hair fall over the face | deja que el pelo le tape la cara | deixa que els cabells li tapin la cara
+asks what time it is | pregunta qué hora es | pregunta quina hora és
+looks out of the window until it passes | mira por la ventana hasta que se le pasa | mira per la finestra fins que li passa
+changes the subject, and it only makes it worse | cambia de tema, y es peor | canvia de tema, i és pitjor
+detail awake
+a series that had three episodes left | una serie a la que le quedaban tres capítulos | una sèrie a la qual quedaven tres capítols
+the neighbours' music | la música de los vecinos | la música dels veïns
+a baby who wouldn't stop crying | un bebé que no paraba de llorar | un nadó que no parava de plorar
+a message that didn't come | un mensaje que no llegaba | un missatge que no arribava
+the heat | el calor | la calor
+an exam still to be prepared | un examen por preparar | un examen per preparar
+a conversation that went on and on | una conversación que no se acababa | una conversa que no s'acabava
+the sofa bed, which has a bar in the middle | el sofá cama, que tiene una barra en medio | el sofà llit, que té una barra al mig
+somebody who came home late from work | alguien que volvió tarde de trabajar | algú que va tornar tard de treballar
+nothing in particular | nada en concreto | res en concret
+detail snack
+some crackers, one at a time | unas galletas saladas, una a una | unes galetes salades, d'una en una
+an omelette sandwich that everybody can smell | un bocadillo de tortilla que huele toda la clase | un entrepà de truita que olora tota la classe
+a banana, with the skin inside the pencil case | un plátano, con la piel dentro del estuche | un plàtan, amb la pell dins de l'estoig
+last night's rice, with a spoon | el arroz de anoche, con cuchara | l'arròs d'ahir a la nit, amb cullera
+sunflower seeds, without making a sound | pipas, sin hacer ruido | pipes, sense fer soroll
+half a loaf with nothing in it | media barra de pan sin nada | mitja barra de pa sense res
+the cheese out of the sandwich, and then the bread | el queso del bocadillo, y después el pan | el formatge de l'entrepà, i després el pa
+three dates wrapped in a paper napkin | tres dátiles envueltos en una servilleta | tres dàtils embolicats en un tovalló
+a bun somebody couldn't finish | un bollo que alguien no se ha podido acabar | una pasta que algú no s'ha pogut acabar
+some dry noodles straight from the packet | unos fideos secos directamente de la bolsa | uns fideus secs directament de la bossa
+detail tune
+the music of an advert | la música de un anuncio | la música d'un anunci
+a lullaby | una nana | una cançó de bressol
+the song they are rehearsing in Music | la canción que ensayan en Música | la cançó que assagen a Música
+something from a wedding last summer | algo de una boda del verano pasado | alguna cosa d'un casament de l'estiu passat
+the tune of a video game | la melodía de un videojuego | la melodia d'un videojoc
+a song that {me:his|her} grandfather sings | una canción que canta su abuelo | una cançó que canta el seu avi
+the anthem of a team that has just lost | el himno de un equipo que acaba de perder | l'himne d'un equip que acaba de perdre
+a carol, out of season | un villancico fuera de temporada | una nadala fora de temporada
+the chorus of the song that is everywhere this month | el estribillo de la canción que suena este mes en todas partes | la tornada de la cançó que aquest mes sona pertot arreu
+four notes that aren't from any song | cuatro notas que no son de ninguna canción | quatre notes que no són de cap cançó
+detail imitated
+the weather forecast | el parte del tiempo | el pronòstic del temps
+a football commentator, with the queue for the canteen | a quien retransmite partidos, con la cola del comedor | qui retransmet partits, amb la cua del menjador
+the voice of the satnav on the way to class | la voz del navegador de camino a clase | la veu del navegador de camí a classe
+the photocopier when it gets stuck | la fotocopiadora cuando se atasca | la fotocopiadora quan s'encalla
+the way somebody opens a crisp packet in silence | cómo abre alguien una bolsa de patatas en silencio | com obre algú una bossa de patates en silenci
+an uncle at a wedding | a un tío en una boda | un oncle en un casament
+a door that needs oil | una puerta sin engrasar | una porta sense greixar
+the class arriving late, one by one | a la clase cuando llega tarde, uno a uno | la classe quan arriba tard, d'un en un
+a market seller | a alguien que vende en el mercado | algú que ven al mercat
+the guide from the last visit | a quien les hizo de guía en la última visita | qui els va fer de guia a l'última visita
+detail funny
+the noise a chair has made | el ruido que ha hecho una silla | el soroll que ha fet una cadira
+a word that sounds like another | una palabra que suena como otra | una paraula que sona com una altra
+a video of a goat | un vídeo de una cabra | un vídeo d'una cabra
+something that happened last year | algo que pasó el curso pasado | una cosa que va passar el curs passat
+a hiccup in the middle of silence | un hipo en medio del silencio | un singlot enmig del silenci
+a very bad joke | un chiste malísimo | un acudit dolentíssim
+the photograph on a student card | la foto de un carné | la foto d'un carnet
+two people who have both said "after you" four times | dos personas que se han cedido el paso cuatro veces | dues persones que s'han cedit el pas quatre vegades
+a pigeon that has walked into the corridor | una paloma que ha entrado andando en el pasillo | un colom que ha entrat caminant al passadís
+an autocorrected message | un mensaje que ha cambiado el corrector | un missatge que ha canviat el corrector
+detail game
+table football | el futbolín | el futbolí
+cards | las cartas | les cartes
+table tennis | el ping-pong | el ping-pong
+a race to the fountain | una carrera hasta la fuente | una cursa fins a la font
+three in a row | el tres en raya | el tres en ratlla
+arm wrestling | un pulso | un pols
+basketball, by one point | el baloncesto, por un punto | el bàsquet, per un punt
+heads or tails | cara o cruz | cara o creu
+a staring contest | aguantar la mirada | aguantar la mirada
+guessing the song | adivinar la canción | endevinar la cançó
+detail noted
+the title, underlined in two colours | el título, subrayado en dos colores | el títol, subratllat amb dos colors
+a phrase from the teacher that isn't for the exam | una frase de quien da la clase que no entra en el examen | una frase de qui fa la classe que no entra a l'examen
+three words to look up at home | tres palabras para buscar en casa | tres paraules per buscar a casa
+what somebody has asked, and the answer | lo que alguien ha preguntado, y la respuesta | el que algú ha preguntat, i la resposta
+the example and also the counterexample | el ejemplo y también el contraejemplo | l'exemple i també el contraexemple
+a question mark next to a date | un signo de interrogación al lado de una fecha | un interrogant al costat d'una data
+the page, the exercise and the letter | la página, el ejercicio y la letra | la pàgina, l'exercici i la lletra
+the outline, with arrows that cross each other | el esquema, con flechas que se cruzan | l'esquema, amb fletxes que es creuen
+what was rubbed out, just in case | lo que se ha borrado, por si acaso | el que s'ha esborrat, per si de cas
+in very small writing, something that has nothing to do with it | en letra muy pequeña, algo que no tiene nada que ver | en lletra molt petita, una cosa que no hi té res a veure
+detail refuge
+by the bicycle racks | junto al aparcamiento de bicis | al costat de l'aparcament de bicis
+on the last step before the roof | en el último escalón antes de la azotea | a l'últim graó abans del terrat
+behind the gym, where the sun reaches | detrás del gimnasio, donde da el sol | darrere del gimnàs, on toca el sol
+in the corridor of the empty classrooms | en el pasillo de las aulas vacías | al passadís de les aules buides
+at the back of the library, next to the atlases | al fondo de la biblioteca, junto a los atlas | al fons de la biblioteca, al costat dels atles
+under the only tree with a shadow | debajo del único árbol que da sombra | sota l'únic arbre que fa ombra
+by the fence, looking at the street | junto a la valla, mirando la calle | al costat de la tanca, mirant el carrer
+in the music room, with the piano closed | en el aula de música, con el piano cerrado | a l'aula de música, amb el piano tancat
+detail private
+the weekend | el fin de semana | el cap de setmana
+the key on a string round {me:his|her} neck | la llave que lleva colgada del cuello | la clau que porta penjada al coll
+where {me:he|she} lives exactly | dónde vive exactamente | on viu exactament
+who comes to fetch {me:him|her} | quién viene a buscar{me:lo|la} | qui {me:el|la} ve a buscar
+the last school | el instituto anterior | l'institut anterior
+what they do at home on birthdays | cómo celebran en casa los cumpleaños | com celebren a casa els aniversaris
+why {me:he|she} came late | por qué ha llegado tarde | per què ha arribat tard
+the call at break | la llamada del recreo | la trucada de l'hora del pati
+brothers and sisters | si tiene hermanos | si té germans
+the holidays | las vacaciones | les vacances
+detail greeted
+the person who brings the bread | la persona que trae el pan | la persona que porta el pa
+a dog tied to the fence | un perro atado a la valla | un gos lligat a la tanca
+the office, through the glass | la gente de secretaría, a través del cristal | la gent de secretaria, a través del vidre
+two parents who are talking about something else | dos familias que hablaban de otra cosa | dues famílies que parlaven d'una altra cosa
+the lorry driver who is blocking the street | alguien que descarga un camión en doble fila | algú que descarrega un camió en doble fila
+the cook, asking what there is today | la cocinera, y le pregunta qué hay hoy | la cuinera, i li pregunta què hi ha avui
+somebody who isn't awake yet | alguien que todavía no se ha despertado del todo | algú que encara no s'ha despertat del tot
+a teacher who never says it back | alguien del profesorado que nunca contesta | algú del professorat que no contesta mai
+the neighbour on the first floor | la vecina del primero | la veïna del primer pis
+detail charm
+a marble | una canica | una bala de vidre
+a bracelet made of thread | una pulsera de hilo | una polsera de fil
+a photograph the size of a stamp | una foto del tamaño de un sello | una foto de la mida d'un segell
+a coin with a hole | una moneda con un agujero | una moneda amb un forat
+the pencil from the exam that went well | el lápiz del examen que salió bien | el llapis de l'examen que va anar bé
+a button | un botón | un botó
+a small prayer, folded in four | una oración pequeña, doblada en cuatro | una oració petita, plegada en quatre
+a dice with the six facing up | un dado con el seis hacia arriba | un dau amb el sis cap amunt
+detail ordered
+the coloured pencils, from light to dark | los lápices de colores, de claro a oscuro | els llapis de colors, de clar a fosc
+the books on the shelf, by height | los libros de la estantería, por alturas | els llibres del prestatge, per alçades
+the sheets that somebody has left anyhow | las hojas que alguien ha dejado de cualquier manera | els fulls que algú ha deixat de qualsevol manera
+the chairs of the row behind | las sillas de la fila de atrás | les cadires de la fila del darrere
+the things in the rucksack, for the third time today | las cosas de la mochila, por tercera vez hoy | les coses de la motxilla, per tercera vegada avui
+the magnets on the board | los imanes de la pizarra | els imants de la pissarra
+the coats that had fallen on the floor | los abrigos que se habían caído al suelo | els abrics que havien caigut a terra
+the notes, by date and by subject | los apuntes, por fecha y por materia | els apunts, per data i per matèria
+detail waiting
+reading yesterday's notes against the wall | releyendo los apuntes contra la pared | rellegint els apunts contra la paret
+sharing a bench with two pigeons | en un banco, con dos palomas | en un banc, amb dos coloms
+looking at which lights go on first | mirando qué luces se encienden primero | mirant quins llums s'encenen primer
+stamping to keep warm | dando saltitos para no enfriarse | fent saltets per no refredar-se
+greeting the first staff to arrive | saludando a quien llega a trabajar | saludant qui arriba a treballar
+finishing breakfast | terminando el desayuno | acabant l'esmorzar
+finishing an exercise on one knee | acabando un ejercicio encima de la rodilla | acabant un exercici damunt del genoll
+with a book open in the middle | con un libro abierto por la mitad | amb un llibre obert per la meitat
+detail garment
+the collar | el cuello de la camisa | el coll de la camisa
+the new trainers, first one and then the other | las zapatillas nuevas, primero una y después la otra | les bambes noves, primer una i després l'altra
+the length of the sleeves | el largo de las mangas | la llargada de les mànigues
+the hem of the trousers, which is coming down | el bajo del pantalón, que se está descosiendo | la vora dels pantalons, que s'està descosint
+a jacket inherited from a cousin | una chaqueta heredada de una prima | una jaqueta heretada d'una cosina
+the hood, on and off | la capucha, puesta y quitada | la caputxa, posada i treta
+the hair, from one side and then the other | el pelo, de un lado y después del otro | els cabells, d'un costat i després de l'altre
+a stain that was not there this morning | una mancha que esta mañana no estaba | una taca que aquest matí no hi era
+detail farnews
+who has moved into {me:his|her} old room | quién duerme ahora en su antigua habitación | qui dorm ara a la seva antiga habitació
+a teacher they both had | alguien que les dio clase | algú que els va fer classe
+what it costs to come | lo que cuesta venir | el que costa venir
+the snow there and the rain here | la nieve de allí y la lluvia de aquí | la neu d'allà i la pluja d'aquí
+a wedding {me:he|she} is going to miss | una boda a la que no podrá ir | un casament al qual no podrà anar
+the dog, who still waits at the door | el perro, que todavía espera en la puerta | el gos, que encara espera a la porta
+who has left too | quién se ha marchado también | qui també ha marxat
+a match that neither of them saw whole | un partido que no pudieron ver entero | un partit que no van poder veure sencer
+what they will eat when they meet | lo que comerán cuando se vean | el que menjaran quan es vegin
+the prices, which have gone up | los precios, que han subido | els preus, que han pujat
+detail looked
+the clock over the door | el reloj de encima de la puerta | el rellotge de sobre la porta
+the table where they are laughing | la mesa donde se ríen | la taula on riuen
+the notice about nuts | el aviso de los frutos secos | l'avís dels fruits secs
+the hands of whoever serves the soup | las manos de quien sirve la sopa | les mans de qui serveix la sopa
+the rain on the skylight | la lluvia en la claraboya | la pluja a la claraboia
+{me:his|her} own reflection in the jug | su reflejo en la jarra | el seu reflex a la gerra
+a message from weeks ago | un mensaje de hace semanas | un missatge de fa setmanes
+the empty chairs, one by one | las sillas vacías, una por una | les cadires buides, una per una
+who comes in, each time the door opens | quién entra, cada vez que se abre la puerta | qui entra, cada vegada que s'obre la porta
+detail staffmatter
+the salary, and the rent | el sueldo, y el alquiler | el sou, i el lloguer
+the photocopier code, which has changed again | el código de la fotocopiadora, que ha vuelto a cambiar | el codi de la fotocopiadora, que ha tornat a canviar
+a course that nobody finds useful | un curso de formación que a nadie le sirve | un curs de formació que a ningú no li serveix
+the meeting this afternoon, which could have been a message | la reunión de esta tarde, que podría haber sido un mensaje | la reunió d'aquesta tarda, que podria haver estat un missatge
+how badly they slept | lo mal que han dormido | com de malament han dormit
+a book that isn't about teaching | un libro que no va de educación | un llibre que no va d'educació
+a pupil who has smiled for the first time in weeks | alguien del grupo que ha sonreído por primera vez en semanas | algú del grup que ha somrigut per primera vegada en setmanes
+who is on leave and who is about to be | quién está de baja y quién lo estará pronto | qui és de baixa i qui ho serà aviat
+the new form, which asks for the same as the old one | el nuevo impreso, que pide lo mismo que el anterior | el nou imprès, que demana el mateix que l'anterior
+their own children, who are the same age | sus hijos, que tienen la misma edad | els seus fills, que tenen la mateixa edat
+whether to give one more chance | si dar una oportunidad más | si donar una oportunitat més
+a lesson that went wrong from the first minute | una clase que ha ido mal desde el primer minuto | una classe que ha anat malament des del primer minut
+the strike, and who can afford it | la huelga, y quién se la puede permitir | la vaga, i qui se la pot permetre
+what they would do if they won the lottery | lo que harían si les tocara la lotería | el que farien si els toqués la loteria
+detail excuse
+{me:he|she} has a meeting | tiene una reunión | té una reunió
+there is only soup left | solo queda sopa | només queda sopa
+{me:he|she} has the next match | tiene partido enseguida | té partit de seguida
+{me:he|she} was here before going to wash {me:his|her} hands | ya estaba antes de ir a lavarse las manos | ja hi era abans d'anar a rentar-se les mans
+a teacher is waiting | alguien del profesorado {me:lo|la} está esperando | algú del professorat l'està esperant
+it is only for a spoon | es solo por una cuchara | és només per una cullera
+{me:he|she} hasn't had breakfast | no ha desayunado | no ha esmorzat
+the queue began on the other side | la cola empezaba por el otro lado | la cua començava per l'altre costat
+detail errand
+the baby has a cough and the nursery won't take her | la pequeña tiene tos y no la aceptan en la guardería | la petita té tos i no l'accepten a l'escola bressol
+the plumber is coming, some time between eight and two | viene el fontanero, en algún momento entre las ocho y las dos | ve el lampista, en algun moment entre les vuit i les dues
+there is an appointment at the bank and somebody has to understand the letter | hay cita en el banco y alguien tiene que entender la carta | hi ha cita al banc i algú ha d'entendre la carta
+an aunt is being discharged and lives on the fifth floor without a lift | le dan el alta a una tía que vive en un quinto sin ascensor | donen l'alta a una tia que viu en un cinquè sense ascensor
+there is stock to unload at the shop | hay que descargar género en la tienda | cal descarregar gènere a la botiga
+they are moving the furniture before the van has to go back | hay mudanza, y la furgoneta es prestada | hi ha mudança, i la furgoneta és prestada
+nobody can stay with the grandfather | nadie puede quedarse con el abuelo | ningú no es pot quedar amb l'avi
+the paper for the residence permit is only given out in the morning | el papel de la residencia solo lo dan por la mañana | el paper de la residència només el donen al matí
+detail rowabout
+the time to be home | la hora de volver a casa | l'hora de tornar a casa
+the washing-up | quién friega los platos | qui renta els plats
+a mark that {me} has found out from somebody else | una nota que {me} ha sabido por otra persona | una nota que {me} ha sabut per una altra persona
+the volume of the music | el volumen de la música | el volum de la música
+a friend that {me} doesn't like | una amistad que a {me} no le gusta | una amistat que a {me} no li agrada
+money for trainers | el dinero para unas zapatillas | els diners per a unes bambes
+the towel on the floor, and then everything else | la toalla en el suelo, y después todo lo demás | la tovallola a terra, i després tota la resta
+a door left open | una puerta que alguien ha dejado abierta | una porta que algú ha deixat oberta
+who used up the data | quién ha gastado los datos | qui ha gastat les dades
+what to study next year | qué hacer el curso que viene | què fer el curs vinent
+detail paper
+the letter about the gas | la carta del gas | la carta del gas
+the form for the grant | el impreso de la beca | l'imprès de la beca
+the message from the health centre | el mensaje del centro de salud | el missatge del centre de salut
+the small print of a contract | la letra pequeña de un contrato | la lletra petita d'un contracte
+the notice in the lift | el aviso del ascensor | l'avís de l'ascensor
+the instructions for a medicine | el prospecto de un medicamento | el prospecte d'un medicament
+the council's letter about the census | la carta del ayuntamiento sobre el padrón | la carta de l'ajuntament sobre el padró
+the school's rules, all four pages | las normas del instituto, las cuatro páginas | les normes de l'institut, les quatre pàgines
+detail specimen
+the skin of an onion | la piel de una cebolla | la pell d'una ceba
+the leg of a fly | la pata de una mosca | la pota d'una mosca
+a drop of water from the pond | una gota de agua del estanque | una gota d'aigua de l'estany
+a grain of salt | un grano de sal | un gra de sal
+{me:his|her} own hair | un pelo suyo | un cabell seu
+the edge of a leaf | el borde de una hoja | la vora d'una fulla
+a thread from a jumper | un hilo de un jersey | un fil d'un jersei
+detail spilt
+a flask of blue water | un matraz de agua azul | un matràs d'aigua blava
+a whole box of slides | una caja entera de portaobjetos | una capsa sencera de portaobjectes
+the vinegar, over somebody else's notes | el vinagre, encima de los apuntes de alguien | el vinagre, damunt dels apunts d'algú
+the salt they had taken twenty minutes to weigh | la sal que habían tardado veinte minutos en pesar | la sal que havien trigat vint minuts a pesar
+a rack with six test tubes | una gradilla con seis tubos de ensayo | una graella amb sis tubs d'assaig
+detail artwork
+a self-portrait without a mouth | un autorretrato sin boca | un autoretrat sense boca
+a street at night | una calle de noche | un carrer de nit
+a chair drawn from below | una silla dibujada desde abajo | una cadira dibuixada des de sota
+a portrait of somebody in the class | un retrato de alguien de la clase | un retrat d'algú de la classe
+a still life with a can and a trainer | un bodegón con una lata y una zapatilla | una natura morta amb una llauna i una bamba
+a landscape {me:he|she} has only seen in photographs | un paisaje que solo ha visto en fotos | un paisatge que només ha vist en fotos
+detail hiding
+behind the radiator | detrás del radiador | darrere del radiador
+on top of the cupboard | encima del armario | damunt de l'armari
+in somebody else's rucksack | en la mochila de otra persona | a la motxilla d'una altra persona
+in the waste paper bin | en la papelera | a la paperera
+inside the case of the projector | dentro de la funda del proyector | dins de la funda del projector
+detail advice
+never to correct on a Sunday night | no corregir nunca un domingo por la noche | no corregir mai un diumenge a la nit
+to learn the names in the first week | aprenderse los nombres la primera semana | aprendre's els noms la primera setmana
+not to take it home, although everybody does | no llevárselo a casa, aunque lo hace todo el mundo | no endur-s'ho a casa, encara que ho fa tothom
+to have something ready for the last ten minutes | tener algo preparado para los últimos diez minutos | tenir alguna cosa preparada per als últims deu minuts
+to ring home for something good before ringing for something bad | llamar a casa por algo bueno antes que por algo malo | trucar a casa per una cosa bona abans que per una de dolenta
+to ask for help before it is urgent | pedir ayuda antes de que sea urgente | demanar ajuda abans que sigui urgent
+to greet them at the door | recibirlos en la puerta | rebre'ls a la porta
+not to threaten what one isn't going to do | no amenazar con lo que no se va a hacer | no amenaçar amb el que no es farà
+detail lost
+a glove | un guante | un guant
+the transport card | la tarjeta de transporte | la targeta de transport
+the key of the locker | la llave de la taquilla | la clau de la taquilla
+the sheet that had to be handed in today | la hoja que había que entregar hoy | el full que s'havia de lliurar avui
+the lid of the lunch box | la tapa de la fiambrera | la tapa de la carmanyola
+one earphone | un auricular | un auricular
+the compass, which was the school's | el compás, que era del instituto | el compàs, que era de l'institut
+the PE shoes | las zapatillas de Educación Física | les sabates d'Educació Física
+detail deskbuild
+a bridge of paper and tape, which has to hold as many maths books as it can | un puente de papel y celo que aguante tantos libros de matemáticas como pueda | un pont de paper i cel·lo que aguanti tants llibres de matemàtiques com pugui
+a tower of spaghetti with a marshmallow on top | una torre de espaguetis con una nube de azúcar arriba | una torre d'espaguetis amb un núvol de sucre a dalt
+taking an old phone to pieces and drawing where each one goes | desmontar un teléfono viejo y dibujar dónde va cada pieza | desmuntar un telèfon vell i dibuixar on va cada peça
+the plan of the workshop they would like, to scale | el plano, a escala, del taller que querrían | el plànol, a escala, del taller que voldrien
+lighting a bulb with a battery and nothing else | encender una bombilla con una pila y nada más | encendre una bombeta amb una pila i res més
+a cardboard chair that somebody can sit on | una silla de cartón en la que alguien se pueda sentar | una cadira de cartró on algú pugui seure
+a box that opens in only one way, for the next table to find out | una caja que solo se abra de una manera, y que la mesa de al lado la descubra | una capsa que només s'obri d'una manera, i que la taula del costat la descobreixi
+a crane of string and rulers that lifts a pencil case | una grúa de cordel y reglas que levante un estuche | una grua de cordill i regles que aixequi un estoig
+detail desklab
+beans in damp cotton along the window sill | judías en algodón húmedo a lo largo de la repisa de la ventana | mongetes en cotó humit al llarg de l'ampit de la finestra
+red cabbage water that changes colour with lemon | agua de col lombarda que cambia de color con limón | aigua de col llombarda que canvia de color amb llimona
+a balloon that sticks to the wall after being rubbed on a jumper | un globo que se pega a la pared después de frotarlo en un jersey | un globus que s'enganxa a la paret després de fregar-lo en un jersei
+an egg that floats in one glass and sinks in the other | un huevo que flota en un vaso y se hunde en el otro | un ou que sura en un got i s'enfonsa a l'altre
+their own pulse, before and after going up and down on tiptoe thirty times | el pulso de cada uno, antes y después de ponerse treinta veces de puntillas | el pols de cadascú, abans i després de posar-se trenta vegades de puntetes
+a pendulum made with a key and a shoelace | un péndulo hecho con una llave y un cordón de zapato | un pèndol fet amb una clau i un cordó de sabata
+a leaf looked at with the magnifying glass of somebody's grandfather | una hoja mirada con la lupa del abuelo de alguien | una fulla mirada amb la lupa de l'avi d'algú
+detail toolbox
+a box of screwdrivers and another of batteries | una caja de destornilladores y otra de pilas | una capsa de tornavisos i una altra de piles
+six pairs of pliers and a roll of wire | seis alicates y un rollo de alambre | sis alicates i un rotlle de filferro
+cardboard, rulers and the only two cutters that can leave the workshop | cartón, reglas y los dos únicos cúteres que pueden salir del taller | cartró, regles i els dos únics cúters que poden sortir del taller
+a bag of motors as small as a thumb | una bolsa de motores del tamaño de un pulgar | una bossa de motors de la mida d'un polze
+the glue, the clothes pegs and last week's half-made models | la cola, las pinzas de la ropa y las maquetas a medio hacer de la semana pasada | la cola, les pinces de la roba i les maquetes a mig fer de la setmana passada
+a crate with everything that weighs less than ten kilos | un cajón con todo lo que pesa menos de diez kilos | un calaix amb tot el que pesa menys de deu quilos
+detail leftmess
+chairs in the way, tables unwiped, half the material in the wrong box | las sillas por medio, las mesas sin limpiar, medio material en otra caja | les cadires pel mig, les taules sense netejar, mig material en una altra capsa
+the cupboard open and the key nowhere | el armario abierto y la llave en ninguna parte | l'armari obert i la clau enlloc
+the board full, with a "do not rub out" on it | la pizarra llena, con un «no borrar» | la pissarra plena, amb un «no esborreu»
+somebody's half-finished work on every table | trabajos a medio hacer en todas las mesas | treballs a mig fer a totes les taules
+the last box of material empty, and put back in its place | la última caja de material, vacía y devuelta a su sitio | l'última capsa de material, buida i tornada a lloc
+the lights on, the window open and rain on the notebooks | las luces encendidas, la ventana abierta y las libretas mojadas | els llums encesos, la finestra oberta i les llibretes molles
+detail deskmishap
+the glue goes through the newspaper and sticks to the wood | la cola traspasa el periódico y se pega a la madera | la cola traspassa el diari i s'enganxa a la fusta
+the desk wobbles, and the last piece falls | el pupitre baila, y se cae la última pieza | el pupitre balla, i cau l'última peça
+the two desks aren't the same height, and the model leans | los dos pupitres no tienen la misma altura, y la maqueta se inclina | els dos pupitres no tenen la mateixa alçada, i la maqueta s'inclina
+the lid of the pot rolls to the other end of the classroom, leaving a line | la tapa del bote rueda hasta la otra punta del aula y deja una raya | la tapa del pot roda fins a l'altra punta de l'aula i deixa una ratlla
+the half-made work has to be put away in a bag, and it doesn't fit | el trabajo a medio hacer hay que guardarlo en una mochila, y no cabe | el treball a mig fer s'ha de desar en una motxilla, i no hi cap
+
+
+detail otherhours
+it is always the same with them, though nobody knows who decides it | con ellos siempre pasa lo mismo, aunque nadie sabe quién lo decide | amb ells sempre passa el mateix, encara que ningú no sap qui ho decideix
+it must be because of the timetable, and somebody could change the timetable | será cosa del horario, y el horario alguien lo podría cambiar | deu ser cosa de l'horari, i l'horari algú el podria canviar
+those hours should go by turns, a term each | esas horas tendrían que ir por turnos, un trimestre cada grupo | aquelles hores haurien d'anar per torns, un trimestre cada grup
+they can keep it: at least the chairs here are whole | se la pueden quedar: aquí por lo menos las sillas están enteras | se la poden quedar: aquí almenys les cadires són senceres
+somebody should ask at the next class meeting | habría que preguntarlo en la próxima tutoría | s'hauria de preguntar a la pròxima tutoria
+last year it was the other way round, and nobody complained then | el año pasado era al revés, y entonces no se quejó nadie | l'any passat era a l'inrevés, i llavors no es va queixar ningú
+detail termwork
+a drawing of what they would have made | un dibujo de lo que habrían hecho | un dibuix del que haurien fet
+a notebook full of diagrams, all of them very neat | una libreta llena de esquemas, todos muy limpios | una llibreta plena d'esquemes, tots molt nets
+half a model, with the cardboard bent by the journey | media maqueta, con el cartón doblado del viaje | mitja maqueta, amb el cartró doblegat del viatge
+a list of videos | una lista de vídeos | una llista de vídeos
+three photos of a table in the classroom with something on it | tres fotos de una mesa del aula con algo encima | tres fotos d'una taula de l'aula amb alguna cosa a sobre
+the only thing that fitted in the bag | lo único que cabía en la mochila | l'única cosa que cabia a la motxilla
+detail deskfull
+the notebook ends up on the floor, and somebody walks over it | la libreta acaba en el suelo, y alguien la pisa | la llibreta acaba a terra, i algú la trepitja
+half of it goes on the chair, and the chair is needed for sitting | la mitad va a la silla, y la silla hace falta para sentarse | la meitat va a la cadira, i la cadira cal per seure
+it takes two desks pushed together, and the gap between them swallows the small things | hacen falta dos pupitres juntos, y por la rendija se cuela todo lo pequeño | calen dos pupitres junts, i per l'escletxa s'escola tot el que és petit
+the writing has to be done on the knees | hay que escribir sobre las rodillas | s'ha d'escriure sobre els genolls
+the windowsill is used as a shelf until somebody opens the window | el alféizar sirve de estante hasta que alguien abre la ventana | l'ampit fa de prestatge fins que algú obre la finestra
+detail nottoday
+no, not today | no, hoy no | no, avui no
+on Friday, if the other group is on its trip | el viernes, si el otro grupo está de salida | divendres, si l'altre grup és de sortida
+today it is theory again | hoy vuelve a tocar teoría | avui torna a tocar teoria
+the answer is a look at the timetable by the door | la respuesta es una mirada al horario de la puerta | la resposta és una mirada a l'horari de la porta
+detail tool
+the drill | el taladro | el trepant
+the band saw | la sierra de cinta | la serra de cinta
+the soldering iron | el soldador | el soldador
+the vice | el tornillo de banco | el cargol de banc
+the 3D printer | la impresora 3D | la impressora 3D
+the rules about goggles and hair | las normas de las gafas y el pelo recogido | les normes de les ulleres i els cabells recollits

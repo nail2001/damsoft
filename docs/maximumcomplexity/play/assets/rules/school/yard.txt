@@ -1,0 +1,547 @@
+
+act chat
+talk 50
+tags chat
+in break street
+to pupil
+rest 10m
+want 10+0.15*me.sociability : sociable
+want 0.25*rel.closeness : friendship
+want 5*rel.common : common
+do rel.known+5 back.known+5 rel.closeness+2 back.closeness+2 me.mood+2 you.mood+1 rel.closeness+0.8*rel.common back.closeness+0.8*rel.common me.belonging+1 you.belonging+1
+en {me} and {you} talk about their things.
+es {me} y {you} hablan de sus cosas.
+ca {me} i {you} parlen de les seves coses.
+act plays
+in break
+rest 15m
+if !day.rain
+want 14*me.likes_football+14*me.likes_basketball+0.1*me.energy : fun
+do me.energy-5 me.stress-6 me.mood+4 me.belonging+2 me.hunger+3
+en {me} joins the game on the court.
+es {me} se apunta al partido.
+ca {me} s'apunta al partit.
+act invites
+tags kindness invited
+w 2
+in break street
+to pupil
+rest 1d
+if rel.closeness<50&you.belonging<55
+want 0.25*(me.empathy-40) : kind
+want 6*rel.common : common
+want 0.2*(me.sociability-45)+10*me.aim_friends : sociable
+do rel.known+7 back.known+7 back.closeness+6 rel.closeness+4 back.trust+4 you.belonging+7 you.mood+5
+thread close exclusion theirs
+en {me} asks {you} to come and sit with them.
+es {me} le dice a {you} que se siente con ellos.
+ca {me} diu a {you} que segui amb ells.
+way
+en {me} waves to {you} from the other end of the yard: there is room.
+es {me} le hace señas a {you} desde la otra punta del patio: hay sitio.
+ca {me} fa senyals a {you} des de l'altra punta del pati: hi ha lloc.
+way rel.known<30
+en {me} doesn't quite know what to say to {you}, and says: "Do you play?"
+es {me} no sabe muy bien qué decirle a {you}, y le dice: «¿Juegas?».
+ca {me} no sap ben bé què dir a {you}, i li diu: «Jugues?».
+way
+en "There's room here", {me} says to {you}, moving a bag that wasn't in the way.
+es «Aquí cabes», le dice {me} a {you}, apartando una mochila que no molestaba.
+ca «Aquí hi caps», diu {me} a {you}, apartant una motxilla que no feia nosa.
+way
+en {me} is missing one for the game and shouts {you}'s name across the yard.
+es A {me} le falta uno para el juego y grita el nombre de {you} de punta a punta del patio.
+ca A {me} li'n falta un per al joc i crida el nom de {you} de punta a punta del pati.
+way
+en {me} gives {you} the other earphone.
+es {me} le pasa a {you} el otro auricular.
+ca {me} passa a {you} l'altre auricular.
+act excludes
+tags left_out
+w 3
+in break change
+to pupil
+rest 1d
+because mine.grudge
+want 0.5*mine.grudge-6 : grudge
+want 0.2*(45-me.empathy) : grudge
+do you.belonging-12 you.mood-10 back.tension+12 back.closeness-8
+thread open exclusion theirs 26
+en {me} tells the others not to make room for {you}.
+es {me} les dice a los demás que no le hagan sitio a {you}.
+ca {me} diu als altres que no facin lloc a {you}.
+way
+en {me} puts a bag on the free seat when {you} comes near.
+es {me} pone la mochila en el sitio libre cuando se acerca {you}.
+ca {me} posa la motxilla al lloc lliure quan s'acosta {you}.
+way
+en {me} says that the teams are already made, and {you} can count: there is one missing.
+es {me} dice que los equipos ya están hechos, y {you} sabe contar: falta alguien.
+ca {me} diu que els equips ja estan fets, i {you} sap comptar: falta algú.
+act forgets_friend
+tags let_down
+w 2
+in break street
+to pupil
+rest 4d
+if back.closeness>52
+want 9+0.1*(50-me.empathy) : chance
+do back.closeness-6 back.trust-6 you.mood-6 back.tension+7
+en {me} goes off with others and forgets that {you} was waiting.
+es {me} se va con otros y se olvida de que {you} esperaba.
+ca {me} se'n va amb altres i s'oblida que {you} esperava.
+way
+en {you} waits by the fence for ten minutes. {me} is laughing on the other side.
+es {you} espera diez minutos junto a la valla. {me} se ríe al otro lado.
+ca {you} espera deu minuts al costat de la tanca. {me} riu a l'altra banda.
+way
+en {me} had said to {you} "see you at the break". {me:He|She} hasn't remembered.
+es {me} le había dicho a {you} «nos vemos en el recreo». No se ha acordado.
+ca {me} havia dit a {you} «ens veiem a l'esbarjo». No se n'ha recordat.
+way
+en {you} keeps a place for {me} until the last bell.
+es {you} le guarda el sitio a {me} hasta el último timbre.
+ca {you} guarda el lloc a {me} fins a l'últim timbre.
+way
+en {me} says "see you later" to {you}, and later {me:he|she} is with others.
+es {me} le dice «luego nos vemos» a {you}, y luego está con otros.
+ca {me} diu «després ens veiem» a {you}, i després és amb uns altres.
+act alone
+w 1
+in break
+rest 1d
+if me.belonging<45
+want 0.4*(48-me.belonging) : lonely
+want 0.3*self.exclusion : exclusion
+want 14*me.aim_peace : calm
+do me.mood-3
+en {me} spends the break alone.
+es {me} pasa el recreo {me:solo|sola}.
+ca {me} passa l'esbarjo {me:sol|sola}.
+act asks_food
+talk 38
+tags borrowed
+w 1.5
+in break
+to pupil
+rest 1d
+if me.hunger>65&rel.known>15
+want 0.4*(me.hunger-60) : hungry
+do me.hunger-20 rel.closeness+2
+thread open debt mine 14
+en {me} hasn't brought anything to eat and asks {you} for a coin for the machine.
+es {me} no ha traído nada para comer y le pide a {you} una moneda para la máquina.
+ca {me} no ha portat res per menjar i demana a {you} una moneda per a la màquina.
+act asks_back
+talk 38
+tags claim provoke
+w 2
+in break street
+to pupil
+rest 3d
+because yours.debt
+want 0.5*yours.debt+4 : debt
+do rel.tension+4 back.tension+5 you.stress+4
+en {me} asks {you} for the money {you:he|she} owes.
+es {me} le reclama a {you} el dinero que le debe.
+ca {me} reclama a {you} els diners que li deu.
+act pays_back
+tags payback
+w 1.5
+in break street
+to pupil
+rest 1d
+because mine.debt
+want 0.2*(me.selfcontrol-30)+0.1*me.means : debt
+thread close debt mine
+do back.trust+7 back.closeness+2
+en {me} pays {you} back.
+es {me} le devuelve el dinero a {you}.
+ca {me} torna els diners a {you}.
+act home_kept
+tags secret_kept kept_home
+w 2
+in break
+to friend
+rest 25d
+if me.home_bad>0&me.askhelp<50
+want 16+0.4*(50-me.askhelp) : private
+do me.stress+5 rel.trust-1
+flag me home_kept 25d
+en {you} asks {me} if something is wrong. {me} says it's just tiredness, and talks about something else. About home, not a word.
+es {you} le pregunta a {me} si le pasa algo. {me} dice que es cansancio, y cambia de tema. De casa, ni una palabra.
+ca {you} pregunta a {me} si li passa res. {me} diu que és cansament, i canvia de tema. De casa, ni una paraula.
+way
+en "How are things at home?", asks {you}. "Fine, as always", says {me}. They aren't fine.
+es «¿Qué tal en casa?», pregunta {you}. «Bien, como siempre», dice {me}. No van bien.
+ca «Com va per casa?», pregunta {you}. «Bé, com sempre», diu {me}. No va bé.
+way
+en {me} is about to tell {you} what is going on at home. The words don't come, and {me:he|she} asks for the time instead.
+es {me} está a punto de contarle a {you} lo que pasa en casa. No le salen las palabras, y le pregunta la hora.
+ca {me} està a punt d'explicar a {you} què passa a casa. No li surten les paraules, i li pregunta l'hora.
+act home_shows
+tags distress it_shows
+w 3
+in break
+rest 40d
+if me.home_kept>0&me.stress>48
+want 0.45*(me.stress-40) : nervous
+do me.stress-8 me.askhelp+2
+en Somebody only asks {me} to pass the ball, and {me:his|her} eyes fill with tears. It isn't about the ball.
+es Alguien solo le pide a {me} que le pase el balón, y se le llenan los ojos de lágrimas. No es por el balón.
+ca Algú només demana a {me} que li passi la pilota, i se li omplen els ulls de llàgrimes. No és per la pilota.
+way
+en {me} has been sitting on the same step for the whole break, rucksack on, without opening the sandwich.
+es {me} lleva todo el recreo en el mismo escalón, con la mochila puesta y sin abrir el bocadillo.
+ca {me} porta tot el pati al mateix esglaó, amb la motxilla posada i sense obrir l'entrepà.
+act confides
+talk 45
+tags confide
+w 3
+in break street home
+to friend
+rest 4d
+because self.worry
+if rel.trust>52
+want 0.4*self.worry : worry
+want 0.2*(rel.trust-50) : friendship
+do me.stress-12 me.mood+5 back.closeness+7 rel.closeness+7 back.trust+8 you.stress+2
+thread open secret theirs 40
+en {me} tells {you} what has been worrying {me:him|her}, and asks {you:him|her} not to say anything.
+es {me} le cuenta a {you} lo que le preocupa, y le pide que no se lo diga a nadie.
+ca {me} explica a {you} el que {me:el|la} preocupa, i li demana que no ho digui a ningú.
+way me.stress>60
+en {me} can't keep it in any longer, and tells {you} everything in one go.
+es {me} no aguanta más, y se lo cuenta todo a {you} de un tirón.
+ca {me} no pot més, i ho explica tot a {you} d'una tirada.
+way
+en {me} walks round the block twice with {you} before saying what is wrong.
+es {me} da dos vueltas a la manzana con {you} antes de decir qué le pasa.
+ca {me} fa dues voltes a l'illa amb {you} abans de dir què li passa.
+way
+en {me} starts to tell {you} three times. The fourth time it comes out.
+es {me} empieza a contárselo a {you} tres veces. A la cuarta le sale.
+ca {me} comença a explicar-ho a {you} tres vegades. A la quarta li surt.
+way
+en "It's a friend's thing", says {me}. {you} listens as if {you:he|she} believed it.
+es «Es de una amistad mía», dice {me}. {you} escucha como si se lo creyera.
+ca «És d'una amistat meva», diu {me}. {you} escolta com si s'ho cregués.
+way
+en {me} writes it to {you} on a paper, because aloud {me:he|she} can't.
+es {me} se lo escribe a {you} en un papel, porque en voz alta no puede.
+ca {me} ho escriu a {you} en un paper, perquè en veu alta no pot.
+act tells_secret
+talk 60
+tags betrayal rumour
+w 5
+in break street home
+to friend
+rest 40d
+about confided
+if me.selfcontrol+me.empathy<85|mx.tension>14
+want 0.3*(50-me.selfcontrol) : impulse
+want 0.25*(me.approval-50) : wants_liked
+want 0.2*(45-me.empathy)-7 : chance
+want 0.5*mx.tension : grudge
+do rel.closeness+2 back.known+2
+en {me} tells {you} what {x} had asked {me:him|her} not to tell.
+es {me} le cuenta a {you} lo que {x} le había pedido que no contara.
+ca {me} explica a {you} el que {x} li havia demanat que no expliqués.
+way rel.tension>15
+en {you} wouldn't let it go, and {me} ends up saying what {x} had asked {me:him|her} to keep.
+es {you} no para de insistir, y {me} acaba diciendo lo que {x} le había pedido que guardara.
+ca {you} no para d'insistir, i {me} acaba dient el que {x} li havia demanat que guardés.
+way me.selfcontrol<40
+en "Don't tell anyone", says {me} to {you}, and tells {you:him|her} what {x} had confided.
+es «No se lo digas a nadie», le dice {me} a {you}, y le cuenta lo que {x} le había confiado.
+ca «No ho diguis a ningú», diu {me} a {you}, i li explica el que {x} li havia confiat.
+act gossip
+talk 60
+tags rumour
+w 2
+in break street home change
+to friend
+rest 5h
+about others
+want 0.2*(me.sociability-35)+8*me.storyteller : sociable
+want 0.2*(me.approval-45) : wants_liked
+want 0.3*mx.tension : grudge
+do rel.closeness+1 back.closeness+1
+hook believes
+en {me} tells {you} about it: "{about}"
+es {me} se lo cuenta a {you}: «{about}»
+ca {me} ho explica a {you}: «{about}»
+act warns
+talk 60
+tags warned_friend
+w 3
+in break street home change
+to friend
+rest 1d
+about you
+want 0.25*rel.closeness+0.1*me.empathy-8 : loyal
+do back.trust+7 back.closeness+4 yx.closeness-14 yx.trust-22 yx.tension+20 you.stress+8 you.mood-8
+thread open grudge yx 34
+en {me} tells {you} what {x} has been saying about {you:him|her}.
+es {me} le cuenta a {you} lo que {x} va diciendo.
+ca {me} explica a {you} el que {x} va dient.
+act settles
+talk 45
+tags settling
+w 2
+in break street
+to pupil
+rest 5d
+if rel.closeness>45&back.closeness>45&rel.tension<10
+want 8+0.1*rel.closeness : friendship
+do rel.closeness+5 back.closeness+5 rel.trust+4 back.trust+4 me.belonging+4 you.belonging+4
+en {me} and {you} have a plan for the weekend: {plan}.
+es {me} y {you} tienen un plan para el fin de semana: {plan}.
+ca {me} i {you} tenen un pla per al cap de setmana: {plan}.
+way
+en {me} asks {you} for the address, and writes it on {me:his|her} hand.
+es {me} le pide la dirección a {you}, y se la apunta en la mano.
+ca {me} demana l'adreça a {you}, i se l'apunta a la mà.
+way rel.closeness>60
+en {me} and {you} don't even need to say where: the same place as always.
+es {me} y {you} no necesitan ni decir dónde: en el sitio de siempre.
+ca {me} i {you} no necessiten ni dir on: al lloc de sempre.
+way
+en {me} and {you} agree on a time and a corner. It is the first time they have met outside school.
+es {me} y {you} quedan a una hora y en una esquina. Es la primera vez que se ven fuera del instituto.
+ca {me} i {you} queden a una hora i en una cantonada. És la primera vegada que es veuen fora de l'institut.
+way
+en {me} and {you} agree to meet, and agree on what to say at home.
+es {me} y {you} quedan, y quedan también en qué decir en casa.
+ca {me} i {you} queden, i queden també en què dir a casa.
+way
+en {me} asks {you} what {you:he|she} is doing on Saturday, looking at the ground.
+es {me} le pregunta a {you} qué hace el sábado, mirando al suelo.
+ca {me} pregunta a {you} què fa dissabte, mirant a terra.
+act walks_together
+in street
+to pupil
+rest 6h
+want 8+0.3*rel.closeness : friendship
+do rel.closeness+2 back.closeness+2 rel.known+4 back.known+4 me.mood+2
+en {me} and {you} walk part of the way together.
+es {me} y {you} hacen juntos parte del camino.
+ca {me} i {you} fan junts part del camí.
+
+act home_homework
+w 0
+in home
+rest 20h
+want 0.6*(me.homework-20) : habit
+want 0.15*(me.quiet-50) : no_place
+want 0.2*(me.energy-40) : try_hard
+want 8*me.aim_marks+5*me.aim_family : try_hard
+do me.homework+0.3 me.energy-6 me.stress-3
+flag me did_homework 20h
+act home_noplace
+tags no_homework
+w 1
+in home
+rest 3d
+if me.quiet<35
+want 16+0.3*(35-me.quiet) : no_place
+do me.stress+4 me.homework-0.4
+en {me} tries to do the homework in the kitchen, with everyone around, and gives up.
+es {me} intenta hacer los deberes en la cocina, con todos alrededor, y lo deja.
+ca {me} intenta fer els deures a la cuina, amb tothom al voltant, i ho deixa.
+act home_duties
+tags duty
+w 1
+in home
+rest 2d
+if me.duties>45
+want 0.4*(me.duties-30) : duties_home
+do me.energy-14 me.homework-0.2 me.selfcontrol+0.1
+en {me} looks after things at home until late.
+es {me} se ocupa de la casa hasta tarde.
+ca {me} s'ocupa de casa fins tard.
+act home_late
+w 1
+in home
+rest 20h
+want 0.3*(me.phone-30)+6*me.likes_games+6*me.likes_series : habit
+want 0.2*me.stress-4 : nervous
+do me.energy-16 me.phone+0.4
+en {me} takes the phone to bed again, and will sleep too little.
+es {me} se lleva otra vez el móvil a la cama, y dormirá poco.
+ca {me} s'emporta un altre cop el mòbil al llit, i dormirà poc.
+act home_message
+talk 50
+w 1
+in home
+to friend
+rest 20h
+want 6+0.25*rel.closeness : friendship
+do rel.closeness+2 back.closeness+2 rel.known+3 back.known+3
+en {me} and {you} send each other messages all evening.
+es {me} y {you} se escriben toda la tarde.
+ca {me} i {you} s'escriuen tota la tarda.
+act home_hobby
+w 0.5
+in home
+rest 20h
+want 18 : fun
+do me.stress-8 me.mood+4
+en {me} spends the evening on what {me:he|she} likes most.
+es {me} pasa la tarde con lo que más le gusta.
+ca {me} passa la tarda amb el que més li agrada.
+act home_talks
+tags home_talk
+w 2
+in home
+rest 6d
+because self.worry
+want 0.3*self.worry : worry
+do me.stress-12 me.mood+6
+thread close worry self
+en {me} ends up telling them at home what is wrong, and it helps.
+es {me} acaba contando en casa lo que le pasa, y le ayuda.
+ca {me} acaba explicant a casa què li passa, i l'ajuda.
+way
+en {me} tells it at home while washing the dishes, without looking at anyone.
+es {me} lo cuenta en casa mientras friega los platos, sin mirar a nadie.
+ca {me} ho explica a casa mentre renta els plats, sense mirar ningú.
+way me.stress>60
+en {me} tells it at home at last, late at night, from the kitchen door.
+es {me} por fin lo cuenta en casa, de noche, desde la puerta de la cocina.
+ca {me} per fi ho explica a casa, de nit, des de la porta de la cuina.
+way
+en They ask {me} at home how it went, and today {me:he|she} doesn't say "fine".
+es En casa le preguntan a {me} qué tal, y hoy no contesta «bien».
+ca A casa pregunten a {me} com ha anat, i avui no contesta «bé».
+way
+en {me} tells it while washing up, with {me:his|her} back turned. It is easier like that.
+es {me} lo cuenta fregando los platos, de espaldas. Así es más fácil.
+ca {me} ho explica rentant els plats, d'esquena. Així és més fàcil.
+way
+en In the car, with nobody looking at anybody, {me} says it.
+es En el coche, sin que nadie mire a nadie, {me} lo dice.
+ca Al cotxe, sense que ningú miri ningú, {me} ho diu.
+act comes
+w 0
+in morning
+want 26 : habit
+act comes_late
+tags late
+w 1.5
+in morning
+rest 1d
+want 0.4*(68-me.punctual)+7 : habit
+want 0.12*(me.journey-40) : chance
+want 0.3*(40-me.energy) : tired
+want 0.15*(me.duties-40) : duties_home
+flag me arrives_late 6h
+do me.punctual-0.4 me.stress+2
+en {me} arrives when the lesson has already started.
+es {me} llega con la clase empezada.
+ca {me} arriba amb la classe començada.
+act stays_ill
+tags absent
+w 1.5
+in morning
+rest 12d
+want 3 : chance
+flag me absent 9h
+flag me ill 30h
+do me.energy-10
+en {me} stays at home with a temperature.
+es {me} se queda en casa con fiebre.
+ca {me} es queda a casa amb febre.
+way
+en {me} has a temperature today and stays in bed.
+es {me} tiene fiebre hoy y se queda en la cama.
+ca {me} té febre avui i es queda al llit.
+act stays_helping
+tags absent duty
+w 2
+in morning
+rest 9d
+if me.duties>58
+want 0.35*(me.duties-40)+7 : duties_home
+flag me absent 9h
+do me.energy-6
+en {me} misses school: somebody at home has a fever and can't be left alone.
+es {me} falta al instituto: en casa hay alguien con fiebre que no se puede quedar a solas.
+ca {me} falta a l'institut: a casa hi ha algú amb febre que no es pot quedar a soles.
+way me.small_brother>0
+en {me} misses school to look after a little brother with a fever.
+es {me} falta al instituto para cuidar de su hermano pequeño, que tiene fiebre.
+ca {me} falta a l'institut per cuidar el germà petit, que té febre.
+way
+en {me} doesn't come: somebody has to go with {me:his|her} grandmother to the hospital and understand what they say.
+es {me} no viene: alguien tiene que acompañar a su abuela al hospital y entender lo que le dicen.
+ca {me} no ve: algú ha d'acompanyar la seva àvia a l'hospital i entendre el que li diuen.
+way
+en {me} stays at home to wait for the man from the boiler. There is nobody else.
+es {me} se queda en casa esperando al técnico de la caldera. No hay nadie más.
+ca {me} es queda a casa esperant el tècnic de la caldera. No hi ha ningú més.
+way
+en {me} goes to help at the market stall: today there is one pair of hands missing.
+es {me} va a ayudar al puesto del mercado: hoy faltan un par de manos.
+ca {me} va a ajudar a la parada del mercat: avui falten un parell de mans.
+way
+en {me} doesn't come to school: {errand}.
+es {me} no viene al instituto: {errand}.
+ca {me} no ve a l'institut: {errand}.
+act stays_in_bed
+tags absent
+w 2
+in morning
+rest 6d
+want 0.3*(48-me.homework)+3 : give_up
+want 0.35*(50-me.attends) : habit
+want 0.3*(45-me.belonging) : lonely
+want 0.3*(72-me.energy) : tired
+want 0.2*(me.stress-45) : nervous
+flag me absent 9h
+do me.homework-0.8 me.punctual-0.8 me.attends-1
+en {me} turns off the alarm and stays in bed.
+es {me} apaga el despertador y se queda en la cama.
+ca {me} apaga el despertador i es queda al llit.
+act doesnt_come
+tags absent truancy
+w 4
+in morning
+rest 3d
+because self.exclusion
+want 0.5*self.exclusion : exclusion
+want 0.25*(me.stress-55) : nervous
+want 0.3*(40-me.belonging) : lonely
+flag me absent 9h
+do me.stress-5 me.belonging-3
+en {me} leaves home on time, but doesn't come to school.
+es {me} sale de casa a su hora, pero no llega al instituto.
+ca {me} surt de casa a l'hora, però no arriba a l'institut.
+act skips_day
+tags absent
+w 1.5
+in morning
+rest 20h
+if me.attends<56
+want 0.55*(57-me.attends) : habit
+want 0.8*(34-me.attends) : habit
+want 3*me.truants : friendship
+want 0.12*(me.stress-45) : nervous
+want 0.12*(45-me.belonging) : lonely
+flag me absent 9h
+do me.homework-0.3
+en {me} doesn't come today. Nobody has called.
+es {me} no viene hoy. No ha llamado nadie.
+ca {me} no ve avui. No ha trucat ningú.
+way me.stress>55
+en {me} gets as far as the corner of the school, and turns round.
+es {me} llega hasta la esquina del instituto, y da media vuelta.
+ca {me} arriba fins a la cantonada de l'institut, i fa mitja volta.
+way me.quiet<40
+en {me} isn't in class today. Somebody has seen {me:him|her} on a bench, with the bag.
+es {me} no está hoy en clase. Alguien {me:lo|la} ha visto en un banco, con la mochila.
+ca {me} avui no és a classe. Algú {me:l'ha vist|l'ha vista} en un banc, amb la motxilla.
+way
+en {me}'s chair is empty again.
+es La silla de {me} vuelve a estar vacía.
+ca La cadira de {me} torna a estar buida.

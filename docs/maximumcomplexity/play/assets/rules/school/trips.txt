@@ -1,0 +1,165 @@
+
+
+act t_leaves
+tags outside away_together outing
+w 5
+in milestone
+at entrance
+do all.mood+10 all.belonging+6 all.stress-8 all.energy-6
+en The group leaves for some days: {visit}. At the coach door there are hugs from families, and {me} counting heads.
+es El grupo se va unos días: {visit}. En la puerta del autocar hay abrazos de las familias, y {me} cuenta cabezas.
+ca El grup se'n va uns quants dies: {visit}. A la porta de l'autocar hi ha abraçades de les famílies, i {me} compta caps.
+act t_refused
+tags outside
+w 4
+in milestone
+at school
+do all.mood-6
+en The teachers won't organise any stay away from home this year: nobody has made clear who would answer if something went wrong. It is said in the tutor's hour, and {me} takes the complaints.
+es Este curso el profesorado no organizará ninguna salida de varios días: nadie ha dejado claro quién respondería si pasara algo. Se dice en tutoría, y {me} recibe las quejas.
+ca Aquest curs el professorat no organitzarà cap sortida de més d'un dia: ningú no ha deixat clar qui en respondria si passés res. Es diu a tutoria, i {me} rep les queixes.
+act night_talk
+tags chat
+w 2
+in night
+to pupil
+rest 2h
+want 14+0.15*rel.closeness : habit
+do rel.closeness+6 back.closeness+6 rel.known+12 back.known+12 me.mood+4 you.mood+4
+en With the light off, {me} and {you} talk from bunk to bunk about {topic}.
+es Con la luz apagada, {me} y {you} hablan de litera a litera sobre {topic}.
+ca Amb el llum apagat, {me} i {you} parlen de llitera a llitera sobre {topic}.
+way
+en "Are you asleep?", asks {me}. "Yes", says {you}. They talk about {topic} until two.
+es «¿Duermes?», pregunta {me}. «Sí», dice {you}. Hablan sobre {topic} hasta las dos.
+ca «Dorms?», pregunta {me}. «Sí», diu {you}. Parlen sobre {topic} fins a les dues.
+way
+en {me} and {you} get into the same laughing fit without anybody having said anything.
+es A {me} y a {you} les da un ataque de risa sin que nadie haya dicho nada.
+ca A {me} i a {you} els agafa un atac de riure sense que ningú hagi dit res.
+way
+en {me} asks {you} whether {you:he|she} thinks they will still know each other in ten years.
+es {me} le pregunta a {you} si cree que dentro de diez años aún se conocerán.
+ca {me} pregunta a {you} si creu que d'aquí a deu anys encara es coneixeran.
+way
+en {me} lends {you} a jumper to use as a pillow. It is never given back.
+es {me} le presta a {you} un jersey para que le haga de almohada. No se lo devuelve nunca.
+ca {me} deixa a {you} un jersei perquè li faci de coixí. No l'hi torna mai.
+way
+en {me} and {you} count the snores from the next room, and give them marks.
+es {me} y {you} cuentan los ronquidos de la habitación de al lado, y les ponen nota.
+ca {me} i {you} compten els roncs de l'habitació del costat, i els posen nota.
+act night_homesick
+tags distress
+w 2.5
+in night
+rest 1d
+want 0.25*(me.sensitivity-45)+0.2*(55-me.belonging) : lonely
+do me.mood-4 me.stress+5
+en {me} has never slept away from home, and looks at the ceiling.
+es {me} no ha dormido nunca fuera de casa, y mira al techo.
+ca {me} no ha dormit mai fora de casa, i mira el sostre.
+act night_torch
+tags support kindness
+w 3
+in night
+to pupil
+rest 1d
+if you.mood<50
+want 0.3*(me.empathy-42) : kind
+do you.mood+8 you.stress-8 back.closeness+10 back.trust+8 rel.closeness+6 rel.known+10
+en {me} lends {you} a torch, "in case you need to go out". {you} sleeps with it on.
+es {me} le deja a {you} una linterna, «por si tienes que salir». {you} duerme con ella encendida.
+ca {me} deixa a {you} una llanterna, «per si has de sortir». {you} dorm amb la llanterna encesa.
+act night_story
+tags laugh
+w 2
+in night
+rest 1d
+want 0.2*(me.sociability-45) : habit
+do all.mood+4 me.belonging+3
+en {me} tells the story of the house's ghost. By the end nobody wants to go to the toilet alone.
+es {me} cuenta la historia del fantasma de la casa. Al acabar, nadie quiere ir solo al lavabo.
+ca {me} explica la història del fantasma de la casa. En acabar, ningú no vol anar sol al lavabo.
+act night_other_room
+tags trouble
+w 2.5
+in night
+rest 1d
+want 0.2*(52-me.selfcontrol)+0.1*(me.energy-40) : bored_out
+do me.mood+6 me.energy-8 me.belonging+2
+en {me} gets out of bed at midnight and goes to knock on every door.
+es {me} se levanta a medianoche y va llamando a todas las puertas.
+ca {me} es lleva a mitjanit i va trucant a totes les portes.
+act night_round
+tags care
+w 2
+in night
+by teacher
+to pupil
+rest 2h
+want 20 : job
+do me.energy-8 you.stress-3 back.trust+4 rel.known+6
+en On the last round {me} finds {you} awake, and sits for a while on the stairs with {you:him|her}.
+es En la última ronda {me} encuentra a {you} sin dormir, y se sienta un rato en la escalera a hacerle compañía.
+ca A l'última ronda {me} troba {you} {you:despert|desperta}, i s'asseu una estona a l'escala a fer-li companyia.
+act night_window
+w 1.5
+in night
+rest 1d
+apart 1d
+want 13+0.15*(me.sensitivity-45) : calm
+do me.stress-8 me.mood+4
+en {me} opens the window. There is no noise at all, and it takes a while to get used to it.
+es {me} abre la ventana. No hay ningún ruido, y le cuesta un rato acostumbrarse.
+ca {me} obre la finestra. No hi ha gens de soroll, i li costa una estona acostumar-s'hi.
+way
+en {me} sees more stars than ever, and wakes up the rest so that they can see them.
+es {me} ve más estrellas que nunca, y despierta a los demás para que las vean.
+ca {me} veu més estrelles que mai, i desperta els altres perquè les vegin.
+act night_secret
+tags confide
+w 3
+in night
+rest 1d
+apart 1d
+to pupil
+if rel.trust>45&!sit.adult
+want 6+0.2*(rel.trust-50)+0.1*rel.closeness : friendship
+do rel.trust+8 back.trust+8 rel.closeness+8 back.closeness+8 me.stress-8
+en In the dark it is easier. {me} tells {you} something {me:he|she} has never told.
+es A oscuras es más fácil. {me} le cuenta a {you} algo que no ha contado nunca.
+ca A les fosques és més fàcil. {me} explica a {you} una cosa que no ha explicat mai.
+act night_snack
+tags invited
+w 1.5
+in night
+rest 1d
+apart 1d
+to pupil
+want 13+0.1*(me.sociability-45) : fun
+do rel.closeness+4 back.closeness+4 all.mood+3
+en {me} takes a whole bag of sweets out of a sock. {you} gets the first one.
+es {me} saca de un calcetín una bolsa entera de chuches. La primera es para {you}.
+ca {me} treu d'un mitjó una bossa sencera de llaminadures. La primera és per a {you}.
+act night_call
+w 2
+in night
+rest 1d
+apart 1d
+want 8+0.2*(me.sensitivity-45)+0.1*(me.duties-50) : worry
+do me.stress-5 me.mood+2
+en {me} rings home from the stairs, "just to see if you're all right".
+es {me} llama a casa desde la escalera, «solo por si estáis bien».
+ca {me} truca a casa des de l'escala, «només per si esteu bé».
+act night_couple
+w 2
+in night
+rest 1d
+apart 1d
+if self.taken>0
+want 16 : in_love
+do me.energy-6 me.mood+5
+en {me} writes messages under the blanket until the battery dies.
+es {me} manda mensajes bajo la manta hasta que se acaba la batería.
+ca {me} envia missatges sota la manta fins que s'acaba la bateria.

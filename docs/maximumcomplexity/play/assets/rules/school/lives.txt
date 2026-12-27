@@ -1,0 +1,743 @@
+
+
+plot mother_ill
+weight 1.2
+en The other timetable
+es El otro horario
+ca L'altre horari
+cast a teacher : 0.2*me.workload
+cast b tutor
+beat news p_mi_news 1-5 > nights
+beat nights p_mi_nights 5-12 > sleeps
+beat sleeps p_mi_asleep 6-14 > covered alone
+beat covered p_mi_covered 3-8 odds 0.55 > better gone
+beat alone p_mi_alone 5-10 > better gone
+beat better p_mi_better 15-30 odds 0.5
+beat gone p_mi_gone 15-30
+act p_mi_news
+tags plot staff_low
+w 3
+in milestone
+at staffroom
+do me.stress+20 me.mood-14
+en {me}'s mother has had a stroke. {me} asks for the first hour off and is back for the third.
+es A la madre de {me} le ha dado un ictus. {me} pide la primera hora y a la tercera ya ha vuelto.
+ca La mare de {me} ha tingut un ictus. {me} demana la primera hora i a la tercera ja ha tornat.
+act p_mi_nights
+tags plot staff_low
+w 2.5
+in milestone
+at home
+do me.energy-25 me.stress+14 me.workload+10
+en {me} prepares tomorrow's lessons in a hospital armchair, by the light of the phone.
+es {me} prepara las clases de mañana en un sillón de hospital, con la luz del móvil.
+ca {me} prepara les classes de demà en una butaca d'hospital, amb la llum del mòbil.
+act p_mi_asleep
+tags plot staff_low
+w 3
+in milestone
+at classroom
+do me.energy+6 me.stress+8
+en {me} falls asleep for a minute while they do the exercise. Nobody laughs. Somebody turns the light off.
+es {me} se queda {me:dormido|dormida} un minuto mientras hacen el ejercicio. Nadie se ríe. Alguien apaga la luz.
+ca {me} s'adorm un minut mentre fan l'exercici. Ningú no riu. Algú apaga el llum.
+act p_mi_covered
+tags plot staff_help
+w 3
+in milestone
+at staffroom
+do me.stress-14 me.workload-12 rel.closeness+14 you.workload+8
+en {you} has rearranged the duties so that {me} can leave at one. It isn't written down anywhere.
+es {you} ha cambiado las guardias para que {me} pueda irse a la una. No consta en ningún sitio.
+ca {you} ha canviat les guàrdies perquè {me} pugui marxar a la una. No consta enlloc.
+act p_mi_alone
+tags plot staff_low
+w 3
+in milestone
+at staffroom
+do me.stress+12 me.warmth-4
+en {me} asks for reduced hours. There is a form, and an answer within three months.
+es {me} pide reducción de jornada. Hay un impreso, y contestan en tres meses.
+ca {me} demana reducció de jornada. Hi ha un imprès, i contesten en tres mesos.
+act p_mi_better
+tags plot good_end relieved
+w 3
+in milestone
+at staffroom
+do me.stress-22 me.mood+16 me.energy+14
+en {me}'s mother has said a whole sentence. {me} tells it to everyone at the coffee machine.
+es La madre de {me} ha dicho una frase entera. {me} se lo cuenta a todo el mundo en la máquina de café.
+ca La mare de {me} ha dit una frase sencera. {me} ho explica a tothom a la màquina de cafè.
+act p_mi_gone
+tags plot bad_end
+w 4
+in milestone
+at school
+do me.stress+16 me.mood-22
+hook funeral
+en {me}'s mother has died. The law gives {me:him|her} a few days, and there is an exam to mark.
+es Ha muerto la madre de {me}. La ley da unos días, y queda un examen por corregir.
+ca Ha mort la mare de {me}. La llei dona uns dies, i queda un examen per corregir.
+plot public_exam
+weight 1.2
+en The state exam
+es Las oposiciones
+ca Les oposicions
+cast a teacher : 60-0.3*me.strictness
+cast b teacher : 0.3*me.warmth
+beat signs p_px_signs 1-6 > studies
+beat studies p_px_studies 15-30 > gives_up mixes
+beat mixes p_px_mixes 12-25 > pass fail
+beat pass p_px_pass 30-60 if me.stress<44 odds 0.55
+beat fail p_px_fail 30-60
+beat gives_up s_public_exam_gives_up 8-18 odds 0.35 > mixes
+act p_px_signs
+tags plot
+w 2
+in milestone
+at staffroom
+do me.stress+6 me.workload+6
+en {me} has been a temporary teacher for eight years, and signs up for the state exam once more.
+es {me} lleva ocho años cubriendo plazas, y se apunta otra vez a las oposiciones.
+ca {me} fa vuit anys que cobreix places, i s'apunta una altra vegada a les oposicions.
+act p_px_studies
+tags plot staff_low
+w 2
+in milestone
+at home
+do me.energy-14 me.stress+10 me.workload+10
+en {me} studies from ten to one, once the children are asleep.
+es {me} estudia de diez a una, cuando ya duermen sus hijos.
+ca {me} estudia de deu a una, quan els fills ja dormen.
+act p_px_mixes
+tags plot
+w 2.5
+in milestone
+at classroom
+do me.stress+6 me.energy-6
+en {me} explains to the first year, without noticing, a topic from the exam. They copy it all.
+es {me} explica en primero, sin darse cuenta, un tema de las oposiciones. Lo copian todo.
+ca {me} explica a primer, sense adonar-se'n, un tema de les oposicions. Ho copien tot.
+act p_px_pass
+tags plot good_end
+w 3.5
+in milestone
+at staffroom
+do me.stress-24 me.mood+22 me.energy+10
+en {me} has passed. {you} opens a bottle of something without alcohol in the staff room.
+es {me} ha aprobado. {you} abre una botella de algo sin alcohol en la sala de profesores.
+ca {me} ha aprovat. {you} obre una ampolla d'alguna cosa sense alcohol a la sala de professors.
+act p_px_fail
+tags plot bad_end staff_low
+w 3.5
+in milestone
+at staffroom
+do me.stress+10 me.mood-18
+mark me warmth-4
+en {me} is two tenths short. Next year {me:he|she} will be wherever they send {me:him|her}. At eleven there is class.
+es A {me} le han faltado dos décimas. El año que viene estará donde le toque. A las once hay clase.
+ca A {me} li han faltat dues dècimes. L'any que ve serà on li toqui. A les onze hi ha classe.
+act s_public_exam_gives_up
+tags plot
+w 2.5
+in milestone
+at staffroom
+do me.mood-10 me.stress+6 rel.closeness+6
+en {me} throws the notes in the paper bin. {you} takes them out again, puts them in order and leaves them in {me:his|her} pigeonhole.
+es {me} tira los apuntes a la papelera. {you} los saca, los ordena y se los deja en el casillero.
+ca {me} llença els apunts a la paperera. {you} els treu, els ordena i els hi deixa a la casella.
+plot separation
+weight 1
+en The spare room
+es La habitación de los invitados
+ca L'habitació dels convidats
+cast a teacher : 0.2*me.stress
+cast b concierge
+cast c pupil : 0.3*me.empathy
+beat short p_se_short 1-6 > early
+beat early p_se_early 4-10 > unfair notes
+beat unfair p_se_unfair 4-12 if me.stress>40 odds 0.65 > sorry carries
+beat notes p_se_notes 4-12 > flat court_day
+beat sorry p_se_sorry 2-6 odds 0.7 > flat court_day
+beat flat p_se_flat 15-35 odds 0.6
+beat carries s_separation_carries 5-12 > flat court_day
+beat court_day s_separation_court_day 15-35
+act p_se_short
+tags plot staff_low
+w 2
+in milestone
+at classroom
+do me.stress+16 me.mood-14
+en {me} no longer wears the ring, and has been answering in one word all week.
+es {me} ya no lleva el anillo, y toda la semana ha contestado con una palabra.
+ca {me} ja no porta l'anell, i tota la setmana ha contestat amb una paraula.
+act p_se_early
+tags plot
+w 2
+in milestone
+at lodge
+do me.stress-3 rel.closeness+8
+en {me} arrives at seven, before anyone. {you} makes two coffees and doesn't ask.
+es {me} llega a las siete, antes que nadie. {you} hace dos cafés y no pregunta.
+ca {me} arriba a les set, abans que ningú. {you} fa dos cafès i no pregunta.
+act p_se_unfair
+tags plot outburst
+w 3.5
+in milestone
+at classroom
+do x.mood-10 x.stress+12 me.stress+4
+thread open worry self 20
+en {me} takes it out on {x} over a forgotten book. It wasn't about the book.
+es {me} la paga con {x} por un libro olvidado. No era por el libro.
+ca {me} la paga amb {x} per un llibre oblidat. No era pel llibre.
+act p_se_notes
+tags plot kindness
+w 2.5
+in milestone
+at classroom
+do me.mood+8 me.stress-5
+en {x} leaves a sweet on {me}'s desk, and denies it.
+es {x} deja un caramelo en la mesa de {me}, y lo niega.
+ca {x} deixa un caramel a la taula de {me}, i ho nega.
+act p_se_sorry
+tags plot apology
+w 3
+in milestone
+at corridor
+do me.stress-8 x.mood+8 x.stress-8 x.confidence+1.5
+en {me} waits for {x} at the end of the lesson: "What I said to you wasn't fair".
+es {me} espera a {x} al acabar la clase: «Lo que te dije no era justo».
+ca {me} espera {x} en acabar la classe: «El que et vaig dir no era just».
+act p_se_flat
+tags plot mixed_end
+w 2.5
+in milestone
+at lodge
+do me.stress-14 me.mood+10
+en {me} asks {you} if anyone knows of a small flat. {me:He|She} says it almost laughing.
+es {me} le pregunta a {you} si alguien sabe de un piso pequeño. Lo dice casi riendo.
+ca {me} pregunta a {you} si algú sap d'un pis petit. Ho diu gairebé rient.
+act s_separation_carries
+tags plot
+w 2.5
+in milestone
+at staffroom
+do me.stress+8 me.mood-6
+en {me} corrects the same exam twice, and gives it two different marks.
+es {me} corrige dos veces el mismo examen, y le pone dos notas distintas.
+ca {me} corregeix dues vegades el mateix examen, i hi posa dues notes diferents.
+act s_separation_court_day
+tags plot bad_end
+w 3.5
+in milestone
+at staffroom
+do me.mood-12 me.stress+8
+en The judge has decided: every other weekend. {me} has twenty days to appeal, and doesn't know whether to do it.
+es La sentencia ha salido: un fin de semana de cada dos. {me} tiene veinte días para recurrir, y no sabe si hacerlo.
+ca La sentència ha sortit: un cap de setmana de cada dos. {me} té vint dies per recórrer, i no sap si fer-ho.
+plot far_away
+weight 1
+en Seventy-eight kilometres
+es Setenta y ocho kilómetros
+ca Setanta-vuit quilòmetres
+cast a teacher : 0.2*me.workload
+cast b tutor
+beat trains p_fa_trains 1-6 > late
+beat late p_fa_late 5-14 > shares sleeps
+beat shares p_fa_shares 6-15 odds 0.45 > asks
+beat sleeps p_fa_sofa 6-15 > asks
+beat asks p_fa_asks 20-40 > given refused
+beat given p_fa_given 15-30 odds 0.35
+beat refused p_fa_refused 15-30
+act p_fa_trains
+tags plot staff_low
+w 2
+in milestone
+at staffroom
+do me.energy-14 me.stress+9
+en {me} lives seventy-eight kilometres away. {me:He|She} gets up at five, and knows every guard on the train.
+es {me} vive a setenta y ocho kilómetros. Se levanta a las cinco, y conoce a todos los revisores del tren.
+ca {me} viu a setanta-vuit quilòmetres. Es lleva a les cinc, i coneix tots els revisors del tren.
+act p_fa_late
+tags plot
+w 2
+in milestone
+at entrance
+do me.stress+12
+en The trains have stopped again. {me} arrives at twenty past nine, and the class has been with somebody else.
+es Los trenes han vuelto a pararse. {me} llega a las nueve y veinte, y la clase la ha tenido otra persona.
+ca Els trens s'han tornat a aturar. {me} arriba a les nou i vint, i la classe l'ha tinguda algú altre.
+act p_fa_shares
+tags plot staff_help
+w 2.5
+in milestone
+at staffroom
+do me.stress-10 me.energy+8 rel.closeness+12 back.closeness+8
+en {you} and {me} have found out that they live twelve minutes apart. From tomorrow, one car.
+es {you} y {me} han descubierto que viven a doce minutos. Desde mañana, un solo coche.
+ca {you} i {me} han descobert que viuen a dotze minuts. Des de demà, un sol cotxe.
+act p_fa_sofa
+tags plot staff_low
+w 2.5
+in milestone
+at home
+do me.energy+4 me.mood-8
+en {me} spends two nights a week on a friend's sofa so as not to go home and back.
+es {me} duerme dos noches por semana en el sofá de una amistad para no ir y volver.
+ca {me} dorm dues nits per setmana al sofà d'una amistat per no anar i tornar.
+act p_fa_asks
+tags plot
+w 2
+in milestone
+at staffroom
+do me.stress+4
+en {me} asks for a transfer closer to home. {me:He|She} hasn't told the group.
+es {me} pide el traslado cerca de casa. No se lo ha dicho al grupo.
+ca {me} demana el trasllat a prop de casa. No ho ha dit al grup.
+act p_fa_given
+tags plot goodbye_staff mixed_end
+w 3
+in milestone
+at classroom
+do me.mood+12 me.stress-12 all.mood-2
+en {me} has got the transfer, and will go in July. The group finds out from the list on the internet.
+es {me} ha conseguido el traslado, y se irá en julio. El grupo se entera por la lista de internet.
+ca {me} ha aconseguit el trasllat, i marxarà al juliol. El grup se n'assabenta per la llista d'internet.
+act p_fa_refused
+tags plot bad_end staff_low
+w 3
+in milestone
+at staffroom
+do me.stress+8 me.mood-12
+en The transfer has been refused. {me} works out how many hours of train it comes to in a year, and stops halfway.
+es Le han denegado el traslado a {me}. Calcula cuántas horas de tren son al año, y lo deja a medias.
+ca Han denegat el trasllat a {me}. Calcula quantes hores de tren són a l'any, i ho deixa a mig fer.
+plot expecting
+not substitute burnout
+weight 1.2
+en Room for one more
+es Uno más
+ca Un més
+cast a teacher : 80*me.female-1.2*me.age+20
+cast b tutor
+cast c pupil : 0.3*me.curiosity
+beat guess p_ex_guess 1-8 > told
+beat told p_ex_told 6-15 > rest names
+beat names p_ex_names 20-35 > leaves
+beat leaves p_ex_leaves 20-35 > nobody somebody
+beat nobody p_ex_nobody 5-9 odds 0.55
+beat rest s_expecting_rest 8-20 odds 0.35 > leaves
+beat somebody s_expecting_somebody 3-8
+act p_ex_guess
+tags plot
+w 2
+in milestone
+at classroom
+do me.energy-8
+en {x} is the first to notice that {me} no longer drinks coffee and sits down more than before.
+es {x} es la primera persona en notar que {me} ya no toma café y se sienta más que antes.
+ca {x} és la primera persona a notar que {me} ja no pren cafè i seu més que abans.
+act p_ex_told
+tags plot
+w 3
+in milestone
+at classroom
+do me.mood+12 all.mood+4
+en {me} tells the group that {me:he|she} is expecting a baby. There is an ovation.
+es {me} le cuenta al grupo que espera una criatura. Hay una ovación.
+ca {me} explica al grup que espera una criatura. Hi ha una ovació.
+act p_ex_names
+tags plot
+w 2
+in milestone
+at classroom
+do all.belonging+3 me.mood+6
+en There is a list of names on the board. {me} crosses out the names of footballers.
+es Hay una lista de nombres en la pizarra. {me} tacha los de futbolistas.
+ca Hi ha una llista de noms a la pissarra. {me} ratlla els de futbolistes.
+act p_ex_leaves
+tags plot
+w 3
+in milestone
+at classroom
+do all.mood-3
+hook long_leave
+en It is {me}'s last day before the birth. {x} asks who will come. Nobody knows.
+es Es el último día de {me} antes del parto. {x} pregunta quién vendrá. Nadie lo sabe.
+ca És l'últim dia de {me} abans del part. {x} pregunta qui vindrà. Ningú no ho sap.
+act p_ex_nobody
+tags plot mixed_end reversed
+w 3
+in milestone
+at classroom
+do me.workload+8 all.mood+2
+en Nobody has come for {you}'s post yet. {me} shows the group a photograph: three kilos two hundred.
+es La plaza de {you} sigue sin cubrirse. {me} enseña al grupo una foto: tres kilos doscientos.
+ca La plaça de {you} continua sense cobrir. {me} ensenya al grup una foto: tres quilos dos-cents.
+
+
+act s_expecting_rest
+tags plot staff_low
+w 3
+in milestone
+at staffroom
+do me.stress+10 you.workload+5
+en The doctor tells {me} to rest. {me} asks {you} if correcting on the sofa counts as rest.
+es El médico le manda reposo a {me}, que le pregunta a {you} si corregir en el sofá cuenta como reposo.
+ca El metge mana repòs a {me}, que pregunta a {you} si corregir al sofà compta com a repòs.
+act s_expecting_somebody
+tags plot good_end reversed
+w 3
+in milestone
+at classroom
+do all.mood+5 all.belonging+3 me.mood+6
+en Somebody did come for {you}'s post, on the first day, and has read the notes. In the afternoon a photograph arrives, and {me} projects it: three kilos two hundred.
+es Para la plaza de {you} sí que ha venido alguien, desde el primer día. Llega una fotografía, y {me} la proyecta en la pizarra: tres kilos doscientos.
+ca Per a la plaça de {you} sí que ha vingut algú, des del primer dia. Arriba una fotografia, i {me} la projecta a la pissarra: tres quilos dos-cents.
+plot match_bets
+weight 1
+en Double or nothing
+es Doble o nada
+ca Doble o res
+cast a pupil : 50-0.5*me.selfcontrol
+cast b friend
+cast c educator
+start wins loses
+beat wins p_bt_wins 1-5 odds 0.6 > owes
+beat owes p_bt_owes 8-20 > sells tells
+beat tells p_bt_tells 3-8 if me.askhelp>50 odds 0.6 > stops
+beat sells p_bt_sells 4-10 > found
+beat found p_bt_found 5-12 > stops goes
+beat stops p_bt_stops 10-25 odds 0.5
+beat goes p_bt_goes 15-30 > hotline
+beat loses s_match_bets_loses 1-5 > owes
+beat hotline s_match_bets_hotline 15-30 odds 0.5
+act p_bt_wins
+tags plot
+w 2
+in milestone
+at entrance
+do me.mood+10
+en {me} wins eleven euros betting on a match, with a cousin's account.
+es {me} gana once euros apostando en un partido, con la cuenta de un primo.
+ca {me} guanya onze euros apostant en un partit, amb el compte d'un cosí.
+act p_bt_owes
+tags plot
+w 2.5
+in milestone
+at benches
+do me.stress+16 me.mood-8 rel.trust-4
+en {me} now owes sixty, and asks {you} for twenty "until Monday".
+es {me} ya debe sesenta, y le pide veinte a {you} «hasta el lunes».
+ca {me} ja en deu seixanta, i en demana vint a {you} «fins dilluns».
+act p_bt_tells
+tags plot asked_for_help
+w 3
+in milestone
+at talkroom
+do me.stress-14 me.askhelp+2
+en {me} gives {x} the phone, unlocked: "Take it off me".
+es {me} le da a {x} el móvil desbloqueado: «Quítamelo tú».
+ca {me} dona a {x} el mòbil desbloquejat: «Treu-m'ho tu».
+act p_bt_sells
+tags plot secret_kept
+w 3
+in milestone
+at entrance
+do me.stress+10 me.mood-8
+en {me} has sold the calculator the school had lent {me:him|her}, and says it was stolen.
+es {me} ha vendido la calculadora que le había dejado el centro, y dice que se la han robado.
+ca {me} ha venut la calculadora que li havia deixat el centre, i diu que l'hi han robada.
+act p_bt_found
+tags plot home_row
+w 3
+in milestone
+at home
+do me.stress+12 me.mood-12
+en At {me}'s home the electricity money is missing. Nobody shouts, and that is worse.
+es En casa de {me} falta el dinero de la luz. Nadie grita, y es peor.
+ca A casa de {me} falten els diners de la llum. Ningú no crida, i és pitjor.
+act p_bt_stops
+tags plot mixed_end
+w 3
+in milestone
+at talkroom
+do me.stress-12 me.mood+6
+en {me} hasn't bet for three weeks. {me:He|She} pays {you} back two euros every Friday.
+es {me} lleva tres semanas sin apostar. Le devuelve a {you} dos euros cada viernes.
+ca {me} fa tres setmanes que no aposta. Torna a {you} dos euros cada divendres.
+act p_bt_goes
+tags plot bad_end let_down
+w 3.5
+in milestone
+at entrance
+do me.stress+10 me.belonging-10 back.trust-24 back.closeness-18
+mark me attends-8 homework-6
+en {me} has another account. {you} no longer lends, and no longer waits for {me:him|her} either.
+es {me} tiene otra cuenta. {you} ya no le presta, y tampoco {me:lo|la} espera.
+ca {me} té un altre compte. {you} ja no li deixa diners, i tampoc no l'espera.
+act s_match_bets_loses
+tags plot
+w 2.5
+in milestone
+at benches
+do me.stress+8 me.mood-6
+en {me} has lost the twelve euros of the school outing on a corner in the ninety-third minute. "Tomorrow I'll win it back."
+es {me} ha perdido los doce euros de la salida por un córner en el minuto noventa y tres. «Mañana los recupero.»
+ca {me} ha perdut els dotze euros de la sortida per un córner al minut noranta-tres. «Demà els recupero.»
+act s_match_bets_hotline
+tags plot mixed_end asked_for_help
+w 3
+in milestone
+at talkroom
+do me.stress-10 me.askhelp+3 mx.trust+6 me.mood+4
+en {me} has rung the number that {x} had written on a piece of paper months ago. {me:He|She} still had it, inside the phone case.
+es {me} ha llamado al número que {x} le apuntó en un papel hace tiempo. Aún lo tenía, dentro de la funda del móvil.
+ca {me} ha trucat al número que {x} li va apuntar en un paper fa temps. Encara el tenia, dins de la funda del mòbil.
+plot older_friends
+weight 1.1
+en The ones on the wall
+es Los del muro
+ca Els del mur
+cast a pupil : 0.5*me.approval-0.3*me.belonging
+cast b friend
+cast c educator
+beat wait p_ol_wait 1-6 > jacket
+beat jacket p_ol_jacket 5-14 > errand
+beat errand p_ol_errand 5-14 > says police
+beat says p_ol_says 2-8 if me.confidence>45 odds 0.55 > back
+beat police p_ol_police 6-15 > back lost
+beat back p_ol_back 15-30 odds 0.5
+beat lost p_ol_lost 15-30
+act p_ol_wait
+tags plot
+w 2
+in milestone
+at entrance
+do me.belonging-3 me.mood+5
+en Three sixteen-year-olds wait for {me} at the way out. They know {me:his|her} name.
+es Tres de dieciséis años esperan a {me} a la salida. Saben cómo se llama.
+ca Tres de setze anys esperen {me} a la sortida. Saben com es diu.
+act p_ol_jacket
+tags plot
+w 2.5
+in milestone
+at entrance
+do me.mood+4 back.trust-5
+en {me} comes with a jacket that costs what {me:his|her} family spends in a week. "It was lent to me."
+es {me} viene con una chaqueta que cuesta lo que gasta su familia en una semana. «Me la han dejado.»
+ca {me} ve amb una jaqueta que costa el que gasta la seva família en una setmana. «Me l'han deixada.»
+act p_ol_errand
+tags plot secret_kept
+w 3
+in milestone
+at entrance
+do me.stress+18 me.mood-6 back.tension+6
+en They ask {me} to keep a rucksack until tomorrow, without opening it. {you} says no. {me} says yes.
+es Le piden a {me} que guarde una mochila hasta mañana, sin abrirla. {you} dice que no. {me} dice que sí.
+ca Demanen a {me} que guardi una motxilla fins demà, sense obrir-la. {you} diu que no. {me} diu que sí.
+act p_ol_says
+tags plot asked_for_help
+w 4
+in milestone
+at talkroom
+do me.stress-10 me.askhelp+3 me.confidence+2
+en {me} puts the rucksack on {x}'s table: "This isn't mine".
+es {me} pone la mochila en la mesa de {x}: «Esto no es mío».
+ca {me} posa la motxilla a la taula de {x}: «Això no és meu».
+act p_ol_police
+tags plot home_row
+w 4
+in milestone
+at home
+do me.stress+22 me.mood-16
+en Two police officers bring {me} home. {me:He|She} hadn't done anything. {me:He|She} was there.
+es Dos agentes traen a {me} a casa. No había hecho nada. Estaba allí.
+ca Dos agents porten {me} a casa. No havia fet res. Hi era.
+act p_ol_back
+tags plot mixed_end
+w 3
+in milestone
+at benches
+do me.stress-12 me.belonging+8 rel.closeness+10 back.closeness+8
+en {me} goes home by another street, with {you}. They don't talk about it.
+es {me} vuelve a casa por otra calle, con {you}. No hablan de ello.
+ca {me} torna a casa per un altre carrer, amb {you}. No en parlen.
+act p_ol_lost
+tags plot bad_end
+w 4
+in milestone
+at entrance
+do me.belonging-12 back.closeness-22 rel.closeness-18
+mark me attends-14 answerback+8 homework-9
+en {me} no longer comes in at the gate: {me:he|she} waits on the wall, with them. {x} goes out to say hello every day.
+es {me} ya no entra por la puerta: espera en el muro, con ellos. {x} sale a saludar{me:lo|la} cada día.
+ca {me} ja no entra per la porta: s'espera al mur, amb ells. {x} surt a saludar-{me:lo|la} cada dia.
+plot not_eating
+weight 0.9
+en The canteen tray
+es La bandeja
+ca La safata
+cast a pupil : 0.4*me.sensitivity-0.3*me.confidence
+cast b friend
+cast c nurse
+beat trades p_ne_trades 1-5 > cold
+beat cold p_ne_cold 8-18 > friend faints
+beat friend p_ne_friend 4-12 if you.empathy>45 odds 0.6 > nurse
+beat faints p_ne_faints 5-12 > nurse
+beat nurse p_ne_nurse 2-6 > list
+beat list p_ne_list 8-15 > slow worse
+beat slow p_ne_slow 20-45 odds 0.6
+beat worse p_ne_worse 15-30
+act p_ne_trades
+tags plot
+w 2
+in milestone
+at canteen
+do me.energy-5
+en {me} gives away the main course and says that breakfast was enormous.
+es {me} regala el segundo plato y dice que ha desayunado muchísimo.
+ca {me} regala el segon plat i diu que ha esmorzat moltíssim.
+act p_ne_cold
+tags plot
+w 2.5
+in milestone
+at classroom
+do me.energy-14 me.mood-8 me.attention-10
+en {me} is cold in class with a coat on.
+es {me} tiene frío en clase con el abrigo puesto.
+ca {me} té fred a classe amb l'abric posat.
+act p_ne_friend
+tags plot confide kindness
+w 3
+in milestone
+at benches
+do me.stress+5 rel.trust+6
+en {you} tells {me} that {you:he|she} has noticed, and that {you:he|she} is going to tell somebody even if {me:he|she} gets angry.
+es {you} le dice a {me} que se ha dado cuenta, y que lo va a contar aunque se enfade.
+ca {you} diu a {me} que se n'ha adonat, i que ho explicarà encara que s'enfadi.
+act p_ne_faints
+tags plot distress it_shows
+w 4
+in milestone
+at gym
+do me.stress+12 me.energy-15
+en {me} faints in the PE lesson.
+es {me} se desmaya en clase de Educación Física.
+ca {me} es desmaia a classe d'Educació Física.
+act p_ne_nurse
+tags plot support
+w 3
+in milestone
+at talkroom
+do me.stress-8 me.askhelp+2
+en {x} asks {me} how long {me:he|she} has been counting. {me} knows the exact day.
+es {x} le pregunta a {me} desde cuándo cuenta. {me} sabe el día exacto.
+ca {x} pregunta a {me} des de quan compta. {me} sap el dia exacte.
+act p_ne_list
+tags plot referral
+w 2.5
+in milestone
+at home
+do me.stress+4
+en The specialist's first free day is in seven weeks. {me}'s family calls every Monday, in case somebody has cancelled.
+es El primer hueco del especialista es dentro de siete semanas. La familia de {me} llama cada lunes, por si alguien ha anulado.
+ca El primer forat de l'especialista és d'aquí a set setmanes. La família de {me} truca cada dilluns, per si algú ha anul·lat.
+act p_ne_slow
+tags plot mixed_end
+w 3
+in milestone
+at canteen
+do me.mood+8 me.stress-8 me.energy+8
+en {me} eats half of what there is on the tray. {you} talks about something else, on purpose.
+es {me} se come la mitad de lo que hay en la bandeja. {you} habla de otra cosa, a propósito.
+ca {me} es menja la meitat del que hi ha a la safata. {you} parla d'una altra cosa, expressament.
+act p_ne_worse
+tags plot bad_end
+w 4
+in milestone
+at school
+do me.mood-14 me.stress+10
+hook hospital
+en {me} has been admitted to hospital, and it will be some weeks. The hospital has a classroom, and {x} has already spoken with its teacher.
+es Han ingresado a {me}, y serán unas semanas. En el hospital hay un aula, y {x} ya ha hablado con la maestra.
+ca Han ingressat {me}, i seran unes setmanes. A l'hospital hi ha una aula, i {x} ja ha parlat amb la mestra.
+plot best_friends
+weight 1.1
+en Three is a lot
+es Tres son muchos
+ca Tres són molts
+cast a pupil : 0.4*me.sensitivity
+cast b friend
+cast c pupil : 0.4*me.sociability
+beat joins p_th_joins 1-5 > trip_three jokes
+beat jokes p_th_jokes 5-12 > asks counts
+beat asks p_th_asks 3-9 if me.confidence>45 odds 0.6 > three two
+beat counts p_th_counts 5-12 > two
+beat three p_th_three 12-25 if you.empathy>45 odds 0.6
+beat two p_th_two 10-20
+beat trip_three s_best_friends_trip_three 5-12 odds 0.35 > jokes three
+act p_th_joins
+tags plot
+w 2
+in milestone
+at benches
+do yx.closeness+12 yx.known+15
+en {x} sits down with {me} and {you}. "It's only for today."
+es {x} se sienta con {me} y {you}. «Es solo por hoy.»
+ca {x} seu amb {me} i {you}. «És només per avui.»
+act p_th_jokes
+tags plot
+w 2.5
+in milestone
+at benches
+do me.belonging-6 me.mood-6 yx.closeness+8
+en {you} and {x} have a joke that {me} doesn't understand. "You had to be there."
+es {you} y {x} tienen una broma que {me} no entiende. «Tenías que haber estado.»
+ca {you} i {x} tenen una broma que {me} no entén. «Hi havies d'haver estat.»
+act p_th_asks
+tags plot confide
+w 3
+in milestone
+at entrance
+do me.stress-4 rel.trust+4 back.trust+4
+en {me} says it to {you} plainly: "I miss you, and you are right here".
+es {me} se lo dice a {you} sin rodeos: «Te echo de menos, y estás aquí al lado».
+ca {me} ho diu a {you} sense embuts: «Et trobo a faltar, i ets aquí al costat».
+act p_th_counts
+tags plot
+w 2.5
+in milestone
+at home
+do me.mood-9 me.stress+6
+en {me} finds out from the photographs that there was a birthday.
+es {me} se entera por las fotos de que hubo un cumpleaños.
+ca {me} s'assabenta per les fotos que hi va haver un aniversari.
+act p_th_three
+tags plot good_end
+w 3
+in milestone
+at benches
+do me.belonging+10 mx.closeness+14 rel.closeness+8 me.mood+8
+en Now there is a joke that only {me}, {you} and {x} understand.
+es Ahora hay una broma que solo entienden {me}, {you} y {x}.
+ca Ara hi ha una broma que només entenen {me}, {you} i {x}.
+act p_th_two
+tags plot bad_end let_down
+w 3.5
+in milestone
+at benches
+do me.belonging-10 me.mood-10 rel.closeness-26 back.closeness-20
+en {me} walks past {you} and {x}, and all three say hello. That is all there is left.
+es {me} pasa por delante de {you} y {x}, y se saludan. Es todo lo que queda.
+ca {me} passa per davant de {you} i {x}, i se saluden. És tot el que en queda.
+
+act s_best_friends_trip_three
+tags plot
+w 2.5
+in milestone
+at benches
+do me.mood+6 mx.closeness+10
+en The three of them get lost looking for a shop. It takes two hours and it is the best afternoon of the month; {me} admits it late, and in a low voice.
+es {me}, {you} y {x} se pierden buscando una tienda. Son dos horas, y la mejor tarde del mes; {me} lo admite tarde, y en voz baja.
+ca {me}, {you} i {x} es perden buscant una botiga. Són dues hores, i la millor tarda del mes; {me} ho admet tard, i en veu baixa.

@@ -1,0 +1,281 @@
+
+
+act asks_toilet
+tags asks_out
+w 1
+in lesson
+rest 5d
+want 4+0.06*(me.stress-30) : need_out
+want 0.12*(50-me.attention) : bored_out
+want 12*me.vaping : vape_habit
+do me.attention-3
+en {me} asks to go to the toilet.
+es {me} pide ir al lavabo.
+ca {me} demana anar al lavabo.
+act lets_out
+w 1
+seeing actor asks_out
+by teacher
+to pupil
+want 30 : job
+hook to_toilet
+en {me} lets {you} go, and notes down the time.
+es {me} deja salir a {you} y apunta la hora.
+ca {me} deixa sortir {you} i apunta l'hora.
+act says_wait
+w 1
+seeing actor asks_out
+by teacher
+to pupil
+want 12+0.25*(me.strictness-40) : strict
+do you.stress+4 back.tension+2
+en {me} tells {you} to wait for the bell.
+es {me} le dice a {you} que espere al timbre.
+ca {me} diu a {you} que s'esperi al timbre.
+act sends_errand
+tags trusted
+w 1.5
+in lesson
+by teacher
+to pupil
+rest 4d
+if you.conduct<0.4&you.attention>35
+want 0.06*rel.trust+0.03*you.energy-3 : job
+do you.mood+3 you.belonging+1.5 back.trust+2
+hook errand
+en {me} sends {you} for {material}.
+es {me} manda a {you} a buscar {material}.
+ca {me} envia {you} a buscar {material}.
+act errand_chance
+tags trusted second_chance
+w 2.5
+in lesson
+by teacher
+to pupil
+rest 20d
+if you.conduct>0.4&you.energy>50
+want 0.3*(me.warmth-40) : warm
+do you.mood+6 you.energy-8 you.belonging+2 back.trust+6
+hook errand
+en {you} can't keep still any longer, and {me} sends {you:him|her} for {material}. It is an errand, and also a way out.
+es {you} ya no puede estarse quieto en la silla, y {me} {you:lo|la} manda a buscar {material}. Es un recado, y también una salida.
+ca {you} ja no pot estar-se a la cadira, i {me} l'envia a buscar {material}. És un encàrrec, i també una sortida.
+act without_material
+tags unready
+w 1
+in lesson
+rest 4d
+if me.unprepared
+want 13 : at_home_left
+do me.stress+4 me.attention-5
+en {me} opens the bag: what was needed today is at home.
+es {me} abre la mochila: lo que hacía falta hoy está en casa.
+ca {me} obre la motxilla: el que calia avui és a casa.
+act shares_material
+tags kindness helped
+w 1.5
+seeing actor unready
+to pupil
+want 0.2*(me.empathy-30)+0.15*rel.closeness : kind
+do back.closeness+4 rel.closeness+2 you.stress-5
+en {me} moves the table closer, and they share.
+es {me} acerca la mesa, y comparten.
+ca {me} acosta la taula, i comparteixen.
+act notes_material
+tags warned
+w 1
+seeing actor unready
+by teacher
+to pupil
+want 10+0.2*(me.strictness-40) : strict
+do you.stress+4 back.tension+2 you.homework+0.3
+en {me} writes it down: {you}, again without the material.
+es {me} lo apunta: {you}, otra vez sin material.
+ca {me} ho apunta: {you}, una altra vegada sense material.
+act lends_material
+tags helped
+w 1.5
+seeing actor unready
+by teacher
+to pupil
+want 6+0.2*(me.warmth-40) : warm
+do you.stress-4 back.trust+3
+en {me} takes a spare one out of the cupboard and leaves it on {you}'s table without a word.
+es {me} saca uno de repuesto del armario y lo deja en la mesa de {you} sin decir nada.
+ca {me} treu un de recanvi de l'armari i el deixa a la taula de {you} sense dir res.
+act walks_out
+tags trouble walked_out
+w 4
+in lesson
+rest 15d
+if me.selfcontrol<48&me.answerback>45
+want 0.3*(me.stress-62)+0.2*(me.answerback-55)+0.2*(45-me.attention)-6 : cant_stand
+do me.stress-6 all.attention-6 all.stress+1
+hook walks_out
+en {me} stands up in the middle of the lesson and goes out without asking anybody.
+es {me} se levanta en mitad de la clase y se va sin pedir permiso.
+ca {me} s'aixeca a mitja classe i se'n va sense demanar permís.
+act door_open
+w 1.5
+seeing actor walked_out
+by teacher
+to pupil
+want 16 : job
+do me.stress+7 me.workload+3
+en {me} can't leave the other pupils alone. From the door, {me:he|she} calls the lodge: {you} is out.
+es {me} no puede dejar solo al resto de la clase. Desde la puerta llama a conserjería: {you} está fuera.
+ca {me} no pot deixar sola la resta de la classe. Des de la porta truca a consergeria: {you} és fora.
+act door_calls
+tags second_chance
+w 2.5
+seeing actor walked_out
+by teacher
+to pupil
+want 8+0.2*(me.warmth-40) : warm
+do me.stress+4 back.trust+3 you.stress-4
+en {me} goes as far as the door: "Get some air, and come back". {you} doesn't turn round, but has heard it.
+es {me} llega hasta la puerta: «Que te dé el aire, y vuelves». {you} no se gira, pero lo ha oído.
+ca {me} arriba fins a la porta: «Que et toqui l'aire, i tornes». {you} no es gira, però ho ha sentit.
+
+
+act out_hurries
+w 0
+in out
+by pupil
+want 24 : habit
+act out_window
+w 1
+in out
+by pupil
+rest 20d
+want 12 : habit
+do me.stress-5 me.mood+2
+en With nobody in the corridor, {me} stops at a window for a while.
+es Con el pasillo vacío, {me} se queda un rato en una ventana.
+ca Amb el passadís buit, {me} es queda una estona en una finestra.
+act out_phone
+tags trouble
+w 1.5
+in out
+by pupil
+rest 5d
+if day.phones_banned
+want 0.3*(me.phone-42) : habit
+do me.phone+0.3 me.mood+2
+en {me} went out for something else, but looks at the phone first.
+es {me} ha salido a otra cosa, pero primero mira el móvil.
+ca {me} ha sortit a una altra cosa, però primer mira el mòbil.
+act out_lingers
+tags trouble
+w 1.5
+in out
+by pupil
+rest 9d
+if me.attention<40
+want 0.2*(50-me.selfcontrol)+0.1*(me.stress-45) : bored_out
+do me.stress-3
+hook lingers
+en {me} should have been back for some time, and goes all the way along the corridor again.
+es {me} ya tendría que haber vuelto, y vuelve a recorrer todo el pasillo.
+ca {me} ja hauria d'haver tornat, i torna a recórrer tot el passadís.
+act out_meets
+tags chat
+w 1.5
+in out
+by pupil
+to pupil
+rest 1d
+want 10+0.15*rel.closeness+0.1*(me.sociability-50) : habit
+do rel.closeness+3 back.closeness+3 rel.known+5 back.known+5 me.mood+3 you.mood+3
+en {me} and {you} meet outside in the middle of the lesson, and talk in low voices about {topic}.
+es {me} y {you} se encuentran fuera en mitad de la clase, y hablan en voz baja sobre {topic}.
+ca {me} i {you} es troben a fora a mitja classe, i parlen en veu baixa sobre {topic}.
+act out_cries
+tags distress it_shows
+w 3
+in out
+by pupil
+rest 9d
+if me.stress>58&me.mood<46
+want 0.5*(me.stress-46) : nervous
+do me.stress-9 me.mood+2
+en {me} went out so that nobody in class would see {me:him|her} cry.
+es {me} ha salido para que en clase nadie {me:lo|la} viera llorar.
+ca {me} ha sortit perquè a classe ningú no {me:el|la} veiés plorar.
+act out_water
+tags support kindness
+w 2.5
+in out
+by pupil
+to pupil
+rest 6d
+if you.stress>60
+want 0.3*(me.empathy-45)+0.1*rel.closeness : kind
+do you.stress-9 you.mood+6 back.closeness+7 back.trust+6 rel.closeness+4 rel.known+6 back.known+6
+en {me} finds {you} by the taps and stays there, saying nothing, until {you} washes {you:his|her} face.
+es {me} encuentra a {you} junto a los grifos y se queda, sin decir nada, hasta que {you} se lava la cara.
+ca {me} troba {you} al costat de les aixetes i es queda, sense dir res, fins que {you} es renta la cara.
+act out_vapes
+tags trouble vaped
+w 2.5
+in out break
+at toilets
+by pupil
+rest 4d
+if me.vaping
+want 24+0.1*(me.stress-40) : vape_habit
+do me.stress-2 me.energy-3 me.attention-4
+en There is a sweet smell in the toilets, and {me} waves a hand to make it go away.
+es En los lavabos huele a dulce, y {me} mueve la mano para que se vaya.
+ca Als lavabos fa olor de dolç, i {me} mou la mà perquè se'n vagi.
+act vape_found
+tags caught
+w 4
+seeing actor vaped
+by adult
+to pupil
+want 30 : job
+do you.stress+14 you.mood-8 back.trust-3 me.workload+4
+thread open worry theirs 30
+en {me} holds out a hand, and {you} puts the vaper in it. That same day the family is called.
+es {me} extiende la mano, y {you} le da el vapeador. Ese mismo día se llama a la familia.
+ca {me} para la mà, i {you} li dona el vapejador. Aquell mateix dia es truca a la família.
+act out_sent_back
+tags warned
+w 2
+in out
+by adult
+to pupil
+rest 2h
+want 24 : job
+do you.stress+3 back.tension+1
+hook back
+en {me}, who has the corridors at this hour, sends {you} back to class.
+es {me}, que está de guardia de pasillo, manda a {you} de vuelta a clase.
+ca {me}, que té guàrdia de passadís, fa tornar {you} a classe.
+way
+en "Where should you be now?", {me} asks {you} in the corridor.
+es «¿Dónde te toca estar ahora?», le pregunta {me} a {you} en el pasillo.
+ca «On et toca ser, ara?», pregunta {me} a {you} al passadís.
+way
+en {me} walks {you} to the classroom door, and waits until it closes.
+es {me} acompaña a {you} hasta la puerta del aula, y espera a que se cierre.
+ca {me} acompanya {you} fins a la porta de l'aula, i espera que es tanqui.
+way
+en {you} tells {me} that {you:he|she} was going to the toilet. The toilets are in the other direction.
+es {you} le dice a {me} que iba al baño. El baño está en la otra dirección.
+ca {you} diu a {me} que anava al lavabo. El lavabo és en l'altra direcció.
+act out_walk
+tags adult_talk support
+w 4
+in out
+by adult
+to pupil
+rest 6h
+if you.stress>55
+want 18+0.25*(me.warmth-40) : warm
+do you.stress-12 you.mood+6 back.trust+9 me.workload+3
+hook back
+en {me} doesn't ask {you} for any permit: they walk to the end of the corridor and back, and then {you} goes in.
+es {me} no le pide a {you} ningún permiso: van hasta el final del pasillo y vuelven, y entonces {you} entra.
+ca {me} no demana a {you} cap permís: van fins al final del passadís i tornen, i llavors {you} entra.

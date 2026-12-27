@@ -1,0 +1,1000 @@
+
+
+
+
+
+outing science_museum
+kind museum science
+years 1 2 3
+for biology physics
+cost 9
+en the science museum
+es el museo de la ciencia
+ca el museu de la ciència
+outing natural_history
+kind museum science
+years 1 2
+for biology
+cost 6
+en the natural history museum
+es el museo de ciencias naturales
+ca el museu de ciències naturals
+outing archaeology
+kind museum history
+years 1 2
+cost 5
+en the archaeology museum
+es el museo de arqueología
+ca el museu d'arqueologia
+outing cinema_museum
+kind museum art
+years 3 4
+cost 8
+en the cinema museum, with its magic lanterns
+es el museo del cine, con sus linternas mágicas
+ca el museu del cinema, amb les seves llanternes màgiques
+outing painting
+kind gallery art
+years 1 2 3 4
+cost 7
+en an exhibition of paintings
+es una exposición de pintura
+ca una exposició de pintura
+outing modern_art
+kind gallery art
+years 3 4
+cost 6
+en the museum of modern art
+es el museo de arte moderno
+ca el museu d'art modern
+outing comics
+kind gallery art
+years 1 2 3 4
+cost 4
+en an exhibition of comics
+es una exposición de cómics
+ca una exposició de còmics
+outing photographs
+kind gallery history
+years 3 4
+en an exhibition of press photographs
+es una exposición de fotoperiodismo
+ca una exposició de fotoperiodisme
+outing play_english
+kind theatre
+years 1 2 3 4
+cost 13
+en the theatre, for a detective play in English
+es el teatro, a ver una obra de detectives en inglés
+ca el teatre, a veure una obra de detectius en anglès
+outing play_monster
+kind theatre
+years 3 4
+cost 14
+en the theatre, for a story of a monster and its maker, in English
+es el teatro, a ver en inglés la historia de un monstruo y de quien lo creó
+ca el teatre, a veure en anglès la història d'un monstre i de qui el va crear
+outing play_french
+kind theatre
+for french
+years 1 2 3 4
+cost 13
+en the theatre, for a comedy in French
+es el teatro, a ver una comedia en francés
+ca el teatre, a veure una comèdia en francès
+outing play_classic
+kind theatre
+years 3 4
+cost 12
+en the theatre, for a play four hundred years old
+es el teatro, a ver una obra de hace cuatrocientos años
+ca el teatre, a veure una obra de fa quatre-cents anys
+outing play_house
+kind theatre
+years 4
+cost 14
+en the theatre, for a play about five sisters locked in at home
+es el teatro, a ver una obra sobre cinco hermanas encerradas en casa
+ca el teatre, a veure una obra sobre cinc germanes tancades a casa
+outing shadow_puppets
+kind theatre art
+years 1 2
+cost 8
+en a small theatre of puppets and shadows
+es un teatro pequeño de títeres y sombras
+ca un teatre petit de titelles i ombres
+outing orchestra
+kind concert
+years 1 2
+for music
+cost 7
+en the concert hall, for a rehearsal of the orchestra
+es el auditorio, a ver un ensayo de la orquesta
+ca l'auditori, a veure un assaig de l'orquestra
+outing band
+kind concert
+years 1 2
+cost 9
+en a concert for schools, with a brass band
+es un concierto para institutos, con una banda de metales
+ca un concert per a instituts, amb una banda de metalls
+outing opera
+kind concert theatre
+years 3 4
+cost 12
+en the opera house, to see it from behind the stage
+es el teatro de la ópera, a verlo desde detrás del escenario
+ca el teatre de l'òpera, a veure'l des de darrere de l'escenari
+outing dance_show
+kind concert
+years 2 3 4
+cost 11
+en a dance show
+es un espectáculo de danza
+ca un espectacle de dansa
+outing roman_city
+kind ruins history
+years 1 2
+cost 8
+en the ruins of a Roman city
+es las ruinas de una ciudad romana
+ca les ruïnes d'una ciutat romana
+outing medieval_town
+kind city history
+years 2
+cost 6
+en a walled town, with a map per group
+es una villa amurallada, con un mapa por grupo
+ca una vila emmurallada, amb un mapa per grup
+outing old_quarter
+kind city
+years 1 2 3 4
+en the old quarter, with a map per group
+es el casco antiguo, con un mapa por grupo
+ca el nucli antic, amb un mapa per grup
+outing big_city
+kind city
+years 3 4
+cost 8
+en the centre of the big city, following clues
+es el centro de la gran ciudad, siguiendo pistas
+ca el centre de la gran ciutat, seguint pistes
+outing literary_route
+kind city library
+years 3 4
+en the streets of a novel, with the novel in hand
+es las calles de una novela, con la novela en la mano
+ca els carrers d'una novel·la, amb la novel·la a la mà
+outing shelter
+kind memory history
+years 4
+cost 4
+en an air-raid shelter from the civil war
+es un refugio antiaéreo de la guerra civil
+ca un refugi antiaeri de la guerra civil
+outing memorial
+kind memory history
+years 3 4
+cost 10
+en a museum about exile, near the border
+es un museo sobre el exilio, cerca de la frontera
+ca un museu sobre l'exili, a prop de la frontera
+outing city_archive
+kind library history
+years 2 3 4
+en the city archive
+es el archivo de la ciudad
+ca l'arxiu de la ciutat
+outing big_library
+kind library
+years 1 2
+en the city's big library, to get a card
+es la biblioteca grande de la ciudad, a hacerse el carné
+ca la biblioteca gran de la ciutat, a fer-se el carnet
+outing book_fair
+kind library
+years 1 2 3 4
+months 4-5
+en the book fair, with a voucher of five euros each
+es la feria del libro, con un vale de cinco euros por cabeza
+ca la fira del llibre, amb un val de cinc euros per cap
+outing parliament
+kind institution
+years 4 3
+en the parliament
+es el parlamento
+ca el parlament
+outing town_hall
+kind institution
+years 1 2 3
+en the town hall, to ask the councillors questions
+es el ayuntamiento, a preguntar a los concejales
+ca l'ajuntament, a fer preguntes als regidors
+outing courts
+kind institution
+years 4 3
+en the law courts, to watch a trial
+es los juzgados, a ver un juicio
+ca els jutjats, a veure un judici
+outing tv_studio
+kind media
+years 1 3 4
+cost 6
+en a television studio
+es unos estudios de televisión
+ca uns estudis de televisió
+outing radio_studio
+kind media
+years 2 3
+en a radio station
+es una emisora de radio
+ca una emissora de ràdio
+outing newspaper_office
+kind media
+years 2 3 4
+en the newsroom of a newspaper
+es la redacción de un periódico
+ca la redacció d'un diari
+outing water_plant
+kind works science
+years 1 2 3
+en the water treatment plant
+es la depuradora
+ca la depuradora
+outing recycling
+kind works science
+years 1 2 3
+en the waste sorting plant
+es la planta de reciclaje
+ca la planta de triatge de residus
+outing power_station
+kind works science
+years 3 4
+for physics tech digital
+en a power station
+es una central eléctrica
+ca una central elèctrica
+outing metro
+kind works
+years 2 3 4
+en the metro's workshops, where the trains sleep
+es los talleres del metro, donde duermen los trenes
+ca els tallers del metro, on dormen els trens
+outing chocolate
+kind works
+years 1 2
+cost 9
+en a chocolate factory
+es una fábrica de chocolate
+ca una fàbrica de xocolata
+outing car_factory
+kind works
+years 3 4
+cost 5
+en a car factory
+es una fábrica de coches
+ca una fàbrica de cotxes
+outing mint
+kind works museum
+years 3 4
+for economy enterprise social
+cost 4
+en the mint, where money is made
+es la casa de la moneda, donde se fabrica el dinero
+ca la fàbrica de moneda, on es fan els diners
+outing port
+kind works water
+years 1 2 3 4
+cost 6
+en the port, by boat among the containers
+es el puerto, en barco entre los contenedores
+ca el port, en vaixell entre els contenidors
+outing university_lab
+kind campus science
+years 3 4
+for physics biology scientific
+en a university laboratory
+es un laboratorio de la universidad
+ca un laboratori de la universitat
+outing trades_school
+kind campus jobs
+years 4 3
+weight 1.6
+en a vocational training centre, with its workshops open
+es un centro de formación profesional, con los talleres abiertos
+ca un centre de formació professional, amb els tallers oberts
+outing jobs_fair
+kind campus jobs
+years 4
+months 2-5
+weight 1.6
+en the education fair, full of stands
+es el salón de la enseñanza, lleno de puestos
+ca el saló de l'ensenyament, ple d'estands
+outing planetarium
+kind stars science
+years 1 2 3
+cost 6
+en the planetarium
+es el planetario
+ca el planetari
+outing observatory
+kind stars science
+years 3 4
+cost 8
+en an observatory on top of a hill
+es un observatorio en lo alto de un monte
+ca un observatori dalt d'un turó
+outing aerospace
+kind stars science
+years 3 4
+for physics tech
+en a centre where satellites are followed
+es un centro desde el que se siguen satélites
+ca un centre des d'on se segueixen satèl·lits
+outing old_mine
+kind cave science
+years 1 3 4
+for biology physics
+cost 12
+en an old mine, with helmets
+es una mina antigua, con casco
+ca una mina antiga, amb casc
+outing cave
+kind cave science
+years 1 3
+cost 11
+en a cave with an underground river
+es una cueva con un río subterráneo
+ca una cova amb un riu subterrani
+outing river_mouth
+kind nature science
+years 1 3
+cost 6
+en a river mouth with herons
+es la desembocadura de un río, con garzas
+ca la desembocadura d'un riu, amb bernats pescaires
+outing volcanoes
+kind nature walk
+years 1 3
+cost 13
+en a landscape of sleeping volcanoes
+es un paisaje de volcanes dormidos
+ca un paisatge de volcans adormits
+outing wood
+kind nature walk
+years 1 2
+cost 5
+en an oak wood, to count trees
+es un encinar, a contar árboles
+ca un alzinar, a comptar arbres
+outing clean_beach
+kind nature water
+years 1 2 3
+months 10-5
+cost 5
+en the beach, to pick up plastic and weigh it
+es la playa, a recoger plástico y pesarlo
+ca la platja, a recollir plàstic i pesar-lo
+outing hill
+kind walk
+years 1 2 3 4
+months 9-11
+weight 1.8
+en the hill that is seen from the playground
+es el cerro que se ve desde el patio
+ca el turó que es veu des del pati
+outing coast_path
+kind walk water
+years 2 3 4
+cost 6
+en the coast path, from one cove to the next
+es el camino de ronda, de cala en cala
+ca el camí de ronda, de cala en cala
+outing farm
+kind farm nature
+years 1 2
+cost 10
+en a farm school
+es una granja escuela
+ca una granja escola
+outing organic_farm
+kind farm nature
+years 1 2 3
+en an organic farm run by people with disabilities
+es una huerta ecológica que llevan personas con discapacidad
+ca un hort ecològic que porten persones amb discapacitat
+outing animal_shelter
+kind farm
+years 1 2 3
+en the animal shelter
+es la protectora de animales
+ca la protectora d'animals
+outing food_bank
+kind solidarity
+years 3 4
+months 11-12
+en the food bank, to sort tins
+es el banco de alimentos, a clasificar latas
+ca el banc dels aliments, a classificar llaunes
+outing old_people
+kind solidarity
+years 2 3 4
+en the old people's home, to spend the morning with them
+es la residencia de mayores, a pasar la mañana con ellos
+ca la residència de gent gran, a passar-hi el matí
+outing athletics
+kind sport
+years 1 2
+cost 3
+en the athletics track
+es la pista de atletismo
+ca la pista d'atletisme
+outing sports_meet
+kind sport
+years 1 2 3
+en a sports meeting with six other schools
+es unas jornadas deportivas con otros seis institutos
+ca una trobada esportiva amb sis instituts més
+outing orienteering
+kind sport walk
+years 2 3
+cost 4
+en an orienteering race in a park
+es una carrera de orientación en un parque
+ca una cursa d'orientació en un parc
+outing climbing
+kind heights sport
+years 2 3 4
+cost 11
+en a climbing wall
+es un rocódromo
+ca un rocòdrom
+outing tree_park
+kind heights sport
+years 1 2 3 4
+months 4-6
+cost 17
+en an adventure park among the trees
+es un parque de aventuras entre los árboles
+ca un parc d'aventures entre els arbres
+outing ice
+kind ice sport
+years 1 2 3 4
+months 11-2
+cost 10
+en the ice rink
+es la pista de hielo
+ca la pista de gel
+outing kayak
+kind water sport
+years 3 4
+months 5-6
+cost 16
+en a reservoir, to go in kayaks
+es un embalse, a ir en kayak
+ca un pantà, a anar amb caiac
+outing sailing
+kind water sport
+years 3 4
+months 4-6
+cost 15
+en the municipal sailing school
+es la escuela municipal de vela
+ca l'escola municipal de vela
+outing pool
+kind pool
+years 1 2 3 4
+months 6-6
+cost 5
+weight 1.4
+en the swimming pool, on one of the last days
+es la piscina, uno de los últimos días
+ca la piscina, un dels últims dies
+outing theme_park
+kind rides
+years 1 2 3 4
+months 5-6
+cost 32
+weight 1.4
+en a theme park
+es un parque de atracciones
+ca un parc d'atraccions
+outing park_games
+kind sport city
+years 1 2
+months 9-10
+weight 1.6
+en the big park, for the get-together of the new groups
+es el parque grande, a la convivencia de los grupos nuevos
+ca el parc gran, a la convivència dels grups nous
+outing maths_contest
+kind contest
+years 1 2 3 4
+months 2-5
+en a mathematics contest, with a thousand other people
+es un concurso de matemáticas, con mil personas más
+ca un concurs de matemàtiques, amb mil persones més
+outing robots_contest
+kind contest
+years 1 2 3 4
+for robotics digital tech
+months 2-5
+cost 4
+en a robotics tournament
+es un torneo de robótica
+ca un torneig de robòtica
+outing debate
+kind contest institution
+years 3 4
+months 1-5
+en a debate among schools that plays at being the United Nations
+es un debate entre institutos que juega a ser las Naciones Unidas
+ca un debat entre instituts que juga a ser les Nacions Unides
+
+
+outing camp_wood
+kind camp nature
+days 3
+years 1
+months 10-5
+cost 150
+en a house among pine woods
+es una casa entre pinares
+ca una casa entre pinedes
+outing camp_farmhouse
+kind camp
+days 3
+years 1 2
+months 9-5
+cost 145
+en an old farmhouse with sixty bunks
+es una masía con sesenta literas
+ca una masia amb seixanta lliteres
+outing camp_river
+kind camp nature science
+days 3
+years 1 2
+months 3-5
+cost 160
+en a house by a wide river, to study it
+es una casa junto a un río ancho, para estudiarlo
+ca una casa a la vora d'un riu ample, per estudiar-lo
+outing camp_mountain
+kind camp walk nature
+days 3
+years 1 2
+months 9-11
+cost 155
+en a mountain hostel above the clouds
+es un albergue de montaña, por encima de las nubes
+ca un alberg de muntanya, per damunt dels núvols
+outing camp_sea
+kind camp water
+days 3
+years 2 3
+months 4-6
+cost 165
+en a house near the sea, with canoes
+es una casa cerca del mar, con canoas
+ca una casa a prop del mar, amb canoes
+outing long_walk
+kind camp walk
+days 3
+years 3
+months 4-6
+cost 90
+en a walk across the county, sleeping in tents
+es una travesía a pie por la comarca, durmiendo en tiendas
+ca una travessa a peu per la comarca, dormint en tendes
+outing snow_days
+kind camp snow
+days 3
+years 2 3
+months 1-3
+cost 210
+en three days in the snow
+es tres días en la nieve
+ca tres dies a la neu
+outing bikes
+kind camp walk sport
+days 3
+years 2 3
+months 4-6
+cost 120
+en three days by bicycle, along an old railway line
+es tres días en bicicleta, por una antigua vía de tren
+ca tres dies en bicicleta, per una antiga via de tren
+outing ghost_village
+kind camp history
+days 3
+years 3
+months 10-5
+cost 95
+en an abandoned village that pupils from many schools are rebuilding
+es un pueblo abandonado que reconstruyen alumnos de muchos institutos
+ca un poble abandonat que reconstrueixen alumnes de molts instituts
+outing exchange_away
+kind exchange travel
+days 5
+years 3
+for french english
+months 3-5
+cost 280
+en a town in Brittany, each in a family's house
+es una ciudad de Bretaña, cada uno en casa de una familia
+ca una ciutat de la Bretanya, cadascú a casa d'una família
+outing end_capital
+kind travel city
+days 4
+years 4
+months 5-6
+cost 390
+en a capital with a river, the trip of their last year
+es una capital con río, el viaje de su último curso
+ca una capital amb riu, el viatge del seu últim curs
+outing end_coast
+kind travel water
+days 4
+years 4
+months 5-6
+cost 340
+en the north coast, the trip of their last year
+es la costa del norte, el viaje de su último curso
+ca la costa del nord, el viatge del seu últim curs
+outing end_south
+kind travel city
+days 4
+years 4
+months 4-6
+cost 360
+en a city of courtyards in the south, the trip of their last year
+es una ciudad de patios en el sur, el viaje de su último curso
+ca una ciutat de patis al sud, el viatge del seu últim curs
+outing end_island
+kind travel water
+days 4
+years 4
+months 5-6
+cost 420
+en an island, by night ferry, the trip of their last year
+es una isla, en barco de noche, el viaje de su último curso
+ca una illa, en vaixell de nit, el viatge del seu últim curs
+
+
+outing talk_internet
+here
+kind police screens
+years 1
+en a talk on the dangers of the internet, by two police officers
+es una charla sobre los peligros de internet, con dos agentes de policía
+ca una xerrada sobre els perills d'internet, amb dos agents de policia
+outing talk_law
+here
+kind police
+years 2 3
+en a talk on what being fourteen means for the law
+es una charla sobre qué supone para la ley tener catorce años
+ca una xerrada sobre què vol dir per a la llei tenir catorze anys
+outing talk_gangs
+here
+kind police
+years 2 3 4
+en a talk on violent groups, by the police unit that deals with them
+es una charla sobre grupos violentos, con la unidad de policía que los trata
+ca una xerrada sobre grups violents, amb la unitat de policia que se n'ocupa
+outing talk_hate
+here
+kind police respect
+years 3 4
+en a talk on hate crimes
+es una charla sobre delitos de odio
+ca una xerrada sobre delictes d'odi
+outing talk_sex
+here
+kind health body
+years 2 3 4
+weight 1.6
+en a workshop on relationships and the body, with the nurse
+es un taller sobre las relaciones y el cuerpo, con la enfermera
+ca un taller sobre les relacions i el cos, amb la infermera
+outing talk_periods
+here
+kind health body
+years 1 2
+en a workshop on the menstrual cycle, for everybody
+es un taller sobre el ciclo menstrual, para todos
+ca un taller sobre el cicle menstrual, per a tothom
+outing talk_smoke
+here
+kind health
+years 1 2
+en a workshop on tobacco and vapers
+es un taller sobre tabaco y vapeadores
+ca un taller sobre tabac i vapejadors
+outing talk_cannabis
+here
+kind health
+years 3 4
+en a workshop on cannabis
+es un taller sobre el cannabis
+ca un taller sobre el cànnabis
+outing talk_alcohol
+here
+kind health
+years 3 4
+en a workshop on alcohol, with goggles that make everything move
+es un taller sobre el alcohol, con unas gafas que lo mueven todo
+ca un taller sobre l'alcohol, amb unes ulleres que ho fan moure tot
+outing talk_food
+here
+kind health body
+years 1 2 3
+en a workshop on what is in a snack
+es un taller sobre lo que lleva un tentempié
+ca un taller sobre què hi ha en un pica-pica
+outing talk_sleep
+here
+kind health screens
+years 1 2 3 4
+en a workshop on sleep, by a doctor from the health centre
+es un taller sobre el sueño, con una médica del centro de salud
+ca un taller sobre el son, amb una metgessa del CAP
+outing talk_first_aid
+here
+kind rescue health
+years 3 4 2
+weight 1.6
+en a first aid workshop, with six dummies on the floor
+es un taller de primeros auxilios, con seis maniquíes en el suelo
+ca un taller de primers auxilis, amb sis maniquins a terra
+outing talk_fire
+here
+kind rescue
+years 1 2
+en two firefighters, and a drill without warning
+es dos bomberos, y un simulacro sin avisar
+ca dos bombers, i un simulacre sense avisar
+outing talk_feelings
+here
+kind feelings health
+years 1 2 3 4
+weight 1.8
+en a workshop on emotional wellbeing
+es un taller de bienestar emocional
+ca un taller de benestar emocional
+outing talk_mental
+here
+kind feelings
+years 3 4
+weight 1.3
+en the story of somebody who had depression at sixteen, told by them
+es la historia de alguien que tuvo una depresión a los dieciséis, contada por esa persona
+ca la història d'algú que va tenir una depressió als setze, explicada per aquesta persona
+outing talk_bullying
+here
+kind feelings respect
+years 1 2
+weight 1.6
+en a theatre company that plays a case of bullying, and stops halfway to ask what they would do
+es una compañía de teatro que representa un caso de acoso, y se para a la mitad para preguntar qué harían
+ca una companyia de teatre que representa un cas d'assetjament, i s'atura a mig fer per preguntar què farien
+outing talk_conflict
+here
+kind feelings respect
+years 1 2 3
+en a workshop on arguing without hurting
+es un taller para discutir sin hacer daño
+ca un taller per discutir sense fer mal
+outing talk_gender
+here
+kind respect feelings
+years 3 4
+months 11-11
+weight 1.8
+en a workshop on love and control, for the week of 25 November
+es un taller sobre amor y control, en la semana del 25 de noviembre
+ca un taller sobre amor i control, la setmana del 25 de novembre
+outing talk_women
+here
+kind respect jobs
+years 1 2 3 4
+months 3-3
+weight 1.6
+en an engineer who was the only woman in her class
+es una ingeniera que era la única mujer de su clase
+ca una enginyera que era l'única dona de la seva classe
+outing talk_blind
+here
+kind ability sport
+years 1 2 3
+en a blind skier and their guide
+es una persona ciega que esquía, y su guía
+ca una persona cega que esquia, i el seu guia
+outing talk_chairs
+here
+kind ability sport
+years 1 2 3 4
+en a basketball match in wheelchairs, with a team that knows how
+es un partido de baloncesto en silla de ruedas, con un equipo que sabe
+ca un partit de bàsquet en cadira de rodes, amb un equip que en sap
+outing talk_signs
+here
+kind ability
+years 1 2 3 4
+en a sign language workshop, without anybody speaking
+es un taller de lengua de signos, sin que nadie hable
+ca un taller de llengua de signes, sense que ningú no parli
+outing talk_money
+here
+kind money
+years 3 4
+en a workshop on wages, rents and loans
+es un taller sobre sueldos, alquileres y préstamos
+ca un taller sobre sous, lloguers i préstecs
+outing talk_betting
+here
+kind money screens
+years 3 4
+en somebody who lost everything betting on matches
+es alguien que lo perdió todo apostando en partidos
+ca algú que ho va perdre tot apostant en partits
+outing talk_jobs
+here
+kind jobs
+years 4 3
+weight 2
+en a talk on what can be studied after the fourth year
+es una charla sobre qué se puede estudiar después de cuarto
+ca una xerrada sobre què es pot estudiar després de quart
+outing talk_trades
+here
+kind jobs
+years 3 4
+weight 1.4
+en four former pupils: an electrician, a nurse, a cook and one who is still deciding
+es cuatro antiguos alumnos: electricidad, enfermería, cocina y uno que aún se lo piensa
+ca quatre antics alumnes: electricitat, infermeria, cuina i un que encara s'ho pensa
+outing talk_author
+here
+kind books
+years 1 2 3 4
+weight 1.4
+en the author of the book they have read
+es la persona que escribió el libro que han leído
+ca la persona que va escriure el llibre que han llegit
+outing talk_story
+here
+kind books
+years 1 2
+en a storyteller, with the lights off
+es alguien que cuenta cuentos, con la luz apagada
+ca algú que explica contes, amb el llum apagat
+outing talk_poem
+here
+kind books songs
+years 2 3 4
+en a poetry workshop with a microphone
+es un taller de poesía con micrófono
+ca un taller de poesia amb micròfon
+outing talk_rap
+here
+kind songs
+years 1 2 3 4
+en a rap workshop
+es un taller de rap
+ca un taller de rap
+outing talk_drums
+here
+kind songs
+years 1 2
+en a drumming workshop, with forty buckets
+es un taller de percusión, con cuarenta cubos
+ca un taller de percussió, amb quaranta galledes
+outing talk_flamenco
+here
+kind songs
+years 1 2 3 4
+en a flamenco workshop, by a neighbour who has danced all their life
+es un taller de flamenco, con una vecina que ha bailado toda la vida
+ca un taller de flamenc, amb una veïna que ha ballat tota la vida
+outing talk_scientist
+here
+kind lab
+years 1 2 3 4
+en a researcher who works with flies
+es una investigadora que trabaja con moscas
+ca una investigadora que treballa amb mosques
+outing talk_slime
+here
+kind lab
+years 1 2
+en a chemistry workshop where almost nothing explodes
+es un taller de química en el que casi nada explota
+ca un taller de química en què gairebé res no explota
+outing talk_stars
+here
+kind lab
+years 1 2 3
+en an inflatable planetarium in the gym
+es un planetario hinchable en el gimnasio
+ca un planetari inflable al gimnàs
+outing talk_drones
+here
+kind lab screens
+years 3 4
+en a drones workshop
+es un taller de drones
+ca un taller de drons
+outing talk_air
+here
+kind lab
+years 2 3 4
+en a workshop to measure the air of the street
+es un taller para medir el aire de la calle
+ca un taller per mesurar l'aire del carrer
+outing talk_climate
+here
+kind lab respect
+years 1 2 3 4
+en a game in which each table is a country that has to pollute less
+es un juego en el que cada mesa es un país que tiene que contaminar menos
+ca un joc en què cada taula és un país que ha de contaminar menys
+outing talk_road
+here
+kind road
+years 1 2 3
+en a workshop on bicycles and scooters
+es un taller sobre bicicletas y patinetes
+ca un taller sobre bicicletes i patinets
+outing talk_wheels
+here
+kind road
+years 3 4
+weight 1.3
+en a man in a wheelchair who tells of one night on a motorbike
+es un hombre en silla de ruedas que cuenta una noche en moto
+ca un home en cadira de rodes que explica una nit amb moto
+outing talk_refugee
+here
+kind world respect
+years 2 3 4
+en somebody who crossed the sea at seventeen
+es alguien que cruzó el mar con diecisiete años
+ca algú que va travessar el mar amb disset anys
+outing talk_neighbourhood
+here
+kind world
+years 1 2 3 4
+en two old neighbours who remember when there was a field here
+es dos vecinos mayores que recuerdan cuando aquí había un descampado
+ca dos veïns grans que recorden quan aquí hi havia un descampat
+outing talk_survivor
+here
+kind world
+years 4
+en the daughter of somebody who came back from a concentration camp
+es la hija de alguien que volvió de un campo de concentración
+ca la filla d'algú que va tornar d'un camp de concentració
+outing talk_volunteers
+here
+kind world solidarity
+years 3 4
+en the organisations where they can do their community service
+es las entidades en las que pueden hacer el servicio comunitario
+ca les entitats on poden fer el servei comunitari
+outing talk_erasmus
+here
+kind world
+years 2 3 4
+en a class from Belgium that has come for a week
+es una clase de Bélgica que ha venido una semana
+ca una classe de Bèlgica que ha vingut una setmana
+outing talk_blood
+here
+kind health solidarity
+years 3 4
+months 1-2
+en the blood donation nurses, for the telethon
+es las enfermeras del banco de sangre, por la maratón solidaria
+ca les infermeres del banc de sang, per la marató solidària

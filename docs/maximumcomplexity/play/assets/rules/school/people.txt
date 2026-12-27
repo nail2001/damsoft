@@ -1,0 +1,466 @@
+
+
+
+
+
+
+
+palette local
+skin 4 11 9 3 1.5 0.7 3.3 0.9 0.28
+hair 2 5 9 7 2 0.6 1 2 2.25
+curl 8 8 4 1
+eyes 9 6 3 3 2.5 0.8 2.4 1.05 0.9
+palette maghreb
+skin 0.6 4 8 7 2.5 0.8 1.2 1.5 0.32
+hair 0.2 0.7 2 6 9 0.2 0.1 0.28 0.5
+curl 4 7 7 2
+eyes 6 11 2.5 1 0.5 0.2 4.4 0.35 0.75
+faith 0:22:0
+palette andes
+skin 0.3 2 5 8 5 1 0.6 3 0.4
+hair 0.1 0.3 1.5 5 11 0.1 0.05 0.12 0.38
+curl 11 6 2 0.5
+eyes 6 12 1 0.3 0.1 0 4.8 0.1 0.3
+faith 2:9:7
+palette caribbean
+skin 0.3 2 3 6 7 5 0.6 3.6 2
+hair 0.1 0.4 2 5 11 0.1 0.05 0.16 0.5
+curl 3 5 7 5
+eyes 6 11 1.5 0.5 0.2 0.1 4.4 0.17 0.45
+faith 2:9:7
+palette colombia
+skin 1 4 6 7 4 2 1.2 2.4 0.8
+hair 0.4 1.2 4 7 8 0.2 0.2 0.48 1
+curl 6 7 5 2
+eyes 7 10 2 1 0.4 0.2 4 0.35 0.6
+faith 2:9:7
+palette southcone
+skin 4 11 8 3 1 0.3 3.3 0.6 0.12
+hair 2.5 5 8 6 2 0.6 1.25 2 2
+curl 8 8 3 0.4
+eyes 8 6 3 3 3 0.8 2.4 1.05 0.9
+faith 2:7:5
+palette brazil
+skin 1.5 5 5 6 6 4 1.5 3.6 1.6
+hair 1 2 4 6 8 0.2 0.5 0.8 1
+curl 5 6 6 4
+eyes 7 9 2 1.5 0.8 0.2 3.6 0.52 0.6
+faith 2:7:5
+palette eastasia
+skin 4 9 5 1.5 0.2 0 2.7 0.12 0
+hair 0 0 0.6 3 14 0 0 0 0.15
+curl 15 3 0.3 0
+eyes 6 13 0.3 0 0 0 5.2 0 0.09
+palette southeast
+skin 0.6 3 6 8 3 0.4 0.9 1.8 0.16
+hair 0 0.1 1 4 13 0 0 0.04 0.25
+curl 11 5 1.5 0.3
+eyes 6 13 0.5 0 0 0 5.2 0 0.15
+faith 2:9:6
+palette southasia
+skin 0.2 1.5 4 8 6 1 0.45 3.6 0.4
+hair 0 0.1 0.8 4 13 0 0 0.04 0.2
+curl 9 7 2 0.2
+eyes 6 12 1 0.4 0.1 0.1 4.8 0.14 0.3
+faith 0:20:0
+palette india
+skin 0.2 1.5 4 8 6 1 0.45 3.6 0.4
+hair 0 0.1 0.8 4 13 0 0 0.04 0.2
+curl 9 7 2 0.2
+eyes 6 12 1 0.4 0.1 0.1 4.8 0.14 0.3
+faith 1:0:14
+palette bengal
+skin 0.1 0.8 3 8 8 1.5 0.24 4.8 0.6
+hair 0 0 0.5 4 14 0 0 0 0.12
+curl 9 7 2 0.2
+eyes 5 13 0.6 0.2 0 0 5.2 0.07 0.18
+faith 0:18:0
+palette himalaya
+skin 0.5 3 6 8 3 0.4 0.9 1.8 0.16
+hair 0 0.1 0.8 4 13 0 0 0.04 0.2
+curl 13 4 1 0.1
+eyes 6 13 0.5 0 0 0 5.2 0 0.15
+palette balkan
+skin 5 11 6 2 0.4 0.1 3.3 0.24 0.04
+hair 4 7 8 5 2 0.6 2 2.8 2
+curl 9 7 2 0.1
+eyes 7 4 4 4 4 1.5 1.6 1.4 1.2
+faith 2:12:8
+palette slav
+skin 9 10 3 0.5 0.1 0.1 3 0.06 0.04
+hair 8 8 6 3 1 0.7 4 3.2 1.5
+curl 10 6 1.5 0.1
+eyes 5 2 3 4 7 3 0.8 1.4 0.9
+faith 2:9:6
+palette caucasus
+skin 3 9 8 3 0.4 0 2.7 0.24 0
+hair 0.8 2 5 8 6 0.3 0.4 0.8 1.25
+curl 6 7 4 0.3
+eyes 8 8 3 2 1.5 0.6 3.2 0.7 0.9
+faith 2:14:10
+palette levant
+skin 1.5 7 8 4 1 0.2 2.1 0.6 0.08
+hair 0.6 2 4 8 7 0.3 0.3 0.8 1
+curl 5 7 5 0.5
+eyes 7 9 3 2 0.8 0.3 3.6 0.7 0.9
+faith 0:18:0
+palette persia
+skin 1.5 7 8 4 1 0.1 2.1 0.6 0.04
+hair 0.2 1.5 4 8 7 0.2 0.1 0.6 1
+curl 6 7 4 0.3
+eyes 7 9 3 1.5 0.5 0.2 3.6 0.52 0.9
+palette sahel
+skin 0 0.1 0.2 1.5 6 13 0.03 0.9 5.2
+hair 0 0 0.2 1.5 14 0 0 0 0.05
+curl 0.1 0.5 3 13
+eyes 6 13 0.4 0.1 0 0 5.2 0.03 0.12
+faith 0:16:0
+palette guinea
+skin 0 0.1 0.2 1.5 6 13 0.03 0.9 5.2
+hair 0 0 0.2 1.5 14 0 0 0 0.05
+curl 0.1 0.5 3 13
+eyes 6 13 0.4 0.1 0 0 5.2 0.03 0.12
+faith 2:12:8
+background here local 1 100
+like local
+country from here | de aquí | d'aquí
+languages catalan/spanish/spanish
+two yes
+girls Marta, Laia, Carla, Júlia, Núria, Paula, Alba, Clara, Irene, Aina, Lucía, Sara, Noelia, Berta, Ona, Martina, Emma, Queralt, Mireia, Gemma, Judit, Ariadna, Jana, Lola, Vera, Candela, Sofía, Daniela, Carlota, Elena, Ainhoa, Triana, Rocío, Nerea, Blanca, Abril, Mar, Bruna, Gal·la, Txell, Claudia, Helena, Andrea, Inés, Naiara, Eva, Lía, Greta, Estel, Tània, Raquel, Zoe, África, Saray, Noa, Abigail, Ada, Adriana, Africa, Agnès, Aïda, Aitana, Alana, Alícia, Alma, Amaia, Amàlia, Amanda, Àngela, Anna, Anaïs, Antonella, Arlet, Aroa, Astrid, Aurora, Azahara, Beatriz, Berenice, Bet, Bianca, Camila, Carme, Carolina, Cèlia, Celia, Chantal, Chloe, Cinta, Cloe, Cora, Coral, Cristina, Dafne, Dàlia, Diana, Dolça, Duna, Elisabet, Elisenda, Elna, Elsa, Emília, Ester, Èlia, Fiona, Fiorella, Foix, Gala, Georgina, Gina, Gisela, Hanna, India, Iona, Iraia, Iria, Isabel, Isona, Itziar, Iulia, Ivet, Jimena, Joana, Jordina, Judith, Laura, Leire, Leyre, Lídia, Lina, Lluna, Llúcia, Lorena, Luna, Macarena, Magalí, Maia, Maite, Manuela, Mara, Maria, Mariam, Mariona, Marina, Mariola, Meritxell, Mia, Míriam, Mariví, Mónica, Nadia, Nahia, Natalia, Nayara, Neus, Nina, Nora, Norah, Nuria, Olívia, Olga, Oriana, Paola, Patrícia, Paulina, Rita, Roser, Rut, Salma, Samanta, Sandra, Selena, Sheila, Sira, Sílvia, Sol, Soraya, Tamara, Tariana, Teresa, Thais, Valentina, Valèria, Vega, Verónica, Victòria, Violeta, Vinyet, Xènia, Ximena, Yaiza, Yasmina, Yolanda, Zaira, Ivone, Mirella, Bella, Melisa, Alejandra, Carmen, Pepa, Remei, Tecla, Eulàlia, Montserrat, Fàtima
+boys Pol, Marc, Jan, Arnau, Hugo, Àlex, Dani, Sergi, Iker, Bruno, Roger, Nil, Rubén, Adrià, Izan, Biel, Pau, Oriol, Guillem, Martí, Aleix, Quim, Max, Leo, Mario, Álvaro, Pablo, Lucas, Mateo, Manuel, Antonio, Ismael, Aarón, Iván, Raúl, Víctor, Èric, Jordi, Ferran, Gerard, Jofre, Xavi, Joel, Unai, Saúl, David, Cristian, Teo, Ot, Bernat, Aimar, Jaume, Isaac, Óscar, Rafa, Aday, Adam, Alan, Albert, Alejandro, Alfonso, Alexis, Alonso, Amadeu, Andreu, Andrés, Àngel, Aniol, Anton, Artur, Asier, August, Axel, Balma, Baltasar, Bastian, Benet, Benjamín, Blai, Borja, Bryan, Carles, Carlos, Cesc, Chema, Conrad, Cosme, Daniel, Darío, Derek, Diego, Domènec, Edgar, Eloi, Eduard, Eneko, Enric, Enzo, Eric, Ernest, Esteve, Ezequiel, Fabio, Fèlix, Fernando, Francesc, Gabriel, Gael, Genís, Germán, Gonzalo, Grau, Gorka, Guifré, Héctor, Hèctor, Ibai, Ian, Ignasi, Ilan, Israel, Jairo, Javier, Jesús, Joan, Jon, Jonathan, Jorge, José, Josep, Juan, Julen, Juli, Julio, Kai, Kevin, Kilian, Lander, Leandro, Lluc, Lluís, Luca, Luis, Manel, Marcel, Marco, Marcos, Mariano, Mateu, Matías, Mauro, Miguel, Miquel, Mikel, Moisès, Narcís, Nicolás, Nicolau, Noah, Noel, Octavi, Oliver, Omar, Òscar, Oswald, Otger, Patrick, Pedro, Pere, Pol Antoni, Quirze, Rai, Ramon, Raimon, Ricard, Robert, Rodrigo, Romeu, Samuel, Santi, Sebastián, Serni, Sergio, Tomàs, Toni, Valentí, Vicenç, Xavier, Yago, Yeray, Zacaries, Ton, Francisco, Rafael, Salvador, Abel, Aran, Drac, Joaquim
+older_girls Montse, Carme, Rosa, Dolors, Pilar, Imma, Teresa, Anna, Sílvia, Mercè, Cristina, Yolanda, Esther, Roser, Marisa, Olga, Lourdes, Assumpta, Maite, Belén, Susana, Glòria, Conxita, Encarna, Mari Carmen, Neus, Àngels, Marga, Sònia, Beatriz, Alicia, Amèlia, Amparo, Ana Belén, Ana María, Àngela, Antònia, Araceli, Ascensión, Aurora, Begoña, Berta, Blanca, Candela, Carmen, Carolina, Cinta, Clara, Concha, Consuelo, Coral, Elena, Elisabet, Elisenda, Elvira, Emília, Encarnación, Esperança, Estrella, Eugènia, Eulàlia, Eva, Fina, Gemma, Gloria, Helena, Inés, Inmaculada, Isabel, Joana, Josefina, Judit, Juana, Laura, Lídia, Lola, Luisa, Magda, Manuela, Marina, Maria Àngels, María Jesús, María José, Maria Rosa, Maribel, Marta, Matilde, Mercedes, Mireia, Míriam, Mónica, Natàlia, Nati, Nieves, Núria, Paquita, Patrícia, Pepi, Puri, Queralt, Raquel, Remei, Rocío, Rosalia, Rosario, Rosa Maria, Rut, Sandra, Sara, Sole, Tere, Toñi, Trini, Vanesa, Verònica, Vicenta, Virginia, Victòria, Xaro
+older_boys Josep, Joan, Jordi, Xavier, Ramon, Enric, Miquel, Antoni, Lluís, Carles, Francesc, Toni, Paco, Javier, Fernando, Ricard, Albert, Manel, Ignasi, Joaquín, Vicenç, Eduard, Santi, Pere, Andreu, Rafael, Emili, Julián, Agustí, Jaime, Adolf, Alejandro, Alfons, Alfredo, Àlex, Andrés, Ángel, Antonio, Armand, Artur, Bartomeu, Bernat, Bonaventura, Carlos, César, Claudi, Cristóbal, Daniel, David, Diego, Domingo, Emilio, Ernest, Esteban, Eusebi, Fèlix, Ferran, Gabriel, Genís, Gerard, Germán, Gonzalo, Gregorio, Guillem, Gustau, Héctor, Ignacio, Isidre, Iván, Jacint, Jaume, Jesús, Joan Carles, Joaquim, Jorge, José, José Antonio, José Luis, José Manuel, Josep Maria, Juan, Juan Carlos, Juanjo, Leandre, Luis, Manolo, Manuel, Marcel, Marcos, Marià, Mario, Martí, Miguel, Miguel Ángel, Moisès, Narcís, Nicolau, Norbert, Òscar, Pablo, Pasqual, Pau, Pedro, Pep, Quim, Raimon, Raúl, Robert, Roberto, Rogeli, Rubén, Salvador, Sebastià, Sergi, Sergio, Tomás, Valentí, Vicente, Víctor
+surnames García, Vila, Serra, Romero, Puig, Moreno, Soler, Navarro, Roca, Ortega, Ferrer, Molina, Costa, Gil, Prat, Cortés, Heredia, Vidal, Martínez, López, Sánchez, Fernández, Ruiz, Torres, Jiménez, Castillo, Rubio, Pujol, Font, Casals, Riera, Bosch, Mas, Camps, Esteve, Ribas, Santos, Campos, Delgado, Vargas, Marín, Iglesias, Medina, Garrido, Santiago, Amaya, Reyes, Carmona, Sala, Comas, Miralles, Bonet, Grau, Pons, Fuster, Nieto, Peña, Aguilar, Lozano, Cano, Abad, Alba, Albert, Alcaraz, Alegre, Alonso, Álvarez, Amat, Amorós, Andreu, Antón, Aranda, Arias, Armengol, Arnau, Avilés, Ayala, Badia, Balaguer, Ballester, Baró, Barroso, Batlle, Bautista, Benet, Benítez, Bermúdez, Bernal, Blanch, Blanco, Boada, Boix, Bravo, Bueno, Caballero, Cabrera, Calvo, Canals, Capdevila, Carbó, Carbonell, Cardona, Carrasco, Carreras, Casanovas, Casas, Castells, Castro, Catalán, Clavero, Coll, Collado, Corominas, Corral, Crespo, Cruz, Cuesta, Díaz, Díez, Domènech, Domínguez, Duran, Escudero, Espinosa, Expósito, Fàbregas, Farré, Feliu, Figueras, Flores, Fontanals, Franco, Fuentes, Gallardo, Gallego, Galindo, Garriga, Gascón, Gimeno, Giménez, Gómez, González, Gracia, Granados, Gual, Guasch, Guerrero, Gutiérrez, Guillén, Hernández, Hernando, Herrera, Herrero, Hidalgo, Ibáñez, Izquierdo, Jané, Jordà, Jurado, León, Linares, Llopis, Llorens, Llull, Lorenzo, Luque, Macià, Manzano, Marcos, Margalef, Márquez, Martí, Martín, Masip, Massó, Mateo, Mateu, Méndez, Merino, Milà, Millán, Miró, Mir, Molins, Montero, Montes, Mora, Morales, Moya, Muñoz, Murillo, Nadal, Noguera, Núñez, Ojeda, Olivé, Oliver, Oller, Ortiz, Otero, Padilla, Palau, Pallarès, Pardo, Parra, Pascual, Pastor, Paz, Pérez, Pineda, Pla, Planas, Plaza, Porta, Pou, Pozo, Prieto, Puigdomènech, Quintana, Quesada, Ramírez, Ramos, Redondo, Rey, Ricart, Rius, Rivas, Robles, Rodríguez, Roig, Rojas, Román, Ros, Rosell, Rovira, Ruano, Sabaté, Sáez, Salas, Salvador, Salvat, Sanchis, Sanz, Segura, Serrano, Serrat, Sierra, Simón, Solà, Solé, Soriano, Soto, Suárez, Subirats, Tarragó, Tena, Terrades, Toledo, Tomàs, Torrent, Trias, Trujillo, Valls, Valero, Vallès, Vázquez, Vega, Velasco, Ventura, Vera, Verdaguer, Vicente, Vilà, Vilalta, Villanueva, Vives, Xirau, Zamora, Zapata
+background rif other 9 84
+like maghreb
+country the Rif, in Morocco | el Rif, en Marruecos | el Rif, al Marroc
+languages tamazight
+girls Salma, Yasmina, Numidia, Dunia, Tiziri, Miriam, Siham, Nora, Loubna, Ikram, Farah, Hanan, Tinhinan, Thilelli, Titrit, Nunja, Anissa, Silya, Tafat, Illi, Abir, Ahlam, Alia, Amal, Amina, Amira, Asma, Basma, Bouchra, Chaima, Dina, Doha, Fadwa, Fatima Zahra, Ghita, Hafida, Hajar, Hala, Hind, Houda, Ibtissam, Ilham, Inas, Jamila, Jihane, Kaoutar, Kawtar, Leila, Lamia, Maha, Manal, Marwa, Maryam, Mouna, Nabila, Nadia, Najat, Najwa, Nawal, Nihad, Nisrine, Noor, Nouhaila, Ouissal, Rachida, Rajae, Rim, Romaissa, Sabrina, Safa, Safae, Sahar, Samira, Sanae, Sara, Soukaina, Sumaya, Tasnim, Yasmin, Yousra, Zahra, Zaynab
+boys Ilyas, Anir, Bilal, Massin, Aksel, Yassin, Nabil, Samir, Rachid, Jawad, Ayman, Sofian, Amastan, Amayas, Ayour, Badis, Izem, Mazigh, Usem, Yuba, Abdelhak, Abderrahman, Abdessamad, Achraf, Adil, Ahmed, Akram, Ali, Aymane, Ayoub, Aziz, Badr, Brahim, Chakib, Driss, Elias, Fouad, Haitam, Hakim, Hassan, Hatim, Hicham, Houssam, Hussein, Ibrahim, Imad, Imran, Issam, Jamal, Kamal, Khalil, Mahdi, Malik, Mohamed, Monir, Mounir, Mustafa, Nadir, Nassim, Nizar, Noureddine, Omar, Othman, Rayane, Ridouan, Saad, Said, Salah, Salim, Sami, Soufiane, Tarik, Taha, Tawfik, Wassim, Yahya, Yassine, Younes, Youssef, Yunes, Ziad
+surnames Amezian, Bouzian, Azzouzi, Chaib, Mimoun, El Yahyaoui, Aberkan, Haddouchi, Aarab, Abarkan, Ahidar, Akhiat, Amghar, Aoulad, Azahaf, Azouagh, Bouchaib, Boulahrouz, Bouyafar, Buhrass, El Boutaybi, El Hammouti, Ezzarouali, Hammouch, Kaddouri, Ouaali, Tahtah, Ziani, Abbassi, Achour, Amrani, Assal, Azzaoui, Bakkali, Belhaj, Benjelloun, Bennani, Bensaid, Berkani, Boukhari, Boussouf, Boutahar, Chafik, Daoudi, Dahbi, El Fassi, El Ghazi, El Hamdaoui, El Harrak, El Khattabi, El Mansouri, El Mourabit, El Ouardi, Fahmi, Filali, Guerraoui, Hajji, Hamdani, Harrak, Jaber, Kabbaj, Kadiri, Khalidi, Laarbi, Lamrani, Mabrouk, Malki, Mokhtari, Mrabet, Naciri, Ouahbi, Oulad, Rahmouni, Rami, Saadi, Sabri, Salhi, Slimani, Taleb, Touil, Yaacoubi, Zahiri, Zerouali
+background morocco other 14 78
+like maghreb
+country Morocco | Marruecos | el Marroc
+languages arabic
+girls Imane, Hiba, Aya, Malak, Rania, Khadija, Zineb, Meryem, Asmae, Oumaima, Wissal, Chaimae, Douae, Nada, Hafsa, Sirine, Ibtihal, Fatiha, Salwa, Abir, Ahlam, Alia, Amal, Amina, Amira, Anissa, Asma, Basma, Bouchra, Chaima, Dina, Doha, Fadwa, Fatima Zahra, Ghita, Hafida, Hajar, Hala, Hind, Houda, Ibtissam, Ilham, Inas, Jamila, Jihane, Kaoutar, Kawtar, Leila, Lamia, Loubna, Maha, Manal, Marwa, Maryam, Mouna, Nabila, Nadia, Najat, Najwa, Nawal, Nihad, Nisrine, Noor, Nouhaila, Ouissal, Rachida, Rajae, Rim, Romaissa, Sabrina, Safa, Safae, Sahar, Samira, Sanae, Sara, Siham, Soukaina, Sumaya, Tasnim, Yasmin, Yousra, Zahra, Zaynab
+boys Amin, Zakaria, Rayan, Othmane, Hamza, Anas, Mehdi, Reda, Adam, Walid, Ismail, Marouane, Oussama, Marwan, Ilias, Jad, Nouh, Simo, Abdelhak, Abderrahman, Abdessamad, Achraf, Adil, Ahmed, Akram, Ali, Aymane, Ayoub, Aziz, Badr, Bilal, Brahim, Chakib, Driss, Elias, Fouad, Haitam, Hakim, Hassan, Hatim, Hicham, Houssam, Hussein, Ibrahim, Imad, Imran, Issam, Jamal, Kamal, Khalil, Mahdi, Malik, Mohamed, Monir, Mounir, Mustafa, Nadir, Nassim, Nizar, Noureddine, Omar, Othman, Rachid, Rayane, Ridouan, Saad, Said, Salah, Salim, Sami, Soufiane, Tarik, Taha, Tawfik, Wassim, Yahya, Yassine, Younes, Youssef, Yunes, Ziad
+surnames El Amrani, Benali, Haddad, Bouzid, Chakir, Ouali, El Idrissi, Benkirane, Tahiri, Lahlou, Alaoui, Berrada, Chraibi, Tazi, Sefrioui, Ouazzani, Skalli, Guessous, Abbassi, Achour, Amrani, Assal, Azzaoui, Bakkali, Belhaj, Benjelloun, Bennani, Bensaid, Berkani, Boukhari, Boussouf, Boutahar, Chafik, Daoudi, Dahbi, El Fassi, El Ghazi, El Hamdaoui, El Harrak, El Khattabi, El Mansouri, El Mourabit, El Ouardi, Fahmi, Filali, Guerraoui, Hajji, Hamdani, Harrak, Jaber, Kabbaj, Kadiri, Khalidi, Laarbi, Lamrani, Mabrouk, Malki, Mokhtari, Mrabet, Naciri, Ouahbi, Oulad, Rahmouni, Rami, Saadi, Sabri, Salhi, Slimani, Taleb, Touil, Yaacoubi, Zahiri, Zerouali
+background algeria other 2 70
+like maghreb
+country Algeria | Argelia | Algèria
+languages arabic/tamazight
+girls Amel, Lina, Manel, Nesrine, Yousra, Selma, Dalila, Kahina, Rym, Imène, Anaïs, Lynda, Feriel, Melissa, Abir, Ahlam, Alia, Amal, Amina, Amira, Anissa, Asma, Basma, Bouchra, Chaima, Dina, Doha, Fadwa, Fatima Zahra, Ghita, Hafida, Hajar, Hala, Hind, Houda, Ibtissam, Ilham, Inas, Jamila, Jihane, Kaoutar, Kawtar, Leila, Lamia, Loubna, Maha, Manal, Marwa, Maryam, Mouna, Nabila, Nadia, Najat, Najwa, Nawal, Nihad, Nisrine, Noor, Nouhaila, Ouissal, Rachida, Rajae, Rim, Romaissa, Sabrina, Safa, Safae, Sahar, Samira, Sanae, Sara, Siham, Soukaina, Sumaya, Tasnim, Yasmin, Zahra, Zaynab
+boys Karim, Nassim, Sofiane, Idir, Mourad, Riad, Farid, Lyes, Aymen, Rafik, Walid, Islam, Yanis, Massinissa, Abdelhak, Abderrahman, Abdessamad, Achraf, Adil, Ahmed, Akram, Ali, Aymane, Ayoub, Aziz, Badr, Bilal, Brahim, Chakib, Driss, Elias, Fouad, Haitam, Hakim, Hassan, Hatim, Hicham, Houssam, Hussein, Ibrahim, Imad, Imran, Issam, Jamal, Kamal, Khalil, Mahdi, Malik, Mohamed, Monir, Mounir, Mustafa, Nadir, Nizar, Noureddine, Omar, Othman, Rachid, Rayane, Ridouan, Saad, Said, Salah, Salim, Sami, Soufiane, Tarik, Taha, Tawfik, Wassim, Yahya, Yassine, Younes, Youssef, Yunes, Ziad
+surnames Belkacem, Hamidi, Mansouri, Saidi, Boudiaf, Ziani, Cherif, Meziane, Amrouche, Khelifi, Brahimi, Zerrouki, Djebbar, Hadjadj, Abbassi, Achour, Amrani, Assal, Azzaoui, Bakkali, Belhaj, Benjelloun, Bennani, Bensaid, Berkani, Boukhari, Boussouf, Boutahar, Chafik, Daoudi, Dahbi, El Fassi, El Ghazi, El Hamdaoui, El Harrak, El Khattabi, El Mansouri, El Mourabit, El Ouardi, Fahmi, Filali, Guerraoui, Hajji, Hamdani, Harrak, Jaber, Kabbaj, Kadiri, Khalidi, Laarbi, Lamrani, Mabrouk, Malki, Mokhtari, Mrabet, Naciri, Ouahbi, Oulad, Rahmouni, Rami, Saadi, Sabri, Salhi, Slimani, Taleb, Touil, Yaacoubi, Zahiri, Zerouali
+background ecuador other 6 85
+like andes
+country Ecuador | Ecuador | l'Equador
+languages spanish
+two yes
+girls Mishell, Dayana, Emily, Nayeli, Doménica, Scarlett, Arelis, Génesis, Allison, Joselyn, Anahí, Kerly, Lady, Nathaly, Britany, Sheyla, Domenika, Maylin, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Jhon, Steven, Kevin, Anthony, Jostin, Bryan, Elián, Dilan, Josué, Ronny, Jordy, Stalin, Washington, Byron, Alexander, Joel, Darío, Israel, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Zambrano, Quishpe, Cedeño, Guamán, Mendoza, Chávez, Loor, Morocho, Chiluisa, Toapanta, Yánez, Vélez, Macías, Pilay, Tenorio, Caicedo, Sarango, Chicaiza, Moreira, Quiñónez, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background peru other 5 60
+like andes
+country Peru | Perú | el Perú
+languages spanish/spanish/quechua
+two yes
+girls Camila, Luciana, Ariana, Milagros, Fiorella, Xiomara, Kiara, Nicole, Brenda, Yadira, Rosmery, Shirley, Greysi, Thais, Flor, Ruth, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Matías, Piero, Diego, Fabrizio, Renzo, Joaquín, Franco, Gianmarco, Álvaro, Yair, Jhair, Marcelo, Paolo, Álex, Rodrigo, Jeremías, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Quispe, Huamán, Flores, Rojas, Paredes, Salazar, Cárdenas, Condori, Chumpitaz, Ccori, Mamani, Tello, Cusi, Yupanqui, Ñahui, Inga, Ticona, Lazo, Zevallos, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background bolivia other 4 72
+like andes
+country Bolivia | Bolivia | Bolívia
+languages spanish/spanish/quechua/aymara
+two yes
+girls Abril, Wara, Maribel, Daniela, Jhoselin, Micaela, Belinda, Tatiana, Nayra, Sayuri, Lizeth, Neyda, Mayra, Roxana, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Emilio, Rodrigo, Limbert, Cristian, Wilmer, Alan, Israel, Nelson, Edson, Ronald, Jhonny, Grover, Boris, Franz, Abel, Adrián, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Mamani, Choque, Vargas, Rojas, Gutiérrez, Calle, Apaza, Terrazas, Quisbert, Huanca, Flores, Colque, Villca, Poma, Limachi, Camacho, Zeballos, Arce, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background colombia other 8 42
+like colombia
+country Colombia | Colombia | Colòmbia
+languages spanish
+two yes
+girls Valentina, Mariana, Isabella, Salomé, Manuela, Juliana, Laura Sofía, Antonella, Gabriela, Karen, Sara Lucía, María Paz, Yesica, Leidy, Tatiana, Violeta, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Santiago, Samuel, Juan José, Nicolás, Andrés, Emiliano, Cristóbal, Jerónimo, Tomás, Esteban, Juan Pablo, Brayan, Camilo, Emmanuel, Jhonatan, Maicol, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Ríos, Restrepo, Gómez, Zapata, Ospina, Cardona, Rincón, Giraldo, Arango, Bedoya, Betancur, Hoyos, Mosquera, Ocampo, Pérez, Sepúlveda, Tabares, Uribe, Vélez, Quiroga, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background venezuela other 4 25
+like colombia
+country Venezuela | Venezuela | Veneçuela
+languages spanish
+two yes
+girls Victoria, Oriana, Aranza, Daniella, Sabrina, Paola, Barbara, Rebeca, Mariangel, Yorgelis, Andreína, Génesis, Fabiana, Astrid, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Sebastián, Jesús, Gabriel, Moisés, Leonardo, Eduardo, Yeferson, Ángel, Diego Alejandro, Yohan, Luis Miguel, Johan, Enmanuel, Alejandro, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Rondón, Marcano, Colmenares, Briceño, Urdaneta, Villalobos, Contreras, Blanco, Bolívar, Carrasquel, Graterol, Guevara, Lugo, Mendoza, Parra, Rangel, Useche, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background honduras other 6 35
+like andes
+country Honduras | Honduras | Hondures
+languages spanish
+two yes
+girls Genesis, Angie, Heidy, Britany, Keyla, Sheyla, Ashley, Merary, Nicolle, Yeimy, Dariela, Cindy, Nahomy, Suyapa, Lesly, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Josué, Kevin, Selvin, Axel, Cristopher, Elmer, Darwin, Osman, Edwin, Denilson, Olvin, Allan, Wilmer, Nahún, Jafeth, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Mejía, Zelaya, Reyes, Funes, Banegas, Orellana, Lanza, Murillo, Amaya, Bonilla, Cruz, Discua, Euceda, Flores, Lagos, Madrid, Matute, Padilla, Rápalo, Varela, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background elsalvador other 1.5 40
+like andes
+country El Salvador | El Salvador | el Salvador
+languages spanish
+two yes
+girls Fátima, Katherine, Melissa, Alisson, Karla, Rocío, Gabriela, Marcela, Yanira, Wendy, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Rodrigo, Fernando, Marvin, Gerson, Óscar, Wilber, Alexander, Ernesto, Josué, Mauricio, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Portillo, Alvarenga, Guevara, Menjívar, Rivas, Alfaro, Argueta, Ayala, Chicas, Henríquez, Hernández, Melgar, Quintanilla, Ventura, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background dominican other 4 58
+like caribbean
+country the Dominican Republic | la República Dominicana | la República Dominicana
+languages spanish
+two yes
+girls Yamilet, Lisbeth, Arianna, Crismely, Dahiana, Nashla, Perla, Ámbar, Yaritza, Rosanny, Nicole, Darleny, Esmerlin, Heidi, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Wander, Yunior, Ángel, Starlin, Raymond, Jeremy, Wilson, Albert, Yeison, Elvin, Junior, Frailin, Joel, Luis Alberto, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Peña, Rosario, Polanco, Encarnación, Batista, Feliz, De la Cruz, Almonte, Báez, Cabrera, De los Santos, Germán, Guerrero, Mercedes, Mateo, Paulino, Santana, Taveras, Valdez, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background cuba other 1.2 45
+like caribbean
+country Cuba | Cuba | Cuba
+languages spanish
+two yes
+girls Yanet, Daniela, Amanda, Leidy, Claudia, Melany, Lianet, Yaima, Arlet, Dayana, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Yoel, Ernesto, Alejandro, Yasiel, Maikel, Adrián, Yordan, Osmany, Dairon, Lázaro, Abel, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Valdés, Pérez, Hernández, Fonseca, Acosta, Cabrera, Castellanos, Leyva, Machado, Montero, Rodríguez, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background argentina other 3.5 45
+like southcone
+country Argentina | Argentina | l'Argentina
+languages spanish
+two yes
+girls Martina, Agustina, Delfina, Renata, Catalina, Julieta, Olivia, Pilar, Malena, Guadalupe, Josefina, Morena, Lourdes, Candela, Milagros, Abril, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Helen, Isabel, Jimena, Jennifer, Jessica, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Thiago, Bautista, Benjamín, Lautaro, Facundo, Ignacio, Valentino, Ramiro, Agustín, Tomás, Joaquín, Nahuel, Gonzalo, Lisandro, Valentín, Juan Cruz, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Fernández, Gallo, Sosa, Ferreyra, Rossi, Bianchi, Acuña, Aguirre, Benítez, Bruno, Cabral, Conti, Costa, D'Angelo, Ledesma, Leiva, Lombardi, Mansilla, Moretti, Ojeda, Pereyra, Ponce, Quiroga, Romano, Vázquez, Aguilar, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background paraguay other 2 55
+like andes
+country Paraguay | Paraguay | el Paraguai
+languages guarani/spanish
+two yes
+girls Araceli, Jazmín, Fátima, Liz, Noelia, Tamara, Rocío, Montserrat, Lucero, Perla, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Enzo, Derlis, Aldo, Junior, Fabián, Marcelo, Óscar, Matías, Rodney, Hugo, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Martín, Mateo, Mauricio, Maximiliano, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Benítez, Villalba, Ayala, Cabrera, Giménez, Duarte, Amarilla, Cáceres, Cardozo, Franco, Ortigoza, Ovelar, Riquelme, Rolón, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bravo, Bustamante, Caballero, Campos, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Espinoza, Estrada, Figueroa, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Morales, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background chile other 1.2 55
+like southcone
+country Chile | Chile | Xile
+languages spanish
+two yes
+girls Antonia, Florencia, Javiera, Isidora, Amanda, Trinidad, Emilia, Josefa, Constanza, Millaray, Alejandra, Andrea, Angélica, Ángela, Belén, Carolina, Cecilia, Dana, Danna, Diana, Elisa, Emma, Esmeralda, Fernanda, Gabriela, Guadalupe, Helen, Isabel, Jimena, Jennifer, Jessica, Julieta, Karina, Laura, Leslie, Liliana, Lorena, Luana, Luz, Maite, María José, María Fernanda, Marisol, Melina, Miranda, Mónica, Natalia, Naomi, Paula, Raquel, Regina, Romina, Samantha, Samara, Sofía, Stephanie, Susana, Valeria, Vanessa, Verónica, Viviana, Ximena, Yuliana, Zoe, Alondra, Celeste, Dulce, Estefanía, Evelyn, Ivanna
+boys Vicente, Maximiliano, Cristóbal, Benjamín, Felipe, Bastián, Diego, Martín, Matías, Nicolás, Abel, Adrián, Alan, Aldair, Alexis, Alonso, Ariel, Brandon, Carlos, César, Damián, Daniel, David, Dylan, Edgar, Edison, Emanuel, Erick, Fabricio, Favio, Gael, Geovanny, Gustavo, Héctor, Hernán, Ian, Iker, Isaac, Iván, Jair, Javier, Jeison, Jonathan, Jorge, José Luis, Juan David, Julián, Leandro, Liam, Lucas, Luis Ángel, Manuel, Marcos, Mateo, Mauricio, Miguel, Noah, Omar, Pablo, Patricio, Rafael, Ricardo, Rubén, Santino, Saúl, Sergio, Simón, Víctor
+surnames Muñoz, Contreras, Sepúlveda, Araya, Fuentes, Bravo, Espinoza, Figueroa, Henríquez, Morales, Tapia, Valenzuela, Vergara, Aguilar, Aguirre, Alarcón, Álvarez, Andrade, Arias, Ávila, Barrera, Benavides, Bustamante, Caballero, Campos, Cáceres, Castillo, Castro, Cevallos, Córdoba, Cortez, Delgado, Díaz, Domínguez, Duque, Escobar, Estrada, Franco, Galarza, Gálvez, García, González, Guerrero, Guzmán, Herrera, Ibarra, Jaramillo, Juárez, León, Lozano, Luna, Maldonado, Martínez, Medina, Molina, Montoya, Mora, Moreno, Navarrete, Núñez, Ochoa, Orozco, Ortiz, Pacheco, Palacios, Peralta, Pineda, Ponce, Quintero, Ramírez, Ramos, Rivera, Robles, Rodríguez, Romero, Ruiz, Salinas, Sánchez, Sandoval, Serrano, Solano, Soto, Suárez, Toledo, Torres, Trujillo, Valencia, Vega, Velásquez, Vera, Villegas, Zúñiga
+background brazil other 3 45
+like brazil
+country Brazil | Brasil | el Brasil
+languages portuguese
+two yes
+girls Beatriz, Larissa, Letícia, Isadora, Yasmin, Rafaela, Luiza, Bruna, Alice, Amanda, Ana Clara, Bianca, Camila, Carolina, Clara, Eduarda, Fernanda, Gabriela, Giovanna, Heloísa, Isabela, Júlia, Lorena, Luana, Manuela, Mariana, Melissa, Natália, Sophia, Vitória
+boys João, Caio, Vinícius, Thales, Guilherme, Enzo, Davi, Luan, André, Arthur, Bernardo, Breno, Bruno, Daniel, Diego, Eduardo, Felipe, Gabriel, Gustavo, Henrique, Igor, Kauã, Leandro, Lucas, Matheus, Miguel, Murilo, Pedro, Rafael, Thiago
+surnames Silva, Souza, Oliveira, Barbosa, Ferreira, Nascimento, Almeida, Alves, Araújo, Batista, Cardoso, Carvalho, Castro, Correia, Costa, Dias, Freitas, Gomes, Lima, Lopes, Martins, Melo, Moreira, Nunes, Pereira, Pinto, Ramos, Ribeiro, Rocha, Santana, Santos, Teixeira
+background china other 6 84
+like eastasia
+country China | China | la Xina
+languages chinese
+girls Mei, Lin, Xia, Yan, Yuxin, Jia, Xinyi, Lili, Ting, Weiwei, Ai, An, Chun, Fang, Hui, Jiayi, Jing, Jingyi, Juan, Lan, Li, Lihua, Ling, Meiling, Min, Na, Ning, Qian, Qing, Ruoxi, Shan, Shu, Siyu, Wen, Xiaoyu, Xue, Ya, Yiran, Yue, Yuhan, Zhen, Ziyi
+boys Wei, Hao, Jun, Bo, Zihan, Lei, Jie, Yang, Haoran, Yifan, Bin, Bowen, Chao, Cheng, Dong, Fei, Feng, Gang, Guo, Haoyu, Hong, Jian, Jiahao, Jianyu, Kai, Kang, Long, Ming, Minghao, Peng, Qiang, Rui, Shaoyu, Tao, Tian, Xiang, Xin, Yichen, Yong, Yu, Yuze, Zhiwei
+surnames Chen, Zhou, Wang, Liu, Lin, Ye, Xu, Wu, Huang, Cai, Cao, Chang, Chai, Cheng, Dai, Deng, Ding, Du, Fan, Feng, Gao, Guo, Han, He, Hu, Jiang, Jin, Li, Liang, Luo, Lu, Ma, Mao, Pan, Peng, Qian, Shen, Song, Su, Sun, Tang, Wei, Xia, Xie, Yang, Yao, Yu, Zhang, Zhao, Zheng, Zhu
+background philippines other 2 68
+like southeast
+country the Philippines | Filipinas | les Filipines
+languages tagalog
+girls Angelica, Princess, Althea, Jasmine, Bea, Trisha, Maricel, Czarina, Aira, Alyssa, Andrea, Angel, Bianca, Camille, Clarisse, Danica, Divine, Ella, Faith, Gwen, Hannah, Janelle, Joy, Kate, Kristine, Lovely, Mariel, Mika, Nicole, Rhea, Sophia
+boys Jayden, Christian, John Paul, Mark, Joshua, Renz, Paolo, Jericho, Aaron, Adrian, Aldrin, Angelo, Bryan, Carlo, Daryl, Francis, Gabriel, Ian, Jasper, Jerome, Jomar, Justin, Kenneth, Kyle, Lance, Lorenzo, Miguel, Nathan, Raymond, Rodel, Vince
+surnames Santos, Reyes, Bautista, Dela Cruz, Garcia, Mendoza, Villanueva, Aquino, Bernardo, Castillo, Castro, Cruz, De Guzman, De Leon, Del Rosario, Domingo, Fernandez, Flores, Gonzales, Lopez, Manalo, Marquez, Mercado, Navarro, Ocampo, Pascual, Ramos, Rivera, Salazar, Soriano, Tolentino, Torres
+background pakistan other 8 55
+like southasia
+country Pakistan | Pakistán | el Pakistan
+languages urdu/punjabi/pashto
+girls Ayesha, Zara, Fatima, Hafsa, Maryam, Iqra, Laiba, Amna, Areeba, Mahnoor, Noor, Ayat, Zunaira, Maira, Sehar, Aaliyah, Aisha, Alina, Aliza, Amina, Anum, Aqsa, Arooj, Asma, Bisma, Dua, Eman, Esha, Fariha, Fiza, Habiba, Hajra, Hania, Hira, Humaira, Inaya, Kainat, Kinza, Komal, Maha, Malaika, Mehwish, Minahil, Misbah, Nadia, Naila, Nimra, Rabia, Ramsha, Rida, Saba, Sadia, Saima, Samina, Sana, Sania, Sidra, Sumbal, Tayyaba, Urooj, Warda, Zainab, Zoya
+boys Usman, Ahmed, Ali, Bilawal, Hassan, Zain, Abdullah, Haider, Faizan, Saad, Umair, Subhan, Rehan, Shehroz, Hamid, Aamir, Abbas, Abdul Rehman, Adeel, Adnan, Ahsan, Arslan, Asad, Atif, Awais, Ayaan, Babar, Danish, Danyal, Ehsan, Farhan, Fahad, Hamza, Haris, Hashir, Huzaifa, Ibrahim, Ikram, Ismail, Junaid, Kashif, Khurram, Mohsin, Moiz, Muhammad, Mujtaba, Murtaza, Nabeel, Naveed, Noman, Omer, Qasim, Rizwan, Salman, Sameer, Shahid, Shahzaib, Shayan, Sufyan, Talha, Taimoor, Usama, Waqas, Yasir, Zeeshan
+surnames Khan, Iqbal, Butt, Hussain, Mehmood, Akhtar, Shah, Chaudhry, Raza, Gujjar, Sial, Tarar, Kiyani, Minhas, Paracha, Abbasi, Ahmad, Ahmed, Ali, Anwar, Arshad, Ashraf, Aslam, Awan, Aziz, Baig, Bashir, Bhatti, Bukhari, Cheema, Dar, Farooq, Ghani, Gondal, Hameed, Haq, Janjua, Javed, Kazmi, Khalid, Latif, Mahmood, Malik, Mir, Mirza, Mughal, Nadeem, Nawaz, Qureshi, Rafiq, Rana, Rashid, Rauf, Saeed, Saleem, Sadiq, Sheikh, Siddiqui, Sultan, Tariq, Warraich, Yousaf, Zafar
+background punjab other 3 60
+like india
+country the Punjab, in India | el Panyab, en la India | el Panjab, a l'Índia
+languages punjabi/hindi
+girls Simran, Harpreet, Jasleen, Manpreet, Navneet, Kiran, Priya, Anmol, Aarti, Amandeep, Amrit, Anjali, Asha, Avneet, Baljit, Deepika, Diya, Gurleen, Harleen, Ishita, Jaspreet, Kavya, Komal, Lovepreet, Mehak, Neha, Pooja, Prabhjot, Rajveer, Ravneet, Riya, Sakshi, Sandeep, Sneha, Tanvi
+boys Arjun, Gurpreet, Jaspreet, Harman, Karan, Manveer, Rohan, Sukhdeep, Abhishek, Aditya, Ajay, Akash, Amit, Amritpal, Anil, Balwinder, Deepak, Gagandeep, Gurjot, Harjit, Inderjit, Jagdeep, Jashan, Lovedeep, Mandeep, Nitin, Parminder, Rahul, Rajveer, Ranjit, Ravi, Sahil, Sunny, Varun, Vikram
+surnames Singh, Gill, Sandhu, Dhillon, Sharma, Kumar, Arora, Aulakh, Bains, Bajwa, Bhullar, Brar, Chahal, Chopra, Deol, Garg, Grewal, Gupta, Kapoor, Khanna, Mann, Mehta, Pannu, Patel, Rai, Randhawa, Saini, Sidhu, Thakur, Toor, Verma, Virk
+background bangladesh other 2.5 50
+like bengal
+country Bangladesh | Bangladés | Bangladesh
+languages bengali
+girls Nusrat, Tasnim, Sumaiya, Anika, Mim, Jannat, Raisa, Tania, Afsana, Arifa, Ayesha, Farhana, Farzana, Israt, Jerin, Maliha, Mahfuza, Marzia, Mitu, Nadia, Naima, Nishat, Rima, Sabiha, Sadia, Samia, Shaila, Shamima, Sharmin, Taslima, Tahmina, Tonni
+boys Tanvir, Rafi, Shakib, Imran, Nayeem, Arif, Sabbir, Fahim, Abir, Ashik, Asif, Emon, Faisal, Habib, Hasan, Jahid, Kamrul, Mahin, Mehedi, Mizan, Nahid, Naim, Rakib, Rasel, Riyad, Sajid, Sakib, Shahin, Shuvo, Siam, Tamim, Zahid
+surnames Rahman, Hossain, Islam, Miah, Chowdhury, Uddin, Ahmed, Akter, Alam, Ali, Bhuiyan, Das, Haque, Hasan, Kabir, Karim, Khan, Mahmud, Malik, Mia, Mollah, Mondal, Rana, Roy, Sarkar, Sheikh, Sikder, Talukder
+background nepal other 1.2 40
+like himalaya
+country Nepal | Nepal | el Nepal
+languages nepali
+girls Asmita, Sushmita, Pratiksha, Anjali, Bipana, Sarita, Aarati, Alisha, Binita, Dikshya, Kabita, Karuna, Kriti, Laxmi, Manisha, Nisha, Puja, Rojina, Sabina, Samjhana, Sangita, Smriti, Sunita
+boys Bibek, Suman, Prakash, Roshan, Nabin, Sagar, Aayush, Anil, Arjun, Bikash, Bishal, Dipesh, Ganesh, Kiran, Krishna, Milan, Niraj, Pawan, Rabin, Rajan, Sandesh, Sanjay, Sujan
+surnames Gurung, Tamang, Thapa, Rai, Shrestha, Magar, Adhikari, Basnet, Bhandari, Bhattarai, Chhetri, Dahal, Ghimire, Karki, Khadka, KC, Lama, Limbu, Maharjan, Neupane, Poudel, Sherpa, Subedi
+background romania other 7 82
+like balkan
+country Romania | Rumanía | Romania
+languages romanian
+girls Daria, Anca, Ioana, Mihaela, Alexandra, Bianca, Denisa, Andreea, Larisa, Maria, Teodora, Adelina, Adriana, Alina, Ana, Anastasia, Antonia, Bogdana, Camelia, Carmen, Cătălina, Cezara, Claudia, Corina, Cosmina, Crina, Cristina, Delia, Diana, Elena, Eliza, Emilia, Flavia, Florina, Gabriela, Georgiana, Ilinca, Irina, Iulia, Lavinia, Lidia, Loredana, Luminița, Mădălina, Mirela, Miruna, Monica, Nicoleta, Oana, Paula, Raluca, Ramona, Roxana, Ruxandra, Sabina, Simona, Sorina, Ștefania, Tamara, Valentina, Veronica
+boys Andrei, Vlad, Mihai, Radu, Cosmin, Ionuț, Alin, Rareș, Darius, Luca, Sorin, Adrian, Alexandru, Bogdan, Călin, Cătălin, Ciprian, Claudiu, Constantin, Cristian, Dan, Daniel, David, Denis, Dorin, Dragoș, Eduard, Emil, Eric, Fabian, Felix, Florin, Gabriel, George, Horia, Iacob, Ilie, Ion, Iulian, Laurențiu, Liviu, Lucian, Marian, Marius, Matei, Mircea, Nicolae, Octavian, Ovidiu, Paul, Petru, Răzvan, Robert, Sebastian, Silviu, Ștefan, Teodor, Tudor, Valentin, Victor
+surnames Popescu, Ionescu, Rusu, Dima, Munteanu, Stan, Ciobanu, Marin, Dumitru, Albu, Andrei, Anghel, Avram, Badea, Balan, Barbu, Bejan, Bogdan, Botezatu, Bratu, Bucur, Chiriac, Cojocaru, Constantin, Costea, Cozma, Craciun, Cristea, Diaconu, Dinu, Dobre, Dragomir, Enache, Florea, Gheorghe, Grigore, Iancu, Iordache, Lazar, Lungu, Lupu, Manea, Manole, Matei, Mihaila, Mocanu, Moldovan, Neagu, Nedelcu, Nistor, Nita, Olaru, Oprea, Pavel, Petre, Pop, Popa, Preda, Radu, Roman, Sandu, Serban, Sima, Stanciu, Stoica, Tanase, Toma, Tudor, Ursu, Vasile, Voicu, Zaharia
+background moldova other 1.2 50
+like balkan
+country Moldova | Moldavia | Moldàvia
+languages romanian/russian
+girls Cristina, Valeria, Natalia, Doina, Corina, Elena, Adriana, Alina, Ana, Anastasia, Daniela, Diana, Ecaterina, Gabriela, Inga, Irina, Liliana, Ludmila, Mihaela, Nadejda, Olga, Patricia, Tatiana, Xenia
+boys Dumitru, Nicolae, Maxim, Victor, Ion, Denis, Alexandru, Andrei, Artiom, Artur, Constantin, Daniel, Eugen, Gheorghe, Igor, Iurie, Mihail, Octavian, Pavel, Radu, Sergiu, Stanislav, Vadim, Vasile
+surnames Ceban, Rusu, Munteanu, Lungu, Cojocaru, Bivol, Botnaru, Bucataru, Caraman, Cebotari, Chiriac, Ciobanu, Croitoru, Gutu, Moraru, Negru, Plamadeala, Popa, Rotaru, Sirbu, Turcan, Ursu, Vieru
+background bulgaria other 1.8 78
+like balkan
+country Bulgaria | Bulgaria | Bulgària
+languages bulgarian
+ends yes
+girls Viktoria, Gergana, Desislava, Simona, Raya, Mariela, Aleksandra, Anelia, Boryana, Darina, Elena, Elitsa, Gabriela, Ivana, Iveta, Kalina, Kristina, Magdalena, Maria, Milena, Nadezhda, Nevena, Nikol, Petya, Ralitsa, Silvia, Stanislava, Teodora, Tsvetelina, Yoana, Zornitsa
+boys Georgi, Ivaylo, Nikolay, Dimitar, Kristian, Plamen, Aleksandar, Asen, Atanas, Borislav, Boyan, Daniel, Emil, Galin, Hristo, Ivan, Kaloyan, Kiril, Krasimir, Lyubomir, Martin, Miroslav, Momchil, Petar, Radoslav, Rosen, Stefan, Stoyan, Todor, Valentin, Yordan
+surnames Ivanov, Petrov, Dimitrov, Georgiev, Stoyanov, Todorov, Angelov, Atanasov, Borisov, Hristov, Iliev, Kolev, Kostov, Marinov, Mihaylov, Mitev, Nikolov, Pavlov, Popov, Stefanov, Vasilev, Yordanov, Zhelev
+background ukraine other 4 38
+like slav
+country Ukraine | Ucrania | Ucraïna
+languages ukrainian/ukrainian/russian
+girls Oksana, Sofiya, Mila, Yulia, Kateryna, Anastasiia, Polina, Solomiya, Zlata, Daryna, Khrystyna, Myroslava, Orysia, Roksolana, Tetiana, Viktoriia, Zoriana, Adriana, Albina, Alesia, Aleksandra, Angelina, Anna, Bogdana, Daria, Diana, Dominika, Ekaterina, Elena, Elina, Elizaveta, Emilia, Eva, Evgenia, Galina, Ilona, Inna, Irina, Ivanna, Julia, Karina, Katia, Kira, Kristina, Lada, Lana, Larisa, Lidia, Liliana, Lyubov, Margarita, Marina, Marta, Mariya, Milena, Nadia, Nina, Olena, Olga, Raisa, Sofia, Stefania, Svetlana, Tatiana, Uliana, Valentina, Valeriya, Vasilisa, Viktoriya, Yana, Yelyzaveta, Yeva
+boys Danylo, Artem, Taras, Bohdan, Maksym, Nazar, Oleksandr, Tymofiy, Mykola, Borys, Danyil, Illia, Kyrylo, Matviy, Oleksiy, Orest, Vladyslav, Aleksei, Alexander, Andriy, Anton, Arseniy, Artur, Bogdan, Boris, Daniil, David, Denys, Dima, Dmitri, Eduard, Fedor, Gleb, Hryhoriy, Igor, Ivan, Kirill, Konstantin, Lev, Leonid, Makar, Marko, Matvey, Maxim, Mikhail, Mykhailo, Nikita, Oleg, Ostap, Pavel, Pavlo, Petro, Platon, Rostyslav, Ruslan, Semyon, Serhiy, Stanislav, Stepan, Svyatoslav, Timofey, Vadym, Valentin, Vasyl, Viktor, Vitaliy, Vladislav, Volodymyr, Vsevolod, Yaroslav, Yuriy, Zakhar
+surnames Kovalenko, Melnyk, Shevchenko, Bondar, Tkachenko, Kravchenko, Lysenko, Boyko, Bilous, Danylenko, Didenko, Fedorenko, Havrylyuk, Honcharenko, Horbenko, Hrytsenko, Ivanenko, Klymenko, Koval, Kovalchuk, Kozak, Kuzmenko, Levchenko, Marchenko, Moroz, Nazarenko, Oliynyk, Panchenko, Pavlenko, Petrenko, Polishchuk, Ponomarenko, Romaniuk, Rudenko, Savchenko, Semenko, Shevchuk, Sydorenko, Symonenko, Vasylenko, Yurchenko, Zinchenko
+background russia other 2 58
+like slav
+country Russia | Rusia | Rússia
+languages russian
+ends yes
+girls Alina, Ksenia, Varvara, Arina, Vera, Milana, Alisa, Dasha, Eva, Maria, Polina, Taisia, Adriana, Albina, Alesia, Aleksandra, Angelina, Anna, Bogdana, Daria, Diana, Dominika, Ekaterina, Elena, Elina, Elizaveta, Emilia, Evgenia, Galina, Ilona, Inna, Irina, Ivanna, Julia, Karina, Katia, Kira, Kristina, Lada, Lana, Larisa, Lidia, Liliana, Lyubov, Margarita, Marina, Marta, Mariya, Milena, Nadia, Nina, Olena, Olga, Raisa, Sofia, Stefania, Svetlana, Tatiana, Uliana, Valentina, Valeriya, Vasilisa, Viktoriya, Yana, Yelyzaveta, Yeva
+boys Timur, Egor, Kirill, Ilia, Mark, Roman, Danila, Grigori, Ivan, Nikolai, Savva, Vladimir, Aleksei, Alexander, Andriy, Anton, Arseniy, Artur, Bogdan, Boris, Daniil, David, Denys, Dima, Dmitri, Eduard, Fedor, Gleb, Hryhoriy, Igor, Konstantin, Lev, Leonid, Makar, Marko, Matvey, Maxim, Mikhail, Mykhailo, Nikita, Oleg, Ostap, Pavel, Pavlo, Petro, Platon, Rostyslav, Ruslan, Semyon, Serhiy, Stanislav, Stepan, Svyatoslav, Timofey, Vadym, Valentin, Vasyl, Viktor, Vitaliy, Vladislav, Volodymyr, Vsevolod, Yaroslav, Yuriy, Zakhar
+surnames Ivanov, Smirnov, Volkov, Sokolov, Orlov, Morozov, Alekseev, Andreev, Belov, Bogdanov, Fedorov, Frolov, Gusev, Kozlov, Kuznetsov, Lebedev, Makarov, Medvedev, Mikhailov, Nikitin, Novikov, Pavlov, Popov, Romanov, Semenov, Stepanov, Vasiliev, Vinogradov, Yakovlev, Zaitsev
+background poland other 1 75
+like slav
+country Poland | Polonia | Polònia
+languages polish
+ends yes
+girls Zuzanna, Maja, Natalia, Oliwia, Kinga, Alicja, Agata, Agnieszka, Aleksandra, Amelia, Anna, Emilia, Gabriela, Hanna, Iga, Julia, Karolina, Klaudia, Lena, Magda, Malwina, Marta, Martyna, Nadia, Ola, Patrycja, Pola, Weronika, Wiktoria
+boys Kacper, Jakub, Szymon, Mateusz, Filip, Bartek, Adam, Adrian, Antoni, Daniel, Dawid, Dominik, Franek, Hubert, Igor, Jan, Kamil, Karol, Krystian, Krzysztof, Łukasz, Maciej, Michał, Mikołaj, Oskar, Patryk, Piotr, Tomek, Wojciech
+surnames Nowak, Wójcik, Lewandowski, Kowalczyk, Zieliński, Baran, Dąbrowski, Duda, Dudek, Grabowski, Jankowski, Jabłoński, Kaczmarek, Kamiński, Kozłowski, Król, Krawczyk, Lis, Majewski, Mazur, Michalski, Nowicki, Olszewski, Pawlak, Piotrowski, Sikora, Szymański, Wiśniewski, Wojciechowski, Zając
+background georgia other 2 35
+like caucasus
+country Georgia | Georgia | Geòrgia
+languages georgian
+girls Nino, Mariam, Ana, Salome, Tamar, Elene, Ketevan, Anano, Barbare, Eka, Eliso, Eva, Gvantsa, Khatia, Lali, Lana, Lika, Lizi, Maia, Mari, Mariami, Nana, Natia, Nini, Nutsa, Sofo, Sopio, Tamta, Tatia, Tea, Teona
+boys Giorgi, Luka, Nika, Saba, Davit, Irakli, Levan, Aleko, Anri, Archil, Avto, Beka, Data, Demetre, Gela, Gio, Giga, Guram, Ilia, Lasha, Lado, Mate, Mamuka, Nikoloz, Otar, Rati, Sandro, Shota, Temo, Tornike, Vakho, Zurab
+surnames Beridze, Kapanadze, Gelashvili, Maisuradze, Lomidze, Abashidze, Abuladze, Bolkvadze, Chkheidze, Dolidze, Gogoladze, Gorgadze, Iashvili, Janelidze, Japaridze, Jikia, Kaladze, Khutsishvili, Kiknadze, Kobalia, Kvaratskhelia, Lobjanidze, Mamulashvili, Megrelishvili, Mchedlishvili, Nozadze, Shengelia, Tabatadze, Tsiklauri, Tskitishvili
+background armenia other 1.5 62
+like caucasus
+country Armenia | Armenia | Armènia
+languages armenian
+girls Ani, Mane, Lilit, Nare, Gayane, Anahit, Alina, Ashkhen, Astghik, Arpi, Elen, Eva, Gohar, Hasmik, Karine, Kima, Liana, Lusine, Mari, Mariam, Meri, Milena, Nane, Narine, Siranush, Sona, Tatev, Zara
+boys Narek, Tigran, Hayk, Davit, Artur, Gor, Albert, Aram, Aren, Armen, Arsen, Ashot, Areg, David, Eduard, Erik, Garik, Gevorg, Hovhannes, Karen, Levon, Mher, Monte, Robert, Samvel, Suren, Vahe, Vardan
+surnames Petrosyan, Sargsyan, Hakobyan, Grigoryan, Harutyunyan, Abrahamyan, Arakelyan, Avetisyan, Baghdasaryan, Danielyan, Gasparyan, Gevorgyan, Hovhannisyan, Karapetyan, Khachatryan, Manukyan, Margaryan, Martirosyan, Melkonyan, Mkrtchyan, Muradyan, Poghosyan, Simonyan, Stepanyan, Vardanyan
+background albania other 0.7 60
+like balkan
+country Albania | Albania | Albània
+languages albanian
+girls Arta, Era, Elira, Dafina, Alba, Albana, Anisa, Aurora, Besa, Blerta, Diellza, Elona, Fjolla, Ina, Klea, Lorena, Megi, Sara, Suela, Vesa
+boys Ardit, Erion, Besnik, Klevis, Agim, Alban, Arben, Bledar, Dritan, Endrit, Enis, Ermal, Fatjon, Flamur, Ilir, Kevin, Kristi, Luan, Noel, Redon
+surnames Hoxha, Shehu, Gashi, Prifti, Basha, Berisha, Çela, Dervishi, Gjoka, Hasani, Kola, Krasniqi, Leka, Marku, Meta, Muça, Rama, Sula
+background italy other 2 60
+like southcone
+country Italy | Italia | Itàlia
+languages italian
+girls Giulia, Chiara, Alessia, Ginevra, Francesca, Martina, Alice, Anna, Arianna, Aurora, Beatrice, Bianca, Camilla, Caterina, Elisa, Emma, Federica, Gaia, Greta, Ilaria, Irene, Laura, Ludovica, Margherita, Matilde, Noemi, Rebecca, Serena, Sofia, Viola, Vittoria
+boys Matteo, Lorenzo, Leonardo, Riccardo, Tommaso, Edoardo, Alessandro, Andrea, Antonio, Davide, Diego, Emanuele, Enrico, Fabio, Federico, Filippo, Francesco, Gabriele, Giacomo, Gianluca, Giovanni, Giulio, Luca, Marco, Mattia, Michele, Nicolò, Pietro, Samuele, Simone, Stefano
+surnames Russo, Ferrari, Esposito, Ricci, Colombo, Greco, Barbieri, Basile, Bianchi, Bruno, Caruso, Conti, Costa, De Luca, De Santis, D'Amico, Fabbri, Ferri, Fontana, Gallo, Gatti, Giordano, Grassi, Longo, Lombardi, Mancini, Marchetti, Marino, Martini, Monti, Moretti, Pellegrini, Rinaldi, Riva, Rizzo, Romano, Rossi, Sala, Santoro, Testa, Villa
+background france other 1.2 58
+like southcone
+country France | Francia | França
+languages french
+girls Chloé, Manon, Inès, Camille, Jeanne, Adèle, Agathe, Alice, Anaïs, Apolline, Capucine, Charlotte, Clémence, Élise, Emma, Eva, Juliette, Léa, Léonie, Lola, Louise, Lucie, Margaux, Mathilde, Océane, Romane, Zoé
+boys Hugo, Théo, Mathis, Jules, Antoine, Adrien, Arthur, Baptiste, Clément, Enzo, Ethan, Gabriel, Gaspard, Léo, Louis, Lucas, Maël, Mathéo, Maxime, Nathan, Noé, Oscar, Paul, Raphaël, Romain, Sacha, Tom, Victor
+surnames Dubois, Moreau, Laurent, Girard, Lefebvre, Bernard, Blanc, Bonnet, Bertrand, Chevalier, Colin, David, Durand, Faure, Fournier, Garnier, Gauthier, Henry, Lambert, Legrand, Leroy, Marchand, Martin, Mercier, Michel, Morel, Perrin, Petit, Renaud, Richard, Robin, Rousseau, Roux, Simon, Thomas, Vincent
+background portugal other 1 72
+like southcone
+country Portugal | Portugal | Portugal
+languages portuguese
+two yes
+girls Matilde, Inês, Leonor, Carolina, Beatriz, Ana, Bárbara, Bianca, Catarina, Clara, Diana, Filipa, Francisca, Joana, Lara, Laura, Luana, Madalena, Mafalda, Margarida, Maria, Mariana, Marta, Rita, Sofia, Teresa
+boys Tiago, Duarte, Gonçalo, Rui, Diogo, Afonso, Alexandre, André, António, Bernardo, Diego, Dinis, Fábio, Filipe, Francisco, Gabriel, Guilherme, Henrique, João, Lourenço, Miguel, Nuno, Pedro, Rafael, Salvador, Simão, Tomás
+surnames Pereira, Carvalho, Lopes, Teixeira, Marques, Almeida, Alves, Antunes, Barros, Cardoso, Coelho, Correia, Costa, Cunha, Dias, Ferreira, Fernandes, Fonseca, Freitas, Gomes, Gonçalves, Henriques, Machado, Martins, Matos, Mendes, Monteiro, Moreira, Neves, Nunes, Oliveira, Pinto, Ribeiro, Rocha, Santos, Silva, Soares, Sousa, Tavares
+background england other 0.8 55
+like slav
+country the United Kingdom | el Reino Unido | el Regne Unit
+languages english
+girls Amelia, Grace, Ruby, Poppy, Alice, Bella, Charlotte, Chloe, Daisy, Ella, Ellie, Emily, Erin, Evie, Freya, Georgia, Hannah, Holly, Isla, Jessica, Lily, Lucy, Megan, Millie, Molly, Phoebe, Rosie, Sophie
+boys Oliver, Harry, Finn, Callum, Adam, Alfie, Archie, Ben, Charlie, Connor, Daniel, Dylan, Ethan, Freddie, George, Henry, Isaac, Jack, Jake, James, Joe, Lewis, Liam, Luke, Max, Owen, Sam, Toby
+surnames Taylor, Harris, Walker, Bennett, Adams, Allen, Bailey, Baker, Bell, Brown, Carter, Clark, Collins, Cook, Cooper, Davies, Edwards, Evans, Foster, Green, Hall, Hill, Hughes, Jackson, Johnson, Jones, Kelly, King, Lee, Marshall, Mitchell, Morgan, Murphy, Parker, Phillips, Price, Roberts, Robinson, Scott, Shaw, Smith, Stewart, Turner, Watson, White, Williams, Wilson, Wright
+background senegal other 4 74
+like sahel
+country Senegal | Senegal | el Senegal
+languages wolof/fula/wolof
+girls Awa, Khady, Ndeye, Sokhna, Astou, Rokhaya, Coumba, Aïda, Adji, Anta, Fama, Mame Diarra, Seynabou, Yaye, Adama, Aissata, Aliou, Aminatou, Aïcha, Bineta, Bintou, Dado, Diary, Dieynaba, Fanta, Fatim, Fatimata, Fatoumata, Goundo, Haby, Hawa, Kadidia, Khadidiatou, Maimouna, Mama, Mariame, Marième, Nafi, Nana, Oumy, Penda, Ramata, Rouguiatou, Safiatou, Salimata, Sira, Tening, Tida, Yacine
+boys Mamadou, Ousmane, Cheikh, Modou, Pape, Abdou, Babacar, Saliou, Alioune, Serigne, Mbaye, Ibrahima, Lamine, Ousseynou, Abdoulaye, Aboubacar, Alassane, Aliou, Amara, Assane, Bamba, Birama, Boubou, Cheikhou, Daouda, Demba, Djibril, El Hadji, Gora, Habib, Hamidou, Ibou, Idrissa, Issa, Kalilou, Kaba, Khadim, Lassana, Madi, Makan, Malick, Mansour, Mory, Mouhamed, Moustapha, Omar, Oumar, Pathé, Saikou, Samba, Sekou, Siaka, Sidi, Sori, Tidiane, Yaya, Youssouf, Yoro
+surnames Ndiaye, Diop, Fall, Gueye, Sarr, Mbaye, Seck, Cissokho, Faye, Kane, Lo, Mbengue, Mbodji, Ndao, Ndoye, Samb, Sow, Thiam, Tall, Touré, Wade, Ba, Badji, Baldeh, Barrow, Bojang, Cissé, Conteh, Danso, Diaby, Diakité, Dia, Diatta, Dibba, Diédhiou, Doumbia, Fatty, Fofana, Gassama, Jabbi, Jammeh, Jawara, Kanteh, Kanouté, Kebbeh, Koné, Konaté, Krubally, Manneh, Marong, Njie, Niang, Sambou, Sané, Sawaneh, Sidibé, Sillah, Singhateh, Soumah, Suso, Sylla, Tamba, Tounkara, Wane, Waggeh, Yaffa
+background gambia other 4.5 84
+like sahel
+country the Gambia | Gambia | Gàmbia
+languages mandinka/soninke/fula
+girls Mariama, Fatou, Binta, Isatou, Kumba, Jainaba, Hawa, Sirra, Fatoumatta, Jarra, Mansata, Nyima, Naffie, Wuday, Adama, Aissata, Aliou, Aminatou, Awa, Aïcha, Bineta, Bintou, Dado, Diary, Dieynaba, Fanta, Fatim, Fatimata, Fatoumata, Goundo, Haby, Kadidia, Khadidiatou, Maimouna, Mama, Mariame, Marième, Nafi, Nana, Oumy, Penda, Ramata, Rouguiatou, Safiatou, Salimata, Sira, Tening, Tida, Yacine
+boys Lamin, Ebrima, Moussa, Bakary, Alhagi, Sulayman, Yankuba, Musa, Buba, Dawda, Ensa, Foday, Kebba, Omar, Ousman, Abdoulaye, Aboubacar, Alassane, Aliou, Amara, Assane, Bamba, Birama, Boubou, Cheikhou, Daouda, Demba, Djibril, El Hadji, Gora, Habib, Hamidou, Ibou, Idrissa, Issa, Kalilou, Kaba, Khadim, Lassana, Madi, Makan, Malick, Mansour, Mory, Mouhamed, Moustapha, Oumar, Pathé, Saikou, Samba, Sekou, Siaka, Sidi, Sori, Tidiane, Yaya, Youssouf, Yoro
+surnames Ceesay, Touray, Jallow, Darboe, Sanneh, Drammeh, Camara, Bah, Bayo, Colley, Faal, Jaiteh, Janneh, Jobe, Joof, Kinteh, Sowe, Trawally, Ba, Badji, Baldeh, Barrow, Bojang, Cissé, Conteh, Danso, Diaby, Diakité, Dia, Diatta, Dibba, Diédhiou, Doumbia, Fatty, Fofana, Gassama, Jabbi, Jammeh, Jawara, Kanteh, Kanouté, Kebbeh, Koné, Konaté, Krubally, Manneh, Marong, Njie, Niang, Sambou, Sané, Sawaneh, Sidibé, Sillah, Singhateh, Soumah, Suso, Sylla, Tamba, Tounkara, Wane, Waggeh, Yaffa
+background mali other 2 72
+like sahel
+country Mali | Mali | Mali
+languages bambara/soninke
+girls Aminata, Kadiatou, Oumou, Assetou, Djeneba, Rokia, Nana Kadidia, Niakalé, Tenin, Mah, Adama, Aissata, Aliou, Aminatou, Awa, Aïcha, Bineta, Bintou, Dado, Diary, Dieynaba, Fanta, Fatim, Fatimata, Fatoumata, Goundo, Haby, Hawa, Kadidia, Khadidiatou, Maimouna, Mama, Mariame, Marième, Nafi, Nana, Oumy, Penda, Ramata, Rouguiatou, Safiatou, Salimata, Sira, Tening, Tida, Yacine
+boys Ibrahima, Amadou, Seydou, Boubacar, Adama, Souleymane, Bakari, Cheick, Modibo, Moriba, Yacouba, Abdoulaye, Aboubacar, Alassane, Aliou, Amara, Assane, Bamba, Birama, Boubou, Cheikhou, Daouda, Demba, Djibril, El Hadji, Gora, Habib, Hamidou, Ibou, Idrissa, Issa, Kalilou, Kaba, Khadim, Lassana, Madi, Makan, Malick, Mansour, Mory, Mouhamed, Moustapha, Omar, Oumar, Pathé, Saikou, Samba, Sekou, Siaka, Sidi, Sori, Tidiane, Yaya, Youssouf, Yoro
+surnames Traoré, Keita, Coulibaly, Diarra, Sissoko, Dembélé, Ballo, Bagayoko, Camara, Dramé, Haïdara, Maïga, Sacko, Samaké, Sangaré, Sow, Tangara, Ba, Badji, Baldeh, Barrow, Bojang, Cissé, Conteh, Danso, Diaby, Diakité, Dia, Diatta, Dibba, Diédhiou, Doumbia, Fatty, Fofana, Gassama, Jabbi, Jammeh, Jawara, Kanteh, Kanouté, Kebbeh, Koné, Konaté, Krubally, Manneh, Marong, Njie, Niang, Sambou, Sané, Sawaneh, Sidibé, Sillah, Singhateh, Soumah, Suso, Sylla, Tamba, Tounkara, Wane, Waggeh, Yaffa
+background guineaconakry other 2.2 62
+like sahel
+country Guinea | Guinea | Guinea
+languages fula
+girls Mariam, Hadja, Fatoumata, Aissatou, Djenabou, Binta, Hadiatou, Mariama Ciré, Ramatoulaye, Adama, Aissata, Aliou, Aminatou, Awa, Aïcha, Bineta, Bintou, Dado, Diary, Dieynaba, Fanta, Fatim, Fatimata, Goundo, Haby, Hawa, Kadidia, Khadidiatou, Maimouna, Mama, Mariame, Marième, Nafi, Nana, Oumy, Penda, Ramata, Rouguiatou, Safiatou, Salimata, Sira, Tening, Tida, Yacine
+boys Alpha, Thierno, Mamadou Saliou, Alseny, Oury, Abdoul Karim, Ismaël, Mamadou Alpha, Ousmane, Abdoulaye, Aboubacar, Alassane, Aliou, Amara, Assane, Bamba, Birama, Boubou, Cheikhou, Daouda, Demba, Djibril, El Hadji, Gora, Habib, Hamidou, Ibou, Idrissa, Issa, Kalilou, Kaba, Khadim, Lassana, Madi, Makan, Malick, Mansour, Mory, Mouhamed, Moustapha, Omar, Oumar, Pathé, Saikou, Samba, Sekou, Siaka, Sidi, Sori, Tidiane, Yaya, Youssouf, Yoro
+surnames Diallo, Bah, Barry, Sow, Balde, Bangoura, Baldé, Camara, Condé, Kaba, Keita, Kourouma, Sylla, Touré, Ba, Badji, Baldeh, Barrow, Bojang, Cissé, Conteh, Danso, Diaby, Diakité, Dia, Diatta, Dibba, Diédhiou, Doumbia, Fatty, Fofana, Gassama, Jabbi, Jammeh, Jawara, Kanteh, Kanouté, Kebbeh, Koné, Konaté, Krubally, Manneh, Marong, Njie, Niang, Sambou, Sané, Sawaneh, Sidibé, Sillah, Singhateh, Soumah, Suso, Tamba, Tounkara, Wane, Waggeh, Yaffa
+background ghana other 1.5 68
+like guinea
+country Ghana | Ghana | Ghana
+languages twi
+girls Abena, Akosua, Adwoa, Esther, Gifty, Abigail, Adjoa, Afia, Akua, Ama, Comfort, Deborah, Doris, Efua, Ernestina, Gloria, Grace, Hannah, Linda, Lydia, Mavis, Mercy, Millicent, Naana, Patience, Priscilla, Rita, Serwaa, Vida, Yaa
+boys Kofi, Kwame, Emmanuel, Prince, Yaw, Akwasi, Albert, Benjamin, Bernard, Clement, Collins, Daniel, Derrick, Ebenezer, Eric, Felix, Francis, Gideon, Isaac, Jeffrey, Joseph, Kelvin, Kojo, Kwabena, Kwaku, Kwasi, Michael, Nana, Richmond, Samuel, Solomon
+surnames Mensah, Owusu, Boateng, Asante, Appiah, Acheampong, Addo, Adjei, Adu, Agyeman, Amoah, Amponsah, Ampofo, Ansah, Antwi, Arthur, Asamoah, Asare, Asiedu, Baah, Badu, Bonsu, Boakye, Darko, Donkor, Frimpong, Gyamfi, Kusi, Ofori, Opoku, Osei, Oppong, Poku, Quaye, Sarpong, Yeboah
+background nigeria other 2 70
+like guinea
+country Nigeria | Nigeria | Nigèria
+languages edo/igbo/yoruba
+girls Blessing, Chidinma, Favour, Precious, Destiny, Joy, Adaeze, Amara, Angel, Bella, Chiamaka, Chioma, Deborah, Ebun, Esosa, Esther, Faith, Fortune, Gift, Glory, Grace, Isoken, Ivie, Miracle, Mercy, Ngozi, Osas, Patience, Peace, Praise, Queen, Rita, Success, Sandra, Temitope, Treasure, Uchenna, Wealth
+boys Emeka, Divine, Osaze, Tobi, Victor, Samson, Abiola, Bright, Charles, Chidi, Chukwudi, Daniel, David, Desmond, Ebuka, Efosa, Elijah, Emmanuel, Femi, Festus, Godwin, Goodluck, Ikenna, Israel, Jeremiah, Joshua, Kelechi, Kingsley, Lucky, Marvellous, Michael, Nosa, Obinna, Osagie, Osas, Prince, Samuel, Solomon, Uche, Wisdom
+surnames Osagie, Okafor, Adeyemi, Igbinedion, Eze, Ogbeide, Abiodun, Adebayo, Adewale, Agbonifo, Aigbe, Aisosa, Ajayi, Akinola, Amadi, Balogun, Chukwu, Edosomwan, Ehigiator, Eke, Ekhator, Enobakhare, Idahosa, Igbinosa, Ikponmwosa, Imafidon, Iyamu, Nnamdi, Nwachukwu, Nwankwo, Nwosu, Obasi, Obi, Oboh, Odigie, Ogbonna, Okeke, Okonkwo, Okoro, Omoregie, Omoruyi, Onyeka, Osaro, Uwaifo
+background equatorial other 1.5 66
+like guinea
+country Equatorial Guinea | Guinea Ecuatorial | Guinea Equatorial
+languages spanish/fang
+two yes
+girls Nchama, Trinidad, Milagrosa, Leticia, Purificación, Ángela, Asunción, Bienvenida, Clara, Consuelo, Dolores, Esperanza, Estela, Filomena, Gloria, Inmaculada, Isabel, Jacinta, Luz, María Nieves, Milagros, Natividad, Nieves, Pilar, Raquel, Remedios, Rosario, Teresa
+boys Bienvenido, Pastor, Salvador, Anselmo, Crisantos, Agustín, Alfredo, Ángel, Antonio, Baltasar, Benjamín, Carmelo, Cándido, Constantino, Domingo, Felipe, Fidel, Gabriel, Jesús, José Mari, Juan Carlos, Leoncio, Marcelino, Miguel, Pedro, Plácido, Santiago, Tomás
+surnames Nguema, Obiang, Ondo, Esono, Mba, Bibang, Abeso, Abaga, Alogo, Ayingono, Bela, Bikoro, Boleká, Buale, Edjang, Edu, Ela, Eló, Engonga, Mangue, Mbomio, Micha, Moro, Ndong, Ngomo, Nsue, Nve, Nzang, Obama, Okomo, Owono, Oyono
+background cameroon other 0.8 60
+like guinea
+country Cameroon | Camerún | el Camerun
+languages french
+girls Solange, Clarisse, Ornella, Grâce, Aline, Carine, Chantal, Diane, Estelle, Flora, Gaëlle, Hortense, Laure, Linda, Manuella, Merveille, Mireille, Nadège, Sandrine, Stella, Vanessa, Yvette
+boys Junior, Arnold, Steve, Franck, Alain, Boris, Brice, Cédric, Christian, Didier, Éric, Fabrice, Hervé, Joël, Landry, Loïc, Martial, Patrick, Rodrigue, Serge, Ulrich, Yannick
+surnames Mbarga, Tchoupo, Ngono, Kamga, Abena, Atangana, Bella, Biya, Djomo, Ebongue, Essomba, Etoundi, Fotso, Kenfack, Kouam, Manga, Mbida, Ndongo, Ngassa, Njoya, Nkoulou, Onana, Owona, Tagne, Tchuente, Zambo
+background syria other 1.2 25
+like levant
+country Syria | Siria | Síria
+languages arabic/kurdish
+girls Layan, Rima, Sham, Lamar, Reem, Batoul, Hanin, Joudi, Lana, Maya, Nour, Raghad, Razan, Shahd, Tala, Yara, Abir, Ahlam, Alia, Amal, Amina, Amira, Anissa, Asma, Basma, Bouchra, Chaima, Dina, Doha, Fadwa, Fatima Zahra, Ghita, Hafida, Hajar, Hala, Hind, Houda, Ibtissam, Ilham, Inas, Jamila, Jihane, Kaoutar, Kawtar, Leila, Lamia, Loubna, Maha, Manal, Marwa, Maryam, Mouna, Nabila, Nadia, Najat, Najwa, Nawal, Nihad, Nisrine, Noor, Nouhaila, Ouissal, Rachida, Rajae, Rim, Romaissa, Sabrina, Safa, Safae, Sahar, Samira, Sanae, Sara, Siham, Soukaina, Sumaya, Tasnim, Yasmin, Yousra, Zahra, Zaynab
+boys Omar, Yazan, Khaled, Majd, Tarek, Abdullah, Adnan, Anas, Bashar, Fadi, Hamza, Karam, Laith, Mazen, Obada, Wael, Abdelhak, Abderrahman, Abdessamad, Achraf, Adil, Ahmed, Akram, Ali, Aymane, Ayoub, Aziz, Badr, Bilal, Brahim, Chakib, Driss, Elias, Fouad, Haitam, Hakim, Hassan, Hatim, Hicham, Houssam, Hussein, Ibrahim, Imad, Imran, Issam, Jamal, Kamal, Khalil, Mahdi, Malik, Mohamed, Monir, Mounir, Mustafa, Nadir, Nassim, Nizar, Noureddine, Othman, Rachid, Rayane, Ridouan, Saad, Said, Salah, Salim, Sami, Soufiane, Tarik, Taha, Tawfik, Wassim, Yahya, Yassine, Younes, Youssef, Yunes, Ziad
+surnames Al Hassan, Darwish, Kassab, Shahin, Barakat, Abboud, Al Ahmad, Al Ali, Al Khatib, Al Masri, Al Najjar, Al Omar, Al Said, Ayoub, Haddad, Halabi, Hamwi, Homsi, Ibrahim, Issa, Khoury, Mahmoud, Mustafa, Sabbagh, Saleh, Sheikho, Zein, Abbassi, Achour, Amrani, Assal, Azzaoui, Bakkali, Belhaj, Benjelloun, Bennani, Bensaid, Berkani, Boukhari, Boussouf, Boutahar, Chafik, Daoudi, Dahbi, El Fassi, El Ghazi, El Hamdaoui, El Harrak, El Khattabi, El Mansouri, El Mourabit, El Ouardi, Fahmi, Filali, Guerraoui, Hajji, Hamdani, Harrak, Jaber, Kabbaj, Kadiri, Khalidi, Laarbi, Lamrani, Mabrouk, Malki, Mokhtari, Mrabet, Naciri, Ouahbi, Oulad, Rahmouni, Rami, Saadi, Sabri, Salhi, Slimani, Taleb, Touil, Yaacoubi, Zahiri, Zerouali
+background iran other 0.6 35
+like persia
+country Iran | Irán | l'Iran
+languages persian
+girls Niloufar, Parisa, Yasaman, Tara, Anahita, Arezoo, Azadeh, Bahar, Darya, Elaheh, Elnaz, Fatemeh, Ghazal, Golnaz, Hasti, Kimia, Laleh, Mahsa, Mina, Nasrin, Nazanin, Negar, Roya, Sahar, Sara, Setareh, Shirin, Taraneh
+boys Arash, Kian, Amir, Parsa, Ali, Alireza, Amirali, Aria, Armin, Ashkan, Behnam, Daniel, Dariush, Ehsan, Farhad, Hossein, Kamran, Kaveh, Mehrdad, Milad, Nima, Omid, Pouya, Ramin, Reza, Saeed, Shayan, Sina
+surnames Ahmadi, Rezaei, Karimi, Hosseini, Abbasi, Akbari, Amini, Azizi, Bagheri, Ebrahimi, Farahani, Ghorbani, Hashemi, Heidari, Jafari, Kazemi, Mohammadi, Moradi, Mousavi, Naderi, Nazari, Rahimi, Sadeghi, Salehi, Shirazi, Tehrani, Zamani

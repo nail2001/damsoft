@@ -1,0 +1,264 @@
+
+
+
+act m_crush
+tags crush
+w 3
+in milestone
+do me.mood+6 me.stress+5 me.attention-6
+thread open crush mine 48
+thread open smitten self 48
+en {me} has begun to look at {you} in another way.
+es {me} ha empezado a mirar a {you} de otra manera.
+ca {me} ha començat a mirar {you} d'una altra manera.
+way
+en {me} looks for {you} on coming into class, and doesn't know since when.
+es {me} busca a {you} al entrar en clase, y no sabe desde cuándo.
+ca {me} busca {you} en entrar a classe, i no sap des de quan.
+way
+en {me} has read {you}'s last message nine times.
+es {me} ha leído nueve veces el último mensaje de {you}.
+ca {me} ha llegit nou vegades l'últim missatge de {you}.
+act crush_looks
+in lesson
+to pupil
+rest 3h
+because mine.crush
+want 0.4*mine.crush : in_love
+do me.attention-9 me.mood+3
+en {me} looks at {you} when {you:he|she} isn't looking.
+es {me} mira a {you} cuando no se da cuenta.
+ca {me} mira {you} quan no se n'adona.
+act crush_near
+w 1.5
+in break street change
+to pupil
+rest 1d
+because mine.crush
+if !mine.couple
+want 0.4*mine.crush : in_love
+do rel.closeness+3 back.closeness+2 rel.known+4 back.known+4 me.stress+4 me.mood+5
+thread grow crush mine 6
+en {me} finds an excuse to talk to {you}, and gets the words mixed up.
+es {me} busca una excusa para hablar con {you}, y se le traban las palabras.
+ca {me} busca una excusa per parlar amb {you}, i s'entrebanca amb les paraules.
+act crush_clothes
+in morning
+rest 4d
+because self.smitten
+want 0.3*self.smitten+8 : in_love
+do me.confidence+0.2 me.mood+3
+flag me arrives_late 3h
+en {me} changes clothes three times before leaving home, and arrives late.
+es {me} se cambia de ropa tres veces antes de salir de casa, y llega tarde.
+ca {me} es canvia de roba tres cops abans de sortir de casa, i arriba tard.
+act crush_confides
+talk 60
+tags confide
+w 3
+in break street home
+to friend
+rest 30d
+because self.smitten
+if rel.trust>52&!mine.crush
+want 0.4*self.smitten : in_love
+want 0.2*(rel.trust-50) : friendship
+do me.stress-8 me.mood+5 rel.closeness+6 back.closeness+6 back.trust+6
+thread open secret theirs 36
+en {me} tells {you} who {me:he|she} likes, and makes {you:him|her} promise not to say it.
+es {me} le cuenta a {you} quién le gusta, y le hace prometer que no lo dirá.
+ca {me} explica a {you} qui li agrada, i li fa prometre que no ho dirà.
+way me.confidence<45
+en {me} writes a name on {you}'s hand and rubs it out at once.
+es {me} le escribe un nombre en la mano a {you}, y lo borra enseguida.
+ca {me} escriu un nom a la mà de {you}, i l'esborra de seguida.
+way
+en {you} guesses who {me} likes at the third try, and swears to keep quiet.
+es {you} adivina a la tercera quién le gusta a {me}, y jura que no dirá nada.
+ca {you} endevina a la tercera qui agrada a {me}, i jura que no dirà res.
+act crush_sees_other
+tags envy
+w 2
+in break street
+to pupil
+rest 5d
+because mine.crush
+if theirs.taken&!mine.couple
+want 0.5*mine.crush : in_love
+do me.mood-14 me.stress+9 me.confidence-0.8
+en {me} sees {you} with somebody else, and goes another way.
+es {me} ve a {you} con otra persona, y se va por otro lado.
+ca {me} veu {you} amb una altra persona, i se'n va per un altre costat.
+act asks_out
+talk 38
+tags asked_out
+w 4
+in break street
+to pupil
+rest 8d
+because mine.crush
+if mine.crush>32&!self.taken&!theirs.taken&rel.closeness>28
+want 0.45*mine.crush : in_love
+want 0.2*(me.confidence-45) : sure
+do me.stress+10
+en {me} asks {you} to go out with {me:him|her}.
+es {me} le pide salir a {you}.
+ca {me} demana per sortir a {you}.
+way
+en {me} has been practising the question for days. To {you} it comes out in half a second: "Will you go out with me?"
+es {me} lleva días ensayando la pregunta. A {you} se la suelta en medio segundo: «¿Quieres salir conmigo?».
+ca {me} fa dies que assaja la pregunta. A {you} l'hi deixa anar en mig segon: «Vols sortir amb mi?».
+way
+en "You and me, I mean, just the two of us", {me} says to {you}, looking at the floor.
+es «Tú y yo, o sea, a solas», le dice {me} a {you}, mirando al suelo.
+ca «Tu i jo, vull dir, a soles», diu {me} a {you}, mirant a terra.
+act says_yes
+tags couple
+w 4
+after asked_out
+to pupil
+if rel.drawn&!self.taken
+want 0.5*mine.crush : in_love
+want 0.45*(rel.closeness-18) : friendship
+do me.mood+16 you.mood+22 me.stress-6 you.stress-14 you.confidence+3 me.confidence+2 me.belonging+5 you.belonging+5 rel.closeness+10 back.closeness+10
+thread open crush mine 45
+thread open smitten self 45
+thread open couple mine 50
+thread open couple yours 50
+thread open taken self 50
+thread open taken theirs 50
+en {me} says yes to {you}: they are going out together.
+es {me} le dice que sí a {you}: están saliendo.
+ca {me} diu que sí a {you}: estan sortint.
+act says_no
+tags refused
+w 3
+after asked_out
+to pupil
+want 16+0.2*(me.empathy-35) : kind
+do you.mood-14 you.stress+8 you.confidence-1.5 back.closeness-3 me.stress+4
+thread close crush yours
+thread close smitten theirs
+thread open worry theirs 28
+en {me} tells {you} that {me:he|she} only wants to be friends.
+es {me} le dice a {you} que prefiere que sigan siendo solo amigos.
+ca {me} diu a {you} que prefereix que continuïn sent només amics.
+act says_no_badly
+tags refused mock
+w 3
+after asked_out
+to pupil
+want 0.3*(48-me.empathy) : nervous
+want 0.2*(48-me.selfcontrol) : impulse
+do you.mood-20 you.stress+16 you.confidence-3 back.closeness-14 back.tension+14
+thread close crush yours
+thread close smitten theirs
+thread open worry theirs 38
+en {me} bursts out laughing, and {you} wishes the ground would open.
+es A {me} se le escapa la risa, y {you} querría que se le tragara la tierra.
+ca A {me} se li escapa el riure, i {you} voldria que la terra se l'empassés.
+
+act couple_break
+tags together
+w 1.5
+in break street
+to pupil
+rest 20h
+because mine.couple
+want 34 : in_love
+do me.mood+7 you.mood+7 me.stress-5 you.stress-5 rel.closeness+3 back.closeness+3
+thread grow crush mine 5
+en {me} and {you} spend the time together, holding hands.
+es {me} y {you} pasan el rato juntos, cogidos de la mano.
+ca {me} i {you} passen l'estona junts, agafats de la mà.
+act couple_messages
+in home
+to pupil
+rest 20h
+because mine.couple
+want 30 : in_love
+do me.mood+5 you.mood+4 me.energy-10 me.phone+0.4
+en {me} and {you} say goodnight to each other five times.
+es {me} y {you} se dan las buenas noches cinco veces.
+ca {me} i {you} es donen la bona nit cinc vegades.
+act couple_forgets_friends
+tags let_down
+w 2
+in break
+to friend
+rest 6d
+because self.taken
+if !mine.couple&back.closeness>50
+want 18 : in_love
+do back.closeness-6 back.trust-4 you.mood-6 back.tension+6
+en {me} no longer has time for {you}, and {you} notices.
+es {me} ya no tiene tiempo para {you}, y {you} lo nota.
+ca {me} ja no té temps per a {you}, i {you} ho nota.
+act jealous
+tags jealousy provoke
+w 3
+in break street
+to pupil
+rest 5d
+because mine.couple
+want 0.3*(me.sensitivity-40)+4 : unsure
+want 0.25*(52-me.confidence) : unsure
+do back.tension+11 rel.tension+9 you.stress+7 me.stress+9 me.mood-7
+thread grow crush yours -14
+start
+en {me} asks {you} to explain who {you:he|she} was talking to.
+es {me} le pide a {you} explicaciones por con quién hablaba.
+ca {me} demana a {you} explicacions per amb qui parlava.
+act couple_hug
+tags comfort kindness
+w 2
+in break street
+to pupil
+rest 4d
+because mine.couple
+if you.mood<56
+want 28 : kind
+do you.mood+12 you.stress-12 back.trust+7 back.closeness+5
+en {me} sees that {you} is having a bad day and gives {you:him|her} a hug.
+es {me} ve que {you} tiene un mal día y le da un abrazo.
+ca {me} veu que {you} té un mal dia i li fa una abraçada.
+act breaks_up
+tags breakup
+w 5
+in break street home
+to pupil
+rest 2d
+because mine.couple
+if mine.crush<37|rel.tension>22
+want 0.5*(42-mine.crush)+4 : faded
+want 0.35*rel.tension : angry
+do you.mood-26 you.stress+20 you.belonging-7 you.confidence-3 me.stress+6 me.mood-6 back.tension+16 back.closeness-12 rel.closeness-10
+thread close couple mine
+thread close couple yours
+thread close taken self
+thread close taken theirs
+thread close crush mine
+thread close smitten self
+thread open worry theirs 48
+en {me} tells {you} that it is over.
+es {me} le dice a {you} que lo dejan.
+ca {me} diu a {you} que ho deixen.
+act heartbroken
+tags crying
+w 3
+after breakup
+to pupil
+want 24+0.2*(me.sensitivity-45) : hurt
+do me.stress-6 me.attention-12 me.energy-8
+en {me} cries where nobody can see {me:him|her}.
+es {me} llora donde nadie {me:lo|la} ve.
+ca {me} plora on ningú {me:el|la} veu.
+act breakup_calm
+w 2
+after breakup
+to pupil
+want 14+0.25*(me.selfcontrol-45) : calm
+do back.tension-10 me.stress-6
+en {me} says that {me:he|she} saw it coming.
+es {me} dice que ya se lo esperaba.
+ca {me} diu que ja s'ho esperava.

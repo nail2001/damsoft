@@ -1,0 +1,152 @@
+
+
+act bo_haircut
+tags chat
+w 2
+in break change
+to pupil
+rest 12d
+apart 5d
+if you.new_hair&rel.closeness>25
+want 15+0.12*rel.closeness : friendship
+do back.closeness+4 you.mood+6 you.confidence+0.4
+en "You've had your hair cut", says {me} before {you} has got in through the door.
+es «Te has cortado el pelo», dice {me} antes de que {you} haya cruzado la puerta.
+ca «T'has tallat els cabells», diu {me} abans que {you} hagi travessat la porta.
+way
+en {me} touches the back of {you}'s neck, freshly shaved, as everybody has done this morning.
+es {me} le pasa la mano por la nuca a {you}, recién rapada, como ha hecho todo el mundo esta mañana.
+ca {me} passa la mà pel clatell de {you}, acabat de rapar, com ha fet tothom aquest matí.
+way
+en {you} asks {me} for the truth about the haircut. {me} takes two seconds too long.
+es {you} le pide a {me} la verdad sobre el corte de pelo. {me} tarda dos segundos de más.
+ca {you} demana a {me} la veritat sobre el tall de cabells. {me} triga dos segons massa.
+act bo_dye
+tags chat
+w 2.5
+in break change
+to pupil
+rest 12d
+apart 5d
+if you.new_dye&rel.known>20
+want 17+0.1*(me.sociability-45) : curious
+do back.closeness+3 you.mood+4 you.confidence+0.5
+en "Did you do that yourself?", {me} asks {you}, looking at the new colour. "In the bathroom. Don't look at my ears."
+es «¿Te lo has hecho tú?», le pregunta {me} a {you}, mirando el color nuevo. «En el baño. No me mires las orejas.»
+ca «T'ho has fet tu?», pregunta {me} a {you}, mirant el color nou. «Al lavabo. No em miris les orelles.»
+way
+en {me} says {you}'s new colour can be seen from the bus stop, and means it as praise.
+es {me} dice que el color nuevo de {you} se ve desde la parada, y lo dice como un elogio.
+ca {me} diu que el color nou de {you} es veu des de la parada, i ho diu com un elogi.
+act bo_glasses
+tags chat
+w 2
+in break change
+to pupil
+rest 12d
+apart 5d
+if you.new_glasses&rel.known>20
+want 16+0.15*(me.empathy-45) : kind
+do you.confidence+0.6 you.mood+5 back.closeness+4
+en {you} keeps the new glasses in {you:his|her} pocket. {me} asks to see them, and then asks {you:him|her} not to put them away again.
+es {you} lleva las gafas nuevas en el bolsillo. {me} le pide verlas, y luego le pide que no las guarde otra vez.
+ca {you} porta les ulleres noves a la butxaca. {me} li demana de veure-les, i després li demana que no les torni a desar.
+way
+en "So the board had letters on it", says {you}, with the new glasses on. {me} laughs until it hurts.
+es «O sea, que la pizarra tenía letras», dice {you}, con las gafas nuevas puestas. A {me} le duele la barriga de reírse.
+ca «O sigui, que la pissarra tenia lletres», diu {you}, amb les ulleres noves posades. A {me} li fa mal la panxa de riure.
+act bo_braces
+tags chat
+w 2
+in break change
+to pupil
+rest 12d
+apart 5d
+if you.new_braces
+want 17 : curious
+do you.mood+5 back.closeness+3
+en {you} comes without the braces, and passes {you:his|her} tongue over {you:his|her} teeth the whole morning. {me} asks {you:him|her} to smile properly.
+es {you} viene sin el aparato, y se pasa la lengua por los dientes toda la mañana. {me} le pide que sonría de verdad.
+ca {you} ve sense els ferros, i es passa la llengua per les dents tot el matí. {me} li demana que somrigui de debò.
+act bo_voice
+tags laugh
+w 2
+in break change
+to pupil
+rest 12d
+apart 5d
+if you.new_voice
+want 15+0.1*(me.sociability-45) : fun
+do you.stress+3 all.mood+1 back.closeness+1
+en Halfway through a word {you}'s voice goes down two floors. {me} repeats the word with both voices. {you} ends up laughing.
+es A mitad de una palabra la voz de {you} baja dos pisos. {me} repite la palabra con las dos voces. {you} acaba riéndose.
+ca A mitja paraula la veu de {you} baixa dos pisos. {me} repeteix la paraula amb les dues veus. {you} acaba rient.
+act bo_grown
+tags chat
+w 1.5
+in break change
+to pupil
+rest 12d
+apart 5d
+if you.new_height
+want 15 : habit
+do rel.known+4 back.known+4 you.mood+2
+en {me} stands back to back with {you}. In September it was the other way round.
+es {me} se pone espalda con espalda con {you}. En septiembre era al revés.
+ca {me} i {you} es posen esquena contra esquena. Al setembre era al revés.
+way
+en "Your trousers have shrunk", says {me}. {you} looks at {you:his|her} ankles.
+es «Se te han encogido los pantalones», dice {me}. {you} se mira los tobillos.
+ca «Se t'han encongit els pantalons», diu {me}. {you} es mira els turmells.
+act bo_adult
+w 1.5
+in break change
+to pupil
+rest 12d
+apart 5d
+by adult
+if you.new_look
+want 10+0.2*(me.warmth-45) : warm
+do you.mood+5 back.closeness+4 you.belonging+3
+en {me} is the only adult who says it: "That suits you". {you} pretends not to hear, and goes in standing up straighter.
+es {me} es la única persona adulta que lo dice: «Te queda bien». {you} hace como que no lo oye, y entra con la espalda más recta.
+ca {me} és l'única persona adulta que ho diu: «Et queda bé». {you} fa veure que no ho sent, i entra amb l'esquena més recta.
+act bo_teacher_new
+tags laugh
+w 1.5
+in break change
+rest 12d
+apart 5d
+to adult
+if you.new_look
+want 12+0.15*(me.sociability-45) : fun
+do you.mood+4 back.closeness+2 all.mood+1
+en {me} notices before anybody that {you} has been to the hairdresser's, and announces it to the corridor.
+es {me} se da cuenta antes que nadie de que {you} ha ido a la peluquería, y se lo anuncia al pasillo.
+ca {me} s'adona abans que ningú que {you} ha anat a la perruqueria, i ho anuncia al passadís.
+act bo_mirror
+w 1
+in home
+rest 30d
+apart 8d
+if me.new_look
+want 15+0.15*(me.sensitivity-45) : unsure
+do me.stress+2 me.confidence+0.2
+en {me} looks at {me:himself|herself} in the mirror from the left, from the right, and with the light off.
+es {me} se mira al espejo por la izquierda, por la derecha y con la luz apagada.
+ca {me} es mira al mirall per l'esquerra, per la dreta i amb el llum apagat.
+act bo_grown_home
+w 1
+in home
+rest 30d
+apart 8d
+if me.new_height
+want 15 : chance
+do me.mood+2 me.hunger+6
+en There is a new pencil line on {me}'s kitchen door, a hand above the one from last year.
+es Hay una raya nueva a lápiz en la puerta de la cocina de {me}, un palmo por encima de la del año pasado.
+ca Hi ha una ratlla nova a llapis a la porta de la cuina de {me}, un pam per sobre de la de l'any passat.
+way
+en {me}'s shoes pinch again. They were bought in September.
+es A {me} le vuelven a apretar los zapatos. Eran de septiembre.
+ca A {me} li tornen a estrènyer les sabates. Eren del setembre.

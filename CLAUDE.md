@@ -46,6 +46,8 @@ Apps: Roll or Spin (../rollorspin).
   `docs/assets/play-bubble.webp` comes from `src/play-bubble.png`, made with Qwen-Image-2512 and its Lightning 4-step LoRA
   (seed 7101, on black, the black made transparent by its brightness); the movement is CSS.
 - A game that isn't out yet can have a card and page marked as a pre-release, with a note (`.early`) in place of the stores.
+- Maximum Complexity (../maximumcomplexity) has an alpha in `docs/maximumcomplexity/`, for a few people: nothing on the site links to it, its pages say `noindex`, and it isn't in the lists of
+  games, until the user says that it is public.
 - `docs/<game>/versions/` is the game's version history: with each new version, add it on top with its date and what changes for
   the player, in the three languages, short and without technical details.
 - Each game's card and page show its newest published version in small grey letters after its name (`.version`, in the three languages): change both when

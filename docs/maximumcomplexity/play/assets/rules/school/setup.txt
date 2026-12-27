@@ -1,0 +1,43 @@
+
+
+dial conflict
+en How much conflict there is
+es Cuánto conflicto hay
+ca Quant conflicte hi ha
+pupils selfcontrol-4 empathy-2 answerback+5
+dial attendance
+en How regularly the pupils come
+es Con qué regularidad vienen
+ca Amb quina regularitat vénen
+pupils attends+11 punctual+5
+dial learning
+en What they already know when they arrive
+es Lo que ya saben al llegar
+ca El que ja saben en arribar
+pupils k_catalan+7 k_spanish+7 k_english+7 k_maths+7 k_biology+7 k_physics+7 k_social+7 homework+5
+dial means
+en What the families can afford
+es Lo que se pueden permitir las familias
+ca El que es poden permetre les famílies
+pupils means+10 quiet+7 duties-5
+families means+10 stress-5
+dial trust
+en How much the families trust the school
+es Cuánto se fían del centro las familias
+ca Com es refien del centre les famílies
+families faith+12
+dial team
+en How steady and rested the staff are
+es Lo estable y descansado que está el equipo
+ca Com és d'estable i descansat l'equip
+staff stress-7 workload-9 warmth+3
+dial hands
+en How many staff there are besides the teachers
+es Cuánto personal hay además del profesorado
+ca Quant personal hi ha a més del professorat
+hands 1
+dial arrivals
+en How many arrive with the year begun
+es Cuántos llegan con el curso empezado
+ca Quants arriben amb el curs començat
+later 2

@@ -1,0 +1,370 @@
+
+act library_hides
+tags alone_place
+w 1.5
+in break
+at library
+rest 1d
+if me.friends<2
+want 14+0.25*(60-me.belonging) : lonely
+do me.stress-7 me.mood+2
+en {me} spends the break in the library, at the table nobody uses.
+es {me} pasa el recreo en la biblioteca, en la mesa que no usa nadie.
+ca {me} passa l'esbarjo a la biblioteca, a la taula que no fa servir ningú.
+act library_book
+w 1.5
+in break
+at library
+rest 4d
+want 10+0.2*(me.curiosity-30) : curious
+do me.curiosity+0.6 me.mood+4 me.language+0.4
+en {me} borrows a book and starts it standing up.
+es {me} coge un libro prestado y lo empieza de pie.
+ca {me} agafa un llibre en préstec i el comença dret.
+act library_together
+tags kindness helped
+w 2
+in break
+at library
+to any
+rest 2d
+if you.pupil
+want 0.2*(me.empathy-30)+0.2*(me.helps-35) : kind
+do rel.closeness+4 back.closeness+6 rel.known+8 back.known+8
+en {me} and {you} do the same exercise in the library, in whispers.
+es {me} y {you} hacen el mismo ejercicio en la biblioteca, en voz baja.
+ca {me} i {you} fan el mateix exercici a la biblioteca, en veu baixa.
+way
+en {me} explains to {you} in whispers what they are going to need for the exam.
+es {me} le explica a {you} en voz baja lo que va a entrar en el examen.
+ca {me} explica a {you} en veu baixa el que entrarà a l'examen.
+way
+en {me} and {you} have looked for the answer in three books, and it was in the first.
+es {me} y {you} han buscado la respuesta en tres libros, y estaba en el primero.
+ca {me} i {you} han buscat la resposta en tres llibres, i era al primer.
+way
+en {me} dictates and {you} writes. Then they change over.
+es {me} dicta y {you} escribe. Después cambian.
+ca {me} dicta i {you} escriu. Després canvien.
+act toilets_hides
+tags distress it_shows
+w 2
+in break
+at toilets
+rest 2d
+if me.stress>50
+want 0.4*(me.stress-40) : nervous
+do me.stress-6 me.belonging-1.5
+en {me} shuts {me:himself|herself} in the toilets until the bell rings.
+es {me} se encierra en los lavabos hasta que suena el timbre.
+ca {me} es tanca als lavabos fins que sona el timbre.
+act toilets_phone
+tags trouble
+w 1.5
+in break
+at toilets
+rest 1d
+if day.phones_banned
+want 0.35*(me.phone-35) : habit
+do me.phone+0.4 me.mood+2
+en {me} takes the phone out in the toilets, where nobody checks.
+es {me} saca el móvil en los lavabos, donde nadie mira.
+ca {me} treu el mòbil als lavabos, on no mira ningú.
+act toilets_comforts
+tags support kindness
+w 3
+seeing actor distress
+to any
+want 0.4*(me.empathy-35)+0.2*rel.closeness+10 : kind
+do you.mood+7 you.stress-7 back.closeness+9 back.trust+8 rel.closeness+5
+en {me} knocks softly on the door and waits until {you} comes out.
+es {me} llama flojito a la puerta y espera hasta que {you} sale.
+ca {me} truca fluixet a la porta i espera fins que {you} surt.
+way
+en {me} passes paper under the door. {you} takes it.
+es {me} pasa papel por debajo de la puerta. {you} lo coge.
+ca {me} passa paper per sota de la porta. {you} l'agafa.
+way
+en {me} tells {you}, through the door, something silly that happened in class.
+es {me} le cuenta a {you}, a través de la puerta, una tontería que ha pasado en clase.
+ca {me} explica a {you}, a través de la porta, una ximpleria que ha passat a classe.
+way
+en {me} turns on the tap so that nobody else hears {you}.
+es {me} abre el grifo para que nadie más oiga a {you}.
+ca {me} obre l'aixeta perquè ningú més no senti {you}.
+act corner_dare
+talk 38
+tags dare
+w 2
+in break
+at corner
+to any
+rest 3d
+if you.pupil
+want 0.25*(me.approval-40)+0.2*(50-me.selfcontrol) : wants_liked
+do rel.closeness+3 you.stress+3 me.mood+3
+en {corner}, {me} dares {you} to do what nobody has dared to do yet.
+es {corner}, {me} reta a {you} a hacer lo que nadie se ha atrevido a hacer.
+ca {corner}, {me} repta {you} a fer el que ningú no s'ha atrevit a fer.
+act dare_jumps
+tags trouble dared
+w 2.5
+after dare
+to any
+want 0.35*(me.approval-40)+0.2*(45-me.selfcontrol) : wants_liked
+do me.mood+5 back.closeness+4 me.stress+3
+en {me} jumps the fence, tears {me:his|her} sleeve and comes back laughing.
+es {me} salta la valla, se rompe la manga y vuelve riéndose.
+ca {me} salta la tanca, s'estripa la màniga i torna rient.
+act dare_no
+tags right_answer
+w 2
+after dare
+to any
+want 0.35*(me.confidence-40)+6 : sure
+do me.confidence+0.8
+en {me} says no to {you}, and nothing happens.
+es {me} le dice que no a {you}, y no pasa nada.
+ca {me} diu que no a {you}, i no passa res.
+act lab_spill
+tags accident
+w 2
+in lesson groupwork
+at lab
+rest 20d
+want 8+0.2*(45-me.selfcontrol) : chance
+do me.stress+7 sit.noise+10
+en {me} knocks over a flask, and the whole class steps back.
+es {me} tira un matraz, y toda la clase da un paso atrás.
+ca {me} fa caure un matràs, i tota la classe fa un pas enrere.
+way
+en {me} has dropped {spilt}.
+es A {me} se le ha caído {spilt}.
+ca A {me} li ha caigut {spilt}.
+act lab_wonder
+w 2
+in lesson
+at lab
+rest 9d
+want 0.3*(me.curiosity-40)+0.1*me.science : curious
+do me.curiosity+0.8 me.mood+6 me.attention+15
+en {me} looks through the microscope and won't let go of it.
+es {me} mira por el microscopio y no hay quien {me:lo|la} aparte.
+ca {me} mira pel microscopi i no hi ha qui l'en tregui.
+way
+en {me} has {specimen} under the microscope, and won't let anybody else look.
+es {me} tiene en el microscopio {specimen}, y no deja mirar a nadie más.
+ca {me} té al microscopi {specimen}, i no deixa mirar ningú més.
+act workshop_makes
+tags pride
+w 2
+in lesson
+at workshop
+rest 9d
+want 0.25*(me.perseverance-40)+10 : try_hard
+do me.confidence+1.2 me.mood+6
+en What {me} has built in the workshop works at the first try.
+es Lo que {me} ha montado en el taller funciona a la primera.
+ca El que {me} ha muntat al taller funciona a la primera.
+act workshop_cut
+tags accident
+w 2
+in lesson
+at workshop
+rest 25d
+want 7+0.2*(40-me.attention) : chance
+do me.stress+8 me.mood-4
+en {me} cuts a finger with the saw: nothing much, but it bleeds.
+es {me} se corta un dedo con la sierra: poca cosa, pero sangra.
+ca {me} es talla un dit amb la serra: poca cosa, però sagna.
+act music_plays
+tags pride
+w 2
+in lesson
+at musicroom
+rest 10d
+want 0.25*(me.arts-45)+8 : easy
+do me.confidence+1 me.belonging+3 all.mood+2
+en {me} finds a tune on the keyboard, and the rest go quiet to listen.
+es {me} saca una melodía en el teclado, y los demás callan para escuchar.
+ca {me} treu una melodia al teclat, i els altres callen per escoltar.
+act art_draws
+tags pride
+w 2
+in lesson
+at artroom
+rest 10d
+want 0.25*(me.arts-40)+8 : easy
+do me.confidence+0.8 me.mood+5 me.stress-5
+en {me}'s drawing ends up on the corridor wall.
+es El dibujo de {me} acaba en la pared del pasillo.
+ca El dibuix de {me} acaba a la paret del passadís.
+way
+en On the corridor wall there is something by {me}: {artwork}.
+es En la pared del pasillo hay algo de {me}: {artwork}.
+ca A la paret del passadís hi ha una cosa de {me}: {artwork}.
+act gym_picked_last
+tags left_out
+w 3
+in lesson
+at gym court
+to pupil
+rest 9d
+want 0.3*(50-you.sport)+0.1*rel.tension-0.2*rel.closeness-3 : near
+do you.belonging-4 you.mood-6 you.confidence-0.6
+en Teams are picked, and {me} leaves {you} for last.
+es Se hacen los equipos, y {me} deja a {you} para el final.
+ca Es fan els equips, i {me} deixa {you} per al final.
+act gym_passes
+tags kindness invited
+w 2
+in lesson
+at gym court
+to pupil
+rest 4d
+want 0.25*(me.empathy-35)+0.15*(55-you.belonging) : kind
+do back.closeness+6 you.belonging+4 you.mood+5 rel.closeness+3
+en {me} passes the ball to {you}, who never gets it.
+es {me} le pasa la pelota a {you}, que no la toca nunca.
+ca {me} passa la pilota a {you}, que no la toca mai.
+act lunch_queue
+tags provoke trouble
+w 2
+in lunch
+to pupil
+rest 4d
+want 0.25*(45-me.selfcontrol)+0.2*(me.hunger-10)+0.06*room.crowd : hungry
+do back.tension+8 sit.noise+6
+en {me} jumps the canteen queue in front of {you}.
+es {me} se cuela en el comedor delante de {you}.
+ca {me} es cola al menjador davant de {you}.
+way
+en {me} says that somebody was keeping the place, and gets in front of {you}.
+es {me} dice que le guardaban el sitio, y se pone delante de {you}.
+ca {me} diu que li guardaven el lloc, i es posa davant de {you}.
+way room.crowd>60
+en In the crush of the queue, {me} ends up in front of {you}, and not by chance.
+es En los empujones de la cola, {me} acaba delante de {you}, y no por casualidad.
+ca Amb les empentes de la cua, {me} acaba davant de {you}, i no per casualitat.
+way
+en {me} is "just asking something" in front of {you}, and stays there.
+es {me} «solo va a preguntar una cosa» delante de {you}, y ahí se queda.
+ca {me} «només va a preguntar una cosa» davant de {you}, i allà es queda.
+way
+en {you} puts an elbow out, and {me} gets through on the other side.
+es {you} saca el codo, y {me} se cuela por el otro lado.
+ca {you} treu el colze, i {me} es cola per l'altra banda.
+way
+en {me} says that {you} was keeping {me:his|her} place. {you} hears it for the first time.
+es {me} dice que {you} le guardaba el sitio. {you} se entera ahora.
+ca {me} diu que {you} li guardava el lloc. {you} se n'assabenta ara.
+way
+en {me} gets in front of {you} while pretending to look at today's menu.
+es {me} se pone delante de {you} haciendo como que mira el menú.
+ca {me} es posa davant de {you} fent veure que mira el menú.
+way
+en {me} gets in front of {you} in the queue. The reason, {me:he|she} says, is that {excuse}.
+es {me} se pone delante de {you} en la cola. Dice que {excuse}.
+ca {me} es posa davant de {you} a la cua. Diu que {excuse}.
+act lunch_shares
+tags kindness
+w 2
+in lunch
+to pupil
+rest 3d
+want 0.25*(me.empathy-30)+0.1*rel.closeness : kind
+do back.closeness+5 rel.closeness+3 you.mood+4
+en {me} and {you} swap {food}.
+es {me} y {you} cambian {food}.
+ca {me} i {you} canvien {food}.
+way
+en {me} leaves {you} the crust of the bread, which is the part {you:he|she} likes.
+es {me} le deja a {you} el pico del pan, que es lo que le gusta.
+ca {me} deixa a {you} el crostó del pa, que és el que li agrada.
+way
+en {me} and {you} work out together what there is in the soup.
+es {me} y {you} intentan averiguar qué lleva la sopa.
+ca {me} i {you} intenten esbrinar què porta la sopa.
+way
+en {me} doesn't want the fish, and {you} wants two.
+es {me} no quiere el pescado, y {you} quiere dos.
+ca {me} no vol el peix, i {you} en vol dos.
+way
+en {me} doesn't like fish and {you} doesn't like salad. They sort it out without a word.
+es A {me} no le gusta el pescado y a {you} no le gusta la ensalada. Lo arreglan sin decir nada.
+ca A {me} no li agrada el peix i a {you} no li agrada l'amanida. Ho arreglen sense dir res.
+way
+en {me} leaves the yoghurt next to {you}'s tray without looking.
+es {me} deja el yogur junto a la bandeja de {you} sin mirar.
+ca {me} deixa el iogurt al costat de la safata de {you} sense mirar.
+way
+en {you} finishes {me}'s bread, as every day.
+es {you} se acaba el pan de {me}, como todos los días.
+ca {you} s'acaba el pa de {me}, com cada dia.
+act lunch_alone
+tags alone_place
+w 2
+in lunch
+rest 3d
+if me.friends<2
+want 12+0.25*(50-me.belonging) : lonely
+do me.mood-5 me.belonging-2
+en {me} eats quickly, at the end of a table, looking at the plate.
+es {me} come deprisa, en la punta de una mesa, mirando el plato.
+ca {me} menja de pressa, a la punta d'una taula, mirant el plat.
+way
+en {me} waits for a table to be free before sitting down.
+es {me} espera a que quede libre una mesa para sentarse.
+ca {me} espera que quedi lliure una taula per seure.
+way me.belonging<35
+en {me} says at the canteen door that {me:he|she} isn't hungry.
+es {me} dice en la puerta del comedor que no tiene hambre.
+ca {me} diu a la porta del menjador que no té gana.
+way
+en {me} reads the back of the milk carton from top to bottom.
+es {me} se lee el cartón de leche de arriba abajo.
+ca {me} es llegeix el cartró de llet de dalt a baix.
+way
+en {me} reads the label on the water jug from beginning to end.
+es {me} lee la etiqueta de la jarra de agua de principio a fin.
+ca {me} llegeix l'etiqueta de la gerra d'aigua de cap a cap.
+way
+en {me} has eaten in six minutes, and there are forty left.
+es {me} ha comido en seis minutos, y quedan cuarenta.
+ca {me} ha dinat en sis minuts, i en queden quaranta.
+way
+en {me} sits near a group, close enough for it to look as if they were together.
+es {me} se sienta cerca de un grupo, lo bastante para que parezca que van juntos.
+ca {me} seu a prop d'un grup, prou a la vora perquè sembli que van junts.
+way
+en {me} chooses the table by the door, the one with a wobbly leg, where nobody asks for the other chair.
+es {me} elige la mesa de la puerta, la que cojea, donde nadie pide la otra silla.
+ca {me} tria la taula de la porta, la que balla, on ningú no demana l'altra cadira.
+way
+en {me} eats with the phone leaning on the glass, watching somebody else have lunch.
+es {me} come con el móvil apoyado en el vaso, viendo comer a otra persona.
+ca {me} menja amb el mòbil recolzat al got, mirant com dina una altra persona.
+way
+en {me} takes as long as possible with the orange.
+es {me} tarda todo lo que puede en pelar la naranja.
+ca {me} triga tant com pot a pelar la taronja.
+way
+en {me} finishes in six minutes and asks if {me:he|she} may go out now.
+es {me} acaba en seis minutos y pregunta si ya puede salir.
+ca {me} acaba en sis minuts i pregunta si ja pot sortir.
+way
+en {me} eats without company, and looks at {looked}.
+es {me} come sin compañía, y mira {looked}.
+ca {me} menja sense companyia, i mira {looked}.
+act lunch_talks
+talk 50
+tags chat
+w 1
+in lunch
+to pupil
+rest 25m
+want 20+0.15*rel.closeness : sociable
+do rel.closeness+2 back.closeness+2 rel.known+4 back.known+4 me.mood+2
+en {me} and {you} talk through the whole of lunch.
+es {me} y {you} hablan durante toda la comida.
+ca {me} i {you} parlen durant tot el dinar.

@@ -1,0 +1,3511 @@
+
+
+trait likes_football 4
+en likes football
+es le gusta el fútbol
+ca li agrada el futbol
+own break street
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} explains yesterday's goal with two bottles and a rubber.
+es {me} explica el gol de ayer con dos botellas y una goma.
+ca {me} explica el gol d'ahir amb dues ampolles i una goma.
+way when street
+en {me} kicks every stone from the gate to the corner.
+es {me} le da una patada a cada piedra desde la verja hasta la esquina.
+ca {me} xuta cada pedra des de la reixa fins a la cantonada.
+way when break
+en {me} knows the line-up of a team from before {me:he|she} was born.
+es {me} se sabe la alineación de un equipo de antes de nacer.
+ca {me} se sap l'alineació d'un equip d'abans de néixer.
+trait likes_basketball 2
+en likes basketball
+es le gusta el baloncesto
+ca li agrada el bàsquet
+own break change
+rest 75d
+do me.mood+3 me.stress-2
+en {me} throws a ball of paper at the bin from the door. It goes in, and nobody was looking.
+es {me} tira una bola de papel a la papelera desde la puerta. Entra, y no miraba nadie.
+ca {me} tira una bola de paper a la paperera des de la porta. Entra, i no mirava ningú.
+way when break
+en {me} stays under the basket until the last bell, always from the same spot.
+es {me} se queda bajo la canasta hasta el último timbre, siempre desde el mismo sitio.
+ca {me} es queda sota la cistella fins a l'últim timbre, sempre des del mateix lloc.
+trait likes_music 4
+en likes music
+es le gusta la música
+ca li agrada la música
+own break home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} plays the same twelve seconds of a song again and again.
+es {me} pone una y otra vez los mismos doce segundos de una canción.
+ca {me} posa una vegada i una altra els mateixos dotze segons d'una cançó.
+way
+en {me} makes a list of songs for each hour of the timetable. The one for maths is sad.
+es {me} hace una lista de canciones para cada hora del horario. La de mates es triste.
+ca {me} fa una llista de cançons per a cada hora de l'horari. La de mates és trista.
+trait likes_dance 2
+en likes dancing
+es le gusta bailar
+ca li agrada ballar
+own break change
+rest 75d
+do me.mood+3 me.stress-2
+en {me} marks the steps of a dance with two fingers on the table.
+es {me} marca los pasos de un baile con dos dedos sobre la mesa.
+ca {me} marca els passos d'un ball amb dos dits damunt la taula.
+way when break
+en {me} rehearses in the reflection of the canteen window.
+es {me} ensaya en el reflejo de la ventana del comedor.
+ca {me} assaja al reflex de la finestra del menjador.
+trait likes_drawing 2
+en likes drawing
+es le gusta dibujar
+ca li agrada dibuixar
+own home break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} draws the same hand eleven times, until it looks like a hand.
+es {me} dibuja la misma mano once veces, hasta que parece una mano.
+ca {me} dibuixa la mateixa mà onze vegades, fins que sembla una mà.
+way when break
+en {me} draws those at the next bench without their knowing.
+es {me} dibuja a los del banco de al lado sin que lo sepan.
+ca {me} dibuixa els del banc del costat sense que ho sàpiguen.
+trait likes_games 4
+en likes video games
+es le gustan los videojuegos
+ca li agraden els videojocs
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} explains a video game to somebody who hasn't asked.
+es {me} le explica un videojuego a alguien que no se lo ha preguntado.
+ca {me} explica un videojoc a algú que no li ho ha preguntat.
+way when home
+en {me} is stuck at the same level for the ninth day.
+es {me} lleva nueve días en el mismo nivel.
+ca {me} fa nou dies que és al mateix nivell.
+trait likes_animals 3
+en likes animals
+es le gustan los animales
+ca li agraden els animals
+own street home
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} stops to greet a dog. The owner is greeted too, but later.
+es {me} se para a saludar a un perro. A quien lo lleva lo saluda después.
+ca {me} s'atura a saludar un gos. A qui el porta el saluda després.
+way when home
+en {me} feeds the cats of the street, who already know the time.
+es {me} da de comer a los gatos de la calle, que ya se saben la hora.
+ca {me} dona menjar als gats del carrer, que ja se saben l'hora.
+trait likes_cooking 2
+en likes cooking
+es le gusta cocinar
+ca li agrada cuinar
+own home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} makes dinner with what there is, and gives the dish a name.
+es {me} hace la cena con lo que hay, y le pone nombre al plato.
+ca {me} fa el sopar amb el que hi ha, i posa nom al plat.
+way
+en {me} burns the first pancake, as always. The second one is perfect.
+es A {me} se le quema la primera tortita, como siempre. La segunda es perfecta.
+ca A {me} se li crema la primera crep, com sempre. La segona és perfecta.
+trait likes_reading 2
+en likes reading
+es le gusta leer
+ca li agrada llegir
+own street home break
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} reads walking, and says sorry to a lamppost.
+es {me} lee andando, y le pide perdón a una farola.
+ca {me} llegeix caminant, i demana perdó a un fanal.
+way when home break
+en {me} has eleven pages left, and doesn't want them to end.
+es A {me} le quedan once páginas, y no quiere que se acaben.
+ca A {me} li queden onze pàgines, i no vol que s'acabin.
+trait likes_series 4
+en likes films and series
+es le gustan las películas y las series
+ca li agraden les pel·lícules i les sèries
+own home break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} asks for nobody to say anything about the last episode.
+es {me} pide que nadie diga nada del último capítulo.
+ca {me} demana que ningú no digui res de l'últim capítol.
+way
+en {me} says "one more and that's it" for the third time.
+es {me} dice «uno más y ya» por tercera vez.
+ca {me} diu «un més i ja està» per tercera vegada.
+trait likes_bikes 2
+en likes bikes and skateboards
+es le gustan las bicis y los patines
+ca li agraden les bicis i els patins
+own street home
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} jumps the kerb on a skateboard. The fourth time, with both feet on it.
+es {me} salta el bordillo con el monopatín. A la cuarta, con los dos pies encima.
+ca {me} salta la vorera amb el monopatí. A la quarta, amb els dos peus a sobre.
+way when home
+en {me} takes {me:his|her} bike apart on newspaper, and there is one screw left over.
+es {me} desmonta la bici encima de un periódico, y sobra un tornillo.
+ca {me} desmunta la bici damunt d'un diari, i sobra un cargol.
+trait likes_science 2
+en likes knowing how things work
+es le gusta saber cómo funcionan las cosas
+ca li agrada saber com funcionen les coses
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} opens a radio that worked, to see why it worked.
+es {me} abre una radio que funcionaba, para ver por qué funcionaba.
+ca {me} obre una ràdio que funcionava, per veure per què funcionava.
+way when break
+en {me} asks why the sky isn't purple, and won't take "because" for an answer.
+es {me} pregunta por qué el cielo no es morado, y «porque no» no le sirve.
+ca {me} pregunta per què el cel no és lila, i «perquè no» no li serveix.
+
+trait aim_marks
+en wants to pass everything this year
+es quiere aprobarlo todo este curso
+ca vol aprovar-ho tot aquest curs
+own home
+rest 100d
+en {me} has a table with every mark, and what is missing in each one.
+es {me} tiene una tabla con todas las notas, y lo que falta en cada una.
+ca {me} té una taula amb totes les notes, i el que falta a cadascuna.
+trait aim_friends
+en wants to make friends
+es quiere hacer amigos
+ca vol fer amics
+own break
+rest 100d
+en {me} sits down one place nearer than yesterday.
+es {me} se sienta un sitio más cerca que ayer.
+ca {me} seu un lloc més a prop que ahir.
+trait aim_peace
+en wants to be left in peace
+es quiere que {me:lo|la} dejen en paz
+ca vol que {me:el|la} deixin en pau
+own break change
+rest 100d
+en {me} sees a row begin, and goes round by the other side of the yard.
+es {me} ve que empieza una bronca, y da la vuelta por el otro lado del patio.
+ca {me} veu que comença una esbroncada, i fa la volta per l'altre costat del pati.
+trait aim_family
+en doesn't want to disappoint the family
+es no quiere decepcionar a su familia
+ca no vol decebre la família
+own home
+rest 100d
+en {me} puts the washing on without being asked, and says nothing.
+es {me} pone una lavadora sin que se lo pidan, y no dice nada.
+ca {me} posa una rentadora sense que li ho demanin, i no diu res.
+trait aim_noticed
+en wants to be somebody in class
+es quiere ser alguien en clase
+ca vol ser algú a classe
+own change break
+rest 100d
+en {me} comes in last, so that everybody sees {me:his|her} new trainers.
+es {me} entra al final, para que todo el mundo le vea las zapatillas nuevas.
+ca {me} entra al final, perquè tothom li vegi les bambes noves.
+trait aim_change
+en wants this year to go better than the last one
+es quiere que este curso vaya mejor que el anterior
+ca vol que aquest curs vagi millor que l'anterior
+own home
+rest 100d
+en {me} keeps last year's report in a drawer, to remember what {me:he|she} doesn't want.
+es {me} guarda el boletín del año pasado en un cajón, para acordarse de lo que no quiere.
+ca {me} guarda el butlletí de l'any passat en un calaix, per recordar el que no vol.
+
+trait unfairness
+en can't stand unfairness
+es no soporta las injusticias
+ca no suporta les injustícies
+own seeing victim insult mock left_out
+talk 55
+to pupil
+if you.pupil
+w 2
+tags standup
+do rel.closeness+3 back.closeness+7 back.trust+6 you.mood+6 me.helps+1
+en {me} says out loud that what {x} has done to {you} isn't fair.
+es {me} dice en voz alta que lo que {x} le ha hecho a {you} no es justo.
+ca {me} diu en veu alta que el que {x} ha fet a {you} no és just.
+trait nervous_jokes
+en jokes when nervous
+es hace bromas cuando está {me:nervioso|nerviosa}
+ca fa bromes quan està {me:nerviós|nerviosa}
+own lesson exam groupwork change
+talk 60
+want 0.3*me.stress : nervous
+do me.stress-4 sit.noise+4 all.mood+1
+en {me} makes a joke when everything goes quiet.
+es {me} suelta una broma cuando todo se queda en silencio.
+ca {me} deixa anar una broma quan tot queda en silenci.
+way
+en {me} imitates the voice of the loudspeaker, and three people laugh.
+es {me} imita la voz de la megafonía, y se ríen tres.
+ca {me} imita la veu de la megafonia, i en riuen tres.
+way me.stress>60
+en {me} makes a joke so quickly that it is plain {me:he|she} is scared.
+es {me} hace una broma tan deprisa que se le nota el miedo.
+ca {me} fa una broma tan de pressa que se li nota la por.
+way
+en {me} says something funny just when the teacher has asked for silence.
+es {me} dice algo gracioso justo cuando han pedido silencio.
+ca {me} diu una cosa graciosa just quan han demanat silenci.
+trait draws
+en draws in every margin
+es dibuja en todos los márgenes
+ca dibuixa a tots els marges
+own lesson
+want 0.15*(60-me.attention) : bored
+do me.stress-3 me.attention-2
+en {me} fills the margin of the notebook with drawings.
+es {me} llena de dibujos el margen de la libreta.
+ca {me} omple de dibuixos el marge de la llibreta.
+way
+en {me} draws the teacher from behind, and it is a good likeness.
+es {me} dibuja al docente de espaldas, y se parece.
+ca {me} dibuixa el docent d'esquena, i s'hi assembla.
+way me.stress>55
+en {me} draws the same dark square again and again, until the paper tears.
+es {me} dibuja el mismo cuadrado oscuro una y otra vez, hasta romper el papel.
+ca {me} dibuixa el mateix quadrat fosc una vegada i una altra, fins que estripa el paper.
+way
+en {me} draws the teacher as a ship. It is a good likeness.
+es {me} dibuja a quien da la clase en forma de barco. Se parece.
+ca {me} dibuixa qui fa la classe en forma de vaixell. S'hi assembla.
+way
+en Under the exercise, {me} draws an eye that follows whoever is marking it.
+es Debajo del ejercicio, {me} dibuja un ojo que sigue a quien lo corrige.
+ca Sota l'exercici, {me} dibuixa un ull que segueix qui el corregeix.
+way
+en {me} fills the eraser with tiny windows until it is a block of flats.
+es {me} llena la goma de ventanitas hasta que es un bloque de pisos.
+ca {me} omple la goma de finestretes fins que és un bloc de pisos.
+way
+en {me} draws the same hand every day. It gets better every day.
+es {me} dibuja la misma mano todos los días. Cada día le sale mejor.
+ca {me} dibuixa la mateixa mà cada dia. Cada dia li surt millor.
+way
+en {me} is drawing {drawing}.
+es {me} está dibujando {drawing}.
+ca {me} està dibuixant {drawing}.
+trait hums
+en hums without noticing
+es tararea sin darse cuenta
+ca taral·leja sense adonar-se'n
+own lesson change street
+do me.mood+1 sit.noise+2
+en {me} hums a tune without noticing.
+es {me} tararea una canción sin darse cuenta.
+ca {me} taral·leja una cançó sense adonar-se'n.
+way
+en {me} drums a rhythm on the table with two fingers.
+es {me} marca un ritmo en la mesa con dos dedos.
+ca {me} marca un ritme a la taula amb dos dits.
+way me.mood<45
+en {me} hums the same slow song all morning.
+es {me} tararea la misma canción lenta toda la mañana.
+ca {me} taral·leja la mateixa cançó lenta tot el matí.
+way
+en {me} hums the same three notes until somebody else is humming them.
+es {me} tararea las mismas tres notas hasta que las tararea alguien más.
+ca {me} taral·leja les mateixes tres notes fins que les taral·leja algú més.
+way
+en {me} drums on the edge of the desk with two fingers.
+es {me} lleva el ritmo con dos dedos en el borde de la mesa.
+ca {me} porta el ritme amb dos dits a la vora de la taula.
+way
+en {me} hums during the exam, and three people turn round.
+es {me} tararea durante el examen, y se giran tres personas.
+ca {me} taral·leja durant l'examen, i es giren tres persones.
+way
+en {me}'s tune sticks to the whole row.
+es La cancioncilla de {me} se le pega a toda la fila.
+ca La cançoneta de {me} s'encomana a tota la fila.
+way
+en {me} hums higher when things go well. Today it is very high.
+es {me} tararea más agudo cuando le va bien. Hoy, agudísimo.
+ca {me} taral·leja més agut quan li va bé. Avui, agudíssim.
+way
+en {me} is humming {tune}.
+es {me} tararea {tune}.
+ca {me} taral·leja {tune}.
+trait tidy
+en keeps everything in its place
+es lo tiene todo en su sitio
+ca ho té tot al seu lloc
+own lesson change
+do me.stress-2
+en {me} lines up the pens and the notebook on the desk.
+es {me} coloca en fila los bolis y la libreta.
+ca {me} posa en fila els bolis i la llibreta.
+way
+en {me} rubs out a whole line because one letter is crooked.
+es {me} borra una línea entera porque una letra está torcida.
+ca {me} esborra una línia sencera perquè una lletra està torta.
+way
+en {me} straightens the table in front as well.
+es {me} endereza también la mesa de delante.
+ca {me} posa recta també la taula del davant.
+way
+en {me} straightens the desk so that it follows the line of the tiles.
+es {me} endereza la mesa para que siga la línea de las baldosas.
+ca {me} redreça la taula perquè segueixi la línia de les rajoles.
+way
+en {me} has a separator of a different colour for each subject.
+es {me} tiene un separador de cada color para cada asignatura.
+ca {me} té un separador de cada color per a cada assignatura.
+way
+en {me} picks up the papers from the floor, even those that aren't {me:his|hers}.
+es {me} recoge los papeles del suelo, también los que no son suyos.
+ca {me} recull els papers de terra, també els que no són seus.
+way
+en {me} is putting in order {ordered}.
+es {me} ordena {ordered}.
+ca {me} ordena {ordered}.
+trait loses_things
+en loses everything
+es lo pierde todo
+ca ho perd tot
+own lesson change
+do me.stress+3 me.attention-3
+en {me} turns the bag upside down looking for something {me:he|she} has lost.
+es {me} vacía la mochila buscando algo que ha perdido.
+ca {me} buida la motxilla buscant una cosa que ha perdut.
+way
+en {me} asks for {me:his|her} jacket in the lodge for the second time this month.
+es {me} pregunta por su chaqueta en conserjería por segunda vez este mes.
+ca {me} pregunta per la seva jaqueta a consergeria per segona vegada aquest mes.
+way
+en {me} finds the pen that {me:he|she} had been looking for: behind {me:his|her} ear.
+es {me} encuentra el boli que estaba buscando: detrás de la oreja.
+ca {me} troba el bolígraf que buscava: darrere de l'orella.
+way
+en {me} has lost {lost}.
+es {me} ha perdido {lost}.
+ca {me} ha perdut {lost}.
+trait asks_why
+en always asks why
+es siempre pregunta por qué
+ca sempre pregunta per què
+own lesson
+talk 50
+to adult
+tags question
+do me.attention+6 back.closeness+1
+en {me} asks {you} why {why}, and then why again.
+es {me} pregunta por qué {why}, y después otra vez por qué.
+ca {me} pregunta per què {why}, i després una altra vegada per què.
+way
+en {me} asks {you} what this is for in real life.
+es {me} le pregunta a {you} para qué sirve esto en la vida real.
+ca {me} pregunta a {you} per a què serveix això a la vida real.
+way
+en {you} says "because it is so", and {me} isn't satisfied.
+es {you} dice «porque sí», y a {me} no le basta.
+ca {you} diu «perquè sí», i {me} no en té prou.
+way
+en {me} asks {you} why {why}. {you} says "because". {me} doesn't accept it.
+es {me} le pregunta a {you} por qué {why}. {you} dice «porque sí». {me} no lo acepta.
+ca {me} pregunta a {you} per què {why}. {you} diu «perquè sí». {me} no ho accepta.
+way
+en {me} stays behind to go on asking {you} about something that finished twenty minutes ago.
+es {me} se queda para seguir preguntándole a {you} por algo que acabó hace veinte minutos.
+ca {me} es queda per continuar preguntant a {you} per una cosa que es va acabar fa vint minuts.
+trait watches
+en watches before joining in
+es observa antes de participar
+ca observa abans de participar
+own break street
+do me.stress-2
+en {me} watches the others from a little way off.
+es {me} observa a los demás desde un poco más lejos.
+ca {me} observa els altres des d'una mica més lluny.
+way
+en {me} already knows who will argue today. {me:He|She} has seen how they came in.
+es {me} ya sabe quién discutirá hoy. Ha visto cómo entraban.
+ca {me} ja sap qui discutirà avui. Ha vist com entraven.
+way
+en {me} sits where the whole yard can be seen.
+es {me} se sienta donde se ve todo el patio.
+ca {me} s'asseu on es veu tot el pati.
+way
+en {me} knows who has fallen out with whom before they know it themselves.
+es {me} sabe quién se ha enfadado con quién antes que ellos.
+ca {me} sap qui s'ha enfadat amb qui abans que ells mateixos.
+way
+en {me} sits on the highest step, from where everything can be seen.
+es {me} se sienta en el escalón más alto, desde donde se ve todo.
+ca {me} seu al graó més alt, des d'on es veu tot.
+way
+en {me} notices that somebody has been looking at the door all through break.
+es {me} se fija en que alguien lleva todo el recreo mirando la puerta.
+ca {me} es fixa que algú fa tot l'esbarjo que mira la porta.
+way
+en {me} follows the match without anybody realising that {me:he|she} knows the score.
+es {me} sigue el partido sin que nadie sepa que se sabe el resultado.
+ca {me} segueix el partit sense que ningú sàpiga que en sap el resultat.
+way
+en {me} has noticed that {noticed}.
+es {me} se ha fijado en que {noticed}.
+ca {me} s'ha fixat que {noticed}.
+trait remembers_all
+en remembers everything people tell {me:him|her}
+es se acuerda de todo lo que le cuentan
+ca es recorda de tot el que li expliquen
+own break street change
+talk 55
+to pupil
+if rel.known>25
+do back.closeness+4 you.mood+3 you.belonging+2
+en {me} asks {you} about something mentioned days ago: {recall}.
+es {me} le pregunta a {you} por algo que contó hace días: {recall}.
+ca {me} pregunta a {you} per una cosa que va explicar fa dies: {recall}.
+way you.brothers>0
+en {me} remembers that today is the birthday of {you}'s brother.
+es {me} se acuerda de que hoy es el cumpleaños del hermano de {you}.
+ca {me} recorda que avui és l'aniversari del germà de {you}.
+way
+en {me} reminds {you} of what they laughed at on the first day.
+es {me} le recuerda a {you} de qué se rieron el primer día.
+ca {me} recorda a {you} de què van riure el primer dia.
+trait shares
+en shares whatever {me:he|she} has
+es comparte lo que tiene
+ca comparteix el que té
+own break
+to pupil
+want 0.2*you.hunger : kind
+tags kindness
+do you.hunger-20 back.closeness+4 you.mood+3
+en {me} splits {me:his|her} sandwich in two and gives half to {you}.
+es {me} parte su bocadillo y le da la mitad a {you}.
+ca {me} parteix l'entrepà i en dona la meitat a {you}.
+way
+en {me} gives {you} the good half of the bag of crisps.
+es {me} le deja a {you} la mitad buena de la bolsa de patatas.
+ca {me} deixa a {you} la meitat bona de la bossa de patates.
+way
+en {me} gives {you} the bigger half, and says it is the smaller one.
+es {me} le da a {you} la mitad más grande, y dice que es la pequeña.
+ca {me} dona a {you} la meitat més gran, i diu que és la petita.
+way
+en {me} brings two juices. {you} doesn't have to ask.
+es {me} trae dos zumos. {you} no tiene que pedir nada.
+ca {me} porta dos sucs. {you} no ha de demanar res.
+trait competitive
+en turns everything into a contest
+es lo convierte todo en una competición
+ca ho converteix tot en una competició
+own break change lesson
+talk 45
+rest 30h
+to pupil
+tags provoke
+do me.energy-2 rel.known+2 back.tension+2
+en {me} bets {you} that {me:he|she} will be first to {bet}.
+es {me} le apuesta a {you} algo: {bet}. Quien pierda, invita.
+ca {me} fa una aposta amb {you}: {bet}. Qui perdi, convida.
+way
+en {me} challenges {you} to see who finishes the sandwich first.
+es {me} reta a {you} a ver quién se acaba antes el bocadillo.
+ca {me} repta {you} a veure qui s'acaba abans l'entrepà.
+way school.floors>1
+en {me} runs up the stairs so as to arrive before {you}.
+es {me} sube corriendo las escaleras para llegar antes que {you}.
+ca {me} puja corrent les escales per arribar abans que {you}.
+way
+en {me} finishes the exercise and looks to see whether {you} has finished.
+es {me} acaba el ejercicio y mira si {you} ya ha acabado.
+ca {me} acaba l'exercici i mira si {you} ja ha acabat.
+way
+en {me} asks {you} what mark {you:he|she} got before looking at {me:his|her} own.
+es {me} le pregunta a {you} qué nota ha sacado antes de mirar la suya.
+ca {me} pregunta a {you} quina nota ha tret abans de mirar la seva.
+way school.floors>1
+en Up the stairs, {me} against {you}. {you} finds out when it is over.
+es Escaleras arriba, {me} contra {you}. {you} se entera cuando ya ha acabado.
+ca Escales amunt, {me} contra {you}. {you} se n'assabenta quan ja s'ha acabat.
+trait late_words
+en thinks of the answer when it is too late
+es encuentra la respuesta cuando ya es tarde
+ca troba la resposta quan ja és tard
+own after insult mock
+do me.stress+4
+en {me} only thinks of what {me:he|she} should have said once {you} has gone.
+es A {me} solo se le ocurre qué contestar cuando {you} ya se ha ido.
+ca A {me} només se li acut què contestar quan {you} ja ha marxat.
+trait blushes
+en blushes easily
+es se pone {me:rojo|roja} enseguida
+ca es posa {me:vermell|vermella} de seguida
+own after asked mock praise
+rest 3d
+do me.stress+3
+en {me} goes bright red.
+es {me} se pone {me:rojo|roja} como un tomate.
+ca {me} es posa {me:vermell|vermella} com un tomàquet.
+way
+en {me} can feel {me:his|her} ears burning.
+es {me} nota cómo le arden las orejas.
+ca {me} nota com li cremen les orelles.
+way
+en {me} feels the heat go up to {me:his|her} ears.
+es {me} nota cómo le sube el calor hasta las orejas.
+ca {me} nota com li puja la calor fins a les orelles.
+way
+en Somebody says {me}'s name, and that is enough.
+es Alguien dice el nombre de {me}, y ya está: como un tomate.
+ca Algú diu el nom de {me}, i ja està: com un tomàquet.
+way
+en {me} feels {me:his|her} ears burning and looks for something in the bag.
+es {me} nota que le arden las orejas y busca algo en la mochila.
+ca {me} nota que li cremen les orelles i busca alguna cosa a la motxilla.
+way
+en Somebody says "you've gone red", and {me} goes redder.
+es Alguien dice «te has puesto como un tomate», y {me} se pone peor.
+ca Algú diu «t'has posat com un tomàquet», i {me} s'hi posa més.
+way
+en {me} answers with {me:his|her} face behind the notebook.
+es {me} contesta con la cara detrás de la libreta.
+ca {me} contesta amb la cara darrere la llibreta.
+way
+en {me}'s neck goes red in patches before {me:he|she} has said a word.
+es A {me} se le pone el cuello a manchas antes de decir una palabra.
+ca A {me} se li posa el coll a clapes abans de dir una paraula.
+way
+en {me} goes red, and {cover}.
+es {me} se pone {me:rojo|roja}, y {cover}.
+ca {me} es posa {me:vermell|vermella}, i {cover}.
+trait protective
+en looks after the small ones
+es cuida de los más pequeños o frágiles
+ca té cura dels més petits o fràgils
+own break change
+to pupil
+if you.mood<45|theirs.exclusion>10
+tags kindness
+do back.trust+5 back.closeness+4 you.mood+5 me.helps+1
+en {me} stays near {you} without making a fuss about it.
+es {me} se queda cerca de {you} sin darle importancia.
+ca {me} es queda a prop de {you} sense donar-hi importància.
+way
+en {me} walks on {you}'s side of the corridor today, the outer one.
+es {me} va hoy por el lado de fuera del pasillo, junto a {you}.
+ca {me} va avui pel costat de fora del passadís, al costat de {you}.
+way
+en {me} asks {you} who it was. {you} says nobody. {me} waits.
+es {me} le pregunta a {you} quién ha sido. {you} dice que nadie. {me} espera.
+ca {me} pregunta a {you} qui ha estat. {you} diu que ningú. {me} espera.
+trait storyteller
+en tells stories that grow each time
+es cuenta historias que crecen cada vez
+ca explica històries que creixen cada cop
+own break street
+talk 65
+to pupil
+do you.mood+3 back.closeness+2 rel.closeness+1
+en {me} tells {you} a story that sounds bigger than last time: {tale}.
+es {me} le cuenta a {you} una historia que suena más grande que la última vez: {tale}.
+ca {me} explica a {you} una història que sona més grossa que l'última vegada: {tale}.
+way
+en {me} tells {you} about last summer. There wasn't a shark last time.
+es {me} le cuenta a {you} el verano pasado. La otra vez no salía un tiburón.
+ca {me} explica a {you} l'estiu passat. L'altra vegada no hi sortia un tauró.
+way
+en {me} swears to {you} that this one is true.
+es {me} le jura a {you} que esta sí que es verdad.
+ca {me} jura a {you} que aquesta sí que és veritat.
+trait needs_quiet
+en needs a moment alone now and then
+es necesita estar a solas de vez en cuando
+ca necessita estar a soles de tant en tant
+own break
+want 0.2*me.stress : tired
+do me.stress-8 me.energy+3
+en {me} looks for a place with nobody around.
+es {me} busca un sitio donde no haya nadie.
+ca {me} busca un lloc on no hi hagi ningú.
+way school.floors>1
+en {me} spends ten minutes sitting on the stairs that nobody uses.
+es {me} pasa diez minutos en la escalera que no usa nadie.
+ca {me} passa deu minuts a l'escala que no fa servir ningú.
+way
+en {me} puts the hood up and looks at the trees.
+es {me} se pone la capucha y mira los árboles.
+ca {me} es posa la caputxa i mira els arbres.
+way
+en {me} works with a finger in each ear.
+es {me} trabaja con un dedo en cada oído.
+ca {me} treballa amb un dit a cada orella.
+way
+en {me} asks to finish it in the library, where nobody moves chairs.
+es {me} pide acabarlo en la biblioteca, donde nadie mueve sillas.
+ca {me} demana d'acabar-ho a la biblioteca, on ningú no mou cadires.
+way school.floors>1
+en {me} spends the break under the stairs, with {me:his|her} hood up.
+es {me} pasa el recreo debajo de la escalera, con la capucha puesta.
+ca {me} passa l'esbarjo sota l'escala, amb la caputxa posada.
+way
+en {me} asks to go to the library "to look for something". {me:He|She} doesn't look for anything.
+es {me} pide ir a la biblioteca «a buscar una cosa». No busca nada.
+ca {me} demana d'anar a la biblioteca «a buscar una cosa». No busca res.
+way
+en {me} puts on headphones with no music.
+es {me} se pone unos auriculares sin música.
+ca {me} es posa uns auriculars sense música.
+way
+en {me} walks once round the building, slowly, on the side where there is nobody.
+es {me} le da una vuelta al edificio, despacio, por el lado donde no hay nadie.
+ca {me} fa una volta a l'edifici, a poc a poc, pel costat on no hi ha ningú.
+way
+en {me} spends a while {refuge}, without company.
+es {me} pasa un rato {refuge}, sin compañía.
+ca {me} passa una estona {refuge}, sense companyia.
+trait restless
+en can't sit still
+es no puede estarse {me:quieto|quieta}
+ca no pot estar-se {me:quiet|quieta}
+own lesson exam
+want 0.1*me.energy : impulse
+do sit.noise+3 me.attention-2
+en {me} rocks on the chair until it creaks.
+es {me} se balancea en la silla hasta que cruje.
+ca {me} es gronxa a la cadira fins que cruix.
+way
+en {me} gets up to throw away a paper, and then another.
+es {me} se levanta a tirar un papel, y luego otro.
+ca {me} s'aixeca a llençar un paper, i després un altre.
+way me.energy>75
+en {me} asks to go and get chalk. There is chalk.
+es {me} pide ir a buscar tiza. Hay tiza.
+ca {me} demana d'anar a buscar guix. N'hi ha, de guix.
+way
+en {me}'s knee makes the whole table shake.
+es La rodilla de {me} hace temblar toda la mesa.
+ca El genoll de {me} fa tremolar tota la taula.
+way
+en {me} asks to go and wet the sponge, and it was already wet.
+es {me} pide ir a mojar la esponja, y ya estaba mojada.
+ca {me} demana d'anar a mullar l'esponja, i ja era mullada.
+way
+en {me}'s leg doesn't stop, and the whole row shakes.
+es A {me} no le para la pierna, y tiembla toda la fila.
+ca A {me} no se li atura la cama, i tremola tota la fila.
+way
+en {me} writes standing up, with one knee on the chair.
+es {me} escribe de pie, con una rodilla en la silla.
+ca {me} escriu dempeus, amb un genoll a la cadira.
+way
+en {me} takes the pen to pieces, and the spring flies off to the blackboard.
+es {me} desmonta el bolígrafo, y el muelle sale volando hasta la pizarra.
+ca {me} desmunta el bolígraf, i la molla surt volant fins a la pissarra.
+way
+en {me} asks to open the window. Then to close it.
+es {me} pide abrir la ventana. Luego, cerrarla.
+ca {me} demana d'obrir la finestra. Després, de tancar-la.
+way
+en {me} drums on the table a song that only {me:he|she} can hear.
+es {me} toca en la mesa una canción que solo oye por dentro.
+ca {me} toca a la taula una cançó que només sent per dins.
+way
+en {me} changes position eleven times in one text comprehension.
+es {me} cambia de postura once veces en una comprensión lectora.
+ca {me} canvia de postura onze vegades en una comprensió lectora.
+way
+en {me} {fidget}.
+es {me} {fidget}.
+ca {me} {fidget}.
+trait honest
+en says things as they are
+es dice las cosas como son
+ca diu les coses com són
+own break groupwork
+talk 55
+rest 30h
+to pupil
+tags provoke
+do back.tension+3 back.trust+2
+en {me} tells {you} straight out what {me:he|she} thinks.
+es {me} le dice a {you} lo que piensa sin rodeos.
+ca {me} diu a {you} el que pensa sense embuts.
+way
+en {you} asks {me} if the drawing is good. {me} says no, and says why.
+es {you} le pregunta a {me} si el dibujo está bien. {me} dice que no, y dice por qué.
+ca {you} pregunta a {me} si el dibuix està bé. {me} diu que no, i diu per què.
+way
+en {me} tells {you} what everyone else was only thinking.
+es {me} le dice a {you} lo que los demás solo pensaban.
+ca {me} diu a {you} el que els altres només pensaven.
+way
+en {you} asks {me} if it can be noticed. {me} says yes.
+es {you} le pregunta a {me} si se nota. {me} dice que sí.
+ca {you} pregunta a {me} si es nota. {me} diu que sí.
+way
+en {me} tells {you} it was {me:him|her}, before {you} has begun to look for who it was.
+es {me} le dice a {you} que ha sido cosa suya, antes de que {you} empiece a buscar.
+ca {me} diu a {you} que ha estat cosa seva, abans que {you} comenci a buscar.
+way
+en "I didn't like it", says {me} to {you}. "But I liked that you did it."
+es «No me ha gustado», le dice {me} a {you}. «Pero me ha gustado que lo hicieras.»
+ca «No m'ha agradat», diu {me} a {you}. «Però m'ha agradat que ho fessis.»
+trait imitates
+en does impressions of everybody
+es imita a todo el mundo
+ca imita tothom
+own break change
+do all.mood+2 sit.noise+4 me.belonging+2
+en {me} does an impression of a teacher, and everyone recognises who it is.
+es {me} imita a un profesor y todos reconocen quién es.
+ca {me} imita un professor i tothom reconeix qui és.
+way
+en {me} does the walk of somebody from the group, and even that person laughs.
+es {me} imita la manera de andar de alguien del grupo, y se ríe hasta esa persona.
+ca {me} imita la manera de caminar d'algú del grup, i en riu fins i tot aquella persona.
+way
+en {me} reads the notice about the canteen with a newsreader's voice.
+es {me} lee el aviso del comedor con voz de telediario.
+ca {me} llegeix l'avís del menjador amb veu de telenotícies.
+way
+en {me} walks like the head of studies, folder and all, until somebody coughs.
+es {me} camina como en jefatura, con carpeta y todo, hasta que alguien tose.
+ca {me} camina com a direcció, amb carpeta i tot, fins que algú tus.
+way
+en {me} does the loudspeaker voice so well that two people get up to go to the office.
+es {me} imita tan bien la megafonía que dos personas se levantan para ir a secretaría.
+ca {me} imita tan bé la megafonia que dues persones s'aixequen per anar a secretaria.
+way
+en {me} walks as the concierge walks, with imaginary keys.
+es {me} imita los andares de quien está en conserjería, con unas llaves imaginarias.
+ca {me} imita la manera de caminar de qui és a consergeria, amb unes claus imaginàries.
+way
+en {me} imitates everybody at the table, one after another, and leaves {me:himself|herself} for last.
+es {me} imita a toda la mesa, uno por uno, y se deja a sí {me:mismo|misma} para el final.
+ca {me} imita tota la taula, un per un, i es deixa a si {me:mateix|mateixa} per al final.
+way
+en {me} does the accent of a film, and can't get out of it for ten minutes.
+es {me} pone el acento de una película, y no consigue quitárselo en diez minutos.
+ca {me} fa l'accent d'una pel·lícula, i no se'l pot treure en deu minuts.
+way
+en {me} does an impression of {imitated}.
+es {me} imita {imitated}.
+ca {me} imita {imitated}.
+trait collects
+en always has something in {me:his|her} pockets
+es siempre lleva algo en los bolsillos
+ca sempre porta alguna cosa a les butxaques
+own break change
+to pupil
+do rel.known+3 back.closeness+2
+en {me} shows {you} the last thing {me:he|she} has found: {find}.
+es {me} le enseña a {you} lo último que ha encontrado: {find}.
+ca {me} ensenya a {you} l'última cosa que ha trobat: {find}.
+way
+en {me} swaps a marble with {you} for a key that opens nothing.
+es {me} le cambia a {you} una canica por una llave que no abre nada.
+ca {me} canvia a {you} una bala per una clau que no obre res.
+way
+en {me} takes a screw out of {me:his|her} pocket, and it is just the one that {you}'s chair needed.
+es {me} se saca un tornillo del bolsillo, y es justo el que le faltaba a la silla de {you}.
+ca {me} es treu un cargol de la butxaca, i és just el que faltava a la cadira de {you}.
+trait mediator
+en can't bear others arguing
+es no soporta que los demás discutan
+ca no suporta que els altres discuteixin
+own seeing actor insult shout
+talk 55
+to pupil
+w 2
+tags calming
+do sit.tension-14 me.stress+3 me.helps+1
+en {me} steps in and asks {you} to leave it.
+es {me} se mete en medio y le pide a {you} que lo deje.
+ca {me} s'hi posa pel mig i demana a {you} que ho deixi.
+trait clothes
+en takes great care over clothes
+es cuida mucho cómo viste
+ca cuida molt com vesteix
+own street break
+do me.confidence+0.3 me.mood+1
+en {me} checks {me:his|her} clothes in a window.
+es {me} se mira la ropa en el reflejo de una ventana.
+ca {me} es mira la roba al reflex d'una finestra.
+way
+en {me} cleans a stain off the trainers with a damp paper.
+es {me} se limpia una mancha de las zapatillas con un papel húmedo.
+ca {me} es neteja una taca de les sabatilles amb un paper humit.
+way me.means<35
+en {me} has ironed the only good shirt for today.
+es {me} ha planchado para hoy la única camisa buena.
+ca {me} ha planxat per avui l'única camisa bona.
+way
+en {me} rolls up the trousers one turn, looks, and unrolls them.
+es {me} se dobla el pantalón una vuelta, mira, y lo desdobla.
+ca {me} es doblega els pantalons una volta, mira, i els desdoblega.
+way
+en {me} cleans a mark off a trainer with a finger and spit.
+es {me} se limpia una mancha de la zapatilla con un dedo y saliva.
+ca {me} es neteja una taca de la bamba amb un dit i saliva.
+way
+en {me} notices that somebody's laces match their jumper, and says so.
+es {me} se fija en que a alguien le combinan los cordones con el jersey, y se lo dice.
+ca {me} es fixa que a algú li combinen els cordons amb el jersei, i l'hi diu.
+way
+en {me} spends the break without sitting down, so as not to crease.
+es {me} se pasa el recreo sin sentarse, para no arrugarse.
+ca {me} es passa l'esbarjo sense seure, per no arrugar-se.
+way
+en {me} looks closely at {garment}.
+es {me} se mira bien {garment}.
+ca {me} es mira bé {garment}.
+trait translator
+en translates for whoever needs it
+es traduce a quien lo necesita
+ca tradueix a qui ho necessita
+own lesson change
+talk 55
+to near
+if you.language<50
+tags kindness
+do you.language+0.6 you.attention+8 back.trust+4 back.closeness+4 me.helps+1
+en {me} explains the task to {you} in other words.
+es {me} le explica a {you} la tarea con otras palabras.
+ca {me} explica a {you} la tasca amb altres paraules.
+trait first_in
+en always arrives first
+es siempre llega antes que nadie
+ca sempre arriba abans que ningú
+own street
+do me.punctual+0.3 me.stress-2
+en {me} is already waiting when the gate opens.
+es {me} ya está esperando cuando abren la puerta.
+ca {me} ja s'espera quan obren la porta.
+way
+en {me} has been at the gate since half past seven, talking to the concierge.
+es {me} está en la puerta desde las siete y media, hablando con conserjería.
+ca {me} és a la porta des de dos quarts de vuit, parlant amb consergeria.
+way
+en {me} turns on the classroom lights every morning.
+es {me} enciende las luces del aula todas las mañanas.
+ca {me} encén els llums de l'aula cada matí.
+way
+en At a quarter to eight {me} and the concierge talk about the weather.
+es A las ocho menos cuarto {me} y quien está en conserjería hablan del tiempo.
+ca A tres quarts de vuit {me} i qui és a consergeria parlen del temps.
+way
+en {me} arrives so early that the street lamps are still on.
+es {me} llega tan pronto que las farolas siguen encendidas.
+ca {me} arriba tan d'hora que els fanals encara són encesos.
+way
+en The gate is still closed. {me} waits, {waiting}.
+es La puerta aún está cerrada. {me} espera, {waiting}.
+ca La porta encara és tancada. {me} espera, {waiting}.
+trait secretive
+en hardly talks about {me:himself|herself}
+es casi no habla de sí {me:mismo|misma}
+ca gairebé no parla de si {me:mateix|mateixa}
+own after chat
+talk 45
+rest 4d
+do back.closeness-1
+en {me} changes the subject when {you} asks about home.
+es {me} cambia de tema cuando {you} le pregunta por su casa.
+ca {me} canvia de tema quan {you} li pregunta per casa seva.
+way
+en {me} answers {you} with another question.
+es {me} le contesta a {you} con otra pregunta.
+ca {me} contesta a {you} amb una altra pregunta.
+way rel.trust>60
+en {me} begins to tell {you} something about home, and stops halfway.
+es {me} empieza a contarle algo de casa a {you}, y se para a la mitad.
+ca {me} comença a explicar una cosa de casa a {you}, i s'atura a mig camí.
+way
+en {me} says "nothing" to {you} twice in the same sentence.
+es {me} le dice «nada» a {you} dos veces en la misma frase.
+ca {me} diu «res» a {you} dues vegades a la mateixa frase.
+way
+en "What did you do on Sunday?", asks {you}. "Things", says {me}.
+es «¿Qué hiciste el domingo?», pregunta {you}. «Cosas», dice {me}.
+ca «Què vas fer diumenge?», pregunta {you}. «Coses», diu {me}.
+way
+en {me} turns the phone over when {you} sits down beside {me:him|her}.
+es {me} le da la vuelta al móvil cuando {you} se sienta a su lado.
+ca {me} gira el mòbil quan {you} seu al seu costat.
+way
+en {me} gives {you} three different answers to the same question on three days.
+es {me} le da a {you} tres respuestas distintas a la misma pregunta, en tres días.
+ca {me} dona a {you} tres respostes diferents a la mateixa pregunta, en tres dies.
+way
+en {you} asks {me} about one thing, {private}, and {me} answers about another.
+es {you} le pregunta a {me} por una cosa, {private}, y {me} contesta sobre otra.
+ca {you} pregunta a {me} per una cosa, {private}, i {me} contesta sobre una altra.
+trait writes
+en writes everything down
+es lo apunta todo
+ca ho apunta tot
+own lesson
+do me.attention+4
+en {me} copies everything, even what isn't on the board.
+es {me} lo apunta todo, hasta lo que no está en la pizarra.
+ca {me} ho apunta tot, fins i tot el que no és a la pissarra.
+way
+en {me} fills a page with today's date, the weather, and what there was on the board.
+es {me} llena una página con la fecha, el tiempo que hace y lo que había en la pizarra.
+ca {me} omple una pàgina amb la data, el temps que fa i el que hi havia a la pissarra.
+way
+en {me} has the notes that half the class will ask for tomorrow.
+es {me} tiene los apuntes que media clase pedirá mañana.
+ca {me} té els apunts que mitja classe demanarà demà.
+way
+en {me} changes pen for the titles, for the dates and for what is important.
+es {me} cambia de bolígrafo para los títulos, para las fechas y para lo importante.
+ca {me} canvia de bolígraf per als títols, per a les dates i per al que és important.
+way
+en {me} has filled a notebook, and it is only halfway through the term.
+es {me} ha llenado una libreta, y el trimestre va por la mitad.
+ca {me} ha omplert una llibreta, i el trimestre va per la meitat.
+way
+en {me} writes on {me:his|her} hand what doesn't fit in the notebook.
+es {me} se escribe en la mano lo que no cabe en la libreta.
+ca {me} s'escriu a la mà el que no cap a la llibreta.
+way
+en {me} notes down even the date of the joke.
+es {me} apunta hasta la fecha del chiste.
+ca {me} apunta fins i tot la data de l'acudit.
+way
+en {me} has filled a notebook, and it is only for this subject.
+es {me} ha llenado una libreta, y es solo de esta asignatura.
+ca {me} ha omplert una llibreta, i és només d'aquesta assignatura.
+way
+en {me} copies out clean what {me:he|she} had already copied out clean.
+es {me} pasa a limpio lo que ya había pasado a limpio.
+ca {me} passa a net el que ja havia passat a net.
+way
+en {me} writes down {noted}.
+es {me} apunta {noted}.
+ca {me} apunta {noted}.
+trait big_laugh
+en has a laugh that is heard from far away
+es tiene una risa que se oye de lejos
+ca té un riure que se sent de lluny
+own break change
+do all.mood+1 me.mood+3 sit.noise+3
+en {me}'s laugh is heard on the other side of the yard.
+es La risa de {me} se oye en la otra punta del patio.
+ca El riure de {me} se sent a l'altra punta del pati.
+way
+en {me} starts to laugh and can't stop, and ends up infecting two tables.
+es {me} se echa a reír y no puede parar, y acaba contagiando a dos mesas.
+ca {me} es posa a riure i no pot parar, i acaba encomanant dues taules.
+way
+en In the staff room they know that {me} has come today: they can hear {me:him|her}.
+es En la sala de profesores saben que hoy ha venido {me}: se le oye.
+ca A la sala de professors saben que avui ha vingut {me}: se sent.
+way
+en Somebody tells {me} a joke, and the pigeons fly off.
+es Alguien le cuenta un chiste a {me}, y las palomas echan a volar.
+ca Algú explica un acudit a {me}, i els coloms arrenquen a volar.
+way
+en {me} laughs before the joke is over.
+es {me} se ríe antes de que acabe el chiste.
+ca {me} riu abans que s'acabi l'acudit.
+way
+en {me} laughs so much that {me:he|she} has to hold on to the wall.
+es {me} se ríe tanto que tiene que apoyarse en la pared.
+ca {me} riu tant que s'ha de recolzar a la paret.
+way
+en Nobody remembers what it was about, but {me} is still laughing.
+es Nadie recuerda de qué iba, pero {me} sigue riéndose.
+ca Ningú no recorda de què anava, però {me} encara riu.
+way
+en {me} laughs, and those who were passing laugh too, not knowing why.
+es {me} se ríe, y los que pasaban se ríen también, sin saber por qué.
+ca {me} riu, i els que passaven també riuen, sense saber per què.
+way
+en {me} laughs at {me:his|her} own joke before reaching the end.
+es {me} se ríe de su propio chiste antes de llegar al final.
+ca {me} riu del seu propi acudit abans d'arribar al final.
+way
+en {me} roars with laughter at {funny}.
+es {me} se ríe a carcajadas por {funny}.
+ca {me} riu a riallades per {funny}.
+trait fixer
+en repairs things
+es arregla cosas
+ca arregla coses
+own change break
+to pupil
+tags kindness
+do back.closeness+4 me.confidence+0.5 you.mood+3
+en {me} mends {you}'s broken zip with a paper clip.
+es {me} le arregla a {you} la cremallera con un clip.
+ca {me} arregla la cremallera de {you} amb un clip.
+way
+en {me} opens {you}'s calculator, blows inside, and it works.
+es {me} abre la calculadora de {you}, sopla dentro, y funciona.
+ca {me} obre la calculadora de {you}, bufa a dins, i funciona.
+way
+en {me} tightens the leg of {you}'s table with a coin.
+es {me} aprieta la pata de la mesa de {you} con una moneda.
+ca {me} colla la pota de la taula de {you} amb una moneda.
+trait sleepy
+en is slow to wake up
+es tarda en despertarse
+ca triga a despertar-se
+own lesson street
+want 0.3*(50-me.energy) : tired
+do me.attention-3
+en {me} still has {me:his|her} eyes half closed.
+es {me} todavía tiene los ojos medio cerrados.
+ca {me} encara té els ulls mig clucs.
+way
+en {me} rests {me:his|her} head on one hand, and the hand slips.
+es {me} apoya la cabeza en una mano, y la mano resbala.
+ca {me} recolza el cap en una mà, i la mà rellisca.
+way me.energy<40
+en {me} has come with {me:his|her} jumper inside out.
+es {me} ha venido con el jersey del revés.
+ca {me} ha vingut amb el jersei del revés.
+way
+en {me} answers "present" when they have already got to the letter R.
+es {me} contesta «presente» cuando ya van por la erre.
+ca {me} contesta «present» quan ja van per la erra.
+way
+en {me} puts {me:his|her} head on the desk "to see better".
+es {me} apoya la cabeza en la mesa «para ver mejor».
+ca {me} recolza el cap a la taula «per veure-hi millor».
+way
+en {me} says good morning with {me:his|her} forehead on the desk.
+es {me} da los buenos días con la frente en la mesa.
+ca {me} diu bon dia amb el front a la taula.
+way
+en {me} has put {me:his|her} jumper on inside out.
+es {me} se ha puesto el jersey del revés.
+ca {me} s'ha posat el jersei del revés.
+way
+en {me} yawns, and the yawn goes round the whole row.
+es {me} bosteza, y el bostezo recorre toda la fila.
+ca {me} badalla, i el badall recorre tota la fila.
+way
+en {me} washes {me:his|her} face in the toilets, and comes back the same, but wet.
+es {me} se lava la cara en los baños, y vuelve igual, pero con el flequillo mojado.
+ca {me} es renta la cara als lavabos, i torna igual, però amb el serrell mullat.
+way
+en {me} is half asleep. What kept {me:him|her} awake last night: {awake}.
+es {me} se cae de sueño. Lo que no le dejó dormir: {awake}.
+ca {me} cau de son. El que no {me:el|la} va deixar dormir: {awake}.
+trait superstitious
+en has {me:his|her} rituals
+es tiene sus rituales
+ca té els seus rituals
+own exam
+do me.stress-6
+en {me} puts the lucky pen on the desk before starting.
+es {me} coloca el boli de la suerte antes de empezar.
+ca {me} posa el boli de la sort abans de començar.
+way
+en {me} doesn't sit down until {me:he|she} has touched the table with both hands.
+es {me} no se sienta hasta que toca la mesa con las dos manos.
+ca {me} no seu fins que toca la taula amb les dues mans.
+way
+en {me} comes in with {me:his|her} right foot, goes back out, and comes in again.
+es {me} entra con el pie derecho, vuelve a salir, y entra otra vez.
+ca {me} entra amb el peu dret, torna a sortir, i entra un altre cop.
+way
+en {me} doesn't want number thirteen on the list, and changes with somebody.
+es {me} no quiere el número trece de la lista, y se lo cambia a alguien.
+ca {me} no vol el número tretze de la llista, i el canvia amb algú.
+way
+en {me} crosses {me:his|her} fingers under the desk for somebody else's exam.
+es {me} cruza los dedos bajo la mesa por el examen de otra persona.
+ca {me} creua els dits sota la taula per l'examen d'una altra persona.
+way
+en {me} has brought something to the exam that nobody must touch: {charm}.
+es {me} ha traído al examen algo que nadie puede tocar: {charm}.
+ca {me} ha portat a l'examen una cosa que ningú no pot tocar: {charm}.
+trait checks_time
+en always knows what time it is
+es siempre sabe qué hora es
+ca sempre sap quina hora és
+own lesson
+talk 30
+to near
+do me.attention-1
+en {me} whispers to {you} how many minutes are left.
+es {me} le susurra a {you} cuántos minutos faltan.
+ca {me} xiuxiueja a {you} quants minuts falten.
+way
+en {me} starts to put things away exactly two minutes before the bell.
+es {me} empieza a recoger exactamente dos minutos antes del timbre.
+ca {me} comença a recollir exactament dos minuts abans del timbre.
+way
+en {you} asks {me} the time without looking at the clock on the wall, which is wrong.
+es {you} le pregunta la hora a {me} sin mirar el reloj de la pared, que va mal.
+ca {you} pregunta l'hora a {me} sense mirar el rellotge de la paret, que va malament.
+trait plants
+en waters the plants nobody looks at
+es riega las plantas que nadie mira
+ca rega les plantes que ningú mira
+own break change
+do me.mood+3 me.stress-3
+en {me} waters the plant on the window sill.
+es {me} riega la planta de la ventana.
+ca {me} rega la planta de la finestra.
+way
+en {me} turns the pot so that the other side gets the sun.
+es {me} gira la maceta para que le dé el sol al otro lado.
+ca {me} gira el test perquè toqui el sol a l'altre costat.
+way
+en {me} takes off the plant's dry leaves, one by one.
+es {me} le quita a la planta las hojas secas, una a una.
+ca {me} treu a la planta les fulles seques, una a una.
+way
+en The plant has a new leaf, and {me} tells everyone.
+es La planta tiene una hoja nueva, y {me} lo va contando.
+ca La planta té una fulla nova, i {me} ho va explicant.
+way
+en {me} turns the pot round so that the plant doesn't grow crooked.
+es {me} gira la maceta para que la planta no crezca torcida.
+ca {me} gira el test perquè la planta no creixi torta.
+way
+en {me} takes off a yellow leaf and puts it away between two pages.
+es {me} quita una hoja amarilla y la guarda entre dos páginas.
+ca {me} treu una fulla groga i la guarda entre dues pàgines.
+way
+en {me} leaves a note for whoever cleans: "Please, not too much water".
+es {me} deja una nota a quien limpia: «Por favor, no mucha agua».
+ca {me} deixa una nota a qui neteja: «Si us plau, no gaire aigua».
+way
+en {me} brings a cutting from home in a yoghurt pot.
+es {me} trae un esqueje de casa en un vaso de yogur.
+ca {me} porta un esqueix de casa en un got de iogurt.
+way
+en {me} says that the plant {plant}.
+es {me} dice que la planta {plant}.
+ca {me} diu que la planta {plant}.
+trait keeps_word
+en always keeps {me:his|her} word
+es siempre cumple su palabra
+ca sempre compleix la seva paraula
+own break street
+to pupil
+because mine.debt
+want 25 : debt
+tags payback
+w 2
+rest 1d
+thread close debt mine
+do back.trust+12 back.closeness+4
+en {me} gives {you} back what {me:he|she} owed, as promised.
+es {me} le devuelve a {you} lo que le debía, como prometió.
+ca {me} torna a {you} el que li devia, com havia promès.
+trait stubborn
+en doesn't give in
+es no da su brazo a torcer
+ca no dona el braç a tòrcer
+own argument
+talk 50
+to pupil
+do sit.tension+8 back.tension+4
+en {me} repeats the same thing to {you}, word for word.
+es {me} le repite a {you} lo mismo, palabra por palabra.
+ca {me} repeteix a {you} el mateix, paraula per paraula.
+trait cries_angry
+en cries when angry
+es llora cuando se enfada
+ca plora quan s'enfada
+own argument
+w 2
+tags crying
+do me.stress-10 sit.tension-8 all.mood-1
+en {me} starts to cry, more out of anger than sadness.
+es {me} rompe a llorar, más de rabia que de pena.
+ca {me} es posa a plorar, més de ràbia que de pena.
+trait whistles
+en whistles when things go well
+es silba cuando las cosas van bien
+ca xiula quan les coses van bé
+own break change street
+if me.mood>50
+do me.mood+2 all.mood+0.5
+en {me} whistles all the way along the corridor.
+es {me} silba pasillo adelante.
+ca {me} xiula passadís enllà.
+way
+en {me} whistles, and a bird in the yard answers.
+es {me} silba, y un pájaro del patio le contesta.
+ca {me} xiula, i un ocell del pati li contesta.
+way
+en {me} is asked to stop whistling, and hadn't noticed.
+es A {me} le piden que deje de silbar, y no se había dado cuenta.
+ca A {me} li demanen que deixi de xiular, i no se n'havia adonat.
+way
+en {me} whistles the bell's tune a second before it rings.
+es {me} silba la música del timbre un segundo antes de que suene.
+ca {me} xiula la música del timbre un segon abans que soni.
+way
+en {me} whistles in the changing room, for the echo.
+es {me} silba en el vestuario, por el eco.
+ca {me} xiula al vestidor, per l'eco.
+way school.floors>1
+en Somebody answers {me}'s whistle from another floor.
+es Alguien contesta al silbido de {me} desde otro piso.
+ca Algú respon al xiulet de {me} des d'un altre pis.
+way
+en {me} whistles low while solving the problem, and stops when it doesn't come out.
+es {me} silba bajito mientras resuelve el problema, y se calla cuando no le sale.
+ca {me} xiula fluixet mentre resol el problema, i calla quan no li surt.
+way
+en {me} is whistling {tune}.
+es {me} silba {tune}.
+ca {me} xiula {tune}.
+trait counts
+en counts everything
+es lo cuenta todo
+ca ho compta tot
+own lesson change street
+do me.stress-3 me.attention-1
+en {me} counts the tiles on the ceiling: there is one missing.
+es {me} cuenta las placas del techo: falta una.
+ca {me} compta les plaques del sostre: en falta una.
+way
+en {me} counts how many times the teacher says "well": nineteen.
+es {me} cuenta cuántas veces dice «bueno» quien da la clase: diecinueve.
+ca {me} compta quantes vegades diu «bé» qui fa la classe: dinou.
+way
+en {me} counts the steps to the gate: two hundred and twelve, one fewer than yesterday.
+es {me} cuenta los pasos hasta la puerta: doscientos doce, uno menos que ayer.
+ca {me} compta les passes fins a la porta: dues-centes dotze, una menys que ahir.
+way
+en {me} counts how many times the word "basically" is said. Twenty-three.
+es {me} cuenta cuántas veces se dice la palabra «básicamente». Veintitrés.
+ca {me} compta quantes vegades es diu la paraula «bàsicament». Vint-i-tres.
+way school.floors>2
+en {me} knows there are forty-four steps to the second floor, and checks it.
+es {me} sabe que hay cuarenta y cuatro escalones hasta el segundo piso, y lo comprueba.
+ca {me} sap que hi ha quaranta-quatre graons fins al segon pis, i ho comprova.
+way
+en {me} works out how many days are left until the holidays, without the weekends.
+es {me} calcula cuántos días faltan para las vacaciones, sin los fines de semana.
+ca {me} calcula quants dies falten per a les vacances, sense els caps de setmana.
+way
+en {me} counts the minutes of the lesson by how the sun moves along the wall.
+es {me} cuenta los minutos de clase por cómo avanza el sol en la pared.
+ca {me} compta els minuts de classe per com avança el sol a la paret.
+way
+en {me} counts {counted}.
+es {me} cuenta {counted}.
+ca {me} compta {counted}.
+trait apologises
+en says sorry for everything
+es pide perdón por todo
+ca demana perdó per tot
+own break change groupwork
+to pupil
+do me.stress+1 you.mood+1 back.tension-3
+en {me} says sorry to {you}, who had bumped into {me:him|her}.
+es {me} le pide perdón a {you}, que es quien ha tropezado con {me:él|ella}.
+ca {me} demana perdó a {you}, que és qui ha ensopegat amb {me:ell|ella}.
+way
+en "Sorry", says {me} to {you}, and then says sorry for saying it so much.
+es «Perdón», le dice {me} a {you}, y luego pide perdón por decirlo tanto.
+ca «Perdó», diu {me} a {you}, i després demana perdó per dir-ho tant.
+way
+en {me} says "sorry" to {you} for asking {you:him|her} for something that was {me:his|her} own.
+es {me} le dice «perdón» a {you} por pedirle algo que era suyo.
+ca {me} diu «perdó» a {you} per demanar-li una cosa que era seva.
+way
+en {me} says sorry to {you}, and then says sorry for saying sorry so much.
+es {me} le pide perdón a {you}, y luego perdón por pedir tanto perdón.
+ca {me} demana perdó a {you}, i després perdó per demanar tant perdó.
+way
+en {me} begins every sentence to {you} with "I don't want to bother you, but".
+es {me} empieza todas las frases a {you} con «no quiero molestar, pero».
+ca {me} comença totes les frases a {you} amb «no vull molestar, però».
+trait riddles
+en always has a riddle
+es siempre tiene un acertijo
+ca sempre té una endevinalla
+own break street change
+talk 65
+to pupil
+do you.curiosity+0.1 back.closeness+3 you.mood+2 rel.known+2
+en {me} asks {you} a riddle, and won't give the answer until tomorrow.
+es {me} le pone un acertijo a {you}, y no le dará la respuesta hasta mañana.
+ca {me} posa una endevinalla a {you}, i no li dirà la resposta fins demà.
+trait saves_seat
+en saves a place for whoever is late
+es guarda sitio a quien llega tarde
+ca guarda lloc a qui arriba tard
+own break street
+to pupil
+tags kindness
+do you.belonging+3 back.closeness+4 back.trust+3
+en {me} has kept a place for {you}.
+es {me} le ha guardado un sitio a {you}.
+ca {me} ha guardat un lloc a {you}.
+way
+en {me} puts a jacket on the chair beside {me:him|her}: "It's for {you}".
+es {me} pone la chaqueta en la silla de al lado: «Es para {you}».
+ca {me} posa la jaqueta a la cadira del costat: «És per a {you}».
+way
+en {me} puts {me:his|her} jacket on the chair for {you} and defends it from three people.
+es {me} pone la chaqueta en la silla para {you} y la defiende de tres personas.
+ca {me} posa la jaqueta a la cadira per a {you} i la defensa de tres persones.
+way
+en {you} arrives late, and there is a place: {me} has moved the bag before being asked.
+es {you} llega tarde, y hay sitio: {me} ha quitado la mochila antes de que se lo pida.
+ca {you} arriba tard, i hi ha lloc: {me} ha tret la motxilla abans que l'hi demani.
+trait reads_signs
+en reads every sign aloud
+es lee en voz alta todos los carteles
+ca llegeix en veu alta tots els cartells
+own change street
+do me.k_english+0.05 me.mood+1
+en {me} reads aloud a notice that has been on the wall for two years.
+es {me} lee en voz alta un aviso que lleva dos años en la pared.
+ca {me} llegeix en veu alta un avís que fa dos anys que és a la paret.
+way
+en {me} finds a spelling mistake on the fire notice.
+es {me} encuentra una falta de ortografía en el cartel de incendios.
+ca {me} troba una falta d'ortografia al cartell d'incendis.
+way
+en {me} reads the canteen's list of allergens as if it were a poem.
+es {me} lee la lista de alérgenos del comedor como si fuera un poema.
+ca {me} llegeix la llista d'al·lèrgens del menjador com si fos un poema.
+way
+en {me} asks why the poster for a play from 2019 is still there.
+es {me} pregunta por qué sigue ahí el cartel de una obra de 2019.
+ca {me} pregunta per què encara hi ha el cartell d'una obra del 2019.
+way
+en {me} knows by heart the instructions of the extinguisher.
+es {me} se sabe de memoria las instrucciones del extintor.
+ca {me} se sap de memòria les instruccions de l'extintor.
+way
+en {me} reads the small print of the excursion form, and has a question.
+es {me} lee la letra pequeña del papel de la salida, y tiene una pregunta.
+ca {me} llegeix la lletra petita del paper de la sortida, i té una pregunta.
+way
+en {me} notices that they have changed the emergency plan, and that the arrow points to a wall.
+es {me} se da cuenta de que han cambiado el plano de emergencia, y de que la flecha señala una pared.
+ca {me} s'adona que han canviat el plànol d'emergència, i que la fletxa assenyala una paret.
+way
+en {me} reads aloud {sign}.
+es {me} lee en voz alta {sign}.
+ca {me} llegeix en veu alta {sign}.
+trait talks_hands
+en talks with {me:his|her} hands
+es habla con las manos
+ca parla amb les mans
+own break street groupwork
+talk 45
+to pupil
+do rel.closeness+2 you.mood+2 sit.noise+1
+en {me} tells {you} something with both hands, and knocks a bottle over.
+es {me} le cuenta algo a {you} con las dos manos, y tira una botella.
+ca {me} explica una cosa a {you} amb les dues mans, i tomba una ampolla.
+way
+en {me} explains a goal to {you} with both arms, and three people move aside.
+es {me} le explica un gol a {you} con los dos brazos, y tres personas se apartan.
+ca {me} explica un gol a {you} amb tots dos braços, i tres persones s'aparten.
+way
+en {me} explains a goal to {you}, and {you} moves the glass away in time.
+es {me} le explica un gol a {you}, y {you} aparta el vaso a tiempo.
+ca {me} explica un gol a {you}, i {you} aparta el got a temps.
+way
+en {you} catches {me}'s hands to finish a sentence for {me:him|her}.
+es {you} le sujeta las manos a {me} para ver si así puede seguir hablando.
+ca {you} agafa les mans a {me} per veure si així pot continuar parlant.
+trait forgets_names
+en never remembers a name
+es nunca se acuerda de un nombre
+ca mai no recorda cap nom
+own break change
+to pupil
+if rel.known<60
+do back.closeness-1 you.mood+1 rel.known+3
+en {me} calls {you} by somebody else's name again.
+es {me} vuelve a llamar a {you} con el nombre de otra persona.
+ca {me} torna a dir a {you} el nom d'una altra persona.
+way
+en {me} says to {you} "you, the one with... yes, you".
+es {me} le dice a {you} «tú, el de... la de... sí, tú».
+ca {me} diu a {you} «tu, el de... la de... sí, tu».
+way
+en {me} gets {you}'s name right and looks round for applause.
+es {me} acierta el nombre de {you} y mira alrededor esperando un aplauso.
+ca {me} encerta el nom de {you} i mira al voltant esperant un aplaudiment.
+trait early_snack
+en eats the sandwich before the break
+es se come el bocadillo antes del recreo
+ca es menja l'entrepà abans de l'esbarjo
+own lesson change
+if me.means>25
+want 0.2*me.hunger : hungry
+do me.hunger-22 me.attention-2
+en {me} eats the sandwich under the desk, bite by bite.
+es {me} se come el bocadillo bajo la mesa, bocado a bocado.
+ca {me} es menja l'entrepà sota la taula, mos a mos.
+way
+en The break is a long way off, and {me} is already picking crumbs off the desk.
+es Falta mucho para el recreo, y {me} ya recoge migas de la mesa.
+ca Falta molt per a l'esbarjo, i {me} ja recull molles de la taula.
+way
+en {me} asks who has something left to eat. {me:He|She} had two sandwiches.
+es {me} pregunta a quién le queda algo de comer. Traía dos bocadillos.
+ca {me} pregunta a qui li queda alguna cosa per menjar. Portava dos entrepans.
+way
+en {me} opens the foil so slowly that everybody hears it.
+es {me} abre el papel de plata tan despacio que lo oye todo el mundo.
+ca {me} obre el paper de plata tan a poc a poc que ho sent tothom.
+way
+en At ten there is nothing left of what {me} was going to have at eleven.
+es A las diez ya no queda nada de lo que {me} iba a comer a las once.
+ca A les deu ja no queda res del que {me} havia de menjar a les onze.
+way
+en {me} has a biscuit in {me:his|her} cheek when {me:he|she} is asked a question.
+es {me} tiene una galleta en el carrillo cuando le preguntan.
+ca {me} té una galeta a la galta quan li pregunten.
+way
+en {me}'s desk smells of mandarin.
+es La mesa de {me} huele a mandarina.
+ca La taula de {me} fa olor de mandarina.
+way
+en It isn't break yet, and {me} is eating {snack}.
+es Aún no es la hora del recreo, y {me} ya se come {snack}.
+ca Encara no és l'hora del pati, i {me} ja es menja {snack}.
+trait greets_all
+en greets everyone
+es saluda a todo el mundo
+ca saluda tothom
+own street change
+do me.mood+2 me.belonging+1
+en {me} says good morning to everyone at the entrance, one by one.
+es {me} da los buenos días a todo el mundo en la entrada, de uno en uno.
+ca {me} diu bon dia a tothom a l'entrada, d'un en un.
+way
+en {me} asks the cleaner how her knee is.
+es {me} le pregunta a la mujer de la limpieza por su rodilla.
+ca {me} pregunta a la dona de la neteja pel seu genoll.
+way
+en {me} says good morning to the class as if {me:he|she} were on the radio.
+es {me} da los buenos días a la clase como si fuera la radio.
+ca {me} diu bon dia a la classe com si fos la ràdio.
+way
+en {me} greets by name somebody from the fourth year who didn't know that {me:he|she} knew it.
+es {me} saluda por su nombre a alguien de cuarto que no sabía que se lo sabía.
+ca {me} saluda pel nom algú de quart que no sabia que se'l sabia.
+way
+en {me} says good morning even to the photocopier, by habit.
+es {me} le da los buenos días hasta a la fotocopiadora, por costumbre.
+ca {me} diu bon dia fins i tot a la fotocopiadora, per costum.
+way
+en {me} says hello to the same person four times in one morning.
+es {me} saluda a la misma persona cuatro veces en una mañana.
+ca {me} saluda la mateixa persona quatre vegades en un matí.
+way
+en {me} says good morning to {greeted}.
+es {me} da los buenos días a {greeted}.
+ca {me} diu bon dia a {greeted}.
+trait folds_paper
+en folds paper into animals
+es hace animales de papel
+ca fa animals de paper
+own lesson
+to near
+do me.stress-4 me.attention-2 back.closeness+3 you.mood+3
+en {me} leaves a paper frog on {you}'s desk.
+es {me} deja una rana de papel en la mesa de {you}.
+ca {me} deixa una granota de paper a la taula de {you}.
+way
+en {me} folds {you}'s old exam into a boat.
+es {me} dobla un examen viejo de {you} hasta que es un barco.
+ca {me} plega un examen vell de {you} fins que és un vaixell.
+way
+en There is a paper bird on {you}'s chair. Everyone knows who makes them.
+es Hay un pájaro de papel en la silla de {you}. Todo el mundo sabe quién los hace: {me}.
+ca Hi ha un ocell de paper a la cadira de {you}. Tothom sap qui els fa: {me}.
+way
+en {me} makes {you} a boat out of the bus ticket.
+es {me} le hace a {you} un barco con el billete del autobús.
+ca {me} fa a {you} un vaixell amb el bitllet del bus.
+way
+en {me} teaches {you} to fold a crane. {you}'s looks like a tired dog.
+es {me} le enseña a {you} a doblar una grulla. La de {you} parece un perro cansado.
+ca {me} ensenya a {you} a plegar una grua. La de {you} sembla un gos cansat.
+way
+en {you} finds a star made of paper in {you:his|her} pencil case, and knows whose it is.
+es {you} encuentra una estrella de papel en el estuche, y sabe de quién es.
+ca {you} troba una estrella de paper a l'estoig, i sap de qui és.
+trait hates_losing
+en hates losing
+es no soporta perder
+ca no suporta perdre
+own break
+if me.sport>25
+do me.stress+4 all.mood-1 sit.noise+3
+en {me} asks for the match to be played again from the start.
+es {me} pide que se repita el partido desde el principio.
+ca {me} demana que es repeteixi el partit des del començament.
+way
+en {me} says that the last goal went in after the bell.
+es {me} dice que el último gol entró después del timbre.
+ca {me} diu que l'últim gol va entrar després del timbre.
+way
+en {me} says that the ball was out. Nobody else saw it.
+es {me} dice que la pelota ha salido. No lo ha visto nadie más.
+ca {me} diu que la pilota ha sortit. No ho ha vist ningú més.
+way
+en {me} loses at rock, paper, scissors: "Best of five". Then of seven.
+es {me} pierde a piedra, papel o tijera: «Al mejor de cinco». Luego, de siete.
+ca {me} perd a pedra, paper o tisores: «Al millor de cinc». Després, de set.
+way
+en {me} congratulates whoever has won, with {me:his|her} jaw tight.
+es {me} felicita a quien ha ganado, con la mandíbula apretada.
+ca {me} felicita qui ha guanyat, amb la mandíbula tibant.
+way
+en {me} goes over the lost match in {me:his|her} head all the next hour.
+es {me} repasa mentalmente el partido perdido toda la hora siguiente.
+ca {me} repassa mentalment el partit perdut tota l'hora següent.
+way
+en {me} has lost at {game}, and won't talk about anything else.
+es {me} ha perdido en esto: {game}. No habla de otra cosa.
+ca {me} ha perdut en això: {game}. No parla de res més.
+trait likes_rap 2
+en likes rap and making up rhymes
+es le gustan el rap y las rimas
+ca li agraden el rap i les rimes
+own break change street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} makes up four lines about the canteen, and people ask for them again.
+es {me} se inventa cuatro versos sobre el comedor, y se los piden otra vez.
+ca {me} s'inventa quatre versos sobre el menjador, i els hi tornen a demanar.
+way
+en {me} is looking for a rhyme for "timetable". It has been two days.
+es {me} busca una rima para «recuperación». Lleva dos días.
+ca {me} busca una rima per a «recuperació». Ja fa dos dies.
+trait likes_singing 2
+en likes singing
+es le gusta cantar
+ca li agrada cantar
+own change home
+when change
+rest 75d
+do me.mood+3 me.stress-2
+en {me} sings in the toilets, because it sounds better there.
+es {me} canta en los lavabos, porque ahí suena mejor.
+ca {me} canta als lavabos, perquè allà sona millor.
+way when home
+en {me} sings at home at the top of {me:his|her} voice, until a neighbour joins in.
+es {me} canta en casa a pleno pulmón, hasta que un vecino le hace la segunda voz.
+ca {me} canta a casa a ple pulmó, fins que un veí li fa la segona veu.
+trait likes_instrument 2
+en plays an instrument
+es toca un instrumento
+ca toca un instrument
+own home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} practises the same bar with the door shut, out of pity for the others.
+es {me} ensaya el mismo compás con la puerta cerrada, por compasión.
+ca {me} assaja el mateix compàs amb la porta tancada, per compassió.
+way
+en {me} gets a whole piece right, and there is nobody at home to have heard it.
+es A {me} le sale una pieza entera, y no hay nadie en casa que la haya oído.
+ca A {me} li surt una peça sencera, i no hi ha ningú a casa que l'hagi sentida.
+trait likes_swimming 1.5
+en likes swimming
+es le gusta nadar
+ca li agrada nedar
+own morning home
+when morning
+rest 75d
+do me.mood+3 me.stress-2
+en {me} comes in with wet hair and the smell of chlorine.
+es {me} llega con el pelo mojado y olor a cloro.
+ca {me} arriba amb els cabells molls i olor de clor.
+way when home
+en {me} takes half a second off {me:his|her} time. {me:He|She} tells it as if it were an hour.
+es {me} baja medio segundo su marca. Lo cuenta como si fuera una hora.
+ca {me} abaixa mig segon la seva marca. Ho explica com si fos una hora.
+trait likes_running 1.5
+en likes running
+es le gusta correr
+ca li agrada córrer
+own home street
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} runs as far as the last street and back, without music.
+es {me} corre hasta la última calle y vuelve, sin música.
+ca {me} corre fins a l'últim carrer i torna, sense música.
+way when street
+en {me} knows how many steps there are from home to school, running and walking.
+es {me} sabe cuántos pasos hay de casa al instituto, corriendo y andando.
+ca {me} sap quantes passes hi ha de casa a l'institut, corrent i caminant.
+trait likes_martial 1.5
+en does a martial art
+es practica un arte marcial
+ca practica un art marcial
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} washes the white kit apart. This week it has a new belt.
+es {me} lava aparte la ropa blanca de entrenar. Esta semana lleva cinturón nuevo.
+ca {me} renta a part la roba blanca d'entrenar. Aquesta setmana porta cinturó nou.
+way when break
+en {me} explains that the first thing you learn is how to fall.
+es {me} explica que lo primero que se aprende es a caer.
+ca {me} explica que el primer que s'aprèn és a caure.
+trait likes_gym 2
+en likes training with weights
+es le gusta entrenar con pesas
+ca li agrada entrenar amb peses
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} does press-ups in the corridor of the flat, with a rucksack full of books on top.
+es {me} hace flexiones en el pasillo de casa, con una mochila llena de libros encima.
+ca {me} fa flexions al passadís de casa, amb una motxilla plena de llibres a sobre.
+way when break
+en {me} asks whether the tuna is still on offer.
+es {me} pregunta si el atún sigue de oferta.
+ca {me} pregunta si la tonyina encara està d'oferta.
+trait likes_volley 1.5
+en likes volleyball
+es le gusta el voleibol
+ca li agrada el voleibol
+own break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} asks for five to keep a ball in the air. They get to thirty-one.
+es {me} pide cinco personas para que no caiga un balón. Llegan a treinta y uno.
+ca {me} demana cinc persones perquè no caigui una pilota. Arriben a trenta-u.
+way
+en {me}'s forearms are red, and {me:he|she} is proud of them.
+es {me} tiene los antebrazos rojos, y los enseña con orgullo.
+ca {me} té els avantbraços vermells, i els ensenya amb orgull.
+trait likes_handball 1
+en likes handball
+es le gusta el balonmano
+ca li agrada l'handbol
+own break change
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} throws from the corner of the court to a goalkeeper who isn't there.
+es {me} lanza desde la esquina de la pista a una portería vacía.
+ca {me} llança des de la cantonada de la pista a una porteria buida.
+way when change
+en {me} has resin on {me:his|her} fingers, and leaves {me:his|her} mark on every door.
+es {me} lleva resina en los dedos, y deja huella en cada puerta.
+ca {me} porta resina als dits, i deixa empremta a cada porta.
+trait likes_tabletennis 1.5
+en likes table tennis
+es le gusta el ping-pong
+ca li agrada el ping-pong
+own break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} carries {me:his|her} own bat in a sock.
+es {me} lleva su propia pala, metida en un calcetín.
+ca {me} porta la seva pala, ficada en un mitjó.
+way
+en {me} waits {me:his|her} turn at the table keeping score for the others.
+es {me} espera turno en la mesa llevando el marcador de los demás.
+ca {me} espera torn a la taula portant el marcador dels altres.
+trait likes_cricket 1
+en likes cricket
+es le gusta el críquet
+ca li agrada el criquet
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} explains the rules of cricket. At the bell, {me:he|she} is halfway through.
+es {me} explica las reglas del críquet. Cuando suena el timbre va por la mitad.
+ca {me} explica les regles del criquet. Quan sona el timbre va per la meitat.
+way when home
+en {me} bowls against a wall of the street, with a tape-covered ball.
+es {me} lanza contra una pared de la calle, con una pelota forrada de cinta.
+ca {me} llança contra una paret del carrer, amb una pilota folrada de cinta.
+trait likes_climbing 1
+en likes climbing
+es le gusta la escalada
+ca li agrada l'escalada
+own street break
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} looks at the front of the building as if it were a route.
+es {me} mira la fachada del edificio como si fuera una vía.
+ca {me} mira la façana de l'edifici com si fos una via.
+way when break
+en {me} hangs by eight fingers from the bar in the yard.
+es {me} se cuelga con ocho dedos de la barra del patio.
+ca {me} es penja amb vuit dits de la barra del pati.
+trait likes_gymnastics 1
+en likes gymnastics and acrobatics
+es le gustan la gimnasia y las acrobacias
+ca li agraden la gimnàstica i les acrobàcies
+own break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} walks on {me:his|her} hands as far as the bench.
+es {me} va andando con las manos hasta el banco.
+ca {me} va caminant amb les mans fins al banc.
+way
+en {me} teaches a cartwheel to three people. Two of them get dizzy.
+es {me} enseña a hacer la rueda a tres personas. Dos se marean.
+ca {me} ensenya a fer la roda a tres persones. Dues es maregen.
+trait likes_hiking 1
+en likes mountains and walking
+es le gustan la montaña y las caminatas
+ca li agraden la muntanya i les caminades
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} points at the mountain that can be seen from the corridor, and says its height.
+es {me} señala la montaña que se ve desde el pasillo, y dice cuánto mide.
+ca {me} assenyala la muntanya que es veu des del passadís, i diu quant fa.
+way when home
+en {me} plans a walk on a paper map, with a pencil.
+es {me} prepara una ruta en un mapa de papel, a lápiz.
+ca {me} prepara una ruta en un mapa de paper, amb llapis.
+trait likes_fishing 1
+en likes fishing
+es le gusta pescar
+ca li agrada pescar
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} gets up at five on Saturday to go fishing with a neighbour.
+es {me} se levanta el sábado a las cinco para ir a pescar con un vecino.
+ca {me} es lleva dissabte a les cinc per anar a pescar amb un veí.
+way when break
+en {me} shows with {me:his|her} hands the size of the fish. The hands move apart as the break goes on.
+es {me} enseña con las manos el tamaño del pez. A medida que avanza el recreo, las manos se separan.
+ca {me} ensenya amb les mans la mida del peix. A mesura que avança l'esbarjo, les mans se separen.
+trait likes_manga 3
+en likes manga and anime
+es le gustan el manga y el anime
+ca li agraden el manga i l'anime
+own break home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} reads from right to left even {me:his|her} timetable.
+es {me} lee de derecha a izquierda hasta el horario.
+ca {me} llegeix de dreta a esquerra fins i tot l'horari.
+way when break
+en {me} lends volume four. Volumes one to three have never come back.
+es {me} presta el tomo cuatro. Del uno al tres no han vuelto nunca.
+ca {me} deixa el volum quatre. De l'u al tres no han tornat mai.
+trait likes_kpop 2
+en likes K-pop
+es le gusta el K-pop
+ca li agrada el K-pop
+own break home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} knows the birthday of each one in the group. The other group, the one that sings.
+es {me} se sabe el cumpleaños de todo el grupo. Del grupo que canta.
+ca {me} se sap l'aniversari de tot el grup. Del grup que canta.
+way when break
+en {me} swaps a photo card for two. Both sides think they have won.
+es {me} cambia una tarjeta con foto por dos. Las dos partes creen haber ganado.
+ca {me} canvia una targeta amb foto per dues. Les dues parts creuen que hi han guanyat.
+trait likes_chess 1.5
+en likes chess
+es le gusta el ajedrez
+ca li agraden els escacs
+own break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} plays two games at a time, on two benches.
+es {me} juega dos partidas a la vez, en dos bancos.
+ca {me} juga dues partides alhora, en dos bancs.
+way
+en {me} says "mate in three". Nobody else sees it until it's one.
+es {me} dice «mate en tres». Nadie más lo ve hasta que falta una.
+ca {me} diu «mat en tres». Ningú més no ho veu fins que en falta una.
+trait likes_boardgames 1.5
+en likes board and card games
+es le gustan los juegos de mesa y las cartas
+ca li agraden els jocs de taula i les cartes
+own break lunch
+rest 75d
+do me.mood+3 me.stress-2
+en {me} deals the cards while explaining rules that {me:he|she} seems to be inventing.
+es {me} reparte cartas mientras explica unas reglas que parece inventarse.
+ca {me} reparteix cartes mentre explica unes regles que sembla inventar-se.
+way
+en {me} has a whole game in a pencil case: board, pieces and dice.
+es {me} lleva un juego entero en un estuche: tablero, fichas y dados.
+ca {me} porta un joc sencer en un estoig: tauler, fitxes i daus.
+trait likes_magic 1
+en likes magic tricks
+es le gustan los trucos de magia
+ca li agraden els trucs de màgia
+own break change
+rest 75d
+do me.mood+3 me.stress-2
+en {me} makes a coin disappear. It falls out of {me:his|her} sleeve in the corridor.
+es {me} hace desaparecer una moneda. Se le cae de la manga en el pasillo.
+ca {me} fa desaparèixer una moneda. Li cau de la màniga al passadís.
+way
+en {me} guesses the card. {me:He|She} won't say how, not even for a sandwich.
+es {me} adivina la carta. No dice cómo, ni a cambio de un bocadillo.
+ca {me} endevina la carta. No diu com, ni a canvi d'un entrepà.
+trait likes_photos 2
+en likes taking photographs
+es le gusta hacer fotos
+ca li agrada fer fotos
+own street home
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} takes a photograph of a puddle. In it, the whole street is upside down.
+es {me} le hace una foto a un charco. Dentro sale la calle entera, del revés.
+ca {me} fa una foto a un toll. A dins hi surt el carrer sencer, del revés.
+way when home
+en {me} waits ten minutes for the light to reach the wall.
+es {me} espera diez minutos a que la luz llegue a la pared.
+ca {me} espera deu minuts que la llum arribi a la paret.
+trait likes_video 2
+en likes making and editing videos
+es le gusta grabar y montar vídeos
+ca li agrada gravar i muntar vídeos
+own home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} cuts eleven minutes down to forty seconds. It is much better.
+es {me} deja once minutos en cuarenta segundos. Está mucho mejor.
+ca {me} deixa onze minuts en quaranta segons. És molt millor.
+way
+en {me} asks {me:his|her} family to come in through the door again, more naturally.
+es {me} pide a los de casa que vuelvan a entrar por la puerta, con más naturalidad.
+ca {me} demana als de casa que tornin a entrar per la porta, amb més naturalitat.
+trait likes_makeup 2
+en likes make-up and hairdressing
+es le gustan el maquillaje y la peluquería
+ca li agraden el maquillatge i la perruqueria
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} does somebody's plaits in seven minutes, talking about something else.
+es {me} le hace unas trenzas a alguien en siete minutos, hablando de otra cosa.
+ca {me} fa unes trenes a algú en set minuts, parlant d'una altra cosa.
+way when home
+en {me} tries a colour on {me:his|her} own arm: seven lines, like a rainbow.
+es {me} prueba los tonos en su propio brazo: siete rayas, como un arcoíris.
+ca {me} prova els tons al seu propi braç: set ratlles, com un arc de Sant Martí.
+trait likes_fashion 2
+en likes clothes and sewing
+es le gustan la ropa y coser
+ca li agraden la roba i cosir
+own home change
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} takes in a pair of trousers by hand, watching a video on how to do it.
+es {me} estrecha unos pantalones a mano, con un vídeo delante.
+ca {me} estreny uns pantalons a mà, amb un vídeo al davant.
+way when change
+en {me} says that this jacket needs only another button. The next day it has it.
+es {me} dice que a esa chaqueta solo le falta otro botón. Al día siguiente lo tiene.
+ca {me} diu que a aquesta jaqueta només li falta un altre botó. L'endemà el té.
+trait likes_crafts 1.5
+en likes making things by hand
+es le gustan las manualidades
+ca li agraden les manualitats
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} makes a bracelet during a whole break. It is for somebody who hasn't been told.
+es {me} se pasa un recreo haciendo una pulsera. Es para alguien que aún no lo sabe.
+ca {me} es passa un esbarjo fent una polsera. És per a algú que encara no ho sap.
+way when home
+en {me} makes a lamp out of a plastic bottle. It gives light.
+es {me} hace una lámpara con una botella de plástico. Da luz.
+ca {me} fa un llum amb una ampolla de plàstic. Fa llum.
+trait likes_models 1
+en likes building models
+es le gusta construir maquetas
+ca li agrada construir maquetes
+own home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} glues a wing with tweezers, holding {me:his|her} breath.
+es {me} pega un ala con pinzas, sin respirar.
+ca {me} enganxa una ala amb pinces, sense respirar.
+way
+en {me} has a whole street on a shelf, with its lampposts.
+es {me} tiene una calle entera en un estante, con sus farolas.
+ca {me} té un carrer sencer en un prestatge, amb els seus fanals.
+trait likes_robots 1.5
+en likes robots and programming
+es le gustan los robots y programar
+ca li agraden els robots i programar
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} spends the afternoon looking for a mistake. It was a comma.
+es {me} se pasa la tarde buscando un error. Era una coma.
+ca {me} es passa la tarda buscant un error. Era una coma.
+way
+en {me} makes a program that says how many days are left until summer.
+es {me} hace un programa que dice cuántos días faltan para el verano.
+ca {me} fa un programa que diu quants dies falten per a l'estiu.
+trait likes_space 1.5
+en likes space and the stars
+es le gustan el espacio y las estrellas
+ca li agraden l'espai i els estels
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} goes up to the roof to see a planet. It is a street light. The next one is the planet.
+es {me} sube a la azotea a ver un planeta. Es una farola. Lo de al lado sí es el planeta.
+ca {me} puja al terrat a veure un planeta. És un fanal. El del costat sí que és el planeta.
+way when break
+en {me} knows how long it would take to get to Mars, and what {me:he|she} would take.
+es {me} sabe cuánto se tarda en llegar a Marte, y qué se llevaría.
+ca {me} sap quant es triga a arribar a Mart, i què s'hi enduria.
+trait likes_dinosaurs 1
+en likes dinosaurs and fossils
+es le gustan los dinosaurios y los fósiles
+ca li agraden els dinosaures i els fòssils
+own street break
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} finds a shell in the stone of the doorway, millions of years old.
+es {me} encuentra una concha en la piedra del portal, de hace millones de años.
+ca {me} troba una petxina a la pedra del portal, de fa milions d'anys.
+way when break
+en {me} corrects somebody: that one didn't live at the same time as the other.
+es {me} corrige a alguien: ese no vivió a la vez que el otro.
+ca {me} corregeix algú: aquell no va viure alhora que l'altre.
+trait likes_history 1
+en likes history and old things
+es le gustan la historia y las cosas antiguas
+ca li agraden la història i les coses antigues
+own street home
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} reads the plaque that everybody passes.
+es {me} lee la placa por delante de la que pasa todo el mundo.
+ca {me} llegeix la placa per davant de la qual passa tothom.
+way when home
+en {me} asks an old neighbour what there was before where the car park is.
+es {me} le pregunta a un vecino mayor qué había antes donde está el aparcamiento.
+ca {me} pregunta a un veí gran què hi havia abans on hi ha l'aparcament.
+trait likes_languages 1.5
+en likes learning languages
+es le gusta aprender lenguas
+ca li agrada aprendre llengües
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} asks how you say "good morning" in each language of the group, and writes it down.
+es {me} pregunta cómo se dice «buenos días» en cada lengua del grupo, y se lo apunta.
+ca {me} pregunta com es diu «bon dia» en cada llengua del grup, i s'ho apunta.
+way when home
+en {me} has been learning a language on {me:his|her} phone for sixty-one days in a row.
+es {me} lleva sesenta y un días seguidos aprendiendo una lengua con el móvil.
+ca {me} fa seixanta-un dies seguits que aprèn una llengua amb el mòbil.
+trait likes_poetry 1
+en likes writing poems and stories
+es le gusta escribir poemas y cuentos
+ca li agrada escriure poemes i contes
+own home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} writes half a page and crosses out all but four words.
+es {me} escribe media página y lo tacha todo menos cuatro palabras.
+ca {me} escriu mitja pàgina i ho ratlla tot menys quatre paraules.
+way
+en {me} gives a character the surname of the street where {me:he|she} lives.
+es {me} le pone a un personaje el nombre de su calle.
+ca {me} posa a un personatge el nom del seu carrer.
+trait likes_theatre 1.5
+en likes acting
+es le gusta el teatro
+ca li agrada el teatre
+own home change
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} dies three times in front of the mirror. The third time is the best.
+es {me} se muere tres veces delante del espejo. La tercera es la mejor.
+ca {me} es mor tres vegades davant del mirall. La tercera és la millor.
+way when change
+en {me} does the voice of an old lady to ask what is for homework.
+es {me} pone voz de señora mayor para preguntar qué deberes hay.
+ca {me} posa veu de senyora gran per preguntar quins deures hi ha.
+trait likes_comedy 1.5
+en likes comedy and imitating accents
+es le gustan los monólogos y el humor
+ca li agraden els monòlegs i l'humor
+own break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} tries a joke on two different groups, changing the ending.
+es {me} prueba un chiste con dos corrillos distintos, cambiando el final.
+ca {me} prova un acudit amb dues colles diferents, canviant el final.
+way
+en {me} tells how {me:he|she} got locked in the lift. This time there is a dog in it.
+es {me} cuenta cuando se quedó en el ascensor. Esta vez sale un perro.
+ca {me} explica quan es va quedar a l'ascensor. Aquesta vegada hi surt un gos.
+trait likes_horror 2
+en likes frightening films and stories
+es le gustan las historias de miedo
+ca li agraden les històries de por
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} tells the story of the girl on the bend. Somebody no longer wants to go to the toilet alone.
+es {me} cuenta la historia de la chica de la curva. Hay quien ya no quiere ir a solas al baño.
+ca {me} explica la història de la noia del revolt. Hi ha qui ja no vol anar sense companyia al lavabo.
+way when home
+en {me} watches a horror film through {me:his|her} fingers, and says it wasn't much.
+es {me} ve una película de terror entre los dedos, y dice que no era para tanto.
+ca {me} mira una pel·lícula de terror entre els dits, i diu que no n'hi havia per a tant.
+trait likes_cars 1.5
+en likes cars and motorbikes
+es le gustan los coches y las motos
+ca li agraden els cotxes i les motos
+own street home
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} says the make and the year of a motorbike by the sound, with {me:his|her} back turned.
+es {me} dice la marca y el año de una moto por el ruido, de espaldas.
+ca {me} diu la marca i l'any d'una moto pel soroll, d'esquena.
+way when home
+en {me} helps in a neighbour's garage in exchange for being let touch the engines.
+es {me} echa una mano en el taller de un vecino a cambio de tocar los motores.
+ca {me} dona un cop de mà al taller d'un veí a canvi de tocar els motors.
+trait likes_trains 1
+en likes trains and maps
+es le gustan los trenes y los mapas
+ca li agraden els trens i els mapes
+own street break
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} knows which bus to take to anywhere, and what time the last one goes.
+es {me} sabe qué autobús va a cualquier sitio, y a qué hora sale el último.
+ca {me} sap quin autobús va a qualsevol lloc, i a quina hora surt l'últim.
+way when break
+en {me} draws an underground map of the school, with changes at the canteen.
+es {me} dibuja un plano de metro del instituto, con transbordo en el comedor.
+ca {me} dibuixa un plànol de metro de l'institut, amb transbord al menjador.
+trait likes_garden 1
+en likes growing plants
+es le gusta cultivar plantas
+ca li agrada cultivar plantes
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} has a tomato plant on a windowsill, and gives daily news of it.
+es {me} tiene una tomatera en el alféizar, y da el parte cada día.
+ca {me} té una tomaquera a l'ampit, i en dona notícies cada dia.
+way when break
+en {me} takes a cutting from the plant in the entrance, and asks permission afterwards.
+es {me} corta un esqueje de la planta de la entrada, y pide permiso después.
+ca {me} talla un esqueix de la planta de l'entrada, i demana permís després.
+trait likes_baking 1.5
+en likes baking cakes
+es le gusta hacer pasteles
+ca li agrada fer pastissos
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} brings a cake that has sunk in the middle. There isn't a crumb left.
+es {me} trae un bizcocho hundido por el centro. No queda ni una miga.
+ca {me} porta un pa de pessic enfonsat pel mig. No en queda ni una engruna.
+way when home
+en {me} weighs the flour as if it were gold.
+es {me} pesa la harina como si fuera oro.
+ca {me} pesa la farina com si fos or.
+trait likes_coins 0.8
+en likes collecting old coins and stamps
+es le gusta coleccionar monedas y sellos
+ca li agrada col·leccionar monedes i segells
+own street break
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} finds a coin with a hole in it, and can't sleep for joy.
+es {me} encuentra una moneda con agujero, y no duerme de la alegría.
+ca {me} troba una moneda foradada, i no dorm de l'alegria.
+way when break
+en {me} asks people to look in their grandparents' drawers.
+es {me} pide a la gente que mire en los cajones de sus abuelos.
+ca {me} demana a la gent que miri als calaixos dels avis.
+trait likes_podcasts 1.5
+en likes listening to people talk: radio and podcasts
+es le gustan la radio y los pódcast
+ca li agraden la ràdio i els pòdcasts
+own street home
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} walks to school laughing on {me:his|her} own, with an earphone in.
+es {me} va al instituto riéndose por la calle, con un auricular puesto.
+ca {me} va a l'institut rient pel carrer, amb un auricular posat.
+way when home
+en {me} records {me:himself|herself} giving the news of the day at home.
+es {me} se graba dando las noticias del día en casa.
+ca {me} es grava donant les notícies del dia a casa.
+trait likes_volunteering 1
+en likes helping in the neighbourhood
+es le gusta echar una mano en el barrio
+ca li agrada donar un cop de mà al barri
+own home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} carries an old neighbour's shopping up to the fourth floor. {me:He|She} comes down with a sweet.
+es {me} le sube la compra a una vecina mayor hasta el cuarto. Baja con un caramelo.
+ca {me} puja la compra a una veïna gran fins al quart. Baixa amb un caramel.
+way
+en {me} spends Saturday sorting clothes at the neighbourhood association.
+es {me} pasa el sábado clasificando ropa en la asociación del barrio.
+ca {me} passa dissabte classificant roba a l'associació del barri.
+trait likes_nature 1
+en likes birds and insects
+es le gustan los pájaros y los insectos
+ca li agraden els ocells i els insectes
+own break street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} saves a bee from a puddle with a leaf.
+es {me} salva a una abeja de un charco con una hoja.
+ca {me} salva una abella d'un toll amb una fulla.
+way
+en {me} knows which bird it is without looking up.
+es {me} sabe qué pájaro es sin levantar la vista.
+ca {me} sap quin ocell és sense aixecar els ulls.
+trait likes_puzzles 1.5
+en likes puzzles and riddles
+es le gustan los rompecabezas y los enigmas
+ca li agraden els trencaclosques i els enigmes
+own break home
+when break
+rest 75d
+do me.mood+3 me.stress-2
+en {me} does the coloured cube in under a minute, under the table.
+es {me} hace el cubo de colores en menos de un minuto, por debajo de la mesa.
+ca {me} fa el cub de colors en menys d'un minut, per sota de la taula.
+way when home
+en {me} leaves a sudoku half done, and it won't let {me:him|her} be.
+es {me} deja un sudoku a medias, y no se lo quita de la cabeza.
+ca {me} deixa un sudoku a mitges, i no se'l treu del cap.
+trait likes_travel 1.5
+en likes maps and dreaming of journeys
+es le gusta imaginar viajes
+ca li agrada imaginar viatges
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} puts a finger on the globe and lives there for the whole evening.
+es {me} pone un dedo en el globo terráqueo y vive ahí toda la tarde.
+ca {me} posa un dit al globus terraqüi i hi viu tota la tarda.
+way
+en {me} has the journey of when {me:he|she} is eighteen written down, with its trains.
+es {me} tiene apuntado el viaje de cuando cumpla dieciocho, con sus trenes.
+ca {me} té apuntat el viatge de quan faci divuit anys, amb els seus trens.
+trait likes_news 1
+en likes knowing what goes on in the world
+es le gusta saber qué pasa en el mundo
+ca li agrada saber què passa al món
+own home break
+when home
+rest 75d
+do me.mood+3 me.stress-2
+en {me} watches the news with an adult, and asks more than the adult can answer.
+es {me} ve las noticias con alguien mayor, y pregunta más de lo que le saben contestar.
+ca {me} mira les notícies amb algú gran, i pregunta més del que li saben contestar.
+way when break
+en {me} explains an election in another country with crisps on a table.
+es {me} explica unas elecciones de otro país con patatas fritas encima de una mesa.
+ca {me} explica unes eleccions d'un altre país amb patates fregides damunt d'una taula.
+trait likes_sleeping 2
+en likes sleeping, and says so
+es le gusta dormir, y lo dice
+ca li agrada dormir, i ho diu
+own street home
+when street
+rest 75d
+do me.mood+3 me.stress-2
+en {me} calculates how long {me:he|she} can sleep if {me:he|she} doesn't have breakfast.
+es {me} calcula cuánto puede dormir si no desayuna.
+ca {me} calcula quant pot dormir si no esmorza.
+way when home
+en {me} has a nap of ten minutes that lasts for two hours.
+es {me} se echa una siesta de diez minutos que dura dos horas.
+ca {me} fa una migdiada de deu minuts que dura dues hores.
+trait aim_job
+en wants to work and earn money as soon as possible
+es quiere trabajar y ganar dinero cuanto antes
+ca vol treballar i guanyar diners com més aviat millor
+own home break
+rest 100d
+en {me} asks how old you have to be to work on Saturdays.
+es {me} pregunta con cuántos años se puede trabajar los sábados.
+ca {me} pregunta amb quants anys es pot treballar els dissabtes.
+way when home
+en {me} counts what is in the tin: thirty-four euros and a foreign coin.
+es {me} cuenta lo que hay en la lata: treinta y cuatro euros y una moneda extranjera.
+ca {me} compta el que hi ha a la llauna: trenta-quatre euros i una moneda estrangera.
+trait aim_trade
+en wants to learn a trade
+es quiere aprender un oficio
+ca vol aprendre un ofici
+own home break
+rest 100d
+en {me} watches how a neighbour changes a tap, and holds the torch.
+es {me} mira cómo un vecino cambia un grifo, y le sujeta la linterna.
+ca {me} mira com un veí canvia una aixeta, i li aguanta la llanterna.
+trait aim_university
+en wants to get to university
+es quiere llegar a la universidad
+ca vol arribar a la universitat
+own home
+rest 100d
+en {me} looks up what mark is needed for a degree, and writes it on the wall.
+es {me} busca qué nota hace falta para una carrera, y la apunta en la pared.
+ca {me} busca quina nota cal per a una carrera, i l'apunta a la paret.
+trait aim_team
+en wants to get into a good team
+es quiere entrar en un buen equipo
+ca vol entrar en un bon equip
+own home break
+rest 100d
+en {me} goes to the trials of a club. They will ring. {me:He|She} keeps {me:his|her} phone in {me:his|her} hand.
+es {me} va a las pruebas de un club. Ya llamarán. No suelta el móvil.
+ca {me} va a les proves d'un club. Ja trucaran. No deixa anar el mòbil.
+trait aim_art
+en wants to live from what {me:he|she} creates
+es quiere vivir de lo que crea
+ca vol viure del que crea
+own home
+rest 100d
+en {me} signs a drawing for the first time, very small, in a corner.
+es {me} firma un dibujo por primera vez, muy pequeño, en una esquina.
+ca {me} signa un dibuix per primera vegada, molt petit, en un racó.
+trait aim_language
+en wants to speak English without blushing
+es quiere hablar inglés sin ponerse como un tomate
+ca vol parlar anglès sense posar-se com un tomàquet
+own home
+rest 100d
+en {me} reads aloud in the bathroom, with the tap on.
+es {me} lee en voz alta en el baño, con el grifo abierto.
+ca {me} llegeix en veu alta al lavabo, amb l'aixeta oberta.
+trait aim_leave
+en wants to see other places when {me:he|she} grows up
+es quiere irse a conocer otros sitios
+ca vol marxar a conèixer altres llocs
+own home break
+rest 100d
+en {me} looks at the planes and guesses where they are going.
+es {me} mira los aviones y adivina adónde van.
+ca {me} mira els avions i endevina on van.
+trait aim_stay
+en wants everything to stay as it is
+es quiere que nada cambie
+ca vol que res no canviï
+own break
+rest 100d
+en {me} always sits on the same bench, and notices if somebody has moved it.
+es {me} se sienta siempre en el mismo banco, y nota si alguien lo ha movido.
+ca {me} seu sempre al mateix banc, i nota si algú l'ha mogut.
+trait aim_body
+en wants to feel all right in {me:his|her} own body
+es quiere sentirse bien con su cuerpo
+ca vol sentir-se bé amb el seu cos
+own home
+rest 100d
+en {me} tries three T-shirts on. {me:He|She} goes out in the first one.
+es {me} se prueba tres camisetas. Sale con la primera.
+ca {me} s'emprova tres samarretes. Surt amb la primera.
+trait aim_courage
+en wants to stop being afraid of speaking
+es quiere perder el miedo a hablar delante de los demás
+ca vol perdre la por de parlar davant dels altres
+own lesson
+rest 100d
+en {me} puts {me:his|her} hand halfway up. Tomorrow, the other half.
+es {me} levanta la mano hasta la mitad. Mañana, la otra mitad.
+ca {me} aixeca la mà fins a la meitat. Demà, l'altra meitat.
+trait aim_forgiven
+en wants to put right something from last year
+es quiere arreglar algo del curso pasado
+ca vol arreglar una cosa del curs passat
+own home break
+rest 100d
+en {me} writes a message, reads it three times and saves it as a draft.
+es {me} escribe un mensaje, lo lee tres veces y lo deja en borradores.
+ca {me} escriu un missatge, el llegeix tres vegades i el deixa a esborranys.
+trait aim_fun
+en wants to have a good time and not much else
+es quiere pasarlo bien y poco más
+ca vol passar-s'ho bé i poca cosa més
+own break
+rest 100d
+en {me} proposes the worst idea of the morning. There are volunteers.
+es {me} propone la peor idea de la mañana. Hay voluntarios.
+ca {me} proposa la pitjor idea del matí. Hi ha voluntaris.
+trait aim_helpful
+en wants to be of use to somebody
+es quiere ser útil a alguien
+ca vol ser útil a algú
+own lesson change
+rest 100d
+en {me} offers to carry the books. Nobody had asked.
+es {me} se ofrece a llevar los libros. Nadie lo había pedido.
+ca {me} s'ofereix a portar els llibres. Ningú no ho havia demanat.
+trait aim_truth
+en wants to understand who {me:he|she} is
+es quiere entender quién es
+ca vol entendre qui és
+own home
+rest 100d
+en {me} asks at home what {me:he|she} was like when {me:he|she} was small. {me:He|She} listens to it all.
+es {me} pregunta en casa cómo era de bebé. Lo escucha todo.
+ca {me} pregunta a casa com era quan era un nadó. Ho escolta tot.
+trait aim_home
+en wants a room of {me:his|her} own
+es quiere tener una habitación propia
+ca vol tenir una habitació pròpia
+own home
+rest 100d
+en {me} hangs a sheet between the two beds. It is a wall.
+es {me} cuelga una sábana entre las dos camas. Es una pared.
+ca {me} penja un llençol entre els dos llits. És una paret.
+trait aim_finish
+en wants to finish school and be done with it
+es quiere acabar el instituto y ya está
+ca vol acabar l'institut i prou
+own lesson home
+rest 100d
+en {me} crosses off a day on the calendar with a thick marker.
+es {me} tacha un día en el calendario con un rotulador gordo.
+ca {me} ratlla un dia al calendari amb un retolador gruixut.
+trait lists
+en makes lists of everything
+es hace listas de todo
+ca fa llistes de tot
+own lesson home
+rest 11d
+en {me} writes a list of what is left to do. The first thing is "make a list", already crossed off.
+es {me} hace una lista de lo que le falta. Lo primero es «hacer una lista», ya tachado.
+ca {me} fa una llista del que li falta. El primer és «fer una llista», ja ratllat.
+way when lesson
+en {me} has a list of people who have lent {me:him|her} a pen.
+es {me} tiene una lista de quienes le han prestado un boli.
+ca {me} té una llista de qui li ha deixat un boli.
+way when home
+en {me} writes down the five best moments of the week. Two of them are lunches.
+es {me} apunta los cinco mejores momentos de la semana. Dos son comidas.
+ca {me} apunta els cinc millors moments de la setmana. Dos són dinars.
+way
+en {me} loses the list, and makes another from memory.
+es {me} pierde la lista, y hace otra de memoria.
+ca {me} perd la llista, i en fa una altra de memòria.
+trait weather
+en always knows what the weather will be like
+es siempre sabe qué tiempo hará
+ca sempre sap quin temps farà
+own street change
+when street
+rest 11d
+en {me} looks at the sky and says "at twelve". At twelve it rains.
+es {me} mira al cielo y dice «a las doce». A las doce llueve.
+ca {me} mira el cel i diu «a les dotze». A les dotze plou.
+way when street
+en {me} is the only one with an umbrella, and has room for two.
+es {me} es la única persona con paraguas, y hay sitio para dos.
+ca {me} és l'única persona amb paraigua, i hi ha lloc per a dos.
+way when change
+en {me} compares three weather forecasts, and trusts a fourth: {me:his|her} knee.
+es {me} compara tres previsiones del tiempo, y se fía de una cuarta: su rodilla.
+ca {me} compara tres previsions del temps, i es refia d'una quarta: el seu genoll.
+way when change
+en {me} opens the window and smells the air like somebody tasting soup.
+es {me} abre la ventana y huele el aire como quien prueba una sopa.
+ca {me} obre la finestra i olora l'aire com qui tasta una sopa.
+trait one_more
+not first_in
+en always asks for five more minutes
+es siempre pide cinco minutos más
+ca sempre demana cinc minuts més
+own lesson home
+when lesson
+rest 11d
+en {me} asks for five minutes more. {me:He|She} already had them.
+es {me} pide cinco minutos más. Ya los había tenido.
+ca {me} demana cinc minuts més. Ja els havia tingut.
+way when lesson
+en {me} is still writing when all the sheets are on the teacher's table.
+es {me} sigue escribiendo cuando ya están todas las hojas en la mesa.
+ca {me} encara escriu quan ja hi ha tots els fulls a la taula.
+way when home
+en {me} hands it in at eleven fifty-nine at night.
+es {me} lo entrega a las once y cincuenta y nueve de la noche.
+ca {me} ho lliura a les onze i cinquanta-nou de la nit.
+way
+en "I'm nearly done", says {me}, who has begun.
+es «Ya casi estoy», dice {me}, que acaba de empezar.
+ca «Ja gairebé estic», diu {me}, que acaba de començar.
+trait names_things
+en gives names to things
+es les pone nombre a las cosas
+ca posa nom a les coses
+own lesson break change
+rest 11d
+en {me} has named the radiator. It is said to be in a bad mood today.
+es {me} le ha puesto nombre al radiador. Hoy dice que tiene mal día.
+ca {me} ha posat nom al radiador. Avui diu que té un mal dia.
+way
+en {me} says goodbye to a pen that has run out.
+es {me} se despide de un boli que se ha gastado.
+ca {me} s'acomiada d'un boli que s'ha gastat.
+way
+en {me} introduces {me:his|her} rucksack to somebody new.
+es {me} le presenta su mochila a alguien nuevo.
+ca {me} presenta la seva motxilla a algú nou.
+way school.floors>3
+en The third-floor pigeon has a name and a surname: {me}'s doing.
+es La paloma del tercer piso tiene nombre y apellidos: cosa de {me}.
+ca El colom del tercer pis té nom i cognoms: cosa de {me}.
+trait gives_nicknames
+en finds a nickname for everyone, and never a cruel one
+es le encuentra un apodo cariñoso a todo el mundo
+ca troba un sobrenom afectuós per a tothom
+own break change
+rest 11d
+en {me} finds a nickname for somebody, and by the third hour everybody uses it.
+es {me} le encuentra un mote a alguien, y a tercera hora lo usa todo el mundo.
+ca {me} troba un sobrenom per a algú, i a tercera hora el fa servir tothom.
+way
+en {me} asks before using a nickname: "Do you mind?"
+es {me} pregunta antes de usar un mote: «¿Te molesta?».
+ca {me} pregunta abans de fer servir un sobrenom: «Et molesta?».
+way
+en {me} withdraws a nickname that hadn't gone down well.
+es {me} retira un mote que no había sentado bien.
+ca {me} retira un sobrenom que no havia caigut bé.
+way
+en {me} calls each one by the name of a fruit all morning. Nobody knows why.
+es {me} se pasa la mañana llamando a cada cual con el nombre de una fruta. Nadie sabe por qué.
+ca {me} es passa el matí dient a cadascú amb el nom d'una fruita. Ningú no sap per què.
+trait photographs_board
+en takes photos of the board instead of copying
+es prefiere la foto de la pizarra a copiar
+ca s'estima més la foto de la pissarra que copiar
+own lesson
+rest 11d
+en {me} asks for permission to photograph the board. {me:He|She} has four hundred photos of boards.
+es {me} pide permiso para hacerle una foto a la pizarra. Tiene cuatrocientas fotos de pizarras.
+ca {me} demana permís per fer una foto a la pissarra. Té quatre-centes fotos de pissarres.
+way
+en {me} copies the last word just as the board is being cleaned.
+es {me} copia la última palabra justo cuando borran la pizarra.
+ca {me} copia l'última paraula just quan esborren la pissarra.
+way
+en {me} looks for the photo of the exercise among photos of a cat.
+es {me} busca la foto del ejercicio entre fotos de un gato.
+ca {me} busca la foto de l'exercici entre fotos d'un gat.
+way
+en {me} asks somebody with good handwriting for their notes.
+es {me} pide los apuntes a alguien que tiene buena letra.
+ca {me} demana els apunts a algú que té bona lletra.
+trait colours_notes
+en uses a colour for each thing in the notes
+es usa un color para cada cosa en los apuntes
+ca fa servir un color per a cada cosa als apunts
+own lesson home
+when lesson
+rest 11d
+en {me} underlines so much that what stands out is what isn't underlined.
+es {me} subraya tanto que lo que destaca es lo que no está subrayado.
+ca {me} subratlla tant que el que destaca és el que no està subratllat.
+way when lesson
+en {me} can't go on without the green.
+es {me} no puede seguir sin el verde.
+ca {me} no pot continuar sense el verd.
+way when lesson
+en {me}'s notes go round the group like a library book.
+es Los apuntes de {me} van de mano en mano, como un libro de biblioteca.
+ca Els apunts de {me} van de mà en mà, com un llibre de biblioteca.
+way when home
+en {me} copies out a whole page again because of a blot.
+es {me} vuelve a copiar una página entera por un borrón.
+ca {me} torna a copiar una pàgina sencera per una taca.
+trait window_open
+en always wants the window open
+es siempre quiere la ventana abierta
+ca sempre vol la finestra oberta
+own lesson change
+rest 11d
+en {me} opens the window. Somebody shuts it. {me} opens it a hand's breadth.
+es {me} abre la ventana. Alguien la cierra. {me} la abre un palmo.
+ca {me} obre la finestra. Algú la tanca. {me} l'obre un pam.
+way when lesson
+en {me} asks to change places to be beside the window.
+es {me} pide cambiarse de sitio para estar junto a la ventana.
+ca {me} demana canviar de lloc per estar vora la finestra.
+way when change
+en {me} breathes in the corridor as if {me:he|she} had come up from the bottom of the sea.
+es {me} respira en el pasillo como si saliera del fondo del mar.
+ca {me} respira al passadís com si sortís del fons del mar.
+way when lesson
+en {me} knows how to open the window that everybody thinks is stuck.
+es {me} sabe abrir la ventana que todos creen atascada.
+ca {me} sap obrir la finestra que tothom es pensa que està encallada.
+trait always_cold
+not window_open
+en is always cold
+es siempre tiene frío
+ca sempre té fred
+own lesson break
+when lesson
+rest 11d
+en {me} does the exercises with gloves on.
+es {me} hace los ejercicios con guantes.
+ca {me} fa els exercicis amb guants.
+way when lesson
+en {me} has {me:his|her} back against the radiator as if somebody might take it away.
+es {me} tiene la espalda pegada al radiador como si se lo fueran a quitar.
+ca {me} té l'esquena enganxada al radiador com si l'hi haguessin de prendre.
+way
+en {me} asks for a jumper to be lent. {me:He|She} already has two on.
+es {me} pide que le presten un jersey. Ya lleva dos.
+ca {me} demana que li deixin un jersei. Ja en porta dos.
+way when break
+en {me} follows the only patch of sun in the yard all through the break.
+es {me} sigue el único trozo de sol del patio durante todo el recreo.
+ca {me} segueix l'únic tros de sol del pati durant tot l'esbarjo.
+trait finishes_food
+en finishes what the others leave
+es se acaba lo que dejan los demás
+ca s'acaba el que deixen els altres
+own break lunch
+rest 11d
+en {me} asks: "Are you going to eat that?"
+es {me} pregunta: «¿Eso te lo vas a comer?».
+ca {me} pregunta: «Això t'ho menjaràs?».
+way
+en Three people leave their crusts to {me}, without a word.
+es Tres personas le dejan a {me} la corteza, sin decir nada.
+ca Tres persones deixen a {me} la crosta, sense dir res.
+way
+en {me} mixes what is left of three yoghurts. {me:He|She} says it is a discovery.
+es {me} mezcla los restos de tres yogures. Dice que es un descubrimiento.
+ca {me} barreja les restes de tres iogurts. Diu que és un descobriment.
+way
+en {me} keeps half an apple for later, in a napkin.
+es {me} guarda media manzana para luego, en una servilleta.
+ca {me} guarda mitja poma per després, en un tovalló.
+trait particular_eater
+not finishes_food
+en eats very few things
+es come muy pocas cosas
+ca menja molt poques coses
+own break lunch
+rest 11d
+en {me} takes the sandwich apart and inspects each layer.
+es {me} desmonta el bocadillo e inspecciona cada capa.
+ca {me} desmunta l'entrepà i n'inspecciona cada capa.
+way
+en {me} separates the peas one by one, into a row.
+es {me} aparta los guisantes de uno en uno, en fila.
+ca {me} aparta els pèsols d'un en un, en fila.
+way
+en {me} eats the bread, only the bread.
+es {me} se come el pan, solo el pan.
+ca {me} es menja el pa, només el pa.
+way
+en {me} tries something new. {me:His|Her} face says that this was the last time.
+es {me} prueba algo nuevo. Por la cara, es la última vez.
+ca {me} tasta una cosa nova. Per la cara, és l'última vegada.
+trait lends_ear
+en people tell {me:him|her} their things
+es la gente le cuenta sus cosas
+ca la gent li explica les seves coses
+own break street
+rest 11d
+en {me} hasn't said a word in the whole break. Somebody goes away feeling better.
+es {me} no ha dicho una palabra en todo el recreo. Alguien se va mejor de lo que vino.
+ca {me} no ha dit ni una paraula en tot l'esbarjo. Algú se'n va millor del que ha vingut.
+way
+en {me} asks "and then what?" at the right moment.
+es {me} pregunta «¿y qué pasó?» en el momento justo.
+ca {me} pregunta «i què va passar?» en el moment just.
+way
+en Two people are waiting to talk to {me}, as at the doctor's.
+es Hay dos personas esperando para hablar con {me}, como en el médico.
+ca Hi ha dues persones esperant per parlar amb {me}, com al metge.
+way
+en {me} remembers to ask how that thing of last week ended.
+es {me} se acuerda de preguntar cómo acabó aquello de la semana pasada.
+ca {me} es recorda de preguntar com va acabar allò de la setmana passada.
+trait changes_subject
+en changes the subject when things get serious
+es cambia de tema cuando la cosa se pone seria
+ca canvia de tema quan la cosa es posa seriosa
+own break change
+rest 11d
+en Somebody asks {me} how things are at home. "Have you seen that bird?"
+es Alguien le pregunta a {me} qué tal en casa. «¿Has visto ese pájaro?»
+ca Algú pregunta a {me} com va per casa. «Has vist aquell ocell?»
+way
+en {me} answers a question with a joke, and the question is left hanging.
+es {me} contesta a una pregunta con una broma, y la pregunta se queda en el aire.
+ca {me} contesta a una pregunta amb una broma, i la pregunta es queda a l'aire.
+way
+en {me} remembers that {me:he|she} had to go to the toilet, just then.
+es {me} se acuerda de que tenía que ir al baño, justo en ese momento.
+ca {me} recorda que havia d'anar al lavabo, just en aquell moment.
+way
+en {me} says "I'm fine" before anybody has asked.
+es {me} dice «estoy bien» antes de que nadie pregunte.
+ca {me} diu «estic bé» abans que ningú no pregunti.
+trait exaggerates
+not honest
+en makes everything a bit bigger
+es lo exagera todo un poco
+ca ho exagera tot una mica
+own break street
+rest 11d
+en {me} waited three hours for the bus. It was twelve minutes.
+es {me} esperó tres horas el autobús. Fueron doce minutos.
+ca {me} va esperar tres hores l'autobús. Van ser dotze minuts.
+way
+en In {me}'s story there were ten of them. Yesterday, six.
+es En la historia de {me} eran diez. Ayer, seis.
+ca A la història de {me} eren deu. Ahir, sis.
+way
+en "I'm dying", says {me}. It is a paper cut.
+es «Me muero», dice {me}. Es un corte con una hoja.
+ca «Em moro», diu {me}. És un tall amb un full.
+way
+en {me} says it is the best sandwich in history. It is Tuesday's sandwich.
+es {me} dice que es el mejor bocadillo de la historia. Es el de todos los martes.
+ca {me} diu que és el millor entrepà de la història. És el de cada dimarts.
+trait speaks_alone
+en talks to {me:himself|herself} under {me:his|her} breath
+es habla entre dientes cuando piensa
+ca parla entre dents quan pensa
+own lesson change
+when lesson
+rest 11d
+en {me} explains the problem to {me:himself|herself} in whispers, and answers.
+es {me} se explica el problema en susurros, y se contesta.
+ca {me} s'explica el problema en xiuxiuejos, i es contesta.
+way when lesson
+en {me} says "no, not that way" to a blank sheet.
+es {me} le dice «no, así no» a una hoja en blanco.
+ca {me} diu «no, així no» a un full en blanc.
+way when change
+en {me} goes over a conversation from this morning, doing both voices.
+es {me} repasa una conversación de esta mañana, haciendo las dos voces.
+ca {me} repassa una conversa d'aquest matí, fent les dues veus.
+way
+en Somebody asks {me} who {me:he|she} is talking to. "To whoever listens."
+es Alguien le pregunta a {me} con quién habla. «Con quien escuche.»
+ca Algú pregunta a {me} amb qui parla. «Amb qui escolti.»
+trait spins_chair
+en can't sit properly on a chair
+es no sabe sentarse bien en una silla
+ca no sap seure bé en una cadira
+own lesson
+rest 11d
+en {me} is sitting on the back of the chair, with {me:his|her} feet on the seat.
+es {me} está encima del respaldo, con los pies en el asiento.
+ca {me} és damunt del respatller, amb els peus al seient.
+way
+en {me} rocks the chair on two legs. One day it will fall. Not today.
+es {me} se balancea sobre dos patas de la silla. Un día se caerá. Hoy no.
+ca {me} es gronxa sobre dues potes de la cadira. Un dia caurà. Avui no.
+way
+en The chair falls. {me} gets up and bows.
+es La silla se cae. {me} se levanta y saluda como en un teatro.
+ca La cadira cau. {me} s'aixeca i saluda com en un teatre.
+way
+en {me} asks if {me:he|she} can do it standing up.
+es {me} pregunta si lo puede hacer de pie.
+ca {me} pregunta si ho pot fer dret{me:|a}.
+trait reads_faces
+en notices when somebody isn't well
+es nota cuando alguien no está bien
+ca nota quan algú no està bé
+own break change
+rest 11d
+do me.empathy+0.4
+en {me} asks "what's wrong?" to somebody who thought it didn't show.
+es {me} le pregunta «¿qué te pasa?» a alguien que creía que no se le notaba.
+ca {me} pregunta «què et passa?» a algú que es pensava que no se li notava.
+way
+en {me} warns the others with a look: not today.
+es {me} avisa a los demás con una mirada: hoy no.
+ca {me} avisa els altres amb una mirada: avui no.
+way
+en {me} notices that the teacher has been crying, and asks for silence.
+es {me} nota que en la mesa de delante alguien ha llorado, y pide silencio.
+ca {me} nota que a la taula de davant algú ha plorat, i demana silenci.
+way
+en {me} leaves a chocolate on a table and goes away.
+es {me} deja una chocolatina en una mesa y se va.
+ca {me} deixa una xocolatina en una taula i se'n va.
+trait hates_waste
+en can't stand things being thrown away
+es no soporta que se tiren cosas
+ca no suporta que es llencin coses
+own break change
+rest 11d
+en {me} takes three sheets with a clean side out of the bin.
+es {me} saca de la papelera tres hojas con una cara limpia.
+ca {me} treu de la paperera tres fulls amb una cara neta.
+way
+en {me} turns off the light of an empty classroom.
+es {me} apaga la luz de un aula vacía.
+ca {me} apaga el llum d'una aula buida.
+way
+en {me} explains to somebody which bin it goes in. For the third time.
+es {me} le explica a alguien en qué cubo va. Por tercera vez.
+ca {me} explica a algú en quin cubell va. Per tercera vegada.
+way
+en {me} takes home the chairs' broken legs: something will come of them.
+es {me} se lleva a casa las patas rotas de una silla: algo saldrá.
+ca {me} s'enduu a casa les potes trencades d'una cadira: alguna cosa en sortirà.
+trait trades
+en swaps everything
+es lo cambia todo por algo
+ca ho canvia tot per alguna cosa
+own break
+rest 11d
+en {me} begins the break with a biscuit and ends it with a watch strap.
+es {me} empieza el recreo con una galleta y lo acaba con una correa de reloj.
+ca {me} comença l'esbarjo amb una galeta i l'acaba amb una corretja de rellotge.
+way
+en {me} offers two pencils for a turn at the ball.
+es {me} ofrece dos lápices por un turno con la pelota.
+ca {me} ofereix dos llapis per un torn amb la pilota.
+way
+en {me} undoes a swap because the other was left looking sad.
+es {me} deshace un trato porque la otra persona se ha quedado triste.
+ca {me} desfà un tracte perquè l'altra persona s'ha quedat trista.
+way
+en {me} keeps the accounts of who owes what, on a hand.
+es {me} lleva las cuentas de quién debe qué, en la mano.
+ca {me} porta els comptes de qui deu què, a la mà.
+trait films_everything
+en records everything that happens
+es lo graba todo
+ca ho grava tot
+own break street
+rest 11d
+en {me} records eight seconds of rain on the court.
+es {me} graba ocho segundos de lluvia en la pista.
+ca {me} grava vuit segons de pluja a la pista.
+way
+en {me} asks "do that again". It isn't the same any more.
+es {me} pide «hazlo otra vez». Ya no es lo mismo.
+ca {me} demana «torna-ho a fer». Ja no és el mateix.
+way
+en {me} deletes a video because somebody comes out badly in it.
+es {me} borra un vídeo porque alguien sale mal.
+ca {me} esborra un vídeo perquè algú hi surt malament.
+way
+en {me} has a video of the whole group laughing, and doesn't know at what.
+es {me} tiene un vídeo de todo el grupo riéndose, y no sabe de qué.
+ca {me} té un vídeo de tot el grup rient, i no sap de què.
+trait avoids_photos
+not films_everything
+en never comes out in photos
+es nunca sale en las fotos
+ca no surt mai a les fotos
+own break change
+rest 11d
+en {me} offers to take the photo, so as not to be in it.
+es {me} se ofrece a hacer la foto, para no salir.
+ca {me} s'ofereix a fer la foto, per no sortir-hi.
+way
+en In the photo, {me} is a hand.
+es En la foto, {me} es una mano.
+ca A la foto, {me} és una mà.
+way
+en {me} bends down to tie {me:his|her} shoes just when somebody says "smile".
+es {me} se agacha a atarse los zapatos justo cuando dicen «sonreíd».
+ca {me} s'ajup a cordar-se les sabates just quan diuen «somrieu».
+way
+en {me} asks for a photo to be taken down. It is taken down.
+es {me} pide que quiten una foto. La quitan.
+ca {me} demana que treguin una foto. La treuen.
+trait walks_around
+en goes round the yard again and again
+es da vueltas al patio sin parar
+ca fa voltes al pati sense parar
+own break
+rest 11d
+en {me} has gone round the yard nine times, thinking.
+es {me} lleva nueve vueltas al patio, pensando.
+ca {me} porta nou voltes al pati, pensant.
+way
+en Somebody joins {me} at the fourth lap. They don't stop to talk: they talk walking.
+es Alguien se une a {me} en la cuarta vuelta. No se paran a hablar: hablan andando.
+ca Algú s'afegeix a {me} a la quarta volta. No s'aturen a parlar: parlen caminant.
+way
+en {me} walks along the white line of the court without stepping off it.
+es {me} recorre la línea blanca de la pista sin salirse.
+ca {me} recorre la línia blanca de la pista sense sortir-ne.
+way
+en Today {me} goes round the other way.
+es Hoy {me} da las vueltas al revés.
+ca Avui {me} fa les voltes al revés.
+trait same_seat
+en has {me:his|her} place, and it had better be free
+es tiene su sitio, y que nadie se lo quite
+ca té el seu lloc, i que ningú l'hi prengui
+own lesson break
+rest 11d
+en Somebody has sat in {me}'s place. {me} stands there until they notice.
+es Alguien está en el sitio de {me}. {me} se queda de pie hasta que se da cuenta.
+ca Algú és al lloc de {me}. {me} es queda allà fins que se n'adona.
+way when lesson
+en {me} knows {me:his|her} chair by a mark under the seat.
+es {me} conoce su silla por una marca debajo del asiento.
+ca {me} coneix la seva cadira per una marca sota el seient.
+way when lesson
+en {me} comes up early only to choose the chair.
+es {me} sube antes solo para elegir silla.
+ca {me} puja abans només per triar cadira.
+way when lesson
+en {me} gives up {me:his|her} place to somebody who can't see the board. It costs {me:him|her}.
+es {me} le cede su sitio a alguien que no ve la pizarra. Le cuesta.
+ca {me} cedeix el seu lloc a algú que no veu la pissarra. Li costa.
+trait dreams_aloud
+en is always imagining what if
+es siempre está imaginando «¿y si...?»
+ca sempre està imaginant «i si...?»
+own lesson break street
+rest 11d
+en "What if the school were on a ship?", says {me}. The next ten minutes are at sea.
+es «¿Y si el instituto fuera un barco?», dice {me}. Los diez minutos siguientes son en alta mar.
+ca «I si l'institut fos un vaixell?», diu {me}. Els deu minuts següents són en alta mar.
+way when lesson
+en {me} is looking out of the window. {me:He|She} is two hundred years away.
+es {me} mira por la ventana. Está a doscientos años de aquí.
+ca {me} mira per la finestra. És a dos-cents anys d'aquí.
+way when break street
+en {me} asks what they would do if they won the lottery. {me:He|She} would fix the lift.
+es {me} pregunta qué haría cada cual si le tocara la lotería. Por su parte, arreglar el ascensor.
+ca {me} pregunta què faria cadascú si li toqués la loteria. Per la seva banda, arreglar l'ascensor.
+way
+en {me} invents a country with its own school calendar. It has four summers.
+es {me} se inventa un país con su calendario escolar. Tiene cuatro veranos.
+ca {me} s'inventa un país amb el seu calendari escolar. Té quatre estius.
+trait practical
+en looks for the quickest way of doing everything
+es busca la forma más rápida de hacerlo todo
+ca busca la manera més ràpida de fer-ho tot
+own lesson change
+when lesson
+rest 11d
+en {me} does in two steps what the book does in five.
+es {me} hace en dos pasos lo que el libro hace en cinco.
+ca {me} fa en dues passes el que el llibre fa en cinc.
+way when change
+en {me} knows a way along the back that nobody uses and that saves a minute.
+es {me} conoce un camino por detrás que nadie usa y que ahorra un minuto.
+ca {me} coneix un camí pel darrere que ningú no fa servir i que estalvia un minut.
+way when lesson
+en {me} asks if this counts towards the mark. If it doesn't, {me:he|she} would like to know.
+es {me} pregunta si esto cuenta para nota. Es por organizarse.
+ca {me} pregunta si això compta per a nota. És per organitzar-se.
+way when lesson
+en {me} shares out the work of the group in twenty seconds. It is well shared out.
+es {me} reparte el trabajo del grupo en veinte segundos. Está bien repartido.
+ca {me} reparteix la feina del grup en vint segons. Està ben repartida.
+trait doubts
+not practical
+en can never make up {me:his|her} mind
+es nunca acaba de decidirse
+ca mai no s'acaba de decidir
+own lesson break
+when lesson
+rest 11d
+en {me} rubs out the right answer and writes a wrong one.
+es {me} borra la respuesta buena y escribe una mala.
+ca {me} esborra la resposta bona i n'escriu una de dolenta.
+way when break
+en {me} takes the whole queue to choose between two pastries.
+es {me} necesita toda la cola para elegir entre dos pastas.
+ca {me} necessita tota la cua per triar entre dues pastes.
+way when lesson
+en {me} asks three people what they would put. Each one says a different thing.
+es {me} pregunta a tres personas qué pondrían. Cada una dice una cosa.
+ca {me} pregunta a tres persones què hi posarien. Cadascuna diu una cosa.
+way
+en {me} tosses a coin. Then {me:he|she} does the opposite.
+es {me} lo echa a cara o cruz. Luego hace lo contrario.
+ca {me} ho juga a cara o creu. Després fa el contrari.
+trait teaches
+en explains things better than the book
+es explica las cosas mejor que el libro
+ca explica les coses més bé que el llibre
+own lesson break
+rest 11d
+en {me} explains fractions with an orange. Somebody understands them at last, and eats the example.
+es {me} explica las fracciones con una mandarina. Alguien las entiende por fin, y se come el ejemplo.
+ca {me} explica les fraccions amb una mandarina. Algú les entén per fi, i es menja l'exemple.
+way when lesson
+en {me} explains it a third way. "Ah!", is heard.
+es {me} lo explica de una tercera manera. Se oye un «¡ah!».
+ca {me} ho explica d'una tercera manera. Se sent un «ah!».
+way when lesson
+en {me} doesn't give the answer: {me:he|she} asks another question.
+es {me} no da la respuesta: hace otra pregunta.
+ca {me} no dona la resposta: fa una altra pregunta.
+way when break
+en Before the exam there is a circle of six around {me}.
+es Antes del examen hay un corro de seis alrededor de {me}.
+ca Abans de l'examen hi ha una rotllana de sis al voltant de {me}.
+trait votes
+en wants everything to be voted on
+es quiere que todo se vote
+ca vol que tot es voti
+own lesson break
+when lesson
+rest 11d
+en {me} proposes a vote on whether to open the window. It is a tie.
+es {me} propone votar si se abre la ventana. Hay empate.
+ca {me} proposa votar si s'obre la finestra. Hi ha empat.
+way
+en {me} counts the raised hands twice, to be fair.
+es {me} cuenta dos veces las manos levantadas, por justicia.
+ca {me} compta dues vegades les mans aixecades, per justícia.
+way
+en {me} loses the vote, and accepts it. That was the point.
+es {me} pierde la votación, y lo acepta. De eso se trataba.
+ca {me} perd la votació, i ho accepta. D'això es tractava.
+way when lesson
+en {me} writes the group's agreements on a sheet. There are two left.
+es {me} apunta los acuerdos del grupo en una hoja. Quedan dos.
+ca {me} apunta els acords del grup en un full. En queden dos.
+trait last_word
+en always has to have the last word
+es siempre dice la última palabra
+ca sempre diu l'última paraula
+own break lesson
+rest 11d
+en The discussion had ended. "But still", says {me}.
+es La discusión se había acabado. «Pero bueno», dice {me}.
+ca La discussió s'havia acabat. «Però vaja», diu {me}.
+way
+en {me} says "all right", and then why it isn't all right.
+es {me} dice «vale», y luego por qué no vale.
+ca {me} diu «d'acord», i després per què no hi està.
+way
+en {me} goes out, comes back in and says one more thing.
+es {me} sale, vuelve a entrar y dice una cosa más.
+ca {me} surt, torna a entrar i diu una cosa més.
+way
+en Somebody lets {me} have the last word. {me:He|She} doesn't know what to do with it.
+es Alguien le deja a {me} la última palabra. No sabe qué hacer con ella.
+ca Algú deixa a {me} l'última paraula. No sap què fer-ne.
+trait sayings
+en has a saying for everything
+es tiene un refrán para todo
+ca té una dita per a tot
+own break change street
+rest 11d
+en {me} says a saying of {me:his|her} grandmother's that nobody understands and everybody repeats.
+es {me} suelta un refrán de su abuela que nadie entiende y todos repiten.
+ca {me} deixa anar una dita de la seva àvia que ningú no entén i tothom repeteix.
+way
+en {me} mixes two sayings. The result makes more sense.
+es {me} mezcla dos refranes. El resultado tiene más sentido.
+ca {me} barreja dues dites. El resultat té més sentit.
+way
+en {me} says "you'll see, you'll see", like a person of seventy.
+es {me} dice «ya verás, ya», como una persona de setenta años.
+ca {me} diu «ja ho veuràs, ja», com una persona de setanta anys.
+way
+en {me} finds the saying three hours later, and has to tell somebody.
+es {me} encuentra el refrán tres horas después, y necesita decírselo a alguien.
+ca {me} troba la dita tres hores després, i necessita dir-la a algú.
+trait borrows_pens
+not tidy
+en never has a pen
+es nunca tiene boli
+ca mai no té boli
+own lesson
+rest 11d
+en {me} asks for a pen. It is the third this week, and it is Tuesday.
+es {me} pide un boli. Es el tercero de la semana, y es martes.
+ca {me} demana un boli. És el tercer de la setmana, i és dimarts.
+way
+en {me} gives back a pen that isn't the same one.
+es {me} devuelve un boli que no es el mismo.
+ca {me} torna un boli que no és el mateix.
+way
+en {me} writes with a yellow highlighter for want of anything else.
+es {me} escribe con un subrayador amarillo a falta de otra cosa.
+ca {me} escriu amb un retolador groc a falta d'una altra cosa.
+way
+en Somebody ties a pen to {me}'s table with a string.
+es Alguien le ata un boli a la mesa a {me} con un cordel.
+ca Algú lliga un boli a la taula de {me} amb un cordill.
+trait checks_bag
+not loses_things borrows_pens
+en checks everything three times
+es lo comprueba todo tres veces
+ca ho comprova tot tres vegades
+own change street home
+when change street
+rest 11d
+en {me} goes back to see if {me:he|she} has shut the locker. It was shut.
+es {me} vuelve a ver si ha cerrado la taquilla. Estaba cerrada.
+ca {me} torna a veure si ha tancat la taquilla. Era tancada.
+way when home
+en {me} empties the rucksack and fills it again. Everything was there.
+es {me} vacía la mochila y la vuelve a llenar. Estaba todo.
+ca {me} buida la motxilla i la torna a omplir. Hi era tot.
+way when change street
+en {me} touches {me:his|her} pocket: keys, phone, card. Keys, phone, card.
+es {me} se toca el bolsillo: llaves, móvil, tarjeta. Llaves, móvil, tarjeta.
+ca {me} es toca la butxaca: claus, mòbil, targeta. Claus, mòbil, targeta.
+way
+en {me} asks again what day the exam is. {me:He|She} has it written in three places.
+es {me} vuelve a preguntar qué día es el examen. Lo tiene apuntado en tres sitios.
+ca {me} torna a preguntar quin dia és l'examen. Ho té apuntat en tres llocs.
+trait night_owl
+en wakes up when everybody goes to sleep
+es se despeja cuando los demás se duermen
+ca es desvetlla quan els altres s'adormen
+own home
+rest 11d
+do me.energy-3
+en At one in the morning {me} has the best idea of the week.
+es A la una de la madrugada {me} tiene la mejor idea de la semana.
+ca A la una de la matinada {me} té la millor idea de la setmana.
+way
+en {me} tidies the whole room at midnight.
+es {me} ordena toda la habitación a medianoche.
+ca {me} endreça tota l'habitació a mitjanit.
+way
+en {me} looks out at the street at two. There is another lit window, and {me:he|she} greets it.
+es {me} se asoma a la calle a las dos. Hay otra ventana encendida, y la saluda.
+ca {me} treu el cap al carrer a les dues. Hi ha una altra finestra encesa, i la saluda.
+way
+en {me} studies better with everyone asleep. Today, until late.
+es {me} estudia mejor cuando duermen todos. Hoy, hasta tarde.
+ca {me} estudia millor quan dorm tothom. Avui, fins tard.
+trait early_bird
+not sleepy night_owl
+en is wide awake from the first minute
+es tiene los ojos abiertos desde el primer minuto
+ca té els ulls oberts des del primer minut
+own street morning
+rest 11d
+en {me} says good morning with an energy that isn't shared.
+es {me} da los buenos días con una energía que nadie comparte.
+ca {me} diu bon dia amb una energia que ningú no comparteix.
+way
+en {me} has already been to buy bread, walked a dog and gone over the lesson.
+es {me} ya ha ido a por el pan, ha paseado a un perro y ha repasado la lección.
+ca {me} ja ha anat a buscar el pa, ha passejat un gos i ha repassat la lliçó.
+way
+en {me} sees the street lights go out. {me:He|She} likes that moment.
+es {me} ve apagarse las farolas. Le gusta ese momento.
+ca {me} veu apagar-se els fanals. Li agrada aquell moment.
+way
+en At eight in the morning {me} is telling a whole story. At nine they start to listen.
+es A las ocho {me} ya está contando una historia entera. A las nueve empiezan a escuchar.
+ca A les vuit {me} ja explica una història sencera. A les nou comencen a escoltar.
+trait cares_small
+en looks after the little ones
+es cuida de los pequeños
+ca té cura dels petits
+own street break home
+when street
+rest 11d
+en {me} takes a small child from the next flat to primary school by the hand.
+es {me} lleva de la mano al colegio a la criatura del piso de al lado.
+ca {me} porta de la mà a l'escola la criatura del pis del costat.
+way when break
+en {me} ties a first-year's shoelaces without making a thing of it.
+es {me} le ata los cordones a alguien de primero sin darle importancia.
+ca {me} corda les sabates a algú de primer sense donar-hi importància.
+way when home
+en {me} is the horse. The small ones have been riding for a quarter of an hour.
+es {me} hace de caballo. Los pequeños llevan un cuarto de hora montados.
+ca {me} fa de cavall. Els petits fa un quart d'hora que hi munten.
+way when home
+en A small child asks {me} to settle a dispute over a sticker.
+es Una criatura le pide a {me} que resuelva un pleito por un cromo.
+ca Una criatura demana a {me} que resolgui un plet per un cromo.
+trait jokes_dry
+not big_laugh
+en makes jokes without smiling
+es hace bromas sin sonreír
+ca fa bromes sense somriure
+own lesson break
+rest 11d
+en {me} says something very serious. It takes everybody four seconds.
+es {me} dice algo muy en serio. Tardan cuatro segundos en caer.
+ca {me} diu una cosa molt seriosament. Triguen quatre segons a caure-hi.
+way
+en "Of course", says {me}, without moving an eyebrow. Nobody knows whether to believe it.
+es «Por supuesto», dice {me}, sin mover una ceja. Nadie sabe si creérselo.
+ca «I tant», diu {me}, sense moure una cella. Ningú no sap si creure-s'ho.
+way
+en A teacher laughs at something {me} said ten minutes ago.
+es Alguien se ríe de algo que {me} ha dicho hace diez minutos.
+ca Algú riu d'una cosa que {me} ha dit fa deu minuts.
+way
+en {me} asks to be given the condolences for {me:his|her} rubber.
+es {me} pide que le den el pésame por su goma.
+ca {me} demana que li donin el condol per la seva goma.
+trait smells
+en notices smells before anybody
+es nota los olores antes que nadie
+ca nota les olors abans que ningú
+own change lesson
+when change
+rest 11d
+en {me} knows what there is for lunch from the other end of the corridor.
+es {me} sabe qué hay de comer desde la otra punta del pasillo.
+ca {me} sap què hi ha per dinar des de l'altra punta del passadís.
+way when change
+en {me} says "gas" in the lab. The tap was a little open.
+es {me} dice «gas» en el pasillo del laboratorio. Había una llave mal cerrada.
+ca {me} diu «gas» al passadís del laboratori. Hi havia una clau mal tancada.
+way when lesson
+en {me} opens a new book and smells it before reading it.
+es {me} abre un libro nuevo y lo huele antes de leerlo.
+ca {me} obre un llibre nou i l'olora abans de llegir-lo.
+way when lesson
+en {me} changes place because of somebody's cologne, and says it is because of the light.
+es {me} se cambia de sitio por la colonia de alguien, y dice que es por la luz.
+ca {me} es canvia de lloc per la colònia d'algú, i diu que és per la llum.
+trait noise_hurts
+en noise is too much for {me:him|her}
+es el ruido se le hace insoportable
+ca el soroll se li fa insuportable
+own break change lunch
+rest 11d
+want 0.12*sit.noise : tired
+do me.stress+3
+en {me} covers {me:his|her} ears when the bell goes. {me:He|She} knows the exact second.
+es {me} se tapa los oídos cuando suena el timbre. Sabe el segundo exacto.
+ca {me} es tapa les orelles quan sona el timbre. Sap el segon exacte.
+way
+en {me} eats lunch in ten minutes so as to leave the canteen.
+es {me} come en diez minutos para salir del comedor.
+ca {me} dina en deu minuts per sortir del menjador.
+way
+en {me} waits until the corridor empties, and then goes out.
+es {me} espera a que se vacíe el pasillo, y entonces sale.
+ca {me} espera que es buidi el passadís, i llavors surt.
+way
+en {me} puts on ear defenders with no music at all. It is the best song.
+es {me} se pone los cascos sin música. Es la mejor canción.
+ca {me} es posa els cascos sense música. És la millor cançó.
+trait rituals
+en does things always in the same order
+es hace las cosas siempre en el mismo orden
+ca fa les coses sempre en el mateix ordre
+own lesson change
+when lesson
+rest 11d
+en {me} puts the pencil case, the notebook and the bottle on the table, in that order.
+es {me} pone en la mesa el estuche, la libreta y la botella, en ese orden.
+ca {me} posa a la taula l'estoig, la llibreta i l'ampolla, en aquest ordre.
+way when lesson
+en Today the lesson is in another room. {me} takes a while to get used to it.
+es Hoy la clase es en otra aula. {me} tarda en acostumbrarse.
+ca Avui la classe és en una altra aula. {me} triga a acostumar-s'hi.
+way when change
+en {me} goes into the classroom with the right foot first. If not, {me:he|she} goes out and starts again.
+es {me} entra en el aula con el pie derecho primero. Si no, sale y vuelve a empezar.
+ca {me} entra a l'aula amb el peu dret primer. Si no, surt i torna a començar.
+way
+en {me} asks for the change of timetable in writing.
+es {me} pide el cambio de horario por escrito.
+ca {me} demana el canvi d'horari per escrit.
+trait saves_money
+en saves every coin
+es ahorra hasta el último céntimo
+ca estalvia fins a l'últim cèntim
+own street break
+when street
+rest 11d
+en {me} walks home to save the ticket. It is forty minutes.
+es {me} vuelve andando para ahorrarse el billete. Son cuarenta minutos.
+ca {me} torna caminant per estalviar-se el bitllet. Són quaranta minuts.
+way when break
+en {me} knows what the same pastry costs in four different places.
+es {me} sabe cuánto cuesta la misma pasta en cuatro sitios distintos.
+ca {me} sap quant costa la mateixa pasta en quatre llocs diferents.
+way when street
+en {me} finds five cents, and it is a good day.
+es {me} se encuentra cinco céntimos, y ya es un buen día.
+ca {me} troba cinc cèntims, i ja és un bon dia.
+way
+en {me} doesn't say what {me:he|she} is saving for.
+es {me} no dice para qué ahorra.
+ca {me} no diu per a què estalvia.
+trait treats
+not saves_money
+en spends everything on others
+es se lo gasta todo en los demás
+ca s'ho gasta tot en els altres
+own break
+rest 11d
+en {me} buys six pastries with what was for the week.
+es {me} compra seis pastas con el dinero de la semana.
+ca {me} compra sis pastes amb els diners de la setmana.
+way
+en "I'm paying", says {me}, and counts the coins behind {me:his|her} back.
+es «Invito yo», dice {me}, y cuenta las monedas a escondidas.
+ca «Convido jo», diu {me}, i compta les monedes d'amagat.
+way
+en {me} has a present for somebody whose birthday was two months ago.
+es {me} trae un regalo para alguien que cumplió años hace dos meses.
+ca {me} porta un regal per a algú que va fer anys fa dos mesos.
+way
+en {me} says {me:he|she} isn't hungry, and gives away half of what {me:he|she} has.
+es {me} dice que no tiene hambre, y da la mitad de lo que lleva.
+ca {me} diu que no té gana, i dona la meitat del que porta.
+trait asks_permission
+en asks permission for everything
+es pide permiso para todo
+ca demana permís per a tot
+own lesson
+rest 11d
+en {me} asks if {me:he|she} may sharpen a pencil.
+es {me} pregunta si puede sacar punta al lápiz.
+ca {me} pregunta si pot fer punta al llapis.
+way
+en {me} asks whether it has to be in blue or in black.
+es {me} pregunta si tiene que ser en azul o en negro.
+ca {me} pregunta si ha de ser en blau o en negre.
+way
+en {me} asks if {me:he|she} may turn the page.
+es {me} pregunta si puede pasar de página.
+ca {me} pregunta si pot passar pàgina.
+way
+en {me} asks permission to ask a question.
+es {me} pide permiso para hacer una pregunta.
+ca {me} demana permís per fer una pregunta.
+trait disappears
+en goes without anybody noticing
+es se va sin que nadie se dé cuenta
+ca se'n va sense que ningú se n'adoni
+own break change
+rest 11d
+en {me} was here a moment ago.
+es {me} estaba aquí hace un momento.
+ca {me} era aquí fa un moment.
+way
+en {me} turns up at the other end of the yard, with nobody having seen {me:him|her} cross it.
+es {me} aparece en la otra punta del patio, y nadie ha visto por dónde ha pasado.
+ca {me} apareix a l'altra punta del pati, i ningú no ha vist per on ha passat.
+way
+en They count heads. There is one missing. {me} was behind the column.
+es Cuentan cabezas. Falta una. {me} estaba detrás de la columna.
+ca Compten caps. En falta un. {me} era darrere de la columna.
+way
+en {me} goes away in the middle of a farewell, so as not to have to say goodbye.
+es {me} se va en mitad de una despedida, para no tener que decir adiós.
+ca {me} se'n va enmig d'un comiat, per no haver de dir adeu.
+trait hugs
+en hugs everybody
+es abraza a todo el mundo
+ca abraça tothom
+own street break
+rest 11d
+en {me} hugs somebody {me:he|she} last saw yesterday, as if a year had passed.
+es {me} abraza a alguien a quien vio ayer, como si hiciera un año.
+ca {me} abraça algú que va veure ahir, com si fes un any.
+way
+en {me} asks "hug?", with open arms. The answer is no, and it's fine.
+es {me} pregunta «¿abrazo?», con los brazos abiertos. Le dicen que no, y no pasa nada.
+ca {me} pregunta «abraçada?», amb els braços oberts. Li diuen que no, i no passa res.
+way
+en There is a hug of seven people, and {me} is somewhere in the middle.
+es Hay un abrazo de siete personas, y {me} está en algún lugar del centro.
+ca Hi ha una abraçada de set persones, i {me} és en algun lloc del centre.
+way
+en {me} puts an arm round somebody's shoulders without saying a word.
+es {me} le pasa a alguien el brazo por los hombros sin decir nada.
+ca {me} passa a algú el braç per les espatlles sense dir res.
+trait space
+not hugs
+en needs nobody to touch {me:him|her}
+es no soporta que le toquen
+ca no suporta que el toquin
+own change break
+rest 11d
+en {me} stands at the end of the row, with a metre on each side.
+es {me} se pone al final de la fila, con un metro a cada lado.
+ca {me} es posa al final de la fila, amb un metre a cada costat.
+way
+en Somebody pats {me} on the back. {me} goes stiff.
+es Alguien le da una palmada en la espalda a {me}. {me} se pone en tensión.
+ca Algú dona un copet a l'esquena a {me}. {me} es posa en tensió.
+way
+en {me} greets with a nod from two steps away.
+es {me} saluda con la cabeza, a dos pasos.
+ca {me} saluda amb el cap, a dues passes.
+way
+en {me} says "please don't touch me". They stop.
+es {me} dice «no me toques, por favor». Lo dejan.
+ca {me} diu «no em toquis, si us plau». Ho deixen.
+trait gives_advice
+en has advice for everybody
+es tiene un consejo para todo el mundo
+ca té un consell per a tothom
+own break street
+rest 11d
+en {me} advises on something {me:he|she} has never done.
+es {me} aconseja sobre algo que no ha hecho nunca.
+ca {me} aconsella sobre una cosa que no ha fet mai.
+way
+en "If I were you", begins {me}.
+es «Yo que tú», empieza {me}.
+ca «Jo de tu», comença {me}.
+way
+en Somebody follows {me}'s advice. It works, to everyone's surprise, {me}'s included.
+es Alguien sigue el consejo de {me}. Funciona, para sorpresa de todos, también de {me}.
+ca Algú segueix el consell de {me}. Funciona, per a sorpresa de tothom, també de {me}.
+way
+en {me} gives an advice and then its opposite, just in case.
+es {me} da un consejo y luego el contrario, por si acaso.
+ca {me} dona un consell i després el contrari, per si de cas.
+trait old_soul
+en gets on better with adults than with those of {me:his|her} age
+es se entiende mejor con los adultos que con la gente de su edad
+ca s'entén millor amb els adults que amb la gent de la seva edat
+own break change
+rest 11d
+en {me} spends the break talking to the concierge about the price of olive oil.
+es {me} se pasa el recreo hablando en conserjería del precio del aceite.
+ca {me} es passa l'esbarjo parlant a consergeria del preu de l'oli.
+way
+en {me} asks a teacher how their weekend was, and listens to the answer.
+es {me} le pregunta a alguien del profesorado qué tal el fin de semana, y escucha la respuesta.
+ca {me} pregunta a algú del professorat com ha anat el cap de setmana, i escolta la resposta.
+way
+en {me} says that in {me:his|her} day this didn't happen. {me:He|She} means last year.
+es {me} dice que en sus tiempos esto no pasaba. Se refiere al año pasado.
+ca {me} diu que al seu temps això no passava. Es refereix a l'any passat.
+way
+en {me} plays dominoes on Saturdays with three people of eighty. {me:He|She} loses.
+es {me} juega los sábados al dominó con tres personas de ochenta años. Pierde.
+ca {me} juga els dissabtes al dòmino amb tres persones de vuitanta anys. Perd.
+trait hides_marks
+en never says what mark {me:he|she} has got
+es nunca dice qué nota ha sacado
+ca no diu mai quina nota ha tret
+own lesson change
+rest 11d
+en {me} folds the exam before anybody can see it.
+es {me} dobla el examen antes de que nadie lo vea.
+ca {me} plega l'examen abans que ningú no el vegi.
+way
+en "All right", says {me}, about a mark that could be anything.
+es «Bien», dice {me}, de una nota que podría ser cualquiera.
+ca «Bé», diu {me}, d'una nota que podria ser qualsevol.
+way
+en They guess that {me} got a five. It was a ten, and {me:he|she} doesn't correct them.
+es Suponen que {me} ha sacado un cinco. Era un diez, y no lo corrige.
+ca Suposen que {me} ha tret un cinc. Era un deu, i no ho corregeix.
+way
+en {me} asks the others what they got, but doesn't say {me:his|hers}.
+es {me} pregunta a los demás qué han sacado, pero no dice lo suyo.
+ca {me} pregunta als altres què han tret, però no diu el seu.
+trait invents_words
+en makes up words
+es se inventa palabras
+ca s'inventa paraules
+own break lesson
+when break
+rest 11d
+en {me} uses a word that doesn't exist. By Friday it exists.
+es {me} usa una palabra que no existe. El viernes ya existe.
+ca {me} fa servir una paraula que no existeix. Divendres ja existeix.
+way when lesson
+en {me} writes an invented word in an essay. It isn't marked as a mistake.
+es {me} mete una palabra inventada en una redacción. No se la cuentan como falta.
+ca {me} posa una paraula inventada en una redacció. No l'hi compten com a falta.
+way when break
+en {me} keeps a dictionary of the group's words. It is on the letter M.
+es {me} lleva un diccionario de las palabras del grupo. Va por la M.
+ca {me} porta un diccionari de les paraules del grup. Va per la M.
+way
+en {me} mixes three languages in one sentence, and everyone understands it.
+es {me} mezcla tres lenguas en una frase, y se le entiende todo.
+ca {me} barreja tres llengües en una frase, i se l'entén del tot.
+trait follows_ants
+en stops to look at tiny things
+es se para a mirar cosas diminutas
+ca s'atura a mirar coses diminutes
+own break street
+when break
+rest 11d
+en {me} has been crouching in front of a crack for the whole break. There are ants.
+es {me} lleva todo el recreo en cuclillas delante de una grieta. Hay hormigas.
+ca {me} fa tot l'esbarjo que és a la gatzoneta davant d'una esquerda. Hi ha formigues.
+way
+en {me} turns over a stone, looks and puts it back as it was.
+es {me} levanta una piedra, mira y la deja como estaba.
+ca {me} aixeca una pedra, mira i la deixa com era.
+way when street
+en {me} is late because of a snail that was crossing.
+es {me} llega tarde por un caracol que estaba cruzando.
+ca {me} fa tard per un cargol que travessava.
+way when break
+en {me} shows a leaf against the light. Two people come closer.
+es {me} enseña una hoja a contraluz. Se acercan dos personas.
+ca {me} ensenya una fulla a contrallum. S'hi acosten dues persones.

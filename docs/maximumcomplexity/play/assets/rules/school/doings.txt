@@ -1,0 +1,2393 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+doing takes_register
+in lesson
+by teacher
+if sit.begun<8
+want 38
+lasts 2-4
+rest 300
+at table
+pose stand
+holds list
+says takes the register | pasa lista | passa llista
+doing explains
+in lesson
+by teacher
+if sit.covered<1 & sit.left>5
+want 25+0.1*(me.motivation-50)-0.15*sit.begun
+lasts 5-14
+at board
+pose stand
+says explains the lesson | explica la lección | explica la lliçó
+doing writes_board
+in lesson
+by teacher
+if sit.covered<1 & sit.left>5 & sit.sport<1
+want 19+0.06*(me.tidiness-50)
+lasts 3-7
+rest 10
+at board
+pose stand
+holds chalk
+says writes on the board | escribe en la pizarra | escriu a la pissarra
+doing asks_class
+in lesson
+by teacher
+if sit.covered<1 & sit.begun>4 & sit.left>5 & sit.sport<1
+want 15+0.12*(me.listening-50)+0.08*(me.demand-50)
+lasts 3-7
+rest 12
+at board
+pose stand
+says asks the class questions and waits for hands | pregunta a la clase y espera manos | pregunta a la classe i espera mans
+doing reads_aloud
+in lesson
+by teacher
+if (sit.catalan | sit.spanish | sit.english | sit.social | sit.philosophy | sit.values) & sit.begun>5 & sit.left>6
+want 14+0.08*(me.presence-50)
+lasts 4-9
+rest 30
+at around
+pose walk
+holds book
+says reads aloud, walking between the desks | lee en voz alta, andando entre las mesas | llegeix en veu alta, caminant entre les taules
+doing goes_round
+in lesson
+by teacher
+if sit.begun>12 & sit.left>4 & sit.sport<1
+want 21+0.1*(me.demand-50)+0.06*(me.energy-50)
+lasts 4-9
+at around
+pose walk
+says goes from desk to desk, looking at the exercises | pasa de mesa en mesa mirando los ejercicios | passa de taula en taula mirant els exercicis
+doing helps_one
+in lesson groupwork
+by adult
+if sit.begun>10 & sit.left>4
+want 19+0.14*(me.warmth-50)+0.1*(me.patience-50)
+lasts 3-7
+at beside
+with pupil
+pose stand
+says explains it again to {you}, at the desk | se lo vuelve a explicar a {you}, en su mesa | l'hi torna a explicar a {you}, a la seva taula
+doing waits_silence
+in lesson
+by teacher
+if sit.order<47 & sit.left>4
+want 16+0.5*(47-sit.order)
+lasts 1-3
+rest 14
+at board
+pose stand
+says waits for them to be quiet | espera a que se callen | espera que callin
+doing sits_corrects
+in lesson
+by teacher
+if sit.begun>18 & sit.left>5 & sit.sport<1
+want 12-0.12*(me.motivation-50)-0.1*(me.energy-50)+0.08*(me.workload-50)
+lasts 4-9
+rest 20
+at table
+pose sit
+holds papers
+says corrects at the desk while they work | corrige en su mesa mientras trabajan | corregeix a la seva taula mentre treballen
+doing sets_homework
+in lesson
+by teacher
+if sit.covered<1 & sit.left<9 & sit.left>1 & sit.sport<1 & sit.tutoring<1
+want 34
+lasts 2-4
+rest 50
+at board
+pose stand
+says writes down the homework for the next day | apunta los deberes para el próximo día | apunta els deures per al proper dia
+doing minds_class
+in lesson
+by adult
+if sit.covered | me.teacher<1 & me.tutor<1
+want 26
+lasts 6-14
+at table
+pose sit
+says looks after the class | cuida de la clase | té cura de la classe
+doing second_teacher
+in lesson
+by teacher
+if sit.begun>3
+want 9
+lasts 5-10
+at around
+pose walk
+says keeps an eye on those who get lost | está pendiente de quien se pierde | està pendent de qui es perd
+doing referees
+in lesson
+by teacher
+if sit.sport & sit.begun>12
+want 34
+lasts 8-15
+at around
+pose stand
+holds whistle
+says referees the match | arbitra el partido | arbitra el partit
+doing shows_exercise
+in lesson
+by teacher
+if sit.sport & sit.left>8
+want 30
+lasts 3-6
+rest 12
+at around
+pose stand
+says shows how the exercise is done | enseña cómo se hace el ejercicio | ensenya com es fa l'exercici
+doing starts_computer
+in lesson
+by teacher
+if sit.begun<14 & sit.covered<1 & sit.sport<1
+want 14-0.25*(me.technical-50)
+lasts 2-5
+rest 600
+at table
+pose stand
+says tries to get the projector to work | intenta que funcione el proyector | intenta que funcioni el projector
+doing tutor_talks
+in lesson
+by teacher
+if sit.tutoring & sit.left>5
+want 33
+lasts 6-12
+at board
+pose stand
+says talks with the group about how things are going | habla con el grupo de cómo van las cosas | parla amb el grup de com van les coses
+doing leads_music
+in lesson
+by teacher
+if sit.music & sit.begun>8 & sit.left>5
+want 30
+lasts 5-10
+at board
+pose stand
+says beats time while they play | marca el compás mientras tocan | marca el compàs mentre toquen
+doing opens_window
+in lesson
+by teacher
+if sit.begun>4
+want 9
+lasts 1-1
+rest 200
+at window
+pose stand
+says opens a window | abre una ventana | obre una finestra
+
+
+
+doing takes_out
+in lesson
+if sit.begun<4 & sit.sport<1
+want 34+0.1*(me.tidiness-50)
+lasts 1-3
+rest 40
+at seat
+pose sit
+says takes out the book and the pencil case | saca el libro y el estuche | treu el llibre i l'estoig
+doing listens
+in lesson
+while explains asks_class tutor_talks sets_homework shows_exercise reads_aloud takes_register
+want 20+0.3*(me.attention-45)+0.1*(sit.interest-50)
+lasts 4-12
+at seat
+pose sit
+bias chat-4 trouble-3 right_answer+2 good_question+2
+says pays attention to {you} | atiende a {you} | està per {you}
+with adult
+doing takes_notes
+in lesson
+while explains writes_board
+if sit.sport<1
+want 14+0.22*(me.attention-45)+0.12*(me.tidiness-50)+0.1*(me.homework-50)+6*me.aim_marks
+lasts 4-10
+at seat
+pose sit
+holds pen
+bias chat-4 trouble-3
+says takes notes | toma apuntes | pren apunts
+doing copies_board
+in lesson
+while writes_board sets_homework
+if sit.sport<1
+want 21+0.12*(me.attention-45)
+lasts 2-6
+at seat
+pose sit
+holds pen
+bias chat-3
+says copies what is on the board | copia lo de la pizarra | copia el que hi ha a la pissarra
+doing colours_title
+in lesson
+if me.colours_notes & sit.sport<1
+want 21
+lasts 2-5
+rest 30
+at seat
+pose sit
+holds pen
+says underlines the notes in three colours | subraya los apuntes en tres colores | subratlla els apunts en tres colors
+doing does_exercises
+in lesson
+while goes_round helps_one sits_corrects minds_class second_teacher waits_silence
+if sit.sport<1 & sit.music<1 & sit.arts<1 & sit.tech<1
+want 21+0.22*(me.attention-45)+0.12*(me.perseverance-50)
+lasts 4-10
+at seat
+pose sit
+holds pen
+bias chat-3 trouble-2 asked_for_help+3
+says does the exercises | hace los ejercicios | fa els exercicis
+doing stuck
+in lesson groupwork
+while goes_round helps_one sits_corrects minds_class second_teacher
+if sit.sport<1
+want 16-0.12*(me.confidence-50)-0.1*(me.attention-45)
+lasts 2-6
+rest 15
+at seat
+pose sit
+bias asked_for_help+4
+says is stuck on an exercise, and reads it again | se ha atascado en un ejercicio y lo vuelve a leer | s'ha encallat en un exercici i el torna a llegir
+doing compares
+in lesson
+while goes_round helps_one sits_corrects minds_class
+if sit.sport<1
+want 15+0.1*(me.teamwork-50)+0.06*(me.sociability-50)
+lasts 2-4
+rest 15
+at seat
+with near
+both
+pose sit
+says compares answers with {you} | compara los resultados con {you} | compara els resultats amb {you}
+doing whispers
+in lesson groupwork
+if sit.begun>1
+want 14+0.16*(me.sociability-50)-0.16*(me.selfcontrol-50)+0.05*(rel.closeness-40)-0.12*(sit.order-50)
+lasts 1-4
+rest 8
+at seat
+with near
+both
+pose sit
+bias told_off+1
+says whispers with {you} | cuchichea con {you} | xiuxiueja amb {you}
+doing daydreams
+in lesson groupwork
+want 20-0.24*(me.attention-45)-0.08*(sit.interest-50)
+lasts 2-7
+at seat
+pose sit
+bias chat-3 good_question-3 right_answer-3
+says has {me:his|her} mind elsewhere | tiene la cabeza en otra parte | té el cap en un altre lloc
+doing looks_window
+in lesson
+want 14-0.16*(me.attention-45)+0.05*(me.creativity-50)
+lasts 1-5
+rest 12
+at seat
+pose sit
+says looks out of the window | mira por la ventana | mira per la finestra
+doing nods_off
+in lesson
+if me.energy<48
+want 11+0.4*(48-me.energy)
+lasts 2-6
+rest 25
+at seat
+pose sit
+bias chat-6 trouble-5
+says can hardly keep {me:his|her} eyes open | apenas aguanta con los ojos abiertos | amb prou feines aguanta els ulls oberts
+doing phone_under
+in lesson
+if me.phone>45 & room.watched<96
+want 9+0.24*(me.phone-55)-0.1*(me.honesty-50)-0.05*(sit.order-50)
+lasts 1-5
+rest 18
+at seat
+pose sit
+holds phone
+bias phone_class+3 chat-3
+says looks at the phone under the desk | mira el móvil debajo de la mesa | mira el mòbil sota la taula
+doing draws_margin
+in lesson
+if sit.sport<1
+want 9+16*me.draws+8*me.likes_drawing+5*me.likes_manga-0.06*(me.attention-45)
+lasts 3-8
+rest 12
+at seat
+pose sit
+holds pen
+bias chat-3
+says draws in the margin of the notebook | dibuja en el margen de la libreta | dibuixa al marge de la llibreta
+doing folds_something
+in lesson
+if me.folds_paper
+want 17
+lasts 2-5
+rest 25
+at seat
+pose sit
+holds paper
+says folds a piece of paper into something | dobla un papel hasta que parece algo | plega un paper fins que sembla alguna cosa
+doing rocks_chair
+in lesson
+if me.restless | me.spins_chair
+want 18+0.08*(me.energy-50)
+lasts 1-4
+rest 12
+at seat
+pose sit
+says rocks on the chair | se balancea en la silla | es balanceja a la cadira
+doing hums_low
+in lesson
+if me.hums | me.whistles
+want 13
+lasts 1-3
+rest 30
+at seat
+pose sit
+says hums without noticing | tararea sin darse cuenta | taral·leja sense adonar-se'n
+doing checks_clock
+in lesson
+if sit.begun>25
+want 11+12*me.checks_time-0.1*(sit.interest-50)
+lasts 1-1
+rest 14
+at seat
+pose sit
+says checks how long there is to go | mira cuánto falta | mira quant falta
+doing raises_hand
+in lesson
+while explains asks_class goes_round
+if sit.sport<1
+want 10+0.12*(me.confidence-50)+0.12*(me.attention-45)-0.1*(me.shyness-50)+9*me.asks_why
+lasts 1-2
+rest 14
+at seat
+pose sit
+bias question+4 right_answer+4
+says has a hand up | tiene la mano levantada | té la mà aixecada
+doing reads_hidden
+in lesson
+if me.likes_reading
+want 11
+lasts 4-9
+rest 40
+at seat
+pose sit
+holds book
+bias chat-5
+says reads a novel behind the textbook | lee una novela detrás del libro de texto | llegeix una novel·la darrere del llibre de text
+doing writes_own
+in lesson
+if me.writes
+want 14
+lasts 3-8
+rest 30
+at seat
+pose sit
+holds pen
+bias chat-4
+says writes something that isn't for the lesson | escribe algo que no es de clase | escriu alguna cosa que no és de classe
+doing makes_list
+in lesson
+if me.lists
+want 14
+lasts 1-3
+rest 60
+at seat
+pose sit
+holds pen
+says makes a list of what is left to do | hace una lista de lo que queda por hacer | fa una llista del que queda per fer
+doing sharpens
+in lesson exam
+if sit.sport<1
+want 5+5*me.restless
+lasts 1-1
+rest 60
+at door
+pose stand
+says gets up to sharpen a pencil | se levanta a sacarle punta al lápiz | s'aixeca a fer punta al llapis
+doing puts_coat
+in lesson
+if me.always_cold
+want 12
+lasts 1-1
+rest 200
+at seat
+pose sit
+says puts {me:his|her} coat back on | se vuelve a poner la chaqueta | es torna a posar la jaqueta
+doing helps_mate
+in lesson
+while goes_round helps_one sits_corrects minds_class
+if sit.sport<1
+want 9+0.12*(me.helps-50)+0.08*(me.generosity-50)+7*me.teaches
+lasts 2-5
+rest 15
+at seat
+with near
+pose sit
+says explains an exercise to {you} | le explica un ejercicio a {you} | explica un exercici a {you}
+doing translates_word
+in lesson
+if me.language<55 & sit.sport<1 & sit.begun>5
+want 15+0.15*(55-me.language)
+lasts 1-4
+rest 12
+at seat
+pose sit
+says looks up the words of the text one by one | busca una a una las palabras del texto | busca una a una les paraules del text
+doing gets_lost
+in lesson
+while explains reads_aloud asks_class
+if me.language<48
+want 14+0.15*(48-me.language)
+lasts 3-7
+at seat
+pose sit
+says tries to follow what is being said | intenta seguir lo que se dice | intenta seguir el que es diu
+doing packs_up
+in lesson exam
+if sit.left<4
+want 24-0.1*(me.attention-45)
+lasts 1-3
+rest 40
+at seat
+pose sit
+says puts {me:his|her} things away before time | recoge sus cosas antes de tiempo | recull les coses abans d'hora
+doing group_talk
+in lesson
+while tutor_talks
+want 17+0.12*(me.frankness-50)
+lasts 2-5
+rest 8
+at seat
+pose sit
+says says what {me:he|she} thinks in the tutor's hour | dice lo que piensa en la hora de tutoría | diu el que pensa a l'hora de tutoria
+doing runs_laps
+in lesson
+if sit.sport & sit.begun<16
+want 40
+lasts 4-8
+at around
+pose run
+says warms up running | calienta corriendo | escalfa corrent
+doing plays_match
+in lesson
+if sit.sport & sit.begun>9
+want 34+0.1*(me.sport-50)
+lasts 6-14
+at around
+joins 0.4
+pose run
+holds ball
+says plays the match | juega el partido | juga el partit
+doing sits_out
+in lesson
+if sit.sport & sit.begun>9
+want 22-0.2*(me.sport-50)-0.1*(me.exercise-50)-0.1*(me.energy-50)
+lasts 4-10
+at window
+pose sit
+says watches from the side | mira desde la banda | mira des de la banda
+doing gym_exercise
+in lesson
+if sit.sport
+want 29
+lasts 4-8
+at around
+pose stand
+says does the exercise that has been shown | hace el ejercicio que han enseñado | fa l'exercici que han ensenyat
+doing paints
+in lesson
+if sit.arts & sit.begun>6
+want 31+0.1*(me.arts-50)
+lasts 6-14
+at seat
+pose sit
+holds brush
+says works on the drawing | trabaja en la lámina | treballa en la làmina
+doing plays_instrument
+in lesson
+if sit.music & sit.begun>6
+want 30+0.1*(me.arts-50)
+lasts 5-10
+at seat
+pose sit
+holds instrument
+says practises the piece with the others | ensaya la pieza con los demás | assaja la peça amb els altres
+doing builds
+in lesson
+if (sit.tech | sit.robotics | sit.enterprise) & sit.begun>8
+want 31+0.1*(me.numbers-50)
+lasts 6-14
+at seat
+pose stand
+holds tool
+says builds the project | monta el proyecto | munta el projecte
+doing experiment
+in lesson
+if room.lab & sit.begun>10
+want 31
+lasts 5-12
+at seat
+pose stand
+holds glass
+says does the experiment and writes down what happens | hace el experimento y anota lo que pasa | fa l'experiment i anota el que passa
+doing computer
+in lesson groupwork
+if sit.digital | sit.robotics | sit.project
+want 27
+lasts 5-12
+at seat
+pose sit
+holds computer
+says works on the computer | trabaja con el ordenador | treballa amb l'ordinador
+
+
+
+doing hands_out
+in exam
+by teacher
+if sit.begun<6
+want 45
+lasts 2-4
+rest 60
+at around
+pose walk
+holds papers
+says hands out the exam | reparte el examen | reparteix l'examen
+doing watches_exam
+in exam
+by adult
+want 28
+lasts 5-12
+at around
+pose walk
+says walks between the desks during the exam | pasea entre las mesas durante el examen | passeja entre les taules durant l'examen
+doing answers_doubt
+in exam
+by teacher
+if sit.begun>5
+want 20
+lasts 1-2
+rest 8
+at beside
+with pupil
+pose stand
+says goes over to {you}, who has a question | se acerca a {you}, que tiene una duda | s'acosta a {you}, que té un dubte
+doing writes_exam
+in exam
+want 27+0.12*(me.perseverance-50)
+lasts 5-14
+at seat
+pose sit
+holds pen
+bias chat-6
+says writes the exam | escribe el examen | escriu l'examen
+doing reads_exam
+in exam
+if sit.begun<8
+want 42
+lasts 2-4
+rest 60
+at seat
+pose sit
+holds paper
+says reads all the questions | lee todas las preguntas | llegeix totes les preguntes
+doing blank_page
+in exam
+if sit.begun>5
+want 16+0.16*(me.stress-45)-0.1*(me.confidence-50)
+lasts 2-7
+at seat
+pose sit
+says stares at a question without knowing how to begin | mira una pregunta sin saber por dónde empezar | mira una pregunta sense saber per on començar
+doing goes_over
+in exam
+if sit.begun>30
+want 21+0.14*(me.tidiness-50)+8*me.aim_marks
+lasts 3-7
+at seat
+pose sit
+holds paper
+says goes over the answers | repasa las respuestas | repassa les respostes
+doing finished
+in exam
+if sit.begun>32
+want 20-0.12*(me.perseverance-50)
+lasts 4-10
+at seat
+pose sit
+says has finished, and waits with the sheet face down | ha terminado y espera con la hoja boca abajo | ha acabat i espera amb el full cap per avall
+
+
+
+doing group_works
+in groupwork
+want 22+0.14*(me.teamwork-50)+0.1*(me.attention-45)
+lasts 4-10
+pose sit
+holds pen
+says does {me:his|her} part of the group's work | hace su parte del trabajo de grupo | fa la seva part del treball de grup
+doing group_discusses
+in groupwork
+want 18+0.1*(me.leadership-50)+0.08*(me.sociability-50)
+lasts 2-6
+with near
+both
+pose sit
+says talks over with {you} how to do it | discute con {you} cómo hacerlo | discuteix amb {you} com fer-ho
+doing group_writes
+in groupwork
+want 13+0.14*(me.tidiness-50)
+lasts 3-7
+rest 10
+pose sit
+holds pen
+says writes for the whole table | escribe por toda la mesa | escriu per tota la taula
+doing group_lets
+in groupwork
+want 16-0.16*(me.teamwork-50)-0.1*(me.attention-45)
+lasts 3-7
+pose sit
+says lets the others get on with it | deja que lo hagan los demás | deixa que ho facin els altres
+doing walks_tables
+in groupwork
+by adult
+want 24
+lasts 3-8
+at around
+pose walk
+says goes from one table to another | va de un grupo a otro | va d'un grup a l'altre
+doing teaches_reception
+in groupwork
+by welcome
+want 38
+lasts 6-14
+pose sit
+says practises the language with those who have just arrived | practica el idioma con quienes acaban de llegar | practica la llengua amb els qui acaben d'arribar
+
+
+
+doing change_talks
+in change
+want 20+0.12*(me.sociability-50)
+lasts 1-4
+at beside
+with friend
+both
+pose stand
+says chats with {you} between lessons | charla con {you} entre clase y clase | xerra amb {you} entre classe i classe
+doing change_waits
+in change
+want 13-0.1*(me.sociability-50)
+lasts 2-5
+pose sit
+says waits at {me:his|her} desk for the next lesson | espera en su sitio la siguiente clase | espera al seu lloc la classe següent
+doing change_swaps
+in change
+want 15+0.1*(me.tidiness-50)
+lasts 1-2
+rest 30
+pose stand
+says swaps one book for another | cambia un libro por otro | canvia un llibre per un altre
+doing change_door
+in change
+want 10+0.1*(me.curiosity-50)
+lasts 1-3
+rest 30
+at door
+pose stand
+says looks out of the door to see who is coming | se asoma a la puerta a ver quién viene | treu el cap per la porta a veure qui ve
+doing change_phone
+in change
+if me.phone>40
+want 8+0.18*(me.phone-55)
+lasts 1-4
+pose sit
+holds phone
+says looks at the phone | mira el móvil | mira el mòbil
+doing change_finishes
+in change
+if me.homework<60
+want 9+0.1*(me.worrying-50)
+lasts 2-5
+rest 60
+pose sit
+holds pen
+says finishes the next lesson's homework in a hurry | acaba deprisa los deberes de la siguiente clase | acaba de pressa els deures de la classe següent
+doing change_eats
+in change
+if me.hunger>35
+want 7+0.12*(me.hunger-35)+9*me.early_snack
+lasts 1-3
+rest 100
+pose sit
+holds food
+says takes a bite of the sandwich before break | le da un bocado al bocadillo antes del recreo | fa una mossegada a l'entrepà abans del pati
+doing change_wanders
+in change
+want 9+0.12*(me.energy-50)+8*me.restless
+lasts 1-3
+at around
+pose walk
+says walks about among the desks | da vueltas entre las mesas | volta entre les taules
+
+
+
+doing eats_sandwich
+in break
+want 21+0.3*(me.hunger-30)
+lasts 4-9
+rest 200
+pose stand
+holds food
+says eats {me:his|her} sandwich | se come el bocadillo | es menja l'entrepà
+doing chats_break
+in break
+want 21+0.14*(me.sociability-50)
+lasts 3-9
+at beside
+with friend
+both
+pose stand
+says chats with {you} | charla con {you} | xerra amb {you}
+doing listens_others
+in break
+if sit.size>2
+want 12+0.1*(me.shyness-50)
+lasts 3-8
+at beside
+with near
+pose stand
+says listens to what {you} is telling the others | escucha lo que {you} cuenta a los demás | escolta el que {you} explica als altres
+doing football
+in break
+if room.court & sit.size>5
+want 12+22*me.likes_football+0.12*(me.sport-50)
+lasts 8-20
+at around
+joins 1.6
+pose run
+holds ball
+bias confide-8 chat-3
+says plays football | juega al fútbol | juga a futbol
+doing basketball
+in break
+if room.court
+want 7+22*me.likes_basketball+0.1*(me.sport-50)
+lasts 6-15
+at around
+joins 1.4
+pose run
+holds ball
+bias confide-6 chat-3
+says shoots baskets | tira a canasta | tira a cistella
+doing volleyball
+in break
+if room.court & me.likes_volley
+want 18
+lasts 6-14
+at around
+joins 1.2
+pose run
+holds ball
+says passes the ball in a ring | se pasa el balón en corro | es passa la pilota en rotllana
+doing watches_game
+in break
+if room.court
+want 17-0.1*(me.sport-50)
+lasts 4-9
+at window
+pose stand
+says watches the match | mira el partido | mira el partit
+doing cards
+in break
+if room.benches | room.classroom
+want 12+13*me.likes_boardgames+7*me.likes_chess
+lasts 6-14
+joins 2.2
+pose sit
+holds cards
+says plays cards | juega a las cartas | juga a cartes
+doing walks_yard
+in break
+if room.benches | room.court | room.corridor
+want 16+9*me.walks_around+0.05*(me.energy-50)
+lasts 4-9
+at around
+with friend
+both
+pose walk
+says goes round and round with {you} | da vueltas con {you} | fa voltes amb {you}
+doing alone_break
+in break
+if room.toilets<1
+want 11+0.16*(me.loneliness-50)+0.1*(me.shyness-50)+6*me.needs_quiet
+lasts 4-10
+at window
+pose stand
+bias chat-4
+says is on {me:his|her} own, looking at the rest | está {me:solo|sola}, mirando a los demás | està {me:sol|sola}, mirant els altres
+doing phone_break
+in break
+if me.phone>35
+want 13+0.2*(me.phone-55)
+lasts 3-8
+pose stand
+holds phone
+says is on the phone, away from the monitor's eyes | está con el móvil, lejos de quien vigila | està amb el mòbil, lluny de qui vigila
+doing dance_steps
+in break
+if me.likes_dance | me.likes_kpop
+want 15
+lasts 4-9
+joins 3
+pose stand
+says goes over the steps of a dance | repasa los pasos de un baile | repassa els passos d'un ball
+doing music_shared
+in break
+if me.likes_music | me.likes_rap
+want 13
+lasts 3-8
+at beside
+with friend
+both
+pose sit
+holds phone
+says shares {me:his|her} earphones with {you} | comparte los auriculares con {you} | comparteix els auriculars amb {you}
+doing trades_cards
+in break
+if me.trades | me.collects | me.likes_coins
+want 14
+lasts 3-7
+rest 40
+at beside
+with near
+both
+pose stand
+holds cards
+says trades cards with {you} | cambia cromos con {you} | canvia cromos amb {you}
+doing shows_video
+in break
+if me.films_everything | me.likes_video | me.likes_comedy
+want 13
+lasts 2-5
+at beside
+with friend
+both
+pose stand
+holds phone
+says shows {you} a video | le enseña un vídeo a {you} | ensenya un vídeo a {you}
+doing revises_break
+in break
+want 6+0.12*(me.worrying-50)+0.1*(me.homework-50)+7*me.aim_marks+8*room.library
+lasts 5-12
+pose sit
+holds book
+bias chat-4
+says goes over the next lesson | repasa la siguiente clase | repassa la classe següent
+doing reads_library
+in break
+if room.library
+want 24+8*me.likes_reading
+lasts 6-15
+pose sit
+holds book
+bias chat-8
+says reads | lee | llegeix
+doing homework_library
+in break
+if room.library
+want 21-0.05*(me.homework-50)
+lasts 6-14
+pose sit
+holds pen
+says does homework in the library | hace deberes en la biblioteca | fa deures a la biblioteca
+doing chess_library
+in break
+if room.library & me.likes_chess
+want 24
+lasts 8-18
+pose sit
+says plays chess | juega al ajedrez | juga a escacs
+doing sits_sun
+in break
+if room.benches & day.rain<1
+want 17-0.08*(me.energy-50)
+lasts 4-9
+pose sit
+says sits in the sun | se sienta al sol | seu al sol
+doing calms_down
+in break
+if me.stress>46
+want 13+0.35*(me.stress-46)
+lasts 3-8
+at window
+pose stand
+bias provoke-5
+says tries to calm down, away from the noise | intenta calmarse, lejos del ruido | intenta calmar-se, lluny del soroll
+doing looks_ants
+in break
+if me.follows_ants | me.likes_nature
+want 13
+lasts 3-7
+at window
+pose sit
+says follows a line of ants | sigue una fila de hormigas | segueix una filera de formigues
+doing toilet_break
+in break
+if room.toilets<1
+want 9
+lasts 2-4
+rest 170
+at toilets
+pose stand
+says is in the toilets | está en el lavabo | és al lavabo
+doing buys_canteen
+in break
+if room.canteen<1
+want 7+0.12*(me.hunger-30)+0.06*(me.means-50)
+lasts 3-7
+rest 170
+at canteen
+pose stand
+says queues to buy something to eat | hace cola para comprar algo de comer | fa cua per comprar alguna cosa de menjar
+doing visits_library
+in break
+if room.library<1
+want 1+8*me.likes_reading+6*me.needs_quiet+0.04*(me.homework-50)
+lasts 5-10
+rest 300
+at library
+pose sit
+holds book
+says looks for a book in the library | busca un libro en la biblioteca | busca un llibre a la biblioteca
+doing goes_benches
+in break
+if room.benches<1 & day.rain<1
+want 3-0.05*(me.energy-50)
+lasts 5-10
+rest 60
+at benches
+pose sit
+says rests on the benches | descansa en los bancos | descansa als bancs
+doing goes_court
+in break
+if room.court<1 & day.rain<1
+want 2+8*me.likes_football+7*me.likes_basketball
+lasts 5-10
+rest 60
+at court
+pose stand
+says watches what they are playing on the court | mira a qué juegan en la pista | mira a què juguen a la pista
+doing goes_corridor
+in break
+if room.corridor<1
+want 1
+lasts 4-8
+rest 100
+at corridor
+pose stand
+says waits indoors, by the noticeboard | espera dentro, junto al tablón | espera a dins, al costat del tauler
+doing toilet_stays
+in break
+if room.toilets
+want 17
+lasts 3-7
+pose stand
+says does {me:his|her} hair in front of the mirror | se peina delante del espejo | es pentina davant del mirall
+doing watches_yard
+in break
+by adult
+want 27
+lasts 4-9
+at around
+pose walk
+says watches the break, going from group to group | vigila el recreo, de corro en corro | vigila el pati, de rotllana en rotllana
+doing talks_yard
+in break
+by adult
+want 17+0.16*(me.warmth-50)
+lasts 2-5
+at beside
+with pupil
+pose stand
+says asks {you} how things are going | le pregunta a {you} cómo va todo | pregunta a {you} com va tot
+doing coffee_yard
+in break
+by adult
+want 13
+lasts 2-5
+rest 60
+pose stand
+holds cup
+says drinks a coffee without taking {me:his|her} eyes off the court | se toma un café sin perder de vista la pista | es pren un cafè sense perdre de vista la pista
+
+
+
+doing waits_bell
+in street
+if day.hour<12
+want 15
+lasts 3-8
+pose stand
+says waits for the bell | espera a que suene el timbre | espera que soni el timbre
+doing chats_door
+in street
+want 21+0.12*(me.sociability-50)
+lasts 3-8
+at beside
+with friend
+both
+pose stand
+says chats with {you}, bag on the shoulder | charla con {you} con la mochila puesta | xerra amb {you} amb la motxilla posada
+doing copies_homework
+in street
+if day.hour<12 & me.homework<50
+want 12+0.1*(50-me.homework)
+lasts 3-8
+pose sit
+holds pen
+says finishes the homework on {me:his|her} knees | acaba los deberes encima de las rodillas | acaba els deures damunt dels genolls
+doing yawns_door
+in street
+if day.hour<12
+want 10-0.12*(me.energy-60)
+lasts 2-6
+pose stand
+says yawns against the wall | bosteza contra la pared | badalla contra la paret
+doing phone_door
+in street
+if me.phone>35
+want 9+0.14*(me.phone-55)
+lasts 2-7
+pose stand
+holds phone
+says looks at the phone | mira el móvil | mira el mòbil
+doing says_goodbye
+in street
+if day.hour>12
+want 17
+lasts 2-5
+at beside
+with friend
+both
+pose stand
+says says goodbye to {you} without ever leaving | se despide de {you} sin acabar de irse | s'acomiada de {you} sense acabar de marxar
+doing waits_kin
+in street
+if day.hour>12 & me.kin>0
+want 22
+lasts 4-9
+pose stand
+says waits for {me:his|her} family to go home together | espera a los suyos para volver juntos | espera els seus per tornar plegats
+doing eats_door
+in street
+if day.hour<12 & me.hunger>25
+want 7+0.1*(me.hunger-25)
+lasts 2-5
+rest 60
+pose stand
+holds food
+says has breakfast standing up | desayuna de pie | esmorza {me:dret|dreta}
+
+
+
+doing out_walks
+in out
+if room.library<1
+want 17
+lasts 2-4
+pose walk
+says takes the long way round | da un rodeo | fa volta
+doing out_washes
+in out
+if room.toilets
+want 21
+lasts 1-3
+rest 10
+pose stand
+says washes {me:his|her} face | se lava la cara | es renta la cara
+doing out_phone
+in out
+if me.phone>40
+want 10+0.15*(me.phone-50)
+lasts 2-5
+pose stand
+holds phone
+says looks at the phone where nobody can see | mira el móvil donde no lo ve nadie | mira el mòbil on no el veu ningú
+doing out_waits
+in out
+if room.corridor
+want 15
+lasts 2-6
+at window
+pose stand
+says waits in the corridor | espera en el pasillo | espera al passadís
+doing out_breathes
+in out
+if me.stress>50
+want 13+0.2*(me.stress-50)
+lasts 2-5
+at window
+pose stand
+says breathes slowly before going back | respira despacio antes de volver | respira a poc a poc abans de tornar
+
+doing out_reads
+in out
+if room.library
+want 17+8*me.likes_reading
+lasts 8-20
+rest 20
+pose sit
+holds book
+says reads | lee | llegeix
+doing out_whispers
+in out
+if room.library
+want 17+0.12*(me.sociability-50)
+lasts 3-8
+rest 8
+at beside
+with friend
+both
+pose sit
+says talks quietly with {you} | habla bajito con {you} | parla fluixet amb {you}
+doing out_window
+in out
+if room.library
+want 14
+lasts 2-6
+rest 30
+at window
+pose stand
+says thinks of where the others will be by now | piensa por dónde irán los demás | pensa per on deuen anar els altres
+doing goes_out_library
+in out
+if room.library
+want 24
+lasts 4-10
+pose sit
+holds book
+says does the work {me:he|she} has been given | hace la tarea que le han dado | fa la feina que li han donat
+doing out_looks
+in out
+by adult
+want 10
+lasts 1-3
+pose stand
+says looks along the corridor | mira a un lado y otro del pasillo | mira a banda i banda del passadís
+doing out_minds
+in out
+by adult
+want 24
+lasts 2-5
+at beside
+with pupil
+pose stand
+says asks {you} what {you:he|she} is doing out here | le pregunta a {you} qué hace aquí fuera | pregunta a {you} què hi fa, aquí fora
+
+
+
+doing eats_lunch
+in lunch
+want 40
+lasts 8-18
+rest 60
+pose sit
+holds food
+says has lunch | come | dina
+doing lunch_queue
+in lunch
+if sit.begun<12
+want 32
+lasts 2-6
+rest 100
+pose stand
+holds tray
+says queues with a tray | hace cola con la bandeja | fa cua amb la safata
+doing lunch_talks
+in lunch
+want 20+0.12*(me.sociability-50)
+lasts 4-10
+at beside
+with friend
+both
+pose sit
+says talks with {you} at the table | habla con {you} en la mesa | parla amb {you} a taula
+doing lunch_picks
+in lunch
+want 8+14*me.particular_eater
+lasts 3-6
+rest 30
+pose sit
+says pushes {me:his|her} food around the plate | mueve la comida por el plato | mou el menjar pel plat
+doing lunch_clears
+in lunch
+if sit.begun>20
+want 16
+lasts 2-3
+rest 100
+at door
+pose walk
+holds tray
+says takes the tray back | devuelve la bandeja | torna la safata
+doing lunch_plays
+in lunch
+if sit.begun>30
+want 21
+lasts 5-12
+at around
+pose stand
+says plays while waiting to go home | juega mientras espera la hora de irse | juga mentre espera l'hora de marxar
+doing lunch_sits
+in lunch
+want 12+0.08*(me.shyness-50)
+lasts 3-7
+pose sit
+says stays at the table, watching people go by | se queda en la mesa, viendo pasar a la gente | es queda a taula, veient passar la gent
+doing lunch_monitor
+in lunch
+by adult
+want 27
+lasts 4-9
+at around
+pose walk
+says goes from table to table in the canteen | va de mesa en mesa por el comedor | va de taula en taula pel menjador
+doing lunch_helps
+in lunch
+by adult
+want 17
+lasts 2-5
+at beside
+with pupil
+pose stand
+says sits a moment with {you} | se sienta un momento con {you} | seu un moment amb {you}
+
+
+
+doing argues
+in argument
+want 25
+lasts 1-3
+pose stand
+says argues | discute | discuteix
+doing argument_stands
+in argument
+want 14
+lasts 1-2
+pose stand
+says holds {me:his|her} ground without a word | aguanta sin decir nada | aguanta sense dir res
+
+
+
+doing trip_coach_talks
+in trip
+if sit.coach
+want 23+0.12*(me.sociability-50)
+lasts 5-15
+with friend
+both
+pose sit
+says chats with {you} on the coach | charla con {you} en el autocar | xerra amb {you} a l'autocar
+doing trip_coach_music
+in trip
+if sit.coach
+want 16
+lasts 8-20
+pose sit
+holds phone
+says listens to music, looking at the road | escucha música mirando la carretera | escolta música mirant la carretera
+doing trip_coach_sleeps
+in trip
+if sit.coach
+want 10-0.15*(me.energy-60)
+lasts 8-20
+pose sit
+says sleeps against the window | duerme apoyando la cabeza en la ventanilla | dorm amb el cap contra la finestra
+doing trip_listens
+in trip
+if sit.guided
+want 24+0.12*(me.curiosity-50)
+lasts 5-14
+pose stand
+says listens to the guide | escucha a quien les guía | escolta qui els guia
+doing trip_photos
+in trip
+if sit.coach<1
+want 12+9*me.likes_photos+8*me.films_everything
+lasts 1-4
+rest 15
+pose stand
+holds phone
+says takes photos | hace fotos | fa fotos
+doing trip_behind
+in trip
+if sit.coach<1
+want 12-0.1*(me.curiosity-50)
+lasts 3-9
+with friend
+both
+pose walk
+says walks behind the group with {you} | va detrás del grupo con {you} | va darrere del grup amb {you}
+doing trip_sheet
+in trip
+if sit.guided
+want 14+0.1*(me.homework-50)
+lasts 3-8
+pose stand
+holds paper
+says fills in the worksheet of the visit | rellena la ficha de la visita | omple la fitxa de la visita
+doing trip_eats
+in trip
+if sit.coach<1 & sit.guided<1
+want 24
+lasts 6-14
+rest 120
+pose sit
+holds food
+says eats sitting on the ground with the rest | come en el suelo con los demás | menja a terra amb els altres
+doing trip_free
+in trip
+if sit.coach<1 & sit.guided<1
+want 20
+lasts 4-12
+pose walk
+says makes the most of the free time | aprovecha el rato libre | aprofita l'estona lliure
+doing trip_counts
+in trip
+by adult
+want 21
+lasts 2-4
+rest 30
+pose stand
+holds list
+says counts them again | los vuelve a contar | els torna a comptar
+doing trip_minds
+in trip
+by adult
+want 24
+lasts 6-15
+pose walk
+says walks last, so that nobody is left behind | va detrás para que nadie se quede atrás | va al final perquè ningú no es quedi enrere
+doing night_talks
+in night
+want 25
+lasts 6-18
+with friend
+both
+pose sit
+says whispers with {you}, with the light off | habla bajito con {you}, con la luz apagada | parla fluixet amb {you}, amb el llum apagat
+doing night_games
+in night
+want 15
+rest 25
+lasts 8-20
+joins 2
+pose sit
+holds cards
+says plays cards on a bunk | juega a cartas en una litera | juga a cartes en una llitera
+doing night_listens
+in night
+want 14+0.1*(me.shyness-50)
+lasts 5-12
+pose lie
+says listens to the others from the bunk | escucha a los demás desde la litera | escolta els altres des de la llitera
+doing night_reads
+in night
+want 12+7*me.likes_reading
+lasts 8-20
+rest 15
+pose lie
+holds book
+says reads by torchlight | lee con una linterna | llegeix amb una llanterna
+doing night_unpacks
+in night
+want 13+0.08*(me.tidiness-50)
+lasts 3-7
+rest 200
+pose stand
+says looks for {me:his|her} pyjamas at the bottom of the bag | busca el pijama en el fondo de la bolsa | busca el pijama al fons de la bossa
+doing night_calls
+in night
+want 13+0.1*(me.support-50)
+lasts 4-9
+rest 200
+pose sit
+holds phone
+says calls home | llama a casa | truca a casa
+doing night_round
+in night
+by adult
+want 28
+lasts 6-15
+pose walk
+says goes round the rooms, asking for quiet | pasa por las habitaciones pidiendo silencio | passa per les habitacions demanant silenci
+
+
+
+doing marks_papers
+in staffroom
+by teacher
+want 21+0.12*(me.workload-50)
+lasts 8-22
+at around
+pose sit
+holds papers
+says marks exams | corrige exámenes | corregeix exàmens
+doing prepares_lesson
+in staffroom support
+by teacher
+want 19+0.1*(me.demand-50)
+lasts 8-20
+pose sit
+holds computer
+says prepares a lesson | prepara una clase | prepara una classe
+doing photocopies
+in staffroom
+by adult
+want 12
+lasts 3-7
+rest 60
+at door
+pose stand
+holds papers
+says makes photocopies | hace fotocopias | fa fotocòpies
+doing coffee_staff
+in staffroom
+by adult
+want 16-0.12*(me.energy-60)
+lasts 4-9
+rest 80
+at around
+pose stand
+holds cup
+says has a coffee | se toma un café | es pren un cafè
+doing talks_colleague
+in staffroom
+by adult
+want 16+0.1*(me.sociability-50)
+lasts 3-9
+at beside
+with near
+both
+pose stand
+says talks with {you} about the groups | comenta con {you} cómo van los grupos | comenta amb {you} com van els grups
+doing enters_marks
+in staffroom desk
+by teacher
+want 13
+lasts 6-14
+rest 60
+pose sit
+holds computer
+says enters marks and absences in the computer | introduce notas y faltas en el ordenador | entra notes i faltes a l'ordinador
+doing calls_home
+in staffroom families
+by teacher social
+want 12+0.1*(me.warmth-50)
+lasts 4-10
+rest 60
+at window
+pose stand
+holds phone
+says calls a family | llama a una familia | truca a una família
+doing breathes_staff
+in staffroom
+by teacher
+if me.stress>42
+want 13+0.25*(me.stress-42)
+lasts 3-7
+at window
+pose sit
+says sits a moment without doing anything | se sienta un momento sin hacer nada | seu un moment sense fer res
+doing on_call
+in staffroom
+by teacher
+want 9
+lasts 5-12
+at door
+pose sit
+says waits in case a class has nobody | espera por si algún grupo se queda sin nadie | espera per si algun grup es queda sense ningú
+doing staff_lunch
+in staffroom
+by adult
+if day.hour>14
+want 38
+lasts 12-22
+rest 200
+pose sit
+holds food
+says has lunch from a box | come de la fiambrera | dina de la carmanyola
+doing watches_corridor
+in corridor
+by adult
+want 28
+lasts 5-12
+at around
+pose walk
+says goes along the corridor | recorre el pasillo | recorre el passadís
+doing checks_toilets
+in corridor
+by adult
+want 21
+lasts 1-3
+rest 15
+at door
+pose stand
+says sees who is in the toilets | mira quién hay en los lavabos | mira qui hi ha als lavabos
+doing corridor_corrects
+in corridor
+by teacher
+want 18+0.1*(me.workload-50)
+lasts 6-14
+at window
+pose sit
+holds papers
+says corrects at the table in the corridor | corrige en la mesa del pasillo | corregeix a la taula del passadís
+doing yard_watches
+in yard
+by adult
+want 28
+lasts 5-12
+at around
+pose walk
+says watches the yard | vigila el patio | vigila el pati
+doing yard_talks
+in yard
+by adult
+want 17
+lasts 3-7
+at beside
+with near
+both
+pose stand
+says watches the yard with {you} | vigila el patio con {you} | vigila el pati amb {you}
+doing support_lesson
+in support
+by adult
+want 31
+lasts 10-25
+pose sit
+says goes over the basics with a few pupils | repasa lo básico con unos pocos alumnos | repassa el més bàsic amb uns quants alumnes
+doing support_one
+in support
+by adult
+if sit.size>1
+want 29+0.08*(me.patience-50)
+lasts 3-7
+rest 6
+at beside
+with pupil
+says does an exercise with {you}, step by step | hace un ejercicio con {you}, paso a paso | fa un exercici amb {you}, pas a pas
+doing support_waits
+in support
+by adult
+if sit.size>1
+want 27+0.08*(me.listening-50)
+lasts 2-5
+rest 8
+says asks, and waits as long as it takes for somebody to answer | pregunta, y espera lo que haga falta a que alguien conteste | pregunta, i espera el que calgui que algú contesti
+doing waits_family
+in families
+by adult
+want 10
+lasts 3-8
+pose sit
+holds paper
+says goes over what {me:he|she} wants to tell a family | repasa lo que quiere decirle a una familia | repassa el que vol dir a una família
+doing receives_family
+in families
+by adult
+want 28
+lasts 12-25
+rest 30
+pose sit
+says receives a family | atiende a una familia | atén una família
+doing writes_notes
+in families meeting
+by adult
+want 14+0.08*(me.tidiness-50)
+lasts 4-10
+rest 20
+pose sit
+holds pen
+says writes down what has been agreed | anota lo acordado | anota el que s'ha acordat
+doing at_meeting
+in meeting
+by adult
+want 28
+lasts 6-15
+pose sit
+says is in a meeting | está en una reunión | és en una reunió
+doing meeting_speaks
+in meeting
+by adult
+want 21+0.1*(me.leadership-50)+0.1*(me.frankness-50)
+lasts 2-6
+rest 10
+pose sit
+says speaks in the meeting | habla en la reunión | parla a la reunió
+doing meeting_drifts
+in meeting
+by adult
+want 15-0.12*(me.motivation-50)+0.08*(me.workload-50)
+lasts 3-8
+pose sit
+holds papers
+says corrects under the table during the meeting | corrige por debajo de la mesa durante la reunión | corregeix per sota la taula durant la reunió
+
+doing desk_doors
+in desk
+by concierge
+want 24
+lasts 3-9
+at door
+pose stand
+says opens the door to those who come late | abre a quienes llegan tarde | obre als qui arriben tard
+doing desk_keys
+in desk
+by concierge
+want 19
+lasts 3-7
+rest 30
+pose stand
+holds keys
+says looks for a key | busca una llave | busca una clau
+doing desk_copies
+in desk
+by concierge
+want 20
+lasts 5-12
+pose stand
+holds papers
+says makes the photocopies that have been ordered | hace las fotocopias que le han encargado | fa les fotocòpies que li han encarregat
+doing desk_phone
+in desk
+by concierge office
+want 20
+lasts 2-6
+pose sit
+holds phone
+says answers the telephone | atiende el teléfono | atén el telèfon
+doing desk_mends
+in desk
+by concierge
+want 13
+lasts 8-18
+rest 90
+pose stand
+holds tool
+says mends a blind | arregla una persiana | arregla una persiana
+doing desk_papers
+in desk
+by office secretary
+want 25
+lasts 8-20
+pose sit
+holds papers
+says puts enrolment papers in order | ordena papeles de matrícula | endreça papers de matrícula
+doing desk_counter
+in desk
+by office
+want 21
+lasts 3-8
+at door
+pose stand
+says sees to somebody at the counter | atiende a alguien en la ventanilla | atén algú a la finestreta
+doing desk_bills
+in desk
+by secretary
+want 24
+lasts 8-20
+pose sit
+holds papers
+says goes through the bills | revisa las facturas | revisa les factures
+doing desk_timetable
+in desk
+by head
+want 24
+lasts 6-15
+pose sit
+holds computer
+says fits in who covers which class | cuadra quién cubre cada clase | quadra qui cobreix cada classe
+doing desk_reports
+in desk
+by head integration educator
+want 20
+lasts 5-12
+pose sit
+holds papers
+says reads the reports of incidents | lee los partes de incidencias | llegeix els informes d'incidències
+doing desk_ministry
+in desk
+by director
+want 23
+lasts 8-20
+pose sit
+holds computer
+says answers the education department | contesta al departamento de educación | respon al departament d'educació
+doing desk_calls
+in desk
+by director head coordinator social
+want 18
+lasts 4-10
+pose sit
+holds phone
+says is on the telephone with {me:his|her} door closed | habla por teléfono con la puerta cerrada | parla per telèfon amb la porta tancada
+doing desk_plans
+in desk
+by coordinator guidance
+want 23
+lasts 8-18
+pose sit
+holds computer
+says works on a support plan | trabaja en un plan individual | treballa en un pla individual
+doing desk_file
+in desk
+by social
+want 23
+lasts 6-15
+pose sit
+holds papers
+says goes over a pupil's file | repasa el expediente de un alumno | repassa l'expedient d'un alumne
+doing desk_services
+in desk
+by integration educator
+want 18
+lasts 5-12
+rest 40
+pose sit
+holds phone
+says talks with social services | habla con servicios sociales | parla amb serveis socials
+doing desk_test
+in desk
+by psychologist guidance
+want 17
+lasts 10-22
+rest 60
+pose sit
+holds papers
+says prepares an assessment | prepara una evaluación | prepara una avaluació
+doing desk_cards
+in desk
+by welcome
+want 27
+lasts 8-18
+pose sit
+holds paper
+says prepares picture cards for the reception class | prepara tarjetas con dibujos para el aula de acogida | prepara targetes amb dibuixos per a l'aula d'acollida
+doing desk_nurse
+in desk
+by nurse
+want 27
+lasts 8-18
+pose sit
+says gets the day's visits ready | prepara las visitas del día | prepara les visites del dia
+doing desk_round
+in desk
+by head director integration educator
+want 12
+lasts 4-9
+rest 40
+at door
+pose walk
+says goes out to see how things are | sale a ver cómo está todo | surt a veure com està tot
+doing cleans_floor
+in desk
+by cleaner
+want 26
+lasts 8-20
+at around
+pose walk
+holds broom
+says mops the floor | friega el suelo | frega el terra
+doing cleans_windows
+in desk
+by cleaner
+want 17
+lasts 8-18
+at window
+pose stand
+holds cloth
+says cleans the windows | limpia los cristales | neteja els vidres
+doing cleans_bins
+in desk
+by cleaner
+want 18
+lasts 4-9
+at around
+pose walk
+holds bag
+says empties the bins | vacía las papeleras | buida les papereres
+
+
+doing walks_to_school
+in journey
+by pupil adult
+if me.on_foot
+want 27
+lasts 60-60
+pose walk
+says is on the way, on foot | va de camino, a pie | va de camí, a peu
+doing rides_bus
+in journey
+by pupil adult
+if me.by_bus
+want 27
+lasts 60-60
+pose sit
+says is on the bus | va en el autobús | va amb l'autobús
+doing rides_train
+in journey
+by pupil adult
+if me.by_train
+want 27
+lasts 60-60
+pose sit
+says is on the train | va en el tren | va amb el tren
+doing by_car
+in journey
+by pupil adult
+if me.by_car
+want 27
+lasts 60-60
+pose sit
+says is on the way by car | va de camino en coche | va de camí amb cotxe
+doing by_bike
+in journey
+by pupil adult
+if me.likes_bikes & me.on_foot
+want 30
+lasts 60-60
+pose sit
+says is on the way by bicycle | va de camino en bicicleta | va de camí amb bicicleta
+doing waits_at_school
+in waits
+want 20
+lasts 2-5
+pose stand
+says waits to be told where to go | espera a que le digan adónde ir | espera que li diguin on ha d'anar
+
+
+
+doing sleeps
+in sleep
+by pupil adult family
+want 40
+lasts 900-900
+pose lie
+says is asleep | duerme | dorm
+doing gets_dressed
+in morning
+by pupil adult family
+want 24
+lasts 5-12
+rest 300
+pose stand
+says gets washed and dressed | se lava y se viste | es renta i es vesteix
+doing has_breakfast
+in morning
+by pupil adult family
+want 22+0.1*(me.eating-50)
+lasts 5-12
+rest 300
+pose sit
+holds food
+says has breakfast | desayuna | esmorza
+doing packs_bag
+in morning
+want 15+0.12*(me.tidiness-50)+8*me.checks_bag
+lasts 2-5
+rest 300
+pose stand
+says packs {me:his|her} bag | prepara la mochila | prepara la motxilla
+doing stays_in_bed
+in morning
+want 14-0.14*(me.sleep-50)
+rest 200
+before gets_dressed
+lasts 5-12
+pose lie
+says asks for five more minutes | pide cinco minutos más | demana cinc minuts més
+doing helps_small
+in morning afternoon
+if me.younger>0
+want 8+0.2*(me.duties-40)
+lasts 8-20
+rest 100
+pose stand
+says sees to {me:his|her} younger brothers and sisters | se ocupa de sus hermanos pequeños | s'ocupa dels germans petits
+doing morning_quiet
+in morning
+by adult family
+want 14
+lasts 5-12
+pose sit
+holds cup
+says drinks a coffee before everyone gets up | se toma un café antes de que se levanten todos | es pren un cafè abans que es llevin tots
+doing lunch_home
+in afternoon
+by pupil
+if day.hour<17
+before eats_lunch
+want 32
+lasts 20-35
+rest 400
+pose sit
+holds food
+says has lunch at home | come en casa | dina a casa
+doing homework_home
+in afternoon evening
+want 14+0.24*(me.homework-50)+0.08*(me.support-50)-0.06*(50-me.quiet)
+lasts 20-55
+rest 40
+pose sit
+holds pen
+says does homework | hace los deberes | fa els deures
+doing studies_home
+in afternoon evening dayoff
+want 7+0.16*(me.homework-50)+7*me.aim_marks+6*me.aim_university
+lasts 25-60
+rest 60
+pose sit
+holds book
+says studies in {me:his|her} room | estudia en su cuarto | estudia a la seva habitació
+doing housework
+in afternoon dayoff evening
+want 8+0.24*(me.duties-40)
+lasts 15-40
+rest 90
+pose stand
+says does {me:his|her} share of the housework | hace su parte de las tareas de casa | fa la seva part de les feines de casa
+doing screens_home
+in afternoon evening dayoff absent
+want 17+0.2*(me.screens-50)
+lasts 20-70
+pose sit
+holds phone
+says goes from one video to another | pasa de un vídeo a otro | passa d'un vídeo a un altre
+doing games_home
+in afternoon evening dayoff
+if me.likes_games
+want 25
+lasts 30-80
+pose sit
+says plays online | juega en línea | juga en línia
+doing messages_home
+in afternoon evening dayoff
+want 13+0.12*(me.sociability-50)
+lasts 10-30
+rest 40
+pose sit
+holds phone
+says writes in the group chat | escribe en el chat del grupo | escriu al xat del grup
+doing series_home
+in evening dayoff
+want 14+10*me.likes_series
+lasts 25-60
+rest 60
+pose sit
+says watches a series | ve una serie | mira una sèrie
+doing training
+in afternoon
+if me.likes_football | me.likes_basketball | me.likes_handball | me.likes_volley | me.likes_swimming | me.likes_martial | me.likes_gymnastics | me.likes_running
+want 15+0.12*(me.exercise-50)+0.05*(me.means-50)
+lasts 60-90
+rest 1300
+pose run
+says is at training | está entrenando | és a l'entrenament
+doing dance_class
+in afternoon
+if me.likes_dance | me.likes_theatre
+want 15+0.05*(me.means-50)
+lasts 60-90
+rest 1300
+pose stand
+says is at a class outside school | está en una actividad fuera del instituto | és en una activitat fora de l'institut
+doing practises_music
+in afternoon dayoff evening
+if me.likes_instrument | me.likes_singing
+want 17
+lasts 20-45
+rest 200
+pose sit
+holds instrument
+says practises | ensaya | assaja
+doing draws_home
+in afternoon evening dayoff
+if me.likes_drawing | me.likes_crafts | me.likes_models
+want 17
+lasts 25-60
+rest 100
+pose sit
+holds pen
+says is making something with {me:his|her} hands | hace algo con las manos | fa alguna cosa amb les mans
+doing reads_home
+in evening dayoff afternoon
+by pupil adult
+want 8+12*me.likes_reading
+lasts 20-60
+rest 60
+pose sit
+holds book
+says reads | lee | llegeix
+doing cooks_home
+in evening dayoff
+if me.likes_cooking | me.likes_baking | me.duties>60
+want 15
+lasts 25-45
+rest 200
+pose stand
+says cooks | cocina | cuina
+doing meets_friends
+in afternoon dayoff
+if day.rain<1
+want 14+0.14*(me.sociability-50)+0.1*(me.friends-2)
+lasts 45-110
+rest 200
+pose stand
+says is out in the street with friends | está en la calle con amigos | és al carrer amb amics
+doing goes_out_square
+in afternoon dayoff
+if day.rain<1 & area.square>0 & me.lives_near & day.hour>10
+want 14+0.14*(me.sociability-50)+0.1*(me.friends-2)
+lasts 40-100
+rest 300
+pose stand
+says is out in the square with friends | está en la plaza con amigos | és a la plaça amb amics
+doing goes_out_park
+in afternoon dayoff
+if day.rain<1 & area.park>0 & me.lives_near & day.hour>10
+want 13+0.14*(me.sociability-50)+0.1*(me.friends-2)
+lasts 40-100
+rest 300
+pose sit
+says is in the park with friends | está en el parque con amigos | és al parc amb amics
+doing goes_out_courts
+in afternoon dayoff
+if day.rain<1 & area.court>0 & me.lives_near & day.hour>10
+want 10+9*me.likes_football+9*me.likes_basketball+0.1*(me.exercise-50)
+lasts 40-100
+rest 300
+pose run
+says plays on the courts of the neighbourhood | juega en las pistas del barrio | juga a les pistes del barri
+doing goes_out_youth
+in afternoon dayoff
+if area.youth>0 & me.lives_near & day.hour>10
+want 11+0.12*(me.sociability-50)+0.06*(50-me.quiet)
+lasts 40-100
+rest 300
+pose sit
+says is at the youth centre | está en el centro juvenil | és al casal de joves
+doing public_library
+in afternoon dayoff
+if area.library>0 & me.lives_near & day.hour>10
+want 6+0.2*(me.homework-50)+0.2*(50-me.quiet)
+lasts 40-100
+rest 300
+pose sit
+says studies in the public library | estudia en la biblioteca pública | estudia a la biblioteca pública
+doing goes_out_sea
+in afternoon dayoff
+if day.rain<1 & area.sea>0 & me.lives_near & day.hour>10
+want 10
+lasts 40-100
+rest 300
+pose walk
+says walks along by the sea | pasea junto al mar | passeja vora el mar
+doing goes_out_river
+in afternoon dayoff
+if day.rain<1 & area.river>0 & me.lives_near & day.hour>10
+want 8
+lasts 40-100
+rest 300
+pose walk
+says walks along by the river | pasea junto al río | passeja vora el riu
+doing goes_out_fields
+in afternoon dayoff
+if day.rain<1 & area.fields>0 & me.lives_near & day.hour>10
+want 8+8*me.likes_bikes
+lasts 40-100
+rest 300
+pose walk
+says is out in the fields | anda por los campos | és pels camps
+doing goes_out_plot
+in afternoon dayoff
+if day.rain<1 & area.empty>0 & me.lives_near & day.hour>10
+want 8+0.06*(me.curiosity-50)
+lasts 40-100
+rest 300
+pose stand
+says is in the empty plot, with those of the street | está en el solar, con los de la calle | és al solar, amb els del carrer
+doing goes_out_terrace
+in afternoon dayoff
+by family
+if area.bar>0 & day.rain<1 & me.lives_near & day.hour>9
+want 11+0.1*(me.sociability-50)
+lasts 25-70
+rest 400
+pose sit
+says has a coffee on the terrace of a bar | toma un café en la terraza de un bar | pren un cafè a la terrassa d'un bar
+doing goes_out_marketing
+in afternoon dayoff
+by family
+if area.market>0 & day.hour>9 & day.hour<14 & me.lives_near & day.hour>9
+want 15
+lasts 25-70
+rest 400
+pose walk
+says does the shopping at the market | compra en el mercado | compra al mercat
+doing goes_out_bench
+in afternoon dayoff
+by family
+if area.square>0 & day.rain<1 & me.lives_near & day.hour>9
+want 10+0.1*(me.sociability-50)
+lasts 25-70
+rest 400
+pose sit
+says sits in the square, talking with the neighbours | se sienta en la plaza, a hablar con los vecinos | seu a la plaça, parlant amb els veïns
+doing goes_out_garden
+in afternoon dayoff
+by family
+if area.allotments>0 & day.rain<1 & me.lives_near & day.hour>9
+want 9
+lasts 25-70
+rest 400
+pose stand
+says waters the allotment | riega el huerto | rega l'hort
+doing dinner
+in evening
+by pupil adult family
+if day.hour>20 & day.hour<22.5
+want 34
+lasts 20-35
+rest 600
+pose sit
+holds food
+says has supper | cena | sopa
+doing talks_home
+in evening
+want 13+0.14*(me.support-50)
+lasts 10-25
+rest 100
+pose sit
+says tells them at home how the day went | cuenta en casa cómo ha ido el día | explica a casa com ha anat el dia
+doing walks_dog
+in afternoon evening dayoff
+by pupil adult family
+if me.likes_animals
+want 17
+lasts 15-35
+rest 300
+pose walk
+says takes the dog out | saca al perro | treu el gos a passejar
+doing rests_home
+in afternoon dayoff absent
+by pupil adult family
+want 12-0.12*(me.energy-60)
+lasts 15-45
+rest 100
+pose lie
+says rests on the sofa | descansa en el sofá | descansa al sofà
+doing family_outing
+in dayoff
+by pupil adult family
+if day.hour>10 & day.hour<20
+want 17
+lasts 60-150
+rest 400
+pose walk
+says is out with {me:his|her} family | está fuera con su familia | és fora amb la família
+doing meal_dayoff
+in dayoff
+by pupil adult family
+if day.hour>13.5 & day.hour<16
+want 34
+lasts 30-70
+rest 600
+pose sit
+holds food
+says has lunch with the family | come en familia | dina en família
+doing absent_bed
+in absent
+want 20
+lasts 40-120
+pose lie
+says stays in bed | se queda en la cama | es queda al llit
+doing absent_home
+in absent
+by pupil adult
+want 18
+lasts 30-80
+pose sit
+says spends the morning at home | pasa el día en casa | passa el dia a casa
+doing works_family
+in work
+by family
+want 30
+lasts 60-240
+pose stand
+says is at work ({job}) | está trabajando ({job}) | és a la feina ({job})
+doing home_family
+in morning afternoon evening dayoff
+by family adult
+want 15
+lasts 20-60
+pose stand
+says sees to the house | se ocupa de la casa | s'ocupa de la casa
+doing shops_family
+in afternoon dayoff morning
+by family adult
+if day.hour>9
+want 13
+lasts 25-60
+rest 400
+pose walk
+holds bag
+says does the shopping | hace la compra | fa la compra
+doing sits_family
+in evening dayoff afternoon
+by family adult
+want 13
+lasts 20-60
+pose sit
+says sits down for a while | se sienta un rato | seu una estona
+doing marks_home
+in afternoon evening dayoff
+by teacher
+want 14+0.16*(me.workload-50)
+lasts 40-90
+rest 60
+pose sit
+holds papers
+says corrects at home | corrige en casa | corregeix a casa
+doing errands_family
+in afternoon
+by family
+want 12
+lasts 20-50
+rest 300
+pose walk
+says goes to an appointment | va a una cita que tenía | va a una cita que tenia
+doing morning_phone
+in morning
+want 13+0.12*(me.screens-50)
+lasts 3-8
+pose sit
+holds phone
+says looks at the phone while the milk goes cold | mira el móvil mientras se le enfría la leche | mira el mòbil mentre se li refreda la llet
+doing morning_looks
+in morning
+want 13-0.12*(me.tidiness-50)
+lasts 2-6
+rest 300
+pose stand
+says looks for something that was here yesterday | busca algo que ayer estaba aquí | busca una cosa que ahir era aquí
+doing morning_news
+in morning
+by adult family
+want 13
+lasts 8-20
+rest 300
+pose sit
+holds phone
+says reads the news | lee las noticias | llegeix les notícies
+doing series_adult
+in evening
+by adult family
+want 17
+lasts 40-90
+rest 60
+pose sit
+says watches a series | ve una serie | mira una sèrie
+doing cooks_adult
+in afternoon evening dayoff
+by adult family
+if (day.hour>19 & day.hour<21) | (day.hour>12 & day.hour<14)
+want 26
+lasts 25-50
+rest 200
+pose stand
+says cooks | cocina | cuina
+doing phones_adult
+in afternoon evening dayoff
+by adult family
+want 11+0.1*(me.sociability-50)
+lasts 10-30
+rest 200
+pose sit
+holds phone
+says talks on the telephone with somebody of the family | habla por teléfono con alguien de la familia | parla per telèfon amb algú de la família
+doing walks_adult
+in afternoon dayoff
+by adult family
+if day.rain<1
+want 13
+lasts 30-60
+rest 400
+pose walk
+says goes for a walk | sale a caminar | surt a caminar
+doing hobby_adult
+in afternoon evening dayoff
+by adult family
+want 12+0.1*(me.creativity-50)
+lasts 30-90
+rest 400
+pose sit
+says spends a while on what {me:he|she} likes | dedica un rato a lo que le gusta | dedica una estona al que li agrada
+doing cares_adult
+in afternoon dayoff morning
+by adult family
+if day.hour>9
+want 10
+lasts 40-90
+rest 900
+pose stand
+says is with an older relative who needs help | está con un familiar mayor que necesita ayuda | és amb un familiar gran que necessita ajuda
+doing sport_adult
+in afternoon
+by adult
+want 11+0.1*(me.energy-60)
+lasts 45-80
+rest 1300
+pose run
+says does some sport | hace deporte | fa esport
+doing course_adult
+in afternoon
+by teacher social
+want 9+0.08*(me.motivation-50)
+lasts 60-90
+rest 1300
+pose sit
+holds computer
+says follows a training course from home | sigue un curso de formación desde casa | segueix un curs de formació des de casa

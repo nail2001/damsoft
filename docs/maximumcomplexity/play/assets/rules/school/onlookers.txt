@@ -1,0 +1,359 @@
+
+
+act again_name
+tags mock repeated
+w 2.5
+in break change street
+to pupil
+rest 20h
+if rel.bullies>0
+want 25+0.15*(50-me.empathy) : wants_liked
+do you.mood-9 you.stress+10 you.belonging-7 back.trust-6 back.tension+5
+en {me} calls {you} by the name {me:he|she} has made up for {you:him|her}. There are days when others use it too.
+es {me} llama a {you} por el mote que le ha puesto. Hay días en que otros también lo usan.
+ca {me} crida {you} pel malnom que li ha posat. Hi ha dies que uns altres també el fan servir.
+way
+en {me} doesn't say anything to {you}. {me:He|She} only holds {me:his|her} nose when {you} goes past.
+es {me} no le dice nada a {you}. Solo se tapa la nariz cuando pasa.
+ca {me} no diu res a {you}. Només es tapa el nas quan passa.
+act again_things
+tags humiliation repeated trouble
+w 3
+in break change
+to pupil
+rest 3d
+if rel.bullies>0&!sit.adult
+want 25+0.15*(50-me.selfcontrol) : wants_liked
+do you.mood-11 you.stress+13 you.belonging-7 back.trust-8 back.tension+7
+en {me} empties {you}'s bag on the floor and says it was an accident. It is the third accident.
+es {me} vacía la mochila de {you} en el suelo y dice que ha sido sin querer. Es la tercera vez sin querer.
+ca {me} buida la motxilla de {you} a terra i diu que ha estat sense voler. És la tercera vegada sense voler.
+way
+en {you}'s jacket has turned up in the bin. {me} asks aloud whose it is.
+es La chaqueta de {you} ha aparecido en la papelera. {me} pregunta en voz alta de quién es.
+ca La jaqueta de {you} ha aparegut a la paperera. {me} pregunta en veu alta de qui és.
+act again_room
+tags left_out repeated
+w 2.5
+in break lunch change
+to pupil
+rest 3d
+if rel.bullies>0
+want 24+0.15*(50-me.empathy) : wants_liked
+do you.mood-8 you.stress+8 you.belonging-10 back.trust-5
+en Wherever {you} sits down, {me} gets up, and waits for the rest to get up too.
+es Donde se sienta {you}, {me} se levanta, y espera a que se levanten los demás.
+ca On seu {you}, {me} s'aixeca, i espera que s'aixequin els altres.
+act again_night
+tags online repeated
+w 3
+in home
+to pupil
+rest 6d
+if rel.bullies>0
+want 17+0.15*(me.phone-50) : wants_liked
+do you.mood-10 you.stress+12 you.belonging-6 back.trust-8 back.tension+5
+en Late in the evening {me} is still writing to {you}. {you} doesn't answer, and doesn't dare to block {me:him|her} either.
+es Por la noche {me} sigue escribiéndole a {you}. {you} no contesta, y tampoco se atreve a bloquearle.
+ca A la nit {me} continua escrivint a {you}. {you} no contesta, i tampoc no gosa bloquejar-{me:lo|la}.
+act by_joins
+tags sides joined_in
+w 3
+seeing actor mock insult shove humiliation left_out
+to pupil
+rest 2d
+if part.assistant
+want 35 : wants_liked
+do x.mood-6 x.stress+8 x.belonging-5 rel.closeness+3 mx.closeness-4
+hook cheered
+en {me} blocks {x}'s way so that {you} can finish.
+es {me} le corta el paso a {x} para que {you} pueda acabar.
+ca {me} talla el pas a {x} perquè {you} pugui acabar.
+way
+en {me} takes {x}'s bag and passes it to {you}.
+es {me} le coge la mochila a {x} y se la pasa a {you}.
+ca {me} agafa la motxilla de {x} i la passa a {you}.
+act by_laughs
+tags cheers
+w 2
+seeing actor mock insult shove humiliation left_out
+to pupil
+rest 1d
+if part.reinforcer
+want 36 : wants_liked
+do x.mood-4 x.belonging-4 me.belonging+0.5
+hook cheered
+en {you} looks round to see who is laughing. {me} is.
+es {you} mira quién se ríe. {me} se está riendo.
+ca {you} mira qui riu. {me} riu.
+way
+en {me} doesn't touch {x}. {me:He|She} only laughs, loud enough for {you}.
+es {me} no toca a {x}. Solo se ríe, lo bastante alto para {you}.
+ca {me} no toca {x}. Només riu, prou fort perquè {you} ho senti.
+act by_looks_away
+w 1.5
+seeing actor mock insult shove humiliation left_out
+to pupil
+rest 3d
+if part.outsider
+want 33 : not_mine
+do x.belonging-1.5
+en {me} looks for something in the bag until {you} has finished with {x}.
+es {me} busca algo en la mochila hasta que {you} ha acabado con {x}.
+ca {me} busca alguna cosa a la motxilla fins que {you} ha acabat amb {x}.
+way
+en {me} has seen what {you} was doing to {x}, and changes table.
+es {me} ha visto lo que {you} le hacía a {x}, y se cambia de mesa.
+ca {me} ha vist el que {you} feia a {x}, i canvia de taula.
+act by_wishes
+tags distress_seen
+w 2
+seeing actor mock insult shove humiliation left_out
+to pupil
+rest 2d
+if part.wishes
+want 35 : not_dare
+do me.stress+7 me.mood-4
+flag me saw_harm 5d
+en {me} opens {me:his|her} mouth to say something to {you}, and closes it. {x} has seen it.
+es {me} abre la boca para decirle algo a {you}, y la cierra. {x} lo ha visto.
+ca {me} obre la boca per dir alguna cosa a {you}, i la tanca. {x} ho ha vist.
+way
+en {me} counts to three to stand up and tell {you} to stop. At three, {me:he|she} is still sitting.
+es {me} cuenta hasta tres para levantarse y decirle a {you} que pare. A las tres sigue en la silla.
+ca {me} compta fins a tres per aixecar-se i dir a {you} que pari. A les tres encara és a la cadira.
+act by_stands
+tags standup kindness
+w 4
+seeing actor mock insult shove humiliation left_out
+to pupil
+rest 1d
+if part.defender&me.confidence>40
+want 33+0.1*(me.confidence-50) : kind
+do x.mood+8 x.belonging+9 x.stress-6 back.tension+5 rel.tension+4 me.confidence+0.5 you.belonging-3
+flag me saw_harm 5d
+hook stood
+en "That's enough", says {me} to {you}, and stands next to {x}.
+es «Ya está bien», le dice {me} a {you}, y se pone al lado de {x}.
+ca «Ja n'hi ha prou», diu {me} a {you}, i es posa al costat de {x}.
+way
+en {me} doesn't raise {me:his|her} voice: "Nobody is laughing, {you}".
+es {me} no levanta la voz: «No se ríe nadie, {you}».
+ca {me} no alça la veu: «No riu ningú, {you}».
+act by_takes_away
+tags kindness support_mate
+w 3
+seeing actor mock insult shove humiliation left_out
+to pupil
+rest 1d
+if part.defender
+want 32+0.1*(me.empathy-50) : kind
+do x.mood+7 x.belonging+8 x.stress-8 mx.closeness+4
+flag me saw_harm 5d
+hook stood
+en {me} takes {x} by the arm, says "come on, we're going", and leaves {you} talking to nobody.
+es {me} coge a {x} del brazo, dice «venga, nos vamos», y deja a {you} hablando para nadie.
+ca {me} agafa {x} del braç, diu «vinga, marxem», i deixa {you} parlant per a ningú.
+act by_tells
+talk 30
+tags warned_adults
+w 4
+in break change out
+to adult
+rest 14d
+if me.saw_harm
+want 19+0.25*(me.askhelp-45)+0.2*(rel.trust-45) : worry
+do me.stress-8 back.trust+4 me.askhelp+1 you.workload+2
+hook tells_harm
+en {me} tells {you} what is being done to a classmate, and asks {you:him|her} not to say who told.
+es {me} le cuenta a {you} lo que le están haciendo a alguien de la clase, y le pide que no diga quién se lo ha dicho.
+ca {me} explica a {you} el que estan fent a algú de la classe, i li demana que no digui qui l'hi ha dit.
+act by_beside
+tags kindness invited
+w 3
+in break change
+to pupil
+rest 3d
+if you.bullied&me.saw_harm
+want 26+0.1*(me.empathy-50) : kind
+do you.mood+8 you.belonging+9 you.stress-7 back.trust+6 back.closeness+7 rel.closeness+4
+en {me} sits down next to {you} as if {me:he|she} always sat there.
+es {me} se sienta al lado de {you} como si se sentara ahí siempre.
+ca {me} seu al costat de {you} com si hi segués sempre.
+act by_hides
+tags distress
+w 3
+in break
+rest 6d
+if me.bullied
+want 20+0.2*(me.stress-45) : afraid_of
+do me.belonging-3 me.stress-3
+en {me} spends the break near the door of the staff room. It is the only place where nothing happens.
+es {me} pasa el recreo cerca de la puerta de la sala de profesores. Es el único sitio donde no pasa nada.
+ca {me} passa l'esbarjo a prop de la porta de la sala de professors. És l'únic lloc on no passa res.
+act by_stomach
+tags distress
+w 3
+in home
+rest 12d
+if me.bullied
+want 14+0.2*(me.stress-45) : afraid_of
+do me.mood-3
+mark me attends-2
+en {me} says {me:his|her} stomach hurts. It began a few weeks ago, and it is always the night before.
+es {me} dice que le duele la barriga. Empezó hace unas semanas, y siempre es la noche de antes.
+ca {me} diu que li fa mal la panxa. Va començar fa unes setmanes, i sempre és la nit d'abans.
+
+
+act fi_between
+tags standup broke_up
+w 4
+seeing actor shove confront
+to pupil
+rest 6d
+if me.confidence>55&me.selfcontrol>48
+want 24+0.2*(me.confidence-55)+0.1*(me.empathy-50) : sure
+do sit.tension-20 me.stress+6 me.confidence+0.5
+en {me} gets between {you} and {x} with open hands: "Leave it. Leave it now".
+es {me} se mete entre {you} y {x} con las manos abiertas: «Déjalo. Déjalo ya».
+ca {me} es posa entre {you} i {x} amb les mans obertes: «Deixa-ho. Deixa-ho ja».
+way
+en {me} takes {you} by the sleeve and pulls {you:him|her} away from {x}: "It isn't worth it".
+es {me} coge a {you} de la manga y {you:lo|la} aparta de {x}: «No vale la pena».
+ca {me} agafa {you} per la màniga i {you:el|la} separa de {x}: «No val la pena».
+way
+en {me} stands between {you} and {x} and starts talking about something else, louder and louder, until it works.
+es {me} se planta entre {you} y {x} y se pone a hablar de otra cosa, cada vez más alto, hasta que funciona.
+ca {me} es planta entre {you} i {x} i es posa a parlar d'una altra cosa, cada vegada més alt, fins que funciona.
+act fi_holds
+tags loyal_hold broke_up
+w 3
+seeing actor shove confront
+to pupil
+rest 6d
+if rel.closeness>45
+want 22+0.15*(rel.closeness-45) : loyal
+do sit.tension-14 you.stress-5 back.closeness+2
+en {me} holds {you} back by the rucksack and talks into {you:his|her} ear until {you:he|she} looks away from {x}.
+es {me} sujeta a {you} por la mochila y le habla al oído hasta que aparta la mirada de {x}.
+ca {me} agafa {you} per la motxilla i li parla a cau d'orella fins que aparta la mirada de {x}.
+way
+en {me} says to {you}, very calmly, that {x} isn't worth a week at home.
+es {me} le dice a {you}, con mucha calma, que por {x} no vale la pena una semana en casa.
+ca {me} diu a {you}, amb molta calma, que per {x} no val la pena una setmana a casa.
+way
+en {me} puts an arm between {you} and {x}, and takes the push meant for somebody else.
+es {me} mete el brazo entre {you} y {x}, y se lleva un empujón que no era suyo.
+ca {me} posa el braç entre {you} i {x}, i s'emporta una empenta que no era seva.
+act fi_fetches
+tags warned_adults
+w 3
+seeing actor shove confront
+to pupil
+rest 6d
+if me.empathy>45&!sit.adult
+want 21+0.15*(me.empathy-50)+0.1*(me.askhelp-45) : worry
+do me.stress+4
+hook fetch_adult
+en {me} doesn't stay to look at {you} and {x}: {me:he|she} runs to find whoever is on duty.
+es {me} no se queda a mirar a {you} y {x}: corre a buscar a quien esté de guardia.
+ca {me} no es queda a mirar {you} i {x}: corre a buscar qui estigui de guàrdia.
+act fi_films
+tags trouble filmed
+w 3
+seeing actor shove confront
+to pupil
+rest 9d
+if me.phone>50&me.empathy<52
+want 20+0.25*(me.phone-50)+0.2*(50-me.empathy) : habit
+do you.stress+4 x.stress+6 me.phone+0.3
+en {me} takes out the phone and films {you} and {x} from the second row.
+es {me} saca el móvil y graba a {you} y a {x} desde la segunda fila.
+ca {me} treu el mòbil i grava {you} i {x} des de la segona fila.
+act fi_freezes
+tags distress
+w 2
+seeing actor shove confront
+to pupil
+rest 9d
+if me.sensitivity>55
+want 20+0.25*(me.sensitivity-55) : nervous
+do me.stress+10 me.mood-5
+en {me} can't move. When it is over, {me:his|her} hands are still shaking, and it wasn't even {me:his|her} quarrel.
+es {me} no puede moverse. Cuando acaba, aún le tiemblan las manos, y ni siquiera era su pelea.
+ca {me} no es pot moure. Quan s'acaba, encara li tremolen les mans, i ni tan sols era la seva baralla.
+act fi_leaves
+w 1.5
+seeing actor shove confront
+to pupil
+rest 9d
+if me.selfcontrol>50
+want 19+0.15*(me.selfcontrol-50) : calm
+en {me} walks away from the ring that is forming round {you} and {x}.
+es {me} se aparta del corro que se forma alrededor de {you} y {x}.
+ca {me} s'aparta de la rotllana que es fa al voltant de {you} i {x}.
+
+
+act fa_teacher
+tags stopped
+w 4
+seeing actor shove confront
+by teacher
+to pupil
+rest 1d
+if me.energy>25
+want 34 : job
+do sit.tension-40 you.stress+4 me.stress+8 me.workload+4
+end
+en {me} raises {me:his|her} voice only once. {me:He|She} sends {x} to one side and {you} to the other, and has the rest sit down before asking anything.
+es {me} levanta la voz una sola vez. Manda a {x} a un lado y a {you} al otro, y hace sentar al resto antes de preguntar nada.
+ca {me} alça la veu una sola vegada. Envia {x} a una banda i {you} a l'altra, i fa seure la resta abans de preguntar res.
+act fa_tired
+tags came_late
+w 3
+seeing actor shove confront
+by teacher
+to pupil
+rest 5d
+if me.stress>62|me.energy<30
+want 33+0.1*(me.stress-60) : overload
+do me.stress+12 me.mood-6
+en {me} sees {you} and {x}, and for some seconds doesn't know what to do. By the time {me:he|she} gets there, others have done it.
+es {me} ve a {you} y a {x}, y durante unos segundos no sabe qué hacer. Cuando llega, ya lo han hecho otros.
+ca {me} veu {you} i {x}, i durant uns segons no sap què fer. Quan hi arriba, ja ho han fet uns altres.
+act fa_social
+tags stopped adult_talk
+w 4
+seeing actor shove confront
+by integration educator psychologist guidance
+to pupil
+want 36 : job
+do sit.tension-45 you.stress-8 back.trust+4 me.workload+4
+end
+en {me} doesn't ask who began. {me:He|She} walks round the yard with {you} until {you:his|her} breathing slows down, and somebody else does the same with {x}.
+es {me} no pregunta quién ha empezado. Da la vuelta al patio con {you} hasta que respira más despacio, y otra persona hace lo mismo con {x}.
+ca {me} no pregunta qui ha començat. Fa la volta al pati amb {you} fins que respira més a poc a poc, i algú altre fa el mateix amb {x}.
+act fa_head
+tags stopped
+w 4
+seeing actor shove confront
+by head director
+to pupil
+want 36 : job
+do sit.tension-50 you.stress+8 me.workload+4
+end
+en {me} takes {you} and {x} to the office, one after the other, and writes down two versions that have only the place in common.
+es {me} se lleva al despacho a {you} y a {x}, por separado, y apunta dos versiones que solo coinciden en el lugar.
+ca {me} s'emporta al despatx {you} i {x}, per separat, i apunta dues versions que només coincideixen en el lloc.
+act fa_others
+tags stopped
+w 3
+seeing actor shove confront
+by concierge monitor cleaner office
+to pupil
+want 35 : job
+do sit.tension-35 you.stress+2 me.stress+5
+end
+en {me} isn't a teacher, but knows them both by name. "{you}. {x}. Enough." And it is enough.
+es {me} no da clase, pero sabe cómo se llaman. «{you}. {x}. Basta.» Y basta.
+ca {me} no fa classe, però sap com es diuen. «{you}. {x}. Prou.» I n'hi ha prou.

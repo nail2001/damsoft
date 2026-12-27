@@ -1,0 +1,454 @@
+
+act whisper
+talk 45
+in lesson
+to near
+rest 25m
+want 6+0.18*me.sociability+0.12*rel.closeness-0.15*me.attention : sociable
+want 0.25*rel.closeness-5 : friendship
+do rel.known+2 back.known+2 rel.closeness+1 back.closeness+1 me.attention-6 you.attention-5 sit.noise+4
+en {me} whispers something to {you}.
+es {me} le susurra algo a {you}.
+ca {me} xiuxiueja alguna cosa a {you}.
+act joke_aloud
+talk 62
+tags laugh
+in lesson change
+rest 90m
+want 0.25*(100-me.selfcontrol)-4 : impulse
+want 0.2*me.approval+12*me.aim_noticed-4 : wants_liked
+want 0.15*(60-me.attention) : bored
+do all.mood+2 sit.noise+9 me.belonging+2 me.attention-5
+en {me} says something funny out loud and half the class laughs.
+es {me} suelta algo gracioso en voz alta y media clase se ríe.
+ca {me} deixa anar una cosa graciosa en veu alta i mitja classe riu.
+act stares
+w 0.5
+in lesson
+want 0.4*(55-me.energy)+8 : tired
+want 0.35*(50-me.attention) : bored
+want 0.25*(40-me.language)+2 : lost_words
+want 0.4*self.worry : worry
+do me.attention-6 me.energy+1
+en {me} stares out of the window.
+es {me} mira por la ventana, con la cabeza en otra parte.
+ca {me} mira per la finestra, amb el cap en un altre lloc.
+act asleep
+tags trouble
+w 2
+in lesson
+rest 1d
+if me.energy<28
+want 14+(28-me.energy) : tired
+want 0.1*me.duties : duties_home
+do me.energy+8 me.attention-20
+en {me} falls asleep with {me:his|her} head on the desk.
+es {me} se queda {me:dormido|dormida} sobre la mesa.
+ca {me} es queda {me:adormit|adormida} damunt la taula.
+act phone_class
+tags trouble
+in lesson
+rest 2h
+if !day.phones_banned|me.phone>58
+want 0.4*(me.phone-35) : habit
+want 0.2*(55-me.attention) : bored
+do me.attention-10 me.phone+0.5
+en {me} looks at the phone under the desk.
+es {me} mira el móvil debajo de la mesa.
+ca {me} mira el mòbil sota la taula.
+act question
+talk 38
+tags question
+w 1.5
+in lesson
+to adult
+rest 60m
+want 0.3*(me.askhelp-30) : habit
+want 0.25*(me.curiosity-40) : curious
+want 0.15*(me.confidence-45) : sure
+want 0.1*you.warmth : hard
+do me.attention+8 me.askhelp+0.6 rel.trust+1 back.closeness+1
+en {me} puts up a hand and asks {you} something.
+es {me} levanta la mano y le pregunta algo a {you}.
+ca {me} aixeca la mà i pregunta alguna cosa a {you}.
+act silent_doubt
+in lesson exam
+rest 2h
+if me.askhelp<45&me.attention>35
+want 0.3*(55-me.confidence)+6 : shy
+want 0.2*(50-me.language) : lost_words
+do me.stress+4 me.attention-4 me.askhelp-0.3
+en {me} hasn't understood it, but says nothing.
+es {me} no lo ha entendido, pero no dice nada.
+ca {me} no ho ha entès, però no diu res.
+act help_neighbour
+tags kindness
+w 1.5
+in lesson groupwork
+to near
+rest 60m
+if you.attention<60|you.confidence<40
+want 0.3*(me.helps-35) : habit
+want 0.2*(me.empathy-35) : kind
+do back.closeness+4 back.trust+4 you.attention+8 you.confidence+0.4 me.helps+0.7 rel.known+3 back.known+3
+en {me} explains the exercise to {you}.
+es {me} le explica el ejercicio a {you}.
+ca {me} explica l'exercici a {you}.
+act borrow_pen
+tags borrowed
+in lesson change
+to near
+rest 1d
+want 8+6*me.loses_things : chance
+do rel.known+3 back.known+3 back.tension+3 rel.closeness+1
+en {me} takes a pen from {you}'s desk without asking.
+es {me} coge un boli de la mesa de {you} sin pedírselo.
+ca {me} agafa un boli de la taula de {you} sense demanar-l'hi.
+act throws_paper
+tags trouble provoke
+w 1.5
+in lesson change
+to pupil
+rest 4h
+want 0.25*(60-me.selfcontrol) : impulse
+want 0.2*(45-me.attention) : bored
+do back.tension+4 sit.noise+8 all.attention-2 me.stress-2
+en {me} throws a ball of paper at {you}.
+es {me} le tira una bola de papel a {you}.
+ca {me} llança una bola de paper a {you}.
+act refuses
+talk 38
+tags trouble refusal
+w 3
+in lesson
+to adult
+rest 1d
+if me.stress>40&me.answerback>22
+want 0.3*(me.answerback-35) : habit
+want 0.35*(me.stress-42) : angry
+want 0.3*(45-me.confidence) : give_up
+want 0.3*rel.tension : grudge
+do me.attention-15 rel.tension+6 back.tension+5 all.attention-4 you.stress+5
+en {me} closes the book and tells {you} that {me:he|she} isn't going to do anything today.
+es {me} cierra el libro y le dice a {you} que hoy no piensa hacer nada.
+ca {me} tanca el llibre i diu a {you} que avui no pensa fer res.
+act works_well
+w 0.5
+in lesson
+rest 60m
+if me.attention>60
+want 0.2*(me.perseverance-30) : try_hard
+want 0.1*(me.curiosity-30) : curious
+do me.attention+4 me.perseverance+0.05
+en {me} finishes the exercise and goes on to the next one.
+es {me} termina el ejercicio y sigue con el siguiente.
+ca {me} acaba l'exercici i continua amb el següent.
+
+act answer_right
+tags right_answer
+w 1.5
+after asked
+want 0.4*(me.attention-35) : try_hard
+want 0.3*(me.confidence-40) : sure
+do me.confidence+1 me.mood+4 back.closeness+1 me.attention+5
+en {me} gets the answer right.
+es {me} acierta la respuesta.
+ca {me} encerta la resposta.
+act answer_wrong
+tags wrong_answer
+w 1.5
+after asked
+want 22+0.15*(60-me.attention) : hard
+do me.stress+4 me.confidence-0.6
+en {me} gets it wrong in front of everyone.
+es {me} se equivoca delante de todos.
+ca {me} s'equivoca davant de tothom.
+act answer_silent
+tags wrong_answer
+w 1.5
+after asked
+want 0.4*(55-me.confidence)+14 : shy
+want 0.3*(45-me.language) : lost_words
+do me.stress+7 me.attention-5 me.confidence-0.5
+en {me} looks down and doesn't answer.
+es {me} baja la mirada y no contesta.
+ca {me} abaixa la mirada i no contesta.
+act answer_back
+talk 45
+tags trouble refusal backchat
+w 3
+after warned asked
+if me.answerback>30|me.stress>70
+want 0.4*(me.answerback-40) : habit
+want 0.25*(me.stress-55) : angry
+want 0.3*rel.tension : grudge
+do rel.tension+7 back.tension+8 all.attention-4 me.answerback+0.8 you.stress+6
+en {me} answers {you} back in front of the class.
+es {me} le contesta mal a {you} delante de la clase.
+ca {me} respon malament a {you} davant de la classe.
+way me.stress>60
+en "What do you know about it?", says {me} to {you}, louder than {me:he|she} meant.
+es «¿Y tú qué sabrás?», le suelta {me} a {you}, más alto de lo que quería.
+ca «I tu què en saps?», etziba {me} a {you}, més fort del que volia.
+way
+en {you} asks {me} to open the book. {me} says that {you:he|she} can open it {you:himself|herself}.
+es {you} le pide a {me} que abra el libro. {me} responde que lo abra {you:él|ella}.
+ca {you} demana a {me} que obri el llibre. {me} respon que l'obri {you:ell|ella}.
+act accepts
+w 0.5
+after warned
+want 26+0.2*(me.selfcontrol-40) : calm
+do me.attention+12 me.stress+2 me.answerback-0.4
+en {me} nods and goes back to work.
+es {me} asiente y vuelve al trabajo.
+ca {me} assenteix i torna a la feina.
+act mock_answer
+talk 45
+tags mock provoke
+w 2
+seeing actor wrong_answer
+to pupil
+want 0.2*(74-me.empathy) : fun
+want 0.2*(50-me.selfcontrol) : impulse
+want 0.3*mine.grudge : grudge
+do you.mood-6 you.stress+6 back.closeness-5 back.tension+9 you.confidence-0.8 all.mood+1 sit.noise+4
+en {me} laughs out loud at {you}, who didn't know the answer.
+es {me} se ríe en voz alta de {you}, que no sabía la respuesta.
+ca {me} riu en veu alta de {you}, que no sabia la resposta.
+way
+en {me} whispers something about {you}, and those around laugh.
+es {me} susurra algo sobre {you}, y se ríen los de alrededor.
+ca {me} xiuxiueja alguna cosa sobre {you}, i riuen els del voltant.
+way
+en {me} claps slowly, looking at {you}.
+es {me} aplaude despacio, mirando a {you}.
+ca {me} aplaudeix a poc a poc, mirant {you}.
+act whispers_answer
+tags kindness
+w 1.5
+seeing actor wrong_answer
+to pupil
+want 0.2*(me.empathy-45) : kind
+want 0.2*rel.closeness-4 : friendship
+do back.closeness+4 back.trust+4 you.stress-4 me.helps+0.5
+en {me} tells {you} under {me:his|her} breath that it doesn't matter.
+es {me} le dice a {you} en voz baja que no pasa nada.
+ca {me} diu a {you} en veu baixa que no passa res.
+
+act exam_works
+w 0
+in exam
+want 40 : try_hard
+do me.stress+1
+act exam_blank
+tags blank
+w 3
+in exam
+rest 2h
+if me.stress>55
+want 0.4*(me.stress-52) : nervous
+want 0.2*(55-me.confidence) : unsure
+do me.stress+10 me.confidence-1 me.attention-15
+en {me} goes blank in the middle of the exam.
+es {me} se queda en blanco en mitad del examen.
+ca {me} es queda en blanc a mig examen.
+way
+en {me} reads the first question four times. The words are there, but they don't mean anything.
+es {me} lee la primera pregunta cuatro veces. Las palabras están, pero no quieren decir nada.
+ca {me} llegeix la primera pregunta quatre vegades. Les paraules hi són, però no volen dir res.
+way
+en {me} writes the date, the name and the group. After that, nothing.
+es {me} escribe la fecha, el nombre y el grupo. Después, nada.
+ca {me} escriu la data, el nom i el grup. Després, res.
+way
+en Yesterday {me} knew it. {me:He|She} could even say on which page it was.
+es Ayer {me} se lo sabía. Podría decir hasta en qué página estaba.
+ca Ahir {me} s'ho sabia. Podria dir fins i tot a quina pàgina era.
+act exam_copies
+tags cheat
+w 3
+in exam
+to near
+rest 2h
+if me.confidence<55|me.attention<45
+want 0.25*(50-me.attention)-2 : hard
+want 14*me.aim_family+6*me.aim_marks : worry
+want 0.2*(50-me.selfcontrol) : impulse
+do me.stress+6
+en {me} copies two answers from {you}.
+es {me} le copia dos respuestas a {you}.
+ca {me} copia dues respostes de {you}.
+way
+en {me} drops a pencil next to {you}, and takes a long time to pick it up.
+es A {me} se le cae el lápiz al lado de {you}, y tarda mucho en recogerlo.
+ca A {me} li cau el llapis al costat de {you}, i triga molt a recollir-lo.
+way
+en {me} drops the rubber on {you}'s side and takes a long time to find it.
+es {me} deja caer la goma del lado de {you} y tarda mucho en encontrarla.
+ca {me} deixa caure la goma del costat de {you} i triga molt a trobar-la.
+way
+en {me} copies from {you} even the mistake.
+es {me} le copia a {you} hasta el error.
+ca {me} copia de {you} fins i tot l'error.
+way
+en {you} moves {you:his|her} arm. {me} doesn't know if it is on purpose, but now everything can be seen.
+es {you} aparta el brazo. {me} no sabe si es aposta, pero ahora se ve todo.
+ca {you} aparta el braç. {me} no sap si és expressament, però ara es veu tot.
+act exam_early
+w 1
+in exam
+rest 2h
+want 0.2*(me.confidence-50) : sure
+want 0.3*(38-me.perseverance) : give_up
+do me.stress-5
+en {me} hands in the exam before anyone else.
+es {me} entrega el examen antes que nadie.
+ca {me} lliura l'examen abans que ningú.
+act glad_mark
+w 1
+after goodmark
+want 34 : sure
+do me.mood+8 me.confidence+0.6
+en {me} folds the exam carefully to take it home.
+es {me} dobla el examen con cuidado para llevárselo a casa.
+ca {me} plega l'examen amb cura per endur-se'l a casa.
+act hides_mark
+tags hidden_mark
+w 2
+after badmark
+want 18+0.2*(55-me.confidence) : unsure
+want 14*me.aim_family+6*me.aim_marks : worry
+do me.stress+6
+thread open worry self 24
+en {me} turns the exam over so that nobody sees the mark.
+es {me} le da la vuelta al examen para que nadie vea la nota.
+ca {me} gira l'examen perquè ningú vegi la nota.
+way
+en {me} folds the exam in four and puts it in a pocket.
+es {me} dobla el examen en cuatro y se lo mete en el bolsillo.
+ca {me} doblega l'examen en quatre i se'l fica a la butxaca.
+way
+en Everyone says their mark aloud. {me} says that it hasn't been given back.
+es Todos dicen su nota en voz alta. {me} dice que no se lo han devuelto.
+ca Tots diuen la nota en veu alta. {me} diu que no l'hi han tornat.
+act shrugs_mark
+w 1
+after badmark
+want 20+0.2*(50-me.perseverance) : give_up
+do me.homework-1
+en {me} looks at the mark and shrugs.
+es {me} mira la nota y se encoge de hombros.
+ca {me} mira la nota i arronsa les espatlles.
+act tries_again
+w 1.5
+after badmark
+want 14+0.3*(me.perseverance-40) : try_hard
+do me.homework+2 me.askhelp+1.5 me.stress+2
+en {me} goes over the mistakes one by one.
+es {me} repasa los fallos uno por uno.
+ca {me} repassa els errors un per un.
+
+act group_leads
+talk 50
+in groupwork
+rest 30m
+want 0.25*(me.confidence-40)+0.15*(me.sociability-40) : sure
+do me.attention+6 all.attention+3 me.confidence+0.2
+en {me} shares out the tasks in the group.
+es {me} reparte las tareas del grupo.
+ca {me} reparteix les tasques del grup.
+act group_idea
+talk 50
+w 1
+in groupwork
+rest 25m
+want 10+0.2*(me.curiosity-40) : curious
+do all.attention+3 all.mood+1 me.belonging+3
+en {me} has an idea and the group goes for it.
+es {me} tiene una idea y el grupo la acepta.
+ca {me} té una idea i el grup l'accepta.
+act group_idle
+tags freeride
+w 1.5
+in groupwork
+rest 60m
+if me.attention<50
+want 0.3*(48-me.attention) : bored
+want 0.2*(45-me.perseverance) : give_up
+do all.stress+3 me.attention-4
+en {me} lets the others do the work.
+es {me} deja que el trabajo lo hagan los demás.
+ca {me} deixa que la feina la facin els altres.
+act group_includes
+tags kindness
+w 2
+in groupwork
+to pupil
+rest 60m
+if you.belonging<45
+want 0.3*(me.empathy-40) : kind
+want 0.3*theirs.exclusion : kind
+do you.belonging+7 back.closeness+6 back.trust+5 rel.known+5 back.known+5 me.helps+0.7
+thread close exclusion theirs
+en {me} asks {you} what {you:he|she} thinks, and the group listens.
+es {me} le pregunta a {you} qué opina, y el grupo escucha.
+ca {me} pregunta a {you} què en pensa, i el grup escolta.
+act group_talk
+talk 50
+in groupwork
+to pupil
+rest 15m
+want 10+0.15*me.sociability : sociable
+do rel.known+4 back.known+4 rel.closeness+2 back.closeness+2 sit.noise+2
+en {me} and {you} end up talking about something else.
+es {me} y {you} acaban hablando de otra cosa.
+ca {me} i {you} acaben parlant d'una altra cosa.
+act group_reproach
+talk 50
+tags reproach provoke
+w 2
+seeing actor freeride
+to pupil
+want 0.25*(me.perseverance-40)+6*me.aim_marks : unfairwork
+do rel.tension+7 back.tension+7 you.stress+3
+en {me} tells {you} that everyone has to do their part.
+es {me} le dice a {you} que aquí trabajan todos o ninguno.
+ca {me} diu a {you} que aquí treballa tothom o ningú.
+
+act compare_marks
+talk 45
+in change
+to pupil
+want 8+10*me.aim_marks+8*me.competitive : curious
+rest 1d
+do rel.known+2 me.stress+1
+en {me} and {you} compare their exercises.
+es {me} y {you} comparan los ejercicios.
+ca {me} i {you} comparen els exercicis.
+act change_chat
+talk 50
+in change
+to pupil
+rest 20m
+want 8+0.15*me.sociability : sociable
+want 0.2*rel.closeness : friendship
+do rel.known+3 back.known+3 rel.closeness+1.5 back.closeness+1.5 me.mood+1 sit.noise+3
+en {me} chats with {you} while the next teacher arrives.
+es {me} charla con {you} mientras llega el siguiente profesor.
+ca {me} xerra amb {you} mentre arriba el professor següent.
+act hides_case
+tags mock provoke
+w 2
+in change
+to pupil
+rest 2d
+want 0.25*(55-me.selfcontrol)+0.1*(50-me.empathy) : fun
+want 0.3*mine.grudge : grudge
+do back.tension+9 you.stress+6 you.mood-5 all.mood+1 sit.noise+6
+en {me} hides {you}'s pencil case.
+es {me} le esconde el estuche a {you}.
+ca {me} amaga l'estoig a {you}.
+way
+en {me} hides {you}'s pencil case {hiding}.
+es {me} esconde el estuche de {you} {hiding}.
+ca {me} amaga l'estoig de {you} {hiding}.

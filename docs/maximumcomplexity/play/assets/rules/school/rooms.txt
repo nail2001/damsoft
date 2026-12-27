@@ -1,0 +1,190 @@
+
+
+room classroom
+watched 70
+noise 8
+size 30
+rules no_phones no_food
+bias chat+1
+en the classroom
+es el aula
+ca l'aula
+room corridor
+watched 45
+noise 22
+size 40
+rules no_running
+bias provoke+2 shove+3 confide-6 rumour+3
+en the corridor
+es el pasillo
+ca el passadís
+room court
+watched 60
+noise 25
+size 120
+bias shove+4 fight+3 laugh+2 confide-5
+en the court
+es la pista
+ca la pista
+room benches
+watched 55
+noise 10
+size 40
+calm 0.6
+bias confide+4 chat+3 rumour+2
+en the benches
+es los bancos
+ca els bancs
+room corner
+watched 12
+noise 4
+size 14
+bias confide+7 fight+4 left_out+2 insult+2
+en the corner where nobody looks
+es el rincón donde nadie mira
+ca el racó on ningú no mira
+room entrance
+watched 50
+noise 18
+size 120
+bias settling+4 sides+2
+en the entrance
+es la entrada
+ca l'entrada
+room staffroom
+watched 100
+noise 10
+size 40
+calm 0.6
+en the staff room
+es la sala de profesores
+ca la sala de professors
+room talkroom
+watched 100
+size 5
+calm 3
+en the small office
+es el despacho pequeño
+ca el despatx petit
+room home
+watched 0
+size 6
+en home
+es casa
+ca casa
+room trip
+watched 60
+noise 12
+size 60
+calm 1.5
+bias chat+3 invited+4 left_out+2
+en the trip
+es la excursión
+ca l'excursió
+room school
+watched 60
+size 500
+en the school
+es el instituto
+ca l'institut
+room gym
+watched 60
+noise 30
+size 60
+bias shove+3 laugh+3 mock+2 question-8
+en the gym
+es el gimnasio
+ca el gimnàs
+room lab
+watched 80
+noise 12
+size 24
+rules goggles no_food
+bias question+4 kindness+2
+en the science lab
+es el laboratorio
+ca el laboratori
+room workshop
+watched 75
+noise 28
+size 24
+rules tools no_food
+bias question+2 kindness+3 chat+2 backchat-2
+en the technology workshop
+es el taller de tecnología
+ca el taller de tecnologia
+room artroom
+watched 70
+noise 14
+size 28
+calm 1.5
+bias chat+4 trouble-2
+en the art room
+es el aula de plástica
+ca l'aula de plàstica
+room musicroom
+watched 75
+noise 30
+size 28
+calm 0.8
+bias laugh+3
+en the music room
+es el aula de música
+ca l'aula de música
+room library
+watched 85
+noise 2
+size 26
+calm 3
+rules silence no_food
+bias chat-10 laugh-10 shout-12 provoke-8 insult-6 kindness+3 confide+2
+en the library
+es la biblioteca
+ca la biblioteca
+room toilets
+watched 8
+noise 8
+size 8
+rules no_phones
+bias rumour+4 confide+5 mock+3 insult+3
+en the toilets
+es los lavabos
+ca els lavabos
+room canteen
+watched 75
+noise 40
+size 90
+rules turns no_running
+bias chat+4 left_out+3 provoke+2 confide-6
+en the canteen
+es el comedor
+ca el menjador
+room reception
+watched 95
+noise 6
+size 14
+calm 2.5
+en the reception classroom
+es el aula de acogida
+ca l'aula d'acollida
+room lodge
+watched 100
+noise 10
+size 6
+calm 1
+en the concierge's lodge
+es la conserjería
+ca la consergeria
+room office
+watched 100
+noise 10
+size 8
+en the school office
+es la secretaría
+ca la secretaria
+room headroom
+watched 100
+size 8
+en the head's office
+es el despacho de dirección
+ca el despatx de direcció

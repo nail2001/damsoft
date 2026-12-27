@@ -1,0 +1,172 @@
+
+act signs_chat
+tags kindness
+w 1.5
+in break street change
+to pupil
+rest 1d
+if rel.words<52
+want 12+0.15*me.sociability : sociable
+want 0.2*(me.curiosity-35) : curious
+do rel.known+6 back.known+6 rel.closeness+3 back.closeness+4 me.language+0.25 me.spanish+0.25 you.language+0.25 you.spanish+0.25 me.belonging+2 you.belonging+2
+en {me} and {you} understand each other with gestures, three words and a drawing.
+es {me} y {you} se entienden con gestos, tres palabras y un dibujo.
+ca {me} i {you} s'entenen amb gestos, tres paraules i un dibuix.
+way
+en {me} and {you} don't have a word in common, and they have been laughing for ten minutes.
+es {me} y {you} no tienen ni una palabra en común, y llevan diez minutos riéndose.
+ca {me} i {you} no tenen ni una paraula en comú, i fa deu minuts que riuen.
+way
+en {me} points, {you} names it. Then the other way round.
+es {me} señala, {you} dice cómo se llama. Después al revés.
+ca {me} assenyala, {you} diu com se'n diu. Després al revés.
+way
+en {me} says something to {you} very slowly. {you} answers something else, also very slowly.
+es {me} le dice algo a {you} muy despacio. {you} contesta otra cosa, también muy despacio.
+ca {me} diu una cosa a {you} molt a poc a poc. {you} contesta una altra cosa, també molt a poc a poc.
+act teaches_word
+tags kindness helped
+w 2
+in break change lunch
+to pupil
+rest 3d
+if you.language<52&me.language>60&!you.taught_word
+want 0.25*(me.empathy-30)+0.2*(me.helps-35) : kind
+want 8*me.translator : translator
+flag you taught_word 5d
+do you.language+0.8 you.spanish+0.8 back.closeness+5 back.trust+5 rel.closeness+3 you.belonging+4 you.confidence+0.4
+en {me} teaches {you} a word a day. Today's is "{word}".
+es {me} le enseña a {you} una palabra al día. La de hoy es «{word}».
+ca {me} ensenya a {you} una paraula al dia. La d'avui és «{word}».
+way
+en {you} asks {me} for the word for "{word}", and says it for the rest of the day.
+es {you} le pregunta a {me} cómo se dice «{word}», y lo repite el resto del día.
+ca {you} pregunta a {me} com es diu «{word}», i ho repeteix la resta del dia.
+act home_tongue
+tags kindness
+w 2.5
+in break street
+to pupil
+rest 20d
+if rel.tongue&me.arrived_late&rel.closeness<60
+want 30 : lonely
+do rel.closeness+12 back.closeness+9 rel.trust+7 rel.known+12 back.known+12 me.belonging+8 me.stress-8
+en {me} hears {you} say a word in the language of home, and turns round at once.
+es {me} oye que {you} dice una palabra en la lengua de casa, y se gira enseguida.
+ca {me} sent que {you} diu una paraula en la llengua de casa, i es gira de seguida.
+way
+en {me} talks to {you} without stopping for the whole break, in the language of home. It had been days.
+es {me} habla con {you} sin parar todo el recreo, en la lengua de casa. Hacía días.
+ca {me} parla amb {you} sense parar tot l'esbarjo, en la llengua de casa. Feia dies.
+way
+en {me} counts under {me:his|her} breath in the language of home, and {you} goes on from where {me:he|she} stops.
+es {me} cuenta por lo bajo en la lengua de casa, y {you} sigue por donde se para.
+ca {me} compta en veu baixa en la llengua de casa, i {you} continua des d'on s'atura.
+way
+en {me} and {you} insult each other with great affection in a language that nobody on duty understands.
+es {me} y {you} se insultan con mucho cariño en una lengua que nadie de guardia entiende.
+ca {me} i {you} s'insulten amb molt d'afecte en una llengua que ningú de guàrdia no entén.
+act nods_along
+w 1.5
+in lesson
+rest 6d
+if me.language<45
+want 22 : lost_words
+do me.stress+4 me.attention-5
+en {me} nods when everyone nods.
+es {me} asiente cuando asiente todo el mundo.
+ca {me} fa que sí quan ho fa tothom.
+way
+en {me} copies the board like somebody drawing a landscape.
+es {me} copia la pizarra como quien dibuja un paisaje.
+ca {me} copia la pissarra com qui dibuixa un paisatge.
+way
+en The teacher speaks fast, and {me} is still on the second word.
+es En clase hablan deprisa, y {me} sigue en la segunda palabra.
+ca A classe parlen de pressa, i {me} encara és a la segona paraula.
+way
+en {me} understands the numbers. For a while, that is enough.
+es {me} entiende los números. Durante un rato, con eso basta.
+ca {me} entén els números. Durant una estona, amb això n'hi ha prou.
+act laughs_late
+w 1.5
+in break lunch change
+rest 8d
+if me.language<50&me.spanish<50
+want 20 : lost_words
+do me.belonging-2 me.stress+3
+en {me} laughs a second after the others, just in case.
+es {me} se ríe un segundo después que los demás, por si acaso.
+ca {me} riu un segon després que els altres, per si de cas.
+way
+en {me} says yes. It takes {me:him|her} a while to realise it wasn't a question.
+es {me} dice que sí. Tarda un rato en darse cuenta de que no era una pregunta.
+ca {me} diu que sí. Triga una estona a adonar-se que no era una pregunta.
+act far_call
+w 2
+in home
+rest 9d
+if me.arrived_late
+want 20 : lonely
+do me.stress-9 me.mood+4 me.energy-4
+en {me} talks for an hour with a friend from before. There it is already the middle of the night.
+es {me} habla una hora con una amistad de antes. Allí ya es de madrugada.
+ca {me} parla una hora amb una amistat d'abans. Allà ja és de matinada.
+way
+en {me} looks up {me:his|her} old street on the map, and walks along it with one finger.
+es {me} busca su antigua calle en el mapa, y la recorre con un dedo.
+ca {me} busca el seu carrer d'abans al mapa, i el recorre amb un dit.
+way
+en Somebody from before sends {me} a photograph: the same yard, without {me:him|her}.
+es Alguien de antes le manda una foto a {me}: el mismo patio, sin {me:él|ella}.
+ca Algú d'abans envia una foto a {me}: el mateix pati, sense {me:ell|ella}.
+way
+en {me} tells them on the phone that everything is going very well here.
+es {me} les dice por teléfono que aquí todo va muy bien.
+ca {me} els diu per telèfon que aquí tot va molt bé.
+way
+en The friends from before take a day to answer {me} now. It used to be a minute.
+es Las amistades de antes tardan un día en contestar a {me}. Antes era un minuto.
+ca Les amistats d'abans triguen un dia a contestar a {me}. Abans era un minut.
+way
+en {me} and a friend from before have the same film on, in two countries, and press play at the same time.
+es {me} y una amistad de antes ponen la misma película, en dos países, y le dan al botón a la vez.
+ca {me} i una amistat d'abans posen la mateixa pel·lícula, en dos països, i premen el botó alhora.
+way
+en {me} shows the view from the window to somebody who has never been here.
+es {me} le enseña lo que se ve desde la ventana a alguien que nunca ha estado aquí.
+ca {me} ensenya el que es veu des de la finestra a algú que no ha estat mai aquí.
+way
+en The call freezes on a laughing face. {me} leaves it there for a while.
+es La llamada se congela en una cara riéndose. {me} la deja así un rato.
+ca La trucada es congela en una cara que riu. {me} la deixa així una estona.
+way
+en {me} discovers {me:he|she} has forgotten a word in the language they speak on the phone.
+es {me} descubre que se le ha olvidado una palabra de la lengua en que hablan por teléfono.
+ca {me} descobreix que ha oblidat una paraula de la llengua en què parlen per telèfon.
+way
+en {me} and a friend from before talk on the phone about one thing: {farnews}.
+es {me} y una amistad de antes hablan por teléfono de una cosa: {farnews}.
+ca {me} i una amistat d'abans parlen per telèfon d'una cosa: {farnews}.
+act first_sentence
+tags right_answer pride
+w 4
+in lesson
+rest 400d
+if me.arrived_late&me.language>47&me.language<66
+want 44 : try_hard
+do me.confidence+3 me.mood+12 me.belonging+8 all.mood+3
+mark me askhelp+5
+en {me} says a whole sentence aloud in class for the first time. There is a mistake in it, and nobody corrects it.
+es {me} dice por primera vez una frase entera en voz alta en clase. Tiene un error, y nadie lo corrige.
+ca {me} diu per primera vegada una frase sencera en veu alta a classe. Té un error, i ningú no el corregeix.
+act dreams_in_it
+w 3
+in morning
+rest 400d
+if me.arrived_late&me.language>62
+want 20 : chance
+do me.mood+6 me.belonging+5
+en {me} has dreamt in the new language. In the dream {me:he|she} understood everything.
+es {me} ha soñado en la lengua nueva. En el sueño lo entendía todo.
+ca {me} ha somiat en la llengua nova. En el somni ho entenia tot.

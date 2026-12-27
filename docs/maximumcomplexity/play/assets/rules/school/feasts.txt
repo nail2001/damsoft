@@ -1,0 +1,396 @@
+
+act fe_mental
+tags outside
+w 2.5
+in milestone
+at school
+do all.askhelp+0.4
+en Mental Health Day. {me} has hung a string along the corridor and a box of clothes pegs. By midday there are sixty papers with "what I do when I'm not all right".
+es Día de la salud mental. {me} ha colgado una cuerda en el pasillo y una caja de pinzas. A mediodía hay sesenta papeles con «lo que hago cuando no estoy bien».
+ca Dia de la salut mental. {me} ha penjat una corda al passadís i una capsa d'agulles d'estendre. Al migdia hi ha seixanta papers amb «el que faig quan no estic bé».
+act fe_castanyada
+tags outside
+w 3
+in milestone
+at school
+do all.mood+5 all.belonging+3
+en Castanyada: chestnuts, sweet potatoes and smoke in the yard. {me} has burnt {me:his|her} fingers twice and is still in charge of the pan.
+es Castañada: castañas, boniatos y humo en el patio. {me} se ha quemado los dedos dos veces y sigue al mando de la sartén.
+ca Castanyada: castanyes, moniatos i fum al pati. {me} s'ha cremat els dits dues vegades i continua manant a la paella.
+act fe_halloween
+tags outside
+w 2.5
+in milestone
+at school
+do all.mood+4
+en The classroom doors have been decorated since yesterday, and there is a prize. {me} walks along the corridor with a list and a very serious face.
+es Las puertas de las aulas llevan decoradas desde ayer, y hay premio. {me} recorre el pasillo con una lista y la cara muy seria.
+ca Les portes de les aules estan decorades des d'ahir, i hi ha premi. {me} recorre el passadís amb una llista i la cara molt seriosa.
+act fe_violence
+tags outside
+w 3
+in milestone
+at school
+do all.empathy+0.2
+en Twenty-fifth of November. At eleven the whole school goes down to the yard. They read out a name for each woman murdered this year, and it takes a long time.
+es Veinticinco de noviembre. A las once todo el instituto baja al patio. Leen un nombre por cada mujer asesinada este año, y se tarda mucho.
+ca Vint-i-cinc de novembre. A les onze tot l'institut baixa al pati. Llegeixen un nom per cada dona assassinada enguany, i es triga molt.
+act fe_food
+tags outside
+w 2.5
+in milestone
+at school
+do all.belonging+3 all.empathy+0.2
+en The boxes of the food collection are full, and {me} weighs them on the bathroom scales: four hundred and twelve kilos.
+es Las cajas de la recogida de alimentos están llenas, y {me} las pesa con una báscula de baño: cuatrocientos doce kilos.
+ca Les capses de la recollida d'aliments són plenes, i {me} les pesa amb una bàscula de bany: quatre-cents dotze quilos.
+act fe_winter
+tags outside
+w 3
+in milestone
+at school
+do all.mood+7 all.belonging+4 all.stress-5
+en Last day before the holidays: a concert in the gym, with one microphone that works. {me} announces each group with the wrong name.
+es Último día antes de las vacaciones: concierto en el gimnasio, con un micrófono que funciona. {me} presenta a cada grupo con el nombre de otro.
+ca Últim dia abans de les vacances: concert al gimnàs, amb un micròfon que funciona. {me} presenta cada grup amb el nom d'un altre.
+act fe_peace
+tags outside
+w 2.5
+in milestone
+at school
+do all.belonging+3
+en Day of peace. The whole school makes a circle that has to be big enough to go round the building. Eleven people are missing, and the kitchen staff come out.
+es Día de la paz. Todo el instituto hace un corro que tiene que rodear el edificio. Faltan once personas, y salen las de la cocina.
+ca Dia de la pau. Tot l'institut fa una rotllana que ha d'envoltar l'edifici. Hi falten onze persones, i en surten les de la cuina.
+act fe_carnival
+tags outside
+w 3
+in milestone
+at school
+do all.mood+8 all.stress-4 all.belonging+3
+en Carnival. {me} has come dressed as the photocopier, with the sign "out of order". It is the most celebrated costume of the day.
+es Carnaval. {me} ha venido de fotocopiadora, con el cartel de «no funciona». Es el disfraz más celebrado del día.
+ca Carnaval. {me} ha vingut de fotocopiadora, amb el cartell de «no funciona». És la disfressa més celebrada del dia.
+act fe_science
+tags outside
+w 2
+in milestone
+at school
+do all.curiosity+0.2
+en Along the corridor, a woman scientist on each door. {me} has put {me:his|her} own grandmother on the last one, who made soap.
+es Por el pasillo, una científica en cada puerta. En la última, {me} ha puesto a su abuela, que hacía jabón.
+ca Pel passadís, una científica a cada porta. A l'última, {me} hi ha posat la seva àvia, que feia sabó.
+act fe_women
+tags outside
+w 3
+in milestone
+at school
+do all.belonging+2 all.empathy+0.2
+en Eighth of March. In the corridors, purple; in the yard, a song rehearsed for two weeks. {me} doesn't have to ask for silence.
+es Ocho de marzo. En los pasillos, morado; en el patio, una canción ensayada dos semanas. {me} no tiene que pedir silencio.
+ca Vuit de març. Als passadissos, lila; al pati, una cançó assajada dues setmanes. {me} no ha de demanar silenci.
+act fe_culture
+tags outside
+w 3
+in milestone
+at school
+do all.mood+6 all.curiosity+0.3 all.stress-4
+en Cultural week: workshops instead of lessons, and lists on the doors. {me} teaches how to make bread. There is a queue.
+es Semana cultural: talleres en vez de clases, y listas en las puertas. {me} enseña a hacer pan. Hay cola.
+ca Setmana cultural: tallers en lloc de classes, i llistes a les portes. {me} ensenya a fer pa. Hi ha cua.
+act fe_roma
+tags outside
+w 2
+in milestone
+at school
+do all.belonging+2
+en Day of the Roma people. In the entrance, a blue and green flag with a red wheel, and a grandmother who has come to tell a story that lasts the whole break.
+es Día del pueblo gitano. En la entrada, una bandera azul y verde con una rueda roja, y una abuela que ha venido a contar una historia que dura todo el recreo.
+ca Dia del poble gitano. A l'entrada, una bandera blava i verda amb una roda vermella, i una àvia que ha vingut a explicar una història que dura tot l'esbarjo.
+act fe_books
+tags outside
+w 3
+in milestone
+at school
+do all.mood+7 all.belonging+4 all.stress-3
+en Sant Jordi. Stalls of roses and second-hand books in the yard, to pay for the trip. {me} has already bought three that {me:he|she} had at home.
+es Sant Jordi. Puestos de rosas y de libros usados en el patio, para pagar el viaje. {me} ya ha comprado tres que tenía en casa.
+ca Sant Jordi. Parades de roses i de llibres usats al pati, per pagar el viatge. {me} ja n'ha comprat tres que tenia a casa.
+act fe_book_day
+tags outside
+w 2.5
+in milestone
+at school
+do all.mood+4 all.k_spanish+0.3
+en Book Day. All morning, in turns, the same book is read aloud over the loudspeaker. {me} reads the first page and is left out of breath.
+es Día del libro. Toda la mañana, por turnos, se lee en voz alta el mismo libro por megafonía. {me} lee la primera página y se queda sin aire.
+ca Dia del llibre. Tot el matí, per torns, es llegeix en veu alta el mateix llibre per megafonia. {me} llegeix la primera pàgina i es queda sense aire.
+act fe_earth
+tags outside
+w 2
+in milestone
+at school
+do all.belonging+2
+en Environment Day: gloves, bags and the plot behind the school. {me} takes a photo of the most surprising find, a piano pedal.
+es Día del medio ambiente: guantes, bolsas y el solar de detrás. {me} le hace una foto al hallazgo más raro, un pedal de piano.
+ca Dia del medi ambient: guants, bosses i el solar del darrere. {me} fa una foto a la troballa més rara, un pedal de piano.
+act fe_sports
+tags outside
+w 3
+in milestone
+at school
+do all.mood+8 all.energy-10 all.belonging+4
+en Sports day: teachers against pupils in the last match. {me} plays in goal, with the glasses tied on with a string.
+es Día del deporte: profesorado contra alumnado en el último partido. {me} se pone de portero, con las gafas atadas con un cordón.
+ca Dia de l'esport: professorat contra alumnat a l'últim partit. {me} es posa a la porteria, amb les ulleres lligades amb un cordó.
+act fe_graduation
+tags outside
+w 4
+in milestone
+at school
+do all.mood+6
+en Those of the fourth year say goodbye tonight, in the yard, with borrowed lights. {me} reads the names, and at the third one has to stop.
+es Los de cuarto se despiden esta tarde, en el patio, con luces prestadas. {me} lee los nombres, y al tercero tiene que parar.
+ca Els de quart s'acomiaden aquest vespre, al pati, amb llums deixats. {me} llegeix els noms, i al tercer ha de parar.
+
+act fd_chestnut
+tags chat
+w 2
+rest 5d
+apart 40d
+in break
+to pupil
+if day.castanyada
+want 19 : habit
+do rel.closeness+4 back.closeness+4 me.hunger-10
+en {me} peels chestnuts for {you}, who doesn't want to dirty {you:his|her} hands.
+es {me} le pela las castañas a {you}, que no quiere mancharse las manos.
+ca {me} pela les castanyes a {you}, que no vol embrutar-se les mans.
+way
+en {you} has never tried a sweet potato. {me} watches {you:his|her} face.
+es {you} no había probado nunca un boniato. {me} le mira la cara.
+ca {you} no havia tastat mai un moniato. {me} li mira la cara.
+act fd_door
+w 2
+in break lesson
+rest 5d
+apart 40d
+if day.halloween
+want 18 : fun
+do me.mood+4 me.belonging+5
+en {me} makes the whole door into a mouth. To go into the classroom you have to go between the teeth.
+es {me} convierte la puerta en una boca. Para entrar en clase hay que pasar entre los dientes.
+ca {me} converteix la porta en una boca. Per entrar a classe cal passar entre les dents.
+way
+en {me} tells in the dark the story of the lift of {me:his|her} building. It isn't even invented.
+es {me} cuenta a oscuras la historia del ascensor de su casa. Ni siquiera es inventada.
+ca {me} explica a les fosques la història de l'ascensor de casa seva. Ni tan sols és inventada.
+act fd_violence
+w 2.5
+in break lesson
+rest 5d
+apart 40d
+if day.against_violence
+want 16+0.2*(me.empathy-45) : kind
+do me.empathy+0.6 me.mood-2
+en {me} reads the name that falls to {me:him|her}. It is the same as {me:his|her} aunt's.
+es {me} lee el nombre que le toca. Es el mismo que el de su tía.
+ca {me} llegeix el nom que li toca. És el mateix que el de la seva tieta.
+act fd_kilo
+w 2
+in break lesson
+rest 5d
+apart 40d
+if day.food_drive
+want 16+0.1*(me.empathy-45) : kind
+do me.belonging+4 me.mood+3
+en {me} brings a packet of rice. {me:His|Her} mother said that one can always bring something.
+es {me} trae un paquete de arroz. Su madre dice que siempre se puede traer algo.
+ca {me} porta un paquet d'arròs. La seva mare diu que sempre es pot portar alguna cosa.
+act fd_secret_friend
+w 2
+in break lesson
+rest 5d
+apart 40d
+to pupil
+if day.winter_party
+want 19 : fun
+do back.closeness+5 rel.known+10 back.known+10 you.mood+7
+en Secret friend, three euros at most. {me} gives {you} a hand-drawn comic in which {you:he|she} is the hero.
+es Amigo invisible, máximo tres euros. {me} le regala a {you} un cómic dibujado a mano, con {you} de protagonista.
+ca Amic invisible, màxim tres euros. {me} regala a {you} un còmic dibuixat a mà, amb {you} de protagonista.
+way
+en {you} opens the present: a mug with somebody else's name. {me} says it was the last one.
+es {you} abre el regalo: una taza con el nombre de otra persona. {me} dice que era la última.
+ca {you} obre el regal: una tassa amb el nom d'una altra persona. {me} diu que era l'última.
+act fd_sings
+w 2
+in break lesson
+rest 5d
+apart 40d
+if day.winter_party
+want 14+0.2*(me.arts-45) : fun
+do me.mood+7 me.confidence+0.8 me.belonging+4
+en {me} sings alone for the first time in public. {me:He|She} forgets the second verse and sings the first one again, louder.
+es {me} canta por primera vez en público. Se le olvida la segunda estrofa y vuelve a cantar la primera, más fuerte.
+ca {me} canta per primera vegada en públic. Se li oblida la segona estrofa i torna a cantar la primera, més fort.
+act fd_no_holidays
+tags distress it_shows
+w 2.5
+in break lesson
+rest 5d
+apart 40d
+if day.winter_party
+want 9+0.25*(45-me.quiet) : home_trouble
+do me.mood-6 me.stress+5
+en Everybody wishes {me} happy holidays. {me} asks whether the library will be open.
+es Todo el mundo le desea a {me} felices fiestas. {me} pregunta si abrirá la biblioteca.
+ca Tothom desitja a {me} bones festes. {me} pregunta si obrirà la biblioteca.
+act fd_costume
+tags laugh
+w 2
+in break lesson
+rest 5d
+apart 40d
+if day.carnival
+want 17+0.15*(me.sociability-45) : fun
+do me.mood+7 all.mood+2 me.belonging+4
+en {me}'s costume: a wardrobe. {me:He|She} doesn't fit through the door, and somebody has to help {me:him|her} sit down.
+es El disfraz de {me}: un armario. No cabe por la puerta, y alguien tiene que ayudar{me:lo|la} a sentarse.
+ca La disfressa de {me}: un armari. No passa per la porta, i algú l'ha d'ajudar a seure.
+way
+en {me} has come as {me:himself|herself} "but on Monday": pyjamas, a coffee and a pillow stuck to the face.
+es {me} viene de sí {me:mismo|misma} «pero en lunes»: pijama, un café y la marca de la almohada.
+ca {me} ve de si {me:mateix|mateixa} «però en dilluns»: pijama, un cafè i la marca del coixí.
+act fd_no_costume
+tags left_out
+w 2
+in break lesson
+rest 5d
+apart 40d
+if day.carnival
+want 7+0.2*(me.sensitivity-48) : unsure
+do me.mood-4 me.belonging-4
+en {me} thought that nobody would dress up. {me:He|She} is the only one in ordinary clothes, and says {me:he|she} has come as somebody normal.
+es {me} pensaba que no se disfrazaría nadie. Va con ropa de cada día entre todos los disfraces, y dice que va de persona normal.
+ca {me} es pensava que ningú no es disfressaria. Va amb roba de cada dia entre totes les disfresses, i diu que va de persona normal.
+act fd_women
+w 2
+in break lesson
+rest 5d
+apart 40d
+if day.womens_day
+want 16+0.15*(me.empathy-45) : sure
+do me.confidence+0.8 me.empathy+0.3
+en {me} explains that at home only the women lay the table. Three of {me:his|her} classmates look at the floor.
+es {me} cuenta que en su casa solo ponen la mesa las mujeres. Tres compañeros miran al suelo.
+ca {me} explica que a casa seva només paren taula les dones. Tres companys miren a terra.
+way
+en {me} writes on the mural the name of the woman who cleans the classroom. Nobody had asked what she was called.
+es {me} escribe en el mural el nombre de la mujer que limpia el aula. Nadie había preguntado cómo se llamaba.
+ca {me} escriu al mural el nom de la dona que neteja l'aula. Ningú no havia preguntat com es deia.
+act fd_rose
+w 2.5
+rest 5d
+apart 40d
+to pupil
+in break
+if day.sant_jordi&rel.closeness>30
+want 11+0.15*rel.closeness : friendship
+do back.closeness+7 rel.closeness+5 you.mood+9 you.belonging+5
+en {me} buys two roses with coins counted in advance: one for {me:his|her} mother and the other for {you}.
+es {me} compra dos rosas con las monedas contadas de casa: una para su madre y la otra para {you}.
+ca {me} compra dues roses amb les monedes comptades de casa: una per a la seva mare i l'altra per a {you}.
+way
+en {me} gives {you} a second-hand book with a sentence underlined by somebody unknown. It is exactly the right one.
+es {me} le regala a {you} un libro de segunda mano con una frase subrayada por alguien desconocido. Es justo la que tocaba.
+ca {me} regala a {you} un llibre de segona mà amb una frase subratllada per algú desconegut. És justament la que tocava.
+act fd_stall
+w 2
+rest 5d
+apart 40d
+in break
+if day.sant_jordi|day.food_drive
+want 15+0.15*(me.sociability-45) : fun
+do me.confidence+0.7 me.mood+5 me.belonging+4
+en {me} sells more than anybody at the stall, shouting offers as in the street market where {me:his|her} family works.
+es {me} vende más que nadie en el puesto, gritando ofertas como en el mercadillo donde trabaja su familia.
+ca {me} ven més que ningú a la parada, cridant ofertes com al mercat on treballa la seva família.
+act fd_workshop
+w 2
+in break lesson
+rest 5d
+apart 40d
+to pupil
+if day.culture_week
+want 17 : curious
+do rel.known+10 back.known+10 rel.closeness+4 back.closeness+4 me.mood+5
+en {me} and {you} are put together in the chess workshop with those of other years. A girl from the first year beats them both.
+es A {me} y a {you} les toca el taller de ajedrez, con gente de otros cursos. Les gana a los dos una niña de primero.
+ca A {me} i a {you} els toca el taller d'escacs, amb gent d'altres cursos. Els guanya a tots dos una nena de primer.
+way
+en {me} teaches a workshop: how to fold the thing that everybody asks {me:him|her} for. {you} goes home with eleven paper frogs.
+es {me} da un taller: cómo se dobla eso que todo el mundo le pide. {you} se va a casa con once ranas de papel.
+ca {me} fa un taller: com es plega allò que tothom li demana. {you} se'n va a casa amb onze granotes de paper.
+act fd_match
+w 2
+rest 5d
+apart 40d
+to pupil
+in break
+if day.sports_day
+want 17+0.1*(me.sport-45) : fun
+do rel.closeness+4 back.closeness+4 me.mood+7 you.mood+4 me.belonging+4
+en {me} and {you} tie their legs together for the race and fall over at the start. They finish it, last, walking.
+es {me} y {you} se atan las piernas para la carrera y se caen en la salida. La acaban, los últimos, a pie.
+ca {me} i {you} es lliguen les cames per a la cursa i cauen a la sortida. L'acaben, els últims, a peu.
+act fd_last_year
+w 3
+in break lesson
+rest 5d
+apart 40d
+to pupil
+if day.graduation&me.year=4
+want 16+0.15*rel.closeness : friendship
+do rel.closeness+6 back.closeness+6 me.mood+4 you.mood+4
+en {me} signs {you}'s shirt between the shoulders, where {you:he|she} won't see it until tonight.
+es {me} le firma la camiseta a {you} entre los hombros, donde no podrá leerlo hasta la noche.
+ca {me} signa la samarreta de {you} entre les espatlles, on no ho podrà llegir fins a la nit.
+way
+en "Four years, and I still can't open that window", says {me} to {you}. They open it between the two of them.
+es «Cuatro años, y sigo sin saber abrir esa ventana», le dice {me} a {you}. La abren entre los dos.
+ca «Quatre anys, i encara no sé obrir aquella finestra», diu {me} a {you}. L'obren entre tots dos.
+act fd_last_year_adult
+w 3
+in break lesson
+rest 5d
+apart 40d
+by teacher
+to pupil
+if day.graduation&you.year=4
+want 16+0.15*(me.warmth-45) : proud
+do you.mood+8 back.closeness+8 you.confidence+1 me.mood+6
+en {me} gives {you} back something confiscated three years ago. It still works.
+es {me} le devuelve a {you} una cosa que le confiscó hace tres años. Todavía funciona.
+ca {me} torna a {you} una cosa que li va confiscar fa tres anys. Encara funciona.
+act fd_own_feast
+tags invited
+w 2.5
+to pupil
+in break
+if !sit.guided
+want 3+0.12*(me.sociability-45) : fun
+do rel.closeness+4 back.closeness+5 rel.known+10 back.known+10 you.mood+4
+rest 110d
+apart 12d
+en Yesterday was a feast at {me}'s home. {me} has brought a box of sweets, and explains to {you} which ones to begin with.
+es Ayer fue fiesta en casa de {me}. Ha traído una caja de dulces, y le explica a {you} por cuáles se empieza.
+ca Ahir va ser festa a casa de {me}. Ha portat una capsa de dolços, i explica a {you} per quins es comença.
+way
+en {me} comes with hands painted for {me:his|her} cousin's wedding. {you} asks how long it lasts.
+es {me} viene con las manos pintadas por la boda de su prima. {you} le pregunta cuánto dura.
+ca {me} ve amb les mans pintades pel casament de la seva cosina. {you} li pregunta quant dura.
+way
+en {me} hasn't slept: at home they were celebrating the new year, which isn't when {you} thought it was.
+es {me} no ha dormido: en su casa celebraban el año nuevo, que no es cuando {you} creía.
+ca {me} no ha dormit: a casa seva celebraven l'any nou, que no és quan {you} es pensava.
