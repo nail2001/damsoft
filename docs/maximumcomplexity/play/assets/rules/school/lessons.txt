@@ -452,3 +452,31 @@ way
 en {me} hides {you}'s pencil case {hiding}.
 es {me} esconde el estuche de {you} {hiding}.
 ca {me} amaga l'estoig de {you} {hiding}.
+act last_hour
+w 0.5
+in lesson
+rest 12d
+if day.hour>13 & day.split<1 & me.hunger>55
+want 14+0.25*(me.hunger-60)+0.1*(50-me.energy) : hungry
+do me.attention-6 sit.interest-0.5
+en It is the sixth hour, and {me}'s stomach is heard two rows away.
+es Es la sexta hora, y a {me} se le oyen las tripas desde dos filas más allá.
+ca És la sisena hora, i a {me} se li senten els budells des de dues files més enllà.
+way me.energy<45
+en {me} holds {me:his|her} head up with one hand, and then with both. It is the last hour.
+es {me} se aguanta la cabeza con una mano, y luego con las dos. Es la última hora.
+ca {me} s'aguanta el cap amb una mà, i després amb totes dues. És l'última hora.
+act after_lunch
+w 0.5
+in lesson
+rest 12d
+if day.hour>15 & day.split>0
+want 13+0.15*(50-me.energy)+0.1*(50-me.sleep) : tired
+do me.attention-5 sit.interest-0.5
+en {me} has just had lunch, and the blinds are half down. {me:His|Her} eyes close by themselves.
+es {me} acaba de comer y las persianas están a medio bajar. Se le cierran los ojos solos.
+ca {me} acaba de dinar i les persianes són a mig abaixar. Se li tanquen els ulls sols.
+way
+en {me} asks to open the window. After lunch nobody argues about the cold.
+es {me} pide abrir la ventana. Después de comer nadie discute por el frío.
+ca {me} demana obrir la finestra. Havent dinat ningú no discuteix pel fred.

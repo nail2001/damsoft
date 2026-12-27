@@ -105,6 +105,10 @@ long eyelashes | las pestañas muy largas | les pestanyes molt llargues
 a burn on the forearm, from a pan | una quemadura en el antebrazo, de una sartén | una cremada a l'avantbraç, d'una paella
 hands always cold and red | las manos siempre frías y rojas | les mans sempre fredes i vermelles
 very big hands | las manos muy grandes | les mans molt grosses
+fine lines round the eyes | arrugas finas alrededor de los ojos | arrugues fines al voltant dels ulls = from 36
+laughter lines | marcas de reírse mucho | marques de riure molt = from 34
+deep lines on the forehead | arrugas marcadas en la frente | arrugues marcades al front = from 46
+reading glasses' marks on the nose | la marca de las gafas de leer en la nariz | la marca de les ulleres de llegir al nas = from 45
 look colour
 black | negro | negre
 white | blanco | blanc
@@ -212,40 +216,40 @@ small earrings | pendientes pequeños | arracades petites = 55 9
 a thread bracelet | una pulsera de hilo | una polsera de fil = 28 14
 a digital watch | un reloj digital | un rellotge digital = 14 22
 a chain round the neck | una cadena al cuello | una cadena al coll = 15 13
-a cap, which comes off in class | una gorra, que en clase se quita | una gorra, que a classe es treu = 4 20
+a cap, which comes off in class | una gorra, que en clase se quita | una gorra, que a classe es treu = 4 20 to 17
 a ring | un anillo | un anell = 18 5
-headphones round the neck | auriculares al cuello | auriculars al coll = 12 15
+headphones round the neck | auriculares al cuello | auriculars al coll = 12 15 to 30
 a hair band round the wrist | una goma del pelo en la muñeca | una goma dels cabells al canell = 30 2
 a hair clip | una pinza en el pelo | una pinça als cabells = 14 0.3
 a hair slide | un pasador en el pelo | una agulla als cabells = 22 1
-a school-trip wristband that has never come off | la pulsera de unas colonias, que no se ha quitado nunca | la polsera d'unes colònies, que no s'ha tret mai = 7 8
+a school-trip wristband that has never come off | la pulsera de unas colonias, que no se ha quitado nunca | la polsera d'unes colònies, que no s'ha tret mai = 7 8 to 17
 hoop earrings | aros en las orejas | anelles a les orelles = 26 3
 one earring only | un solo pendiente | una sola arracada = 3 7
 a watch that was somebody else's | un reloj que era de otra persona | un rellotge que era d'algú altre = 6 7
 a smart watch | un reloj inteligente | un rellotge intel·ligent = 9 13
 several rings | varios anillos | uns quants anells = 12 4
-a festival wristband | la pulsera de un festival | la polsera d'un festival = 5 5
+a festival wristband | la pulsera de un festival | la polsera d'un festival = 5 5 to 40
 a wooden bead bracelet | una pulsera de cuentas de madera | una polsera de granets de fusta = 8 6
 a bracelet with letters | una pulsera con letras | una polsera amb lletres = 15 2
-a half-heart pendant | un colgante de medio corazón | un penjoll de mig cor = 6 1
+a half-heart pendant | un colgante de medio corazón | un penjoll de mig cor = 6 1 to 17
 a small pendant that is never taken off | un colgante pequeño que no se quita nunca | un penjoll petit que no es treu mai = 12 7
-a key round the neck | una llave colgada del cuello | una clau penjada del coll = 4 5
+a key round the neck | una llave colgada del cuello | una clau penjada del coll = 4 5 to 17
 a scrunchie | un coletero de tela | una goma de roba = 16 0.3
 a wide hair band | una diadema ancha | una diadema ampla = 7 0.1
-a sports hair band | una cinta de deporte en el pelo | una cinta d'esport als cabells = 5 5
+a sports hair band | una cinta de deporte en el pelo | una cinta d'esport als cabells = 5 5 to 17
 a bandana | un pañuelo de colores en la cabeza | un mocador de colors al cap = 3 2
 a badge on the jacket | una chapa en la chaqueta | una xapa a la jaqueta = 9 5
-a belt that is too long | un cinturón demasiado largo | un cinturó massa llarg = 3 6
-odd socks, on purpose | calcetines desparejados, a propósito | mitjons desaparellats, expressament = 7 5
-white socks pulled right up | calcetines blancos bien subidos | mitjons blancs ben apujats = 7 12
+a belt that is too long | un cinturón demasiado largo | un cinturó massa llarg = 3 6 to 17
+odd socks, on purpose | calcetines desparejados, a propósito | mitjons desaparellats, expressament = 7 5 to 30
+white socks pulled right up | calcetines blancos bien subidos | mitjons blancs ben apujats = 7 12 to 17
 socks with a pattern of avocados | calcetines con aguacates | mitjons amb alvocats = 6 4
-a fisherman's hat | un gorro de pescador | un barret de pescador = 3 5
+a fisherman's hat | un gorro de pescador | un barret de pescador = 3 5 to 30
 sunglasses on the head | gafas de sol en la cabeza | ulleres de sol al cap = 7 4
-headphones with ears | cascos con orejitas | auriculars amb orelletes = 5 0.8
-one earphone always in | siempre un auricular puesto | sempre un auricular posat = 10 13
+headphones with ears | cascos con orejitas | auriculars amb orelletes = 5 0.8 to 17
+one earphone always in | siempre un auricular puesto | sempre un auricular posat = 10 13 to 30
 a bag across the chest | una riñonera cruzada en el pecho | una ronyonera creuada al pit = 4 11
-fabric patches on the jacket | parches de tela en la chaqueta | pedaços de roba a la jaqueta = 4 3
-a knee support, for the match | una rodillera, por el partido | una genollera, pel partit = 2 4
+fabric patches on the jacket | parches de tela en la chaqueta | pedaços de roba a la jaqueta = 4 3 to 30
+a knee support, for the match | una rodillera, por el partido | una genollera, pel partit = 2 4 to 40
 
 look faith
 a headscarf | un pañuelo en la cabeza | un mocador al cap
@@ -332,20 +336,20 @@ nothing, and says it isn't hungry time | nada, y dice que no es hora de tener ha
 
 look curio
 a set of keys with too many key rings | unas llaves con demasiados llaveros | unes claus amb massa clauers
-a pencil case with everybody's names on it | un estuche con los nombres de todos | un estoig amb els noms de tothom
+a pencil case with everybody's names on it | un estuche con los nombres de todos | un estoig amb els noms de tothom = to 17
 a half-finished book | un libro a medias | un llibre a mitges
 a pack of cards | una baraja | una baralla de cartes
-a rubber ball | una pelota de goma | una pilota de goma
+a rubber ball | una pelota de goma | una pilota de goma = to 17
 a photograph, inside the phone cover | una foto, dentro de la funda del móvil | una foto, dins de la funda del mòbil
 lip balm | un bálsamo labial | un bàlsam de llavis
 a small notebook nobody may open | una libreta pequeña que nadie puede abrir | una llibreta petita que ningú no pot obrir
 a hairbrush | un cepillo del pelo | un raspall dels cabells
 plasters | tiritas | tiretes
-a football sticker album | un álbum de cromos | un àlbum de cromos
+a football sticker album | un álbum de cromos | un àlbum de cromos = to 17
 a lucky stone | una piedra de la suerte | una pedra de la sort
-a bottle with stickers | una botella con pegatinas | una ampolla amb adhesius
+a bottle with stickers | una botella con pegatinas | una ampolla amb adhesius = to 25
 an umbrella that doesn't open | un paraguas que no se abre | un paraigua que no s'obre
-a transport card with a photo from primary school | la tarjeta del autobús, con una foto de primaria | la targeta del bus, amb una foto de primària
+a transport card with a photo from primary school | la tarjeta del autobús, con una foto de primaria | la targeta del bus, amb una foto de primària = to 17
 a marker pen, just in case | un rotulador permanente, por si acaso | un retolador permanent, per si de cas
 a deck of flashcards in two languages | un taco de tarjetas en dos lenguas | un feix de targetes en dues llengües
 an inhaler | un inhalador | un inhalador
@@ -354,15 +358,15 @@ a list of things to do, from last week | una lista de cosas pendientes, de la se
 a small screwdriver | un destornillador pequeño | un tornavís petit
 the keys of a home that is no longer theirs | las llaves de una casa que ya no es la suya | les claus d'una casa que ja no és la seva
 a tin of beads | una lata de cuentas de colores | una llauna de granets de colors
-a tennis ball with a face drawn on it | una pelota de tenis con una cara dibujada | una pilota de tennis amb una cara dibuixada
+a tennis ball with a face drawn on it | una pelota de tenis con una cara dibujada | una pilota de tennis amb una cara dibuixada = to 17
 three pens that don't write | tres bolígrafos que no escriben | tres bolígrafs que no escriuen
 a spare pair of socks | unos calcetines de repuesto | uns mitjons de recanvi
 a harmonica | una armónica | una harmònica
 a paper with a phone number and no name | un papel con un teléfono y sin nombre | un paper amb un telèfon i sense nom
-a ticket from the first time at the cinema | la entrada de la primera vez en el cine | l'entrada de la primera vegada al cinema
+a ticket from the first time at the cinema | la entrada de la primera vez en el cine | l'entrada de la primera vegada al cinema = to 17
 a magnifying glass | una lupa | una lupa
 a perfume sample | una muestra de colonia | una mostra de colònia
-a medal that isn't theirs | una medalla que no es suya | una medalla que no és seva
+a medal that isn't theirs | una medalla que no es suya | una medalla que no és seva = to 17
 a compass that points almost north | una brújula que señala casi al norte | una brúixola que assenyala gairebé el nord
 a pair of dice | un par de dados | un parell de daus
 a small torch | una linterna pequeña | una llanterna petita
@@ -385,19 +389,19 @@ a notebook full of names for characters | una libreta llena de nombres para pers
 a crossword half done | un crucigrama a medias | uns mots encreuats a mitges
 a tiny screwdriver for glasses | un destornillador diminuto para gafas | un tornavís diminut per a ulleres
 a roll of tape that solves everything | un rollo de cinta que lo arregla todo | un rotlle de cinta que ho arregla tot
-glue without its cap | pegamento sin tapón | cola sense tap
+glue without its cap | pegamento sin tapón | cola sense tap = to 17
 twenty elastic bands | veinte gomas | vint gomes
 a hand cream | una crema de manos | una crema de mans
-a deodorant shared by three people | un desodorante que usan tres personas | un desodorant que fan servir tres persones
+a deodorant shared by three people | un desodorante que usan tres personas | un desodorant que fan servir tres persones = to 17
 a toothbrush | un cepillo de dientes | un raspall de dents
 a charger that only works held at an angle | un cargador que solo funciona inclinado | un carregador que només funciona inclinat
 a broken earphone, kept just in case | un auricular roto, por si acaso | un auricular trencat, per si de cas
 a library card worn thin | un carné de biblioteca gastadísimo | un carnet de biblioteca gastadíssim
 a season ticket for a third-division team | el abono de un equipo de tercera | l'abonament d'un equip de tercera
-a captain's armband | un brazalete de capitán | un braçalet de capità
-shin pads | unas espinilleras | unes canyelleres
+a captain's armband | un brazalete de capitán | un braçalet de capità = to 17
+shin pads | unas espinilleras | unes canyelleres = to 17
 a swimming cap | un gorro de piscina | un casquet de piscina
-wax for a skateboard | cera para el monopatín | cera per al monopatí
+wax for a skateboard | cera para el monopatín | cera per al monopatí = to 25
 a bicycle light | una luz de bicicleta | un llum de bicicleta
 a dog lead, without the dog | una correa de perro, sin perro | una corretja de gos, sense gos
 cat hairs on everything | pelos de gato en todo | pèls de gat a tot arreu
@@ -408,18 +412,18 @@ a recipe written by hand | una receta escrita a mano | una recepta escrita a mà
 a spice in a twist of paper | una especia en un papelito doblado | una espècia en un paperet plegat
 chopsticks in their case | unos palillos en su estuche | uns bastonets al seu estoig
 an unopened packet of tissues, always | un paquete de pañuelos sin abrir, siempre | un paquet de mocadors sense obrir, sempre
-a sticker sheet for whoever deserves one | una hoja de pegatinas para quien se la merezca | un full d'adhesius per a qui se'l mereixi
+a sticker sheet for whoever deserves one | una hoja de pegatinas para quien se la merezca | un full d'adhesius per a qui se'l mereixi = from 18
 washi tape in seven colours | cinta decorativa de siete colores | cinta decorativa de set colors
 fifteen highlighters | quince subrayadores | quinze retoladors fluorescents
 one pencil three centimetres long | un lápiz de tres centímetros | un llapis de tres centímetres
 a fountain pen that leaks | una pluma que pierde tinta | una ploma que perd tinta
-a timetable from two years ago | el horario de hace dos cursos | l'horari de fa dos cursos
-a note from home, not handed in | una nota de casa, sin entregar | una nota de casa, sense lliurar
-an old exam folded in eight | un examen antiguo doblado en ocho | un examen antic plegat en vuit
-a crumpled permission slip | una autorización arrugada | una autorització arrugada
+a timetable from two years ago | el horario de hace dos cursos | l'horari de fa dos cursos = from 14
+a note from home, not handed in | una nota de casa, sin entregar | una nota de casa, sense lliurar = to 17
+an old exam folded in eight | un examen antiguo doblado en ocho | un examen antic plegat en vuit = to 17
+a crumpled permission slip | una autorización arrugada | una autorització arrugada = to 17
 a locker key that fits no locker | la llave de una taquilla que no existe | la clau d'una taquilla que no existeix
 a mug wrapped in a scarf | una taza envuelta en una bufanda | una tassa embolicada en una bufanda
-a baby's sock that nobody knows how it got there | un calcetín de bebé, que nadie sabe cómo llegó | un mitjó de nadó, que ningú sap com hi va arribar
+a baby's sock that nobody knows how it got there | un calcetín de bebé, que nadie sabe cómo llegó | un mitjó de nadó, que ningú sap com hi va arribar = from 22
 the instructions of something thrown away | las instrucciones de algo que ya se tiró | les instruccions d'una cosa que ja es va llençar
 a travel chess set | un ajedrez de viaje | uns escacs de viatge
 a wool ball and two needles | un ovillo y dos agujas | un cabdell i dues agulles
@@ -440,9 +444,10 @@ wide at the cheekbones | ancha de pómulos | ampla de pòmuls = 3 2.5
 with a pointed chin | de barbilla fina | de barbeta fina = 3 1.5
 heart-shaped | en forma de corazón | en forma de cor = 3 1.5
 thin | fina | prima = 3 3
-broad, with a strong jaw | ancha, de mandíbula marcada | ampla, de mandíbula marcada = 1 3
-still a child's | todavía infantil | encara infantil = 2 3
+broad, with a strong jaw | ancha, de mandíbula marcada | ampla, de mandíbula marcada = 1 3 from 14
+still a child's | todavía infantil | encara infantil = 2 3 to 14
 older than its years | que aparenta más años | que aparenta més anys = 1.5 1.5
+younger than its years | que aparenta menos años | que aparenta menys anys = 2 2.5 from 20
 look nose
 small | pequeña | petit = 4 3
 straight | recta | recte = 5 5
@@ -500,7 +505,7 @@ fast, swallowing the ends of words | rápida, comiéndose los finales | ràpida,
 sing-song | cantarina | cantarella = 2.5 1
 so low that people ask twice | tan baja que se la hacen repetir | tan baixa que l'hi fan repetir = 3 2
 warm | cálida | càlida = 2.5 2
-broken in the middle of sentences | con gallos a media frase | amb galls a mitja frase = 0 1.5
+broken in the middle of sentences | con gallos a media frase | amb galls a mitja frase = 0 1.5 to 16
 with a slight stammer when nervous | con un ligero tartamudeo si hay nervios | amb un lleuger quequeig si hi ha nervis = 0.8 1.4
 with a strong laugh in it | que siempre parece a punto de reír | que sempre sembla a punt de riure = 2 2
 dry | seca | seca = 1 2
@@ -542,19 +547,19 @@ swings one leg | balancea una pierna | gronxa una cama
 hums without noticing | tararea sin darse cuenta | taral·leja sense adonar-se'n
 rubs one eye | se frota un ojo | es frega un ull
 rests the chin on both hands | apoya la barbilla en las dos manos | recolza la barbeta a les dues mans
-pulls the sleeves down over the hands | se estira las mangas hasta tapar las manos | s'estira les mànigues fins a tapar les mans
+pulls the sleeves down over the hands | se estira las mangas hasta tapar las manos | s'estira les mànigues fins a tapar les mans = to 25
 looks at people straight in the eye | mira a los ojos | mira als ulls
 looks to one side when talking | mira hacia un lado al hablar | mira cap a un costat quan parla
 clicks the tongue | chasquea la lengua | fa petar la llengua
 touches the nape of the neck | se toca la nuca | es toca el clatell
 taps on the table | tamborilea en la mesa | tamborina a la taula
 folds small papers | dobla papelitos | plega paperets
-sits on one foot | se sienta sobre un pie | seu damunt d'un peu
+sits on one foot | se sienta sobre un pie | seu damunt d'un peu = to 25
 twists a lock of hair | se enrosca un mechón | es cargola un floc de cabells
 plays with the zip | juega con la cremallera | juga amb la cremallera
 chews the cap of the pen | muerde el capuchón del boli | mossega el caputxó del boli
-chews the string of the hood | muerde el cordón de la capucha | mossega el cordó de la caputxa
-rocks on the chair | se balancea en la silla | es gronxa a la cadira
+chews the string of the hood | muerde el cordón de la capucha | mossega el cordó de la caputxa = to 17
+rocks on the chair | se balancea en la silla | es gronxa a la cadira = to 17
 raises one eyebrow | levanta una ceja | aixeca una cella
 wrinkles the nose | arruga la nariz | arrufa el nas
 blows the fringe out of the eyes | se sopla el flequillo | es bufa el serrell
@@ -570,8 +575,8 @@ bites the nails and then hides them | se muerde las uñas y luego las esconde | 
 adjusts the glasses, or where they would be | se ajusta las gafas, o donde estarían | s'ajusta les ulleres, o on serien
 turns a ring round and round | da vueltas a un anillo | fa voltar un anell
 wraps up in the coat even indoors | se envuelve en el abrigo también dentro | s'embolica amb l'abric també a dins
-draws on the condensation of the window | dibuja en el vaho de la ventana | dibuixa al baf de la finestra
-makes little sounds instead of answering | contesta con ruiditos | contesta amb sorollets
+draws on the condensation of the window | dibuja en el vaho de la ventana | dibuixa al baf de la finestra = to 17
+makes little sounds instead of answering | contesta con ruiditos | contesta amb sorollets = to 17
 touches people's arm when talking | toca el brazo de la gente al hablar | toca el braç de la gent quan parla
 steps back when somebody comes close | da un paso atrás si alguien se acerca | fa un pas enrere si algú s'acosta
 yawns with the mouth closed | bosteza con la boca cerrada | badalla amb la boca tancada
@@ -579,7 +584,7 @@ looks at the clock | mira el reloj | mira el rellotge
 tidies what is on the table | ordena lo que hay en la mesa | endreça el que hi ha a taula
 whispers what is being written | susurra lo que va escribiendo | xiuxiueja el que va escrivint
 sits with one leg folded under | se sienta con una pierna doblada | seu amb una cama plegada
-stretches like a cat | se estira como un gato | s'estira com un gat
+stretches like a cat | se estira como un gato | s'estira com un gat = to 25
 
 look acne
 some spots on the forehead | algunos granos en la frente | alguns grans al front
@@ -591,7 +596,7 @@ a plaster over a spot | una tirita encima de un grano | una tireta damunt d'un g
 
 look beard
 a first shadow of a moustache | una primera sombra de bigote | una primera ombra de bigoti = 13 16 5
-four hairs on the chin | cuatro pelos en la barbilla | quatre pèls a la barbeta = 14 18 2
+four hairs on the chin | cuatro pelos en la barbilla | quatre pèls a la barbeta = 15 18 2
 a short beard | barba corta | barba curta = 21 70 5
 a full beard | barba poblada | barba espessa = 24 70 2
 a goatee | perilla | bigoti i perilla = 30 70 1
@@ -599,8 +604,8 @@ a moustache | bigote | bigoti = 35 70 0.7
 two days' stubble | barba de dos días | barba de dos dies = 20 60 3
 clean-shaven | la cara afeitada | la cara afaitada = 18 70 6
 fine fluff on the cheeks | pelusa en las mejillas | borrissol a les galtes = 13 16 4
-sideburns that have just come out | unas patillas recién salidas | unes patilles acabades de sortir = 14 18 3
-a moustache shaved badly | un bigote mal afeitado | un bigoti mal afaitat = 14 18 1.6
+sideburns that have just come out | unas patillas recién salidas | unes patilles acabades de sortir = 15 18 3
+a moustache shaved badly | un bigote mal afeitado | un bigoti mal afaitat = 15 18 1.6
 a beard with grey in it | una barba con canas | una barba amb cabells blancs = 42 70 3
 long sideburns | patillas largas | patilles llargues = 24 70 0.6
 a very carefully trimmed beard | una barba muy recortada | una barba molt retallada = 22 60 3
@@ -632,23 +637,23 @@ grey hair at the temples | canas en las sienes | cabells blancs als polsos = 40
 mostly grey hair | el pelo casi todo gris | els cabells gairebé tots grisos = 50
 white hair | el pelo blanco | els cabells blancs = 57
 look dye
-blue | azul | blau
+blue | azul | blau = to 45
 red | rojo | vermell
-green | verde | verd
-pink | rosa | rosa
-purple | morado | lila
+green | verde | verd = to 25
+pink | rosa | rosa = to 45
+purple | morado | lila = to 45
 bleached blond | decolorado | descolorit
 with blond streaks | con mechas rubias | amb metxes rosses
-with two coloured strands in front | con dos mechones de color delante | amb dos flocs de color al davant
+with two coloured strands in front | con dos mechones de color delante | amb dos flocs de color al davant = to 45
 copper | cobrizo | coure
-with the tips in blue | con las puntas azules | amb les puntes blaves
-with the tips in pink | con las puntas rosas | amb les puntes roses
+with the tips in blue | con las puntas azules | amb les puntes blaves = to 25
+with the tips in pink | con las puntas rosas | amb les puntes roses = to 25
 jet black | negro azabache | negre atzabeja
-half of one colour and half of another | mitad de un color y mitad de otro | meitat d'un color i meitat d'un altre
+half of one colour and half of another | mitad de un color y mitad de otro | meitat d'un color i meitat d'un altre = to 25
 silver | plateado | platejat
 orange, by mistake | naranja, por accidente | taronja, per accident
 burgundy | granate | granat
-with one lock bleached | con un mechón decolorado | amb un floc descolorit
+with one lock bleached | con un mechón decolorado | amb un floc descolorit = to 45
 look frame
 with a thin metal frame | de montura metálica fina | de muntura metàl·lica fina
 with a black frame | de pasta negra | de pasta negra
@@ -657,17 +662,17 @@ round | redondas | rodones
 with a tortoiseshell frame | de carey | de carei
 with a red frame | rojas | vermelles
 with a blue frame | azules | blaves
-mended with tape at the hinge | arregladas con cinta en la patilla | arreglades amb cinta a la vareta
+mended with tape at the hinge | arregladas con cinta en la patilla | arreglades amb cinta a la vareta = to 17
 too big | que le van grandes | que li van grosses
 gold, square | doradas y cuadradas | daurades i quadrades
 with a thick white frame | de pasta blanca gruesa | de pasta blanca gruixuda
 without a frame | al aire | a l'aire
 with a purple frame | moradas | liles
 green, chosen in five minutes | verdes, elegidas en cinco minutos | verdes, triades en cinc minuts
-with last year's lenses | con los cristales del año pasado | amb els vidres de l'any passat
-with a cord | con cordón | amb cordó
+with last year's lenses | con los cristales del año pasado | amb els vidres de l'any passat = to 17
+with a cord | con cordón | amb cordó = from 40
 always smeared | siempre con huellas | sempre amb ditades
-for sport, with an elastic band | de deporte, con goma | d'esport, amb goma
+for sport, with an elastic band | de deporte, con goma | d'esport, amb goma = to 17
 
 look aid
 a hearing aid behind the ear | un audífono detrás de la oreja | un audiòfon darrere l'orella = 4
@@ -680,34 +685,34 @@ a crutch, some weeks | una muleta, algunas semanas | una crossa, algunes setmane
 an insulin pump on the belt | una bomba de insulina en el cinturón | una bomba d'insulina al cinturó = 2
 a medical alert bracelet | una pulsera de alerta médica | una polsera d'alerta mèdica = 7
 a splint on one leg | una férula en una pierna | una fèrula en una cama = 2
-an eye patch, until summer | un parche en un ojo, hasta el verano | un pegat en un ull, fins a l'estiu = 1.5
+an eye patch, until summer | un parche en un ojo, hasta el verano | un pegat en un ull, fins a l'estiu = 1.5 to 17
 ear defenders, when there is too much noise | cascos contra el ruido, cuando hay demasiado | cascos contra el soroll, quan n'hi ha massa = 6
-a back brace under the clothes | un corsé bajo la ropa | una cotilla sota la roba = 5
+a back brace under the clothes | un corsé bajo la ropa | una cotilla sota la roba = 5 to 17
 a prosthetic hand | una mano ortopédica | una mà ortopèdica = 0.4
 tinted glasses for reading | gafas de color para leer | ulleres de color per llegir = 4
 look touch
 a line round the eyes | una raya en los ojos | una ratlla als ulls = 24 1.5
-nails painted black | las uñas pintadas de negro | les ungles pintades de negre = 8 3
-nails painted a different colour each | cada uña pintada de un color | cada ungla pintada d'un color = 9 0.5
+nails painted black | las uñas pintadas de negro | les ungles pintades de negre = 8 3 from 13
+nails painted a different colour each | cada uña pintada de un color | cada ungla pintada d'un color = 9 0.5 to 25
 lip gloss | brillo de labios | brillantor de llavis = 20 0.5
-a drawing in pen on the hand | un dibujo a bolígrafo en la mano | un dibuix a bolígraf a la mà = 12 10
-a ring in the nose | un aro en la nariz | una arracada al nas = 6 2
-several rings in one ear | varios aros en una oreja | diverses arracades en una orella = 12 5
-a shaved line in the eyebrow | una raya afeitada en la ceja | una ratlla afaitada a la cella = 0.5 7
-red lipstick | los labios rojos | els llavis vermells = 6 0.2
-long false nails | uñas postizas largas | ungles postisses llargues = 9 0.1
+a drawing in pen on the hand | un dibujo a bolígrafo en la mano | un dibuix a bolígraf a la mà = 12 10 to 17
+a ring in the nose | un aro en la nariz | una arracada al nas = 6 2 from 14
+several rings in one ear | varios aros en una oreja | diverses arracades en una orella = 12 5 from 13
+a shaved line in the eyebrow | una raya afeitada en la ceja | una ratlla afaitada a la cella = 0.5 7 from 14 to 25
+red lipstick | los labios rojos | els llavis vermells = 6 0.2 from 14
+long false nails | uñas postizas largas | ungles postisses llargues = 9 0.1 from 14
 nails bitten and painted | las uñas mordidas y pintadas | les ungles mossegades i pintades = 7 1
-glitter on the eyelids | purpurina en los párpados | purpurina a les parpelles = 5 0.4
-freckles drawn on | pecas dibujadas | pigues dibuixades = 5 0.1
+glitter on the eyelids | purpurina en los párpados | purpurina a les parpelles = 5 0.4 to 20
+freckles drawn on | pecas dibujadas | pigues dibuixades = 5 0.1 to 20
 a henna drawing on the hands | un dibujo de henna en las manos | un dibuix d'henna a les mans = 4 0.2
-a temporary tattoo, half gone | un tatuaje de calcomanía, medio borrado | un tatuatge de calcomania, mig esborrat = 5 6
+a temporary tattoo, half gone | un tatuaje de calcomanía, medio borrado | un tatuatge de calcomania, mig esborrat = 5 6 to 17
 too much cologne | demasiada colonia | massa colònia = 7 16
-a stud in the eyebrow | un piercing en la ceja | un pírcing a la cella = 2 2
-a stud beside the lip | un piercing junto al labio | un pírcing vora el llavi = 2.5 1
-a cream that leaves the face white in summer | una crema que en verano deja la cara blanca | una crema que a l'estiu deixa la cara blanca = 4 4
-the homework written on the wrist | los deberes apuntados en la muñeca | els deures apuntats al canell = 9 9
+a stud in the eyebrow | un piercing en la ceja | un pírcing a la cella = 2 2 from 15
+a stud beside the lip | un piercing junto al labio | un pírcing vora el llavi = 2.5 1 from 15
+a cream that leaves the face white in summer | una crema que en verano deja la cara blanca | una crema que a l'estiu deixa la cara blanca = 4 4 to 17
+the homework written on the wrist | los deberes apuntados en la muñeca | els deures apuntats al canell = 9 9 to 17
 paint under the nails | pintura debajo de las uñas | pintura sota les ungles = 5 4
-engine grease that won't come off | grasa de motor que no sale | greix de motor que no se'n va = 1 3
+engine grease that won't come off | grasa de motor que no sale | greix de motor que no se'n va = 1 3 from 15
 
 look pattern
 - | - | - = 30 0
@@ -867,11 +872,11 @@ a washing machine made of cardboard | de lavadora de cartón | de rentadora de c
 a footballer from the seventies | de futbolista de los setenta | de futbolista dels setanta
 a pirate without a parrot | de pirata sin loro | de pirata sense lloro
 a bunch of grapes made of balloons | de racimo de uvas hecho de globos | de raïm fet de globus
-a grandmother | de abuela | d'àvia
+a grandmother | de abuela | d'àvia = to 17
 a traffic light | de semáforo | de semàfor
 a ghost with trainers | de fantasma con zapatillas | de fantasma amb bambes
 an astronaut in silver foil | de astronauta de papel de plata | d'astronauta de paper de plata
-a head of studies | de jefe de estudios | de cap d'estudis
+a head of studies | de jefe de estudios | de cap d'estudis = to 17
 a painting in its frame | de cuadro con marco | de quadre amb marc
 a sandwich | de bocadillo | d'entrepà
 nothing: only a red nose | de nada: solo una nariz roja | de res: només un nas vermell
@@ -887,8 +892,8 @@ a jellyfish made with an umbrella | de medusa hecha con un paraguas | de medusa 
 a postbox | de buzón | de bústia
 a chef with a real ladle | de cocinero con un cucharón de verdad | de cuiner amb un cullerot de debò
 a tree, in the first row | de árbol, en primera fila | d'arbre, a primera fila
-somebody else in the group | de alguien del grupo | d'algú del grup
-the headteacher's coat | del abrigo de dirección | de l'abric de direcció
+somebody else in the group | de alguien del grupo | d'algú del grup = to 17
+the headteacher's coat | del abrigo de dirección | de l'abric de direcció = to 17
 a video-game character that only three people recognise | de un personaje de videojuego que solo reconocen tres | d'un personatge de videojoc que només reconeixen tres
 a cloud with rain | de nube con lluvia | de núvol amb pluja
 a mechanic, with an uncle's overalls | de mecánico, con el mono de un tío | de mecànic, amb la granota d'un oncle

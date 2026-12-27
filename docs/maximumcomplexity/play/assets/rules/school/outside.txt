@@ -293,6 +293,26 @@ way
 en "{mark} in {subject}. I had studied", says {me}, to nobody.
 es «Un {mark} en {subject}. Había estudiado», dice {me}, a nadie en concreto.
 ca «Un {mark} en {subject}. Havia estudiat», diu {me}, a ningú en concret.
+act m_no_afternoon
+tags absent truancy
+w 1.5
+in milestone
+do me.attends-0.6 me.homework-0.3
+en {me} goes home for lunch, and doesn't come back in the afternoon.
+es {me} se va a comer a casa y por la tarde no vuelve.
+ca {me} se'n va a dinar a casa i a la tarda no torna.
+way day.friday>0
+en Friday afternoon: {me} doesn't come back after lunch.
+es Viernes por la tarde: {me} no vuelve después de comer.
+ca Divendres a la tarda: {me} no torna després de dinar.
+way me.truants>0
+en After lunch {me} meets a friend who isn't coming back either.
+es Después de comer, {me} se encuentra con alguien que tampoco piensa volver.
+ca Havent dinat, {me} es troba algú que tampoc no pensa tornar.
+way me.younger>0
+en At home there is somebody small to look after. {me} doesn't come back in the afternoon.
+es En casa hay alguien pequeño a quien cuidar. {me} no vuelve por la tarde.
+ca A casa hi ha algú petit de qui tenir cura. {me} no torna a la tarda.
 act m_new_pupil
 tags arrival
 w 5

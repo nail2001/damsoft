@@ -268,6 +268,33 @@ do me.stress-9 rel.closeness+5 back.closeness+4
 en {me} tells {you} that some days {me:he|she} doesn't know if any of this helps.
 es {me} le dice a {you} que hay días que no sabe si todo esto sirve de algo.
 ca {me} diu a {you} que hi ha dies que no sap si tot això serveix d'alguna cosa.
+act hours_talk
+w 1.5
+in staff
+by adult
+to adult
+rest 45d
+want 7+0.12*(me.workload-45) : overload
+do rel.closeness+1.5 back.closeness+1.5 me.stress-1
+en {me} and {you} work out what hour each of them gets home, and who sees their children awake.
+es {me} y {you} echan cuentas de a qué hora llega cada uno a casa, y quién ve a sus hijos despiertos.
+ca {me} i {you} fan comptes de a quina hora arriba cadascú a casa, i qui veu els fills desperts.
+way day.split>0
+en "At my last school we finished at half past two", says {me}. {you} has heard it every September.
+es «En mi último instituto acabábamos a las dos y media», dice {me}. {you} lo oye cada septiembre.
+ca «Al meu últim institut acabàvem a dos quarts de tres», diu {me}. {you} ho sent cada setembre.
+way day.split>0
+en {me} would sign tomorrow for free afternoons. {you} asks who would give lunch to those who only have it here.
+es {me} firmaría mañana mismo por tener las tardes libres. {you} pregunta quién daría de comer a los que solo comen aquí.
+ca {me} signaria demà mateix per tenir les tardes lliures. {you} pregunta qui donaria dinar als que només dinen aquí.
+way day.split<1
+en {you} says that nobody learns anything at the last hour. {me} says that nobody learns anything after lunch either.
+es {you} dice que a última hora nadie aprende nada. {me} dice que después de comer, tampoco.
+ca {you} diu que a l'última hora ningú no aprèn res. {me} diu que després de dinar, tampoc.
+way day.split<1
+en {me} wonders what some of theirs do with the whole afternoon to themselves. {you} would rather not know.
+es {me} se pregunta qué hacen algunos con toda la tarde para ellos solos. {you} prefiere no saberlo.
+ca {me} es pregunta què fan alguns amb tota la tarda per a ells sols. {you} s'estima més no saber-ho.
 act teacher_disagree
 tags staff_row
 w 2.5
