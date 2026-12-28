@@ -1,0 +1,195 @@
+
+
+
+
+
+
+festival mental_health
+post guidance
+size 1
+en Mental Health Day
+es el Día de la Salud Mental
+ca el Dia de la Salut Mental
+festival castanyada
+kind games
+by festivities
+or arts social
+size 2
+hour 4 classroom = Panellets contest | Concurso de panellets | Concurs de panellets
+hour 5 court = Chestnuts and team games | Castañas y juegos cooperativos | Castanyes i jocs cooperatius
+en the Castanyada
+es la Castañada
+ca la Castanyada
+festival halloween
+kind games
+by festivities
+or english arts
+size 2
+hour 4 classroom = Contest of decorated doors | Concurso de puertas | Concurs de portes
+hour 5 classroom = Horror stories | Cuentos de miedo | Contes de por
+en Halloween
+es Halloween
+ca Halloween
+festival music_day
+or music
+size 1
+hour 3 court = Music in the yard | Música en el patio | Música al pati
+en Saint Cecilia, the day of music
+es Santa Cecilia, el día de la música
+ca Santa Cecília, el dia de la música
+festival against_violence
+kind solemn
+by equality
+or values social
+size 2
+hour 3 court = Reading of the manifesto | Lectura del manifiesto | Lectura del manifest
+en the day against violence towards women
+es el día contra la violencia hacia las mujeres
+ca el dia contra la violència envers les dones
+festival food_drive
+by festivities
+or values religion
+size 1
+en the food collection
+es la recogida de alimentos
+ca la recollida d'aliments
+festival winter_party
+kind games
+by festivities
+or music arts
+size 3
+hour 3 classroom = Workshops | Talleres | Tallers
+hour 4 gym 1 2 = Christmas concert | Concierto de Navidad | Concert de Nadal
+hour 4 classroom 3 4 = Secret friend | Amigo invisible | Amic invisible
+hour 5 classroom 1 2 = Secret friend | Amigo invisible | Amic invisible
+hour 5 gym 3 4 = Christmas concert | Concierto de Navidad | Concert de Nadal
+en the Christmas festival
+es la fiesta de Navidad
+ca la festa de Nadal
+festival peace_day
+kind solemn
+by festivities
+or values social
+size 1
+hour 3 court = The circle for peace | El corro por la paz | La rotllana per la pau
+en the day of peace
+es el día de la paz
+ca el dia de la pau
+festival carnival
+kind games
+by festivities
+or sport arts music
+size 3
+hour 4 classroom = Getting dressed up | A disfrazarse | A disfressar-se
+hour 5 court = Parade and contest, class by class | Desfile y concurso por clases | Rua i concurs per classes
+en Carnival
+es el Carnaval
+ca el Carnestoltes
+festival science_day
+by equality
+or physics biology maths
+size 1
+en the day of women and girls in science
+es el día de la mujer y la niña en la ciencia
+ca el dia de la dona i la nena en la ciència
+festival languages_day
+kind solemn
+by language
+or catalan spanish english
+size 1
+hour 3 classroom = The languages of each home | Las lenguas de cada casa | Les llengües de cada casa
+en Mother Language Day
+es el Día de la Lengua Materna
+ca el Dia de la Llengua Materna
+festival womens_day
+kind solemn
+by equality
+or values social
+size 2
+hour 3 court = Songs and readings for 8 March | Canciones y lecturas del 8 de marzo | Cançons i lectures del 8 de març
+en International Women's Day
+es el Día Internacional de la Mujer
+ca el Dia Internacional de la Dona
+festival culture_week
+by festivities
+or arts music tech
+size 3
+hour 2 classroom = Workshops, with those of other groups | Talleres, con gente de otros grupos | Tallers, amb gent d'altres grups
+hour 3 classroom = Workshops, with those of other groups | Talleres, con gente de otros grupos | Tallers, amb gent d'altres grups
+hour 4 classroom 1 2 = Films and debate | Cine y debate | Cinema i debat
+hour 4 court 3 4 = Open-air workshops | Talleres al aire libre | Tallers a l'aire lliure
+hour 5 court 1 2 = Open-air workshops | Talleres al aire libre | Tallers a l'aire lliure
+hour 5 classroom 3 4 = Films and debate | Cine y debate | Cinema i debat
+en the cultural day
+es la jornada cultural
+ca la jornada cultural
+festival roma_day
+by equality
+or social values
+size 1
+en the day of the Roma people
+es el día del pueblo gitano
+ca el dia del poble gitano
+festival sant_jordi
+by language
+or catalan spanish
+size 3
+hour 4 court = Stalls of books and roses | Puestos de libros y rosas | Parades de llibres i roses
+hour 5 court = Prizes of the literary contest | Premios del concurso literario | Premis del concurs literari
+en Sant Jordi
+es Sant Jordi
+ca Sant Jordi
+festival book_day
+by reading
+or spanish
+size 2
+hour 3 classroom = Reading aloud, all the school | Lectura en voz alta, todo el instituto | Lectura en veu alta, tot l'institut
+hour 5 court = Swap of books and prizes | Trueque de libros y premios | Intercanvi de llibres i premis
+en Book Day
+es el Día del Libro
+ca el Dia del Llibre
+festival diversity_day
+kind solemn
+by equality
+or values
+size 1
+hour 3 classroom = Talking about respect | Hablar del respeto | Parlar del respecte
+en the day against homophobia and transphobia
+es el día contra la homofobia y la transfobia
+ca el dia contra l'homofòbia i la transfòbia
+festival earth_day
+by green
+or biology
+size 1
+hour 5 court = Cleaning up around the school | Limpieza de los alrededores | Neteja dels voltants
+en Environment Day
+es el Día del Medio Ambiente
+ca el Dia del Medi Ambient
+festival sports_day
+kind games
+or sport
+size 3
+hour 2 court 1 2 = Races and games | Carreras y juegos | Curses i jocs
+hour 3 court 1 2 = Matches between classes | Partidos entre clases | Partits entre classes
+hour 4 court 3 4 = Races and games | Carreras y juegos | Curses i jocs
+hour 5 court 3 4 = Matches between classes | Partidos entre clases | Partits entre classes
+en sports day
+es el día del deporte
+ca el dia de l'esport
+festival graduation
+tutors 4
+size 3
+hour 5 gym 4 = Rehearsal of the ceremony | Ensayo del acto | Assaig de l'acte
+en the graduation of the fourth year
+es la graduación de cuarto
+ca la graduació de quart
+festival farewell
+kind games
+by festivities
+or sport arts
+size 2
+hour 4 court = Last games of the year | Últimos juegos del curso | Últims jocs del curs
+hour 5 classroom = Goodbye until September | Hasta septiembre | Fins al setembre
+en the end of the year party
+es la fiesta de fin de curso
+ca la festa de final de curs

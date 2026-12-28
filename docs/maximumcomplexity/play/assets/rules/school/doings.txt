@@ -2689,3 +2689,198 @@ rest 20
 pose sit
 holds papers
 says asks for the price of a coach | pide precio de un autocar | demana preu d'un autocar
+
+doing fs_watches
+in feast
+want 16
+lasts 3-8
+rest 12
+pose stand
+says watches what is going on | mira lo que pasa | mira què passa
+doing fs_talks
+in feast
+want 17+0.1*(me.sociability-50)
+lasts 3-7
+rest 12
+at beside
+with friend
+both
+pose stand
+says comments on it all with {you} | lo comenta todo con {you} | ho comenta tot amb {you}
+doing fs_helps
+in feast
+want 9+0.2*(me.tidiness-45)
+lasts 4-9
+rest 12
+pose walk
+says carries chairs from one side to the other | lleva sillas de un lado a otro | porta cadires d'una banda a l'altra
+doing fs_waits_turn
+in feast
+want 12
+lasts 2-5
+rest 12
+pose stand
+says waits for {me:his|her} turn | espera su turno | espera el seu torn
+doing fs_chestnuts
+in feast
+if day.castanyada
+want 24
+lasts 4-8
+rest 12
+pose stand
+says eats chestnuts from a paper cone | come castañas de un cucurucho | menja castanyes d'una paperina
+doing fs_panellets
+in feast
+if day.castanyada
+want 23
+lasts 5-10
+rest 12
+pose stand
+says shapes panellets with flour up to the elbows | da forma a los panellets con harina hasta los codos | fa panellets amb farina fins als colzes
+doing fs_decorates
+in feast
+if day.halloween|day.winter_party
+want 22
+lasts 5-10
+rest 12
+pose stand
+says cuts out paper to decorate | recorta papel para decorar | retalla paper per decorar
+doing fs_listens_music
+in feast
+if day.music_day|day.winter_party
+want 23
+lasts 4-9
+rest 12
+pose stand
+says listens to those who are playing | escucha a quienes tocan | escolta els qui toquen
+doing fs_claps
+in feast
+if day.music_day|day.winter_party|day.sant_jordi|day.carnival
+want 19
+lasts 2-4
+rest 12
+pose stand
+says claps | aplaude | aplaudeix
+doing fs_silence
+in feast
+if day.against_violence|day.womens_day|day.peace_day
+want 28
+lasts 4-10
+rest 12
+pose stand
+says listens to what is being read | escucha lo que se lee | escolta el que es llegeix
+doing fs_dances
+in feast
+if day.carnival|day.farewell
+want 18+0.15*(me.sociability-50)
+lasts 3-8
+rest 12
+pose stand
+says dances with {me:his|her} class | baila con su clase | balla amb la seva classe
+doing fs_costume
+in feast
+if day.carnival
+want 21
+lasts 3-7
+rest 12
+pose stand
+says fixes {me:his|her} costume | se arregla el disfraz | s'arregla la disfressa
+doing fs_books
+in feast
+if day.sant_jordi|day.book_day
+want 23
+lasts 3-8
+rest 12
+holds book
+pose stand
+says looks through second-hand books | mira libros usados | remena llibres usats
+doing fs_workshop
+in feast
+if day.culture_week
+want 25
+lasts 6-12
+rest 12
+pose sit
+says follows the workshop | sigue el taller | segueix el taller
+doing fs_plays
+in feast
+if day.sports_day|day.castanyada|day.farewell
+want 20+0.15*(me.sport-50)
+lasts 4-9
+rest 12
+pose run
+says takes part in the games | participa en los juegos | participa en els jocs
+doing fs_cheers
+in feast
+if day.sports_day
+want 20
+lasts 3-6
+rest 12
+pose stand
+says cheers {me:his|her} class on | anima a su clase | anima la seva classe
+doing fs_cleans
+in feast
+if day.earth_day
+want 26
+lasts 5-10
+rest 12
+pose walk
+says picks up rubbish with gloves on | recoge basura con guantes | recull brossa amb guants
+doing fs_map
+in feast
+if day.languages_day
+want 26
+lasts 4-8
+rest 12
+pose stand
+says teaches the rest a word from home | enseña al resto una palabra de su casa | ensenya a la resta una paraula de casa seva
+doing fs_question
+in feast
+if day.diversity_day
+want 24
+lasts 4-8
+rest 12
+pose sit
+says thinks about one of the questions in the box | piensa en una de las preguntas de la caja | pensa en una de les preguntes de la capsa
+doing fs_signs
+in feast
+if day.farewell|day.graduation
+want 22
+lasts 3-6
+rest 12
+pose stand
+says signs shirts and folders | firma camisetas y carpetas | signa samarretes i carpetes
+doing fs_adult_runs
+in feast
+by adult
+want 18
+lasts 4-9
+rest 12
+pose walk
+says makes sure that everybody knows where to go | comprueba que todo el mundo sepa adónde ir | comprova que tothom sàpiga on ha d'anar
+doing fs_adult_watches
+in feast
+by adult
+want 16
+lasts 4-9
+rest 12
+pose stand
+says keeps an eye on {me:his|her} group | vigila a su grupo | vigila el seu grup
+doing fs_adult_photos
+in feast
+by adult
+if sit.solemn=0
+want 9
+lasts 2-5
+rest 12
+pose stand
+says takes photos of the group | hace fotos del grupo | fa fotos del grup
+doing fs_adult_joins
+in feast
+by adult
+if sit.solemn=0
+want 10+0.15*(me.humour-50)
+lasts 4-8
+rest 12
+pose stand
+says joins in with the pupils | participa con el alumnado | participa amb l'alumnat

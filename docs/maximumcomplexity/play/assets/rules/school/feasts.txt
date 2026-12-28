@@ -152,6 +152,298 @@ do all.mood+6
 en Those of the fourth year say goodbye tonight, in the yard, with borrowed lights. {me} reads the names, and at the third one has to stop.
 es Los de cuarto se despiden esta tarde, en el patio, con luces prestadas. {me} lee los nombres, y al tercero tiene que parar.
 ca Els de quart s'acomiaden aquest vespre, al pati, amb llums deixats. {me} llegeix els noms, i al tercer ha de parar.
+act fe_music
+tags outside
+w 2.5
+in milestone
+at school
+do all.mood+4
+en Saint Cecilia. {me} takes the amplifier out to the yard, and whoever has rehearsed something plays it. Between two songs, silence, and a ball.
+es Santa Cecilia. {me} saca el amplificador al patio, y quien ha ensayado algo lo toca. Entre canción y canción, silencio, y un balón.
+ca Santa Cecília. {me} treu l'amplificador al pati, i qui ha assajat alguna cosa la toca. Entre cançó i cançó, silenci, i una pilota.
+act fe_languages
+tags outside
+w 2.5
+in milestone
+at school
+do all.belonging+3 all.empathy+0.2
+en Mother Language Day. {me} has put up a map in the entrance: everybody writes "good morning" where their family's language comes from. Twenty-three so far.
+es Día de la Lengua Materna. {me} ha colgado un mapa en la entrada: cada cual escribe «buenos días» donde nació la lengua de su familia. De momento, veintitrés.
+ca Dia de la Llengua Materna. {me} ha penjat un mapa a l'entrada: tothom escriu «bon dia» on va néixer la llengua de la seva família. De moment, vint-i-tres.
+act fe_diversity
+tags outside
+w 2.5
+in milestone
+at school
+do all.empathy+0.3
+en The day against homophobia and transphobia. {me} has left a box for questions without a name, and in tutoring they answer all that come out.
+es Día contra la homofobia y la transfobia. {me} ha dejado una caja para preguntas sin nombre, y en tutoría se contestan todas las que salen.
+ca Dia contra l'homofòbia i la transfòbia. {me} ha deixat una capsa per a preguntes sense nom, i a tutoria es contesten totes les que en surten.
+act fe_farewell
+tags outside
+w 3
+in milestone
+at school
+do all.mood+7 all.stress-6
+en Last day of the year. {me} has the timetable of the games, and by the second one nobody is following it.
+es Último día de curso. {me} tiene el horario de los juegos, y al segundo ya no lo sigue nadie.
+ca Últim dia de curs. {me} té l'horari dels jocs, i al segon ja no el segueix ningú.
+
+act f_plans
+tags festival
+w 2
+in milestone
+at staffroom
+do me.workload+1
+en The committee meets to prepare {feast}. {me} shares out the tasks, and writes down who has the keys.
+es Se reúne la comisión para preparar {feast}. {me} reparte las tareas, y apunta quién tiene las llaves.
+ca Es reuneix la comissió per preparar {feast}. {me} reparteix les tasques, i apunta qui té les claus.
+way
+en {me} brings last year's list to prepare {feast}: what went well, what was missing, and what nobody wants to repeat.
+es {me} trae la lista del año pasado para preparar {feast}: lo que salió bien, lo que faltó y lo que nadie quiere repetir.
+ca {me} porta la llista de l'any passat per preparar {feast}: el que va sortir bé, el que va faltar i el que ningú no vol repetir.
+way
+en To prepare {feast} there is less money than last year. {me} asks what can be done with what is in the cupboard.
+es Para preparar {feast} hay menos dinero que el año pasado. {me} pregunta qué se puede hacer con lo que hay en el armario.
+ca Per preparar {feast} hi ha menys diners que l'any passat. {me} pregunta què es pot fer amb el que hi ha a l'armari.
+way
+en {me} asks for ideas to prepare {feast}. There are nine, and hands for three.
+es {me} pide ideas para preparar {feast}. Salen nueve, y hay manos para tres.
+ca {me} demana idees per preparar {feast}. En surten nou, i hi ha mans per a tres.
+act f_no_committee
+tags festival
+w 2
+in milestone
+at staffroom
+do me.workload+3 me.stress+2
+en No committee sees to it, so {me} ends up preparing {feast}, with whoever has a free hour.
+es No hay comisión que se encargue, y es {me} quien acaba preparando {feast}, con quien tiene una hora libre.
+ca No hi ha comissió que se n'encarregui, i és {me} qui acaba preparant {feast}, amb qui té una hora lliure.
+way
+en {me} says in the staffroom that somebody has to prepare {feast}. Everybody looks at {me:him|her}.
+es {me} dice en la sala de profesores que alguien tiene que preparar {feast}. Todo el mundo {me:lo|la} mira.
+ca {me} diu a la sala de professors que algú ha de preparar {feast}. Tothom {me:el|la} mira.
+act f_helps
+tags festival
+w 2
+in milestone
+at school
+do me.belonging+5 me.mood+4 me.confidence+0.6 back.trust+4
+en {me} signs up to help {you} prepare {feast}.
+es {me} se apunta para ayudar a {you} a preparar {feast}.
+ca {me} s'apunta per ajudar {you} a preparar {feast}.
+way
+en {you} is looking for people to prepare {feast}, and {me} says yes before knowing what it is about.
+es {you} busca gente para preparar {feast}, y {me} dice que sí antes de saber de qué va.
+ca {you} busca gent per preparar {feast}, i {me} diu que sí abans de saber de què va.
+way
+en {me} stays at the break to make posters. {you} brings the paint: they are preparing {feast}.
+es {me} se queda en el patio haciendo carteles. {you} trae la pintura: están preparando {feast}.
+ca {me} es queda a l'esbarjo fent cartells. {you} porta la pintura: estan preparant {feast}.
+way
+en {me} offers to look after the music, and {you} asks to hear the list first. They are preparing {feast}.
+es {me} se ofrece a llevar la música, y {you} pide oír antes la lista. Están preparando {feast}.
+ca {me} s'ofereix a portar la música, i {you} demana sentir abans la llista. Estan preparant {feast}.
+act f_snag
+tags festival
+w 2
+in milestone
+at school
+do me.workload+2
+en One day before: the loudspeaker for {feast} doesn't work. {me} rings three schools to borrow one.
+es Falta un día y el altavoz no funciona. {me} llama a tres institutos para pedir uno: mañana es {feast}.
+ca Falta un dia i l'altaveu no funciona. {me} truca a tres instituts per demanar-ne un: demà és {feast}.
+way
+en Tomorrow is {feast}, and what was ordered hasn't arrived. {me} goes to buy it after lessons, with {me:his|her} own money for now.
+es Mañana es {feast}, y no ha llegado lo que se había pedido. {me} va a comprarlo después de clase, de momento con su dinero.
+ca Demà és {feast}, i no ha arribat el que s'havia demanat. {me} ho va a comprar després de classe, de moment amb els seus diners.
+way
+en Tomorrow is {feast}, and two of those who were going to help are ill. {me} does the timetable again.
+es Mañana es {feast}, y se han puesto enfermas dos personas de las que iban a ayudar. {me} rehace el horario.
+ca Demà és {feast}, i s'han posat malaltes dues persones de les que havien d'ajudar. {me} refà l'horari.
+way
+en Tomorrow is {feast}, and two teachers complain about losing an exam lesson. {me} looks for another hour for them.
+es Mañana es {feast}, y dos docentes se quejan de perder una hora de examen. {me} les busca otra.
+ca Demà és {feast}, i dos docents es queixen de perdre una hora d'examen. {me} els en busca una altra.
+act f_well
+tags festival good_day
+w 3
+in milestone
+at school
+do all.mood+3 all.belonging+2 me.mood+8 me.stress-5
+en At the last bell, people ask {me} when the next one is. The list of what went wrong has a single line. They have celebrated {feast}.
+es Al último timbre, hay quien le pregunta a {me} cuándo es la próxima. La lista de lo que ha fallado tiene una sola línea. Se ha celebrado {feast}.
+ca A l'últim timbre, hi ha qui pregunta a {me} quan és la propera. La llista del que ha fallat té una sola línia. S'ha celebrat {feast}.
+way
+en It has gone well: {feast}, with everybody where they had to be. {me} sits down for the first time since eight.
+es Ha salido bien {feast}, con todo el mundo donde tocaba. {me} se sienta por primera vez en todo el día.
+ca Ha sortit bé {feast}, amb tothom on tocava. {me} seu per primera vegada en tot el dia.
+way
+en When it is over, {me} finds that the yard has been swept already: some pupils had stayed to do it. They have celebrated {feast}.
+es Al acabar, {me} se encuentra el centro recogido: se había quedado a hacerlo gente de varios cursos. Se ha celebrado {feast}.
+ca En acabar, {me} es troba el centre recollit: s'hi havia quedat gent de diversos cursos. S'ha celebrat {feast}.
+act f_fair
+tags festival
+w 2
+in milestone
+at school
+do me.mood+2 me.stress-3
+en Half of them joined in and the other half watched: {feast}, more or less as every year. {me} counts the chairs that have to go back.
+es La mitad ha participado y la otra mitad ha mirado: {feast}, más o menos como cada año. {me} cuenta las sillas que hay que devolver.
+ca La meitat hi ha participat i l'altra meitat ha mirat: {feast}, més o menys com cada any. {me} compta les cadires que cal tornar.
+way
+en It ended twenty minutes late, but it ended: {feast}. {me} writes down for next year that fewer things fit than it seems.
+es Ha acabado con retraso, pero ha acabado: {feast}. {me} apunta para el año que viene que caben menos cosas de lo que parece.
+ca Ha acabat amb retard, però ha acabat: {feast}. {me} apunta per a l'any vinent que hi caben menys coses del que sembla.
+act f_badly
+tags festival bad_day
+w 3
+in milestone
+at school
+do all.mood-2 all.belonging-1 me.mood-7 me.stress+5
+en Nobody knew where to go or at what time, and many had left before the end: {feast}. {me} says that next year either there are more hands or it isn't done.
+es Nadie sabía adónde ir ni a qué hora, y mucha gente se ha marchado antes del final: {feast}. {me} dice que el año que viene o hay más manos o no se hace.
+ca Ningú no sabia on anar ni a quina hora, i molta gent ha marxat abans del final: {feast}. {me} diu que l'any vinent o hi ha més mans o no es fa.
+way
+en Long waits, no sound and two groups that nobody had counted: {feast}. {me} apologises in the staffroom, and somebody says that they could have helped.
+es Largas esperas, sin sonido y dos grupos con los que nadie había contado: {feast}. {me} pide disculpas en la sala de profesores, y alguien admite que podría haber ayudado.
+ca Esperes llargues, sense so i dos grups amb què ningú no havia comptat: {feast}. {me} demana disculpes a la sala de professors, i algú admet que hauria pogut ajudar.
+act f_posted
+tags festival
+w 1.5
+in milestone
+at staffroom
+en {me} puts the photos on the school's website, once it has been checked who may appear in them. They are of {feast}.
+es {me} cuelga las fotos en la web del centro, después de comprobar quién puede salir. Son de una jornada especial: {feast}.
+ca {me} penja les fotos al web del centre, després de comprovar qui hi pot sortir. Són d'una jornada especial: {feast}.
+
+act fp_joins
+tags chat
+w 1.5
+rest 20d
+apart 2d
+to pupil
+in break
+if sit.games
+want 17+0.1*(me.sociability-50) : fun
+do rel.closeness+4 back.closeness+4 me.mood+4 you.mood+4
+en {me} takes {you} by the arm: "Come on, they need one more".
+es {me} coge a {you} del brazo: «Venga, que falta gente».
+ca {me} agafa {you} pel braç: «Vinga, que falta gent».
+way
+en {me} and {you} win something for the first time in their lives: a box of biscuits to share.
+es {me} y {you} ganan algo por primera vez en su vida: una caja de galletas para compartir.
+ca {me} i {you} guanyen alguna cosa per primera vegada a la vida: una capsa de galetes per compartir.
+way
+en {me} and {you} are in charge of the scores, and don't agree on a single one.
+es A {me} y a {you} les toca llevar los puntos, y no coinciden en ninguno.
+ca A {me} i a {you} els toca portar els punts, i no coincideixen en cap.
+act fp_together
+tags chat
+w 1.5
+rest 20d
+apart 2d
+to pupil
+in break
+if sit.festive&sit.games=0&sit.solemn=0
+want 15+0.1*(me.sociability-50) : fun
+do rel.closeness+4 back.closeness+4 me.mood+3 you.mood+3
+en {me} and {you} go round everything twice, so as not to miss anything.
+es {me} y {you} dan dos vueltas a todo, para no perderse nada.
+ca {me} i {you} fan dues voltes a tot, per no perdre's res.
+way
+en {me} keeps a place for {you} near the front.
+es {me} le guarda sitio a {you} cerca de la primera fila.
+ca {me} guarda lloc a {you} a prop de la primera fila.
+act fp_reads
+w 2
+rest 60d
+apart 60d
+in break
+if sit.solemn
+want 8+0.15*(me.confidence-45)+0.1*(me.empathy-50) : kind
+do me.confidence+0.8 me.stress+3 all.empathy+0.1
+en {me} reads a few lines in front of everybody. The paper shakes a little; the voice doesn't.
+es {me} lee unas líneas delante de todo el mundo. El papel le tiembla un poco; la voz, no.
+ca {me} llegeix unes línies davant de tothom. El paper li tremola una mica; la veu, no.
+way
+en It is {me}'s turn to speak. {me:He|She} says it without looking at the paper, and nobody coughs.
+es A {me} le toca hablar. Lo dice sin mirar el papel, y no tose nadie.
+ca A {me} li toca parlar. Ho diu sense mirar el paper, i no tus ningú.
+act fp_listens
+w 1.5
+rest 60d
+apart 30d
+to pupil
+in break
+if sit.solemn
+want 9+0.2*(me.empathy-50) : kind
+do rel.closeness+3 back.closeness+3 me.empathy+0.3
+en {me} asks {you} in a low voice what {you:he|she} thinks of what has been said. They go on talking on the stairs.
+es {me} le pregunta en voz baja a {you} qué piensa de lo que se ha dicho. Siguen hablando por la escalera.
+ca {me} pregunta en veu baixa a {you} què pensa del que s'ha dit. Continuen parlant-ne per l'escala.
+way
+en {me} had come to miss a lesson, and ends up asking {you} to be quiet so as to hear.
+es {me} venía contando con perder clase, y acaba pidiéndole a {you} que se calle para poder oír.
+ca {me} hi anava per perdre classe, i acaba demanant a {you} que calli per poder sentir.
+act fp_apart
+tags distress
+w 1.5
+rest 25d
+apart 3d
+in break
+if sit.festive
+want 5+0.16*(me.sensitivity-50)+0.2*(45-me.belonging) : unsure
+do me.belonging-3 me.mood-3
+en {me} looks at it all from beside the wall, with the jacket on.
+es {me} lo mira todo al lado de la pared, con la chaqueta puesta.
+ca {me} s'ho mira tot al costat de la paret, amb la jaqueta posada.
+way
+en {me} asks whether taking part is compulsory. It isn't. {me:He|She} stays, but doesn't take part.
+es {me} pregunta si es obligatorio participar. No lo es. Se queda, pero no participa.
+ca {me} pregunta si és obligatori participar. No ho és. S'hi queda, però no participa.
+act fp_brings_in
+tags kindness invited
+w 2
+rest 20d
+apart 5d
+to pupil
+in break
+if sit.festive&you.belonging<48
+want 8+0.25*(me.empathy-45) : kind
+do you.belonging+6 you.mood+6 back.closeness+7 rel.closeness+3
+en {me} sees {you} alone, and gives {you:him|her} something to hold: "Help me with this, I can't manage".
+es {me} ve a {you} sin nadie al lado y le da algo que sostener: «Ayúdame, que no puedo».
+ca {me} veu {you} sense ningú al costat i li dona alguna cosa per aguantar: «Ajuda'm, que no puc».
+act fp_teacher
+w 1.5
+rest 25d
+apart 4d
+by teacher
+to pupil
+in break
+if sit.games
+want 15+0.15*(me.warmth-50) : warm
+do back.trust+4 back.closeness+4 you.mood+4 me.mood+3
+en {me} loses to {you} in front of everybody, and asks for another go.
+es {me} pierde contra {you} delante de todo el mundo, y pide la revancha.
+ca {me} perd contra {you} davant de tothom, i demana la revenja.
+way
+en {me} asks {you} to teach {me:him|her} how it is done. It is the first time that it goes in that direction.
+es {me} le pide a {you} que le enseñe cómo se hace. Es la primera vez que va en esa dirección.
+ca {me} demana a {you} que li ensenyi com es fa. És la primera vegada que va en aquesta direcció.
+act fp_clears
+tags kindness
+w 1.5
+rest 30d
+apart 4d
+in break
+if sit.festive&sit.solemn=0&sit.left<12
+want 6+0.25*(me.tidiness-50) : kind
+do me.belonging+2
+en {me} goes round with a bag picking up cups, and three others end up doing it too.
+es {me} da la vuelta con una bolsa recogiendo vasos, y acaban haciéndolo tres más.
+ca {me} fa la volta amb una bossa recollint gots, i acaben fent-ho tres més.
 
 act fd_chestnut
 tags chat

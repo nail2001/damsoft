@@ -1,0 +1,330 @@
+
+
+
+
+act co_mediates
+tags mediation
+w 3
+in committee
+by teacher
+to concern
+rest 5d
+about conflict
+if me.in_coexistence
+want 0.15*(me.warmth-40)+22 : job
+do you.stress-6 me.workload+2
+hook mediated
+en The coexistence committee sits {you} and {x} down with {me}, one hour and a closed door. Each says what happened without being interrupted.
+es La comisión de convivencia sienta a {you} y a {x} con {me}, una hora y con la puerta cerrada. Cada cual cuenta lo que pasó sin que le interrumpan.
+ca La comissió de convivència fa seure {you} i {x} amb {me}, una hora i amb la porta tancada. Cadascú explica què va passar sense que l'interrompin.
+way
+en {me}, of the coexistence committee, asks {you} and {x} to write down what they need from the other. The two sheets are nearly the same.
+es {me}, de la comisión de convivencia, les pide a {you} y a {x} que escriban qué necesitan de la otra persona. Las dos hojas se parecen mucho.
+ca {me}, de la comissió de convivència, demana a {you} i a {x} que escriguin què necessiten de l'altra persona. Els dos fulls s'assemblen molt.
+act co_follows
+w 2
+in committee
+by teacher
+to concern
+rest 4d
+if me.in_coexistence
+want 18 : job
+do you.stress-3 back.trust+4 you.selfcontrol+0.5 me.workload+1
+en {me} goes over with {you} what they agreed after the last incident: what {you:he|she} has kept to and what {you:he|she} hasn't.
+es {me} repasa con {you} lo que acordaron tras la última incidencia: qué ha cumplido y qué no.
+ca {me} repassa amb {you} el que van acordar després de l'última incidència: què ha complert i què no.
+way
+en {me} asks {you} how the week has gone, with the list of incidents face down on the table.
+es {me} le pregunta a {you} cómo ha ido la semana, con la lista de incidencias boca abajo encima de la mesa.
+ca {me} pregunta a {you} com ha anat la setmana, amb la llista d'incidències cap per avall damunt la taula.
+act co_reviews
+w 1.5
+in committee
+by teacher
+rest 6d
+if me.in_coexistence
+want 14 : job
+do me.workload+1
+en {me} goes over the incidents of the week with a map of the school beside: nearly all are in the same two places.
+es {me} repasa las incidencias de la semana con un plano del centro al lado: casi todas son en los mismos dos sitios.
+ca {me} repassa les incidències de la setmana amb un plànol del centre al costat: gairebé totes són als mateixos dos llocs.
+way
+en {me} sorts the reports: those that need a talk, those that need a family, and those that were only a bad day.
+es {me} ordena los partes: los que piden una charla, los que piden llamar a casa y los que solo eran un mal día.
+ca {me} ordena els informes: els que demanen una conversa, els que demanen trucar a casa i els que només eren un mal dia.
+
+
+act dg_repairs
+w 1.5
+in committee
+by teacher
+to pupil
+rest 4d
+apart 10d
+if me.in_digital
+want 17 : job
+do you.mood+3 back.trust+2 me.workload+1
+en {me} gives {you} back the laptop, with a new key in place of the E.
+es {me} le devuelve el portátil a {you}, con una tecla nueva en el lugar de la E.
+ca {me} torna el portàtil a {you}, amb una tecla nova al lloc de la E.
+way
+en {me} takes {you}'s laptop to be repaired and lends {you:him|her} another. It has to be signed for.
+es {me} manda a reparar el portátil de {you} y le presta otro. Hay que firmar.
+ca {me} envia a reparar el portàtil de {you} i n'hi deixa un altre. Cal signar.
+way
+en {you} has forgotten the password for the third time. {me} changes it, and asks {you:him|her} not to write it on the lid.
+es {you} ha olvidado la contraseña por tercera vez. {me} se la cambia, y le pide que no la escriba en la tapa.
+ca {you} ha oblidat la contrasenya per tercera vegada. {me} l'hi canvia, i li demana que no l'escrigui a la tapa.
+act dg_lends
+w 2
+in committee
+by teacher
+to pupil
+rest 12d
+apart 25d
+if me.in_digital&you.means<38
+want 24 : kind
+do you.homework+1.5 you.stress-4 back.trust+4
+en {me} finds out that {you} does the homework on a phone, and arranges for {you:him|her} to take one of the school's laptops home, with a connection.
+es {me} se entera de que {you} hace los deberes con un móvil, y consigue que se lleve a casa un portátil del centro, con conexión.
+ca {me} s'assabenta que {you} fa els deures amb un mòbil, i aconsegueix que s'endugui a casa un portàtil del centre, amb connexió.
+act dg_counts
+w 1.5
+in committee
+by teacher
+rest 9d
+if me.in_digital
+want 13 : job
+do me.workload+1
+en {me} counts the laptops of a trolley: twenty-eight, of thirty. Of the chargers, better not to speak.
+es {me} cuenta los portátiles de un carro: veintiocho, de treinta. De los cargadores, mejor no hablar.
+ca {me} compta els portàtils d'un carro: vint-i-vuit, de trenta. Dels carregadors, val més no parlar-ne.
+way
+en {me} updates a whole trolley of laptops, one by one, while correcting with the other hand.
+es {me} actualiza un carro entero de portátiles, uno por uno, mientras corrige con la otra mano.
+ca {me} actualitza un carro sencer de portàtils, un per un, mentre corregeix amb l'altra mà.
+way
+en {me} writes a page for the staff on how to share a document without sharing everything else too.
+es {me} escribe una página para el claustro sobre cómo compartir un documento sin compartir también todo lo demás.
+ca {me} escriu una pàgina per al claustre sobre com es comparteix un document sense compartir també tota la resta.
+act dg_assesses
+w 2
+in committee
+by teacher
+to pupil
+rest 6d
+apart 8d
+if me.in_digital&day.number>95&day.number<150
+want 21 : job
+do you.confidence+0.4 me.workload+1
+en Assessment of digital competence. {you} edits videos with great skill, and finds out with {me} what an attached file is.
+es Evaluación de la competencia digital. {you} monta vídeos con mucha maña, y descubre con {me} qué es un archivo adjunto.
+ca Avaluació de la competència digital. {you} munta vídeos amb molta traça, i descobreix amb {me} què és un fitxer adjunt.
+way
+en Assessment of digital competence. {me} asks {you} how one knows whether a news item is true. The answer is better than {me:he|she} expected.
+es Evaluación de la competencia digital. {me} le pregunta a {you} cómo se sabe si una noticia es verdad. La respuesta es mejor de lo que esperaba.
+ca Avaluació de la competència digital. {me} pregunta a {you} com se sap si una notícia és veritat. La resposta és millor del que s'esperava.
+
+
+act la_newcomer
+w 2
+in committee
+by teacher
+to pupil
+rest 6d
+apart 12d
+if me.in_language&you.few_words>0
+want 24 : kind
+do you.language+0.6 you.belonging+3 back.trust+4
+en {me} finds {you} somebody of another year to talk with for half an hour a week, about anything but homework.
+es {me} le busca a {you} alguien de otro curso con quien hablar media hora a la semana, de lo que sea menos de deberes.
+ca {me} busca per a {you} algú d'un altre curs amb qui parlar mitja hora a la setmana, de qualsevol cosa menys de deures.
+way
+en {me} goes over with {you} the notices of the week, so that {you:his|her} family knows what each one asks for.
+es {me} repasa con {you} los avisos de la semana, para que en su casa sepan qué pide cada uno.
+ca {me} repassa amb {you} els avisos de la setmana, perquè a casa seva sàpiguen què demana cadascun.
+act la_plan
+w 1.5
+in committee
+by teacher
+rest 8d
+if me.in_language
+want 13 : job
+do me.workload+1
+en {me} goes over the school's language plan: what is written is one thing, and what is heard in the yard, another.
+es {me} revisa el proyecto lingüístico: una cosa es lo que está escrito, y otra lo que se oye en el patio.
+ca {me} revisa el projecte lingüístic: una cosa és el que hi ha escrit, i una altra el que se sent al pati.
+way
+en {me} corrects the sign at the entrance, which has had the same mistake for four years.
+es {me} corrige el cartel de la entrada, que lleva cuatro años con la misma falta.
+ca {me} corregeix el cartell de l'entrada, que fa quatre anys que té la mateixa falta.
+
+
+act re_book
+w 1.5
+in committee
+by teacher
+to pupil
+rest 4d
+apart 10d
+if me.in_reading
+want 17 : kind
+do you.curiosity+0.6 back.trust+3 you.mood+2
+en {me} keeps for {you} the next book of the series that {you:he|she} is reading.
+es {me} le guarda a {you} el siguiente libro de la serie que está leyendo.
+ca {me} guarda per a {you} el llibre següent de la sèrie que està llegint.
+way
+en {you} says that {you:he|she} doesn't like reading. {me} asks what {you:he|she} does like, and comes back with something about it.
+es {you} dice que no le gusta leer. {me} le pregunta qué le gusta, y vuelve con algo sobre eso.
+ca {you} diu que no li agrada llegir. {me} li pregunta què li agrada, i torna amb alguna cosa sobre això.
+act re_shelves
+w 1.5
+in committee
+by teacher
+rest 7d
+if me.in_reading
+want 13 : job
+do me.workload+1
+en {me} chooses the books for the reading half hour: short, recent, and with somebody in them who could be sitting there.
+es {me} elige los libros para el rato de lectura: cortos, recientes y con alguien dentro que podría estar sentado allí.
+ca {me} tria els llibres per a l'estona de lectura: curts, recents i amb algú a dins que podria seure allà.
+way
+en {me} asks for the books that were borrowed in October. Of eleven, four come back.
+es {me} reclama los libros prestados en octubre. De once, vuelven cuatro.
+ca {me} reclama els llibres prestats a l'octubre. D'onze, en tornen quatre.
+
+
+act eq_box
+w 1.5
+in committee
+by teacher
+rest 7d
+if me.in_equality
+want 15 : job
+do me.workload+1
+en {me} opens the equality box. Two jokes, a complaint about the changing rooms, and a sheet that has to be looked at today.
+es {me} abre el buzón de igualdad. Dos bromas, una queja sobre los vestuarios y una hoja que hay que mirar hoy mismo.
+ca {me} obre la bústia d'igualtat. Dues bromes, una queixa sobre els vestidors i un full que cal mirar avui mateix.
+way
+en {me} counts who takes up the middle of the yard at the break, and who the edges. The drawing goes to the staff meeting.
+es {me} cuenta quién ocupa el centro del patio a la hora del recreo y quién los bordes. El dibujo va al claustro.
+ca {me} compta qui ocupa el centre del pati a l'hora de l'esbarjo i qui les vores. El dibuix va al claustre.
+act eq_talks
+w 2
+in committee
+by teacher
+to concern
+rest 9d
+apart 15d
+if me.in_equality
+want 16 : warm
+do you.stress-5 back.trust+6 you.askhelp+1
+en {me} asks {you} for five minutes, without saying why in front of the rest, and listens for forty.
+es {me} le pide a {you} cinco minutos, sin decir por qué delante del resto, y escucha durante cuarenta.
+ca {me} demana a {you} cinc minuts, sense dir per què davant de la resta, i escolta durant quaranta.
+
+
+act gr_measures
+w 1.5
+in committee
+by teacher
+rest 6d
+if me.in_green
+want 14 : job
+do me.workload+1
+en {me} goes round the classrooms at midday counting lights left on. Nine, and a projector.
+es {me} da una vuelta por las aulas contando luces encendidas. Nueve, y un proyector.
+ca {me} fa una volta per les aules comptant llums encesos. Nou, i un projector.
+way
+en {me} weighs the paper bin. A third of what there is in it has only been used on one side.
+es {me} pesa el contenedor de papel. Un tercio de lo que hay solo está usado por una cara.
+ca {me} pesa el contenidor de paper. Un terç del que hi ha només està fet servir per una cara.
+act gr_garden
+w 1.5
+in committee
+by teacher
+to pupil
+rest 6d
+apart 10d
+if me.in_green
+want 15 : kind
+do you.mood+4 you.belonging+3 back.trust+3 you.stress-2
+en {me} and {you} plant lettuces behind the gym. {you} asks when they can be eaten.
+es {me} y {you} plantan lechugas detrás del gimnasio. {you} pregunta cuándo se podrán comer.
+ca {me} i {you} planten enciams darrere del gimnàs. {you} pregunta quan es podran menjar.
+way
+en {me} makes {you} the environment delegate of the class. {you} takes it seriously: today {you:he|she} has sent back a yoghurt pot.
+es {me} nombra a {you} responsable de medio ambiente de la clase. Se lo toma en serio: hoy ha hecho cambiar de cubo un envase de yogur.
+ca {me} nomena {you} responsable de medi ambient de la classe. S'ho pren seriosament: avui ha fet canviar de cubell un envàs de iogurt.
+
+
+act cm_posts
+w 1.5
+in committee
+by teacher
+rest 5d
+if me.in_communication
+want 14 : job
+do me.workload+1
+en {me} looks for a photo of the week for the website in which nobody's face can be seen who hasn't given permission. It is of a plant.
+es {me} busca para la web una foto de la semana en la que no salga nadie sin permiso. Es de una planta.
+ca {me} busca per al web una foto de la setmana en què no surti ningú sense permís. És d'una planta.
+way
+en {me} writes to the families what will happen next week, in ten lines. The first version had forty.
+es {me} escribe a las familias qué pasará la semana que viene, en diez líneas. La primera versión tenía cuarenta.
+ca {me} escriu a les famílies què passarà la setmana vinent, en deu línies. La primera versió en tenia quaranta.
+way
+en {me} answers a message sent to the school's account at two in the morning, politely, and at a decent hour.
+es {me} contesta con educación, y a una hora decente, un mensaje que ha llegado a la cuenta del centro de madrugada.
+ca {me} contesta amb educació, i a una hora decent, un missatge que ha arribat al compte del centre de matinada.
+
+
+act ou_prices
+w 1.5
+in committee
+by teacher
+rest 5d
+if me.in_outings
+want 14 : job
+do me.workload+1
+en {me} asks three companies for the price of a coach. One doesn't answer, another has none left, and the third knows it.
+es {me} pide precio de un autocar a tres empresas. Una no contesta, a otra no le quedan, y la tercera lo sabe.
+ca {me} demana preu d'un autocar a tres empreses. Una no contesta, a una altra no n'hi queden, i la tercera ho sap.
+way
+en {me} fits the outings into the calendar: this week no, there are exams; the other no, it is a long weekend.
+es {me} encaja las salidas en el calendario: esta semana no, que hay exámenes; la otra tampoco, que hay puente.
+ca {me} encaixa les sortides al calendari: aquesta setmana no, que hi ha exàmens; l'altra tampoc, que hi ha pont.
+act ou_pays
+w 2
+in committee
+by teacher
+to pupil
+rest 8d
+apart 15d
+if me.in_outings&you.means<35
+want 24 : kind
+do you.stress-5 you.belonging+3 back.trust+4
+en {me} tells {you} that the outing is already paid. "By whom?" "By the school. It is what the fund is for".
+es {me} le dice a {you} que la salida ya está pagada. «¿Por quién?» «Por el centro. El fondo está para eso».
+ca {me} diu a {you} que la sortida ja està pagada. «Per qui?» «Pel centre. El fons és per a això».
+
+
+act ce_boxes
+w 1.5
+in committee
+by teacher
+rest 8d
+if me.in_festivities
+want 13 : job
+do me.workload+1
+en {me} tidies the cupboard of the celebrations: eleven paper crowns, one glove, and a pan that nobody claims.
+es {me} ordena el armario de las fiestas: once coronas de cartón, un guante y una sartén que nadie reclama.
+ca {me} endreça l'armari de les festes: onze corones de cartró, un guant i una paella que ningú no reclama.
+way
+en {me} does the sums of the last celebration. There are fourteen euros left, and no receipt for the balloons.
+es {me} pasa cuentas de la última fiesta. Quedan catorce euros, y falta el recibo de los globos.
+ca {me} passa comptes de l'última festa. Queden catorze euros, i falta el rebut dels globus.
+way
+en {me} asks the class delegates what they would like for the next celebration. They ask for an afternoon off.
+es {me} pregunta a los delegados de clase qué querrían para la próxima fiesta. Piden una tarde libre.
+ca {me} pregunta als delegats de classe què voldrien per a la propera festa. Demanen una tarda lliure.
