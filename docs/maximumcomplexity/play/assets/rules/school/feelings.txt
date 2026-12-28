@@ -20,6 +20,7 @@ en {me} has read {you}'s last message nine times.
 es {me} ha leído nueve veces el último mensaje de {you}.
 ca {me} ha llegit nou vegades l'últim missatge de {you}.
 act crush_looks
+quiet
 in lesson
 to pupil
 rest 3h

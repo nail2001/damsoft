@@ -219,7 +219,7 @@ ca «Es paga?», pregunta {me}. {you} diu que no. {me} torna als mots encreuats.
 act te_plans
 tags staff_help keen
 w 2
-in staff
+in staff department
 by teacher
 to adult
 rest 14d

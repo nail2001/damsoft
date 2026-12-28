@@ -2391,3 +2391,301 @@ rest 1300
 pose sit
 holds computer
 says follows a training course from home | sigue un curso de formación desde casa | segueix un curs de formació des de casa
+
+doing canteen_coffee
+in cafeteria
+by adult
+want 17
+lasts 5-10
+rest 60
+pose sit
+holds cup
+says has a coffee in the canteen | se toma un café en la cantina | es pren un cafè a la cantina
+doing canteen_sandwich
+in cafeteria
+by adult
+want 14
+lasts 5-9
+rest 200
+pose sit
+says has a sandwich in the canteen | se come un bocadillo en la cantina | es menja un entrepà a la cantina
+doing canteen_talks
+in cafeteria
+by adult
+want 18+0.1*(me.sociability-50)
+lasts 4-9
+at beside
+with near
+both
+pose sit
+says talks with {you} at a table in the canteen | charla con {you} en una mesa de la cantina | xerra amb {you} en una taula de la cantina
+doing bar_coffee
+in bar
+by adult
+want 17
+lasts 6-12
+rest 60
+pose sit
+holds cup
+says has a coffee in the bar near the school | se toma un café en el bar de al lado del instituto | es pren un cafè al bar del costat de l'institut
+doing bar_breakfast
+in bar
+by adult
+want 16
+lasts 8-14
+rest 200
+pose sit
+says has breakfast in the bar near the school | almuerza en el bar de al lado del instituto | esmorza al bar del costat de l'institut
+doing bar_talks
+in bar
+by adult
+want 14+0.1*(me.sociability-50)
+lasts 5-10
+rest 30
+pose sit
+says talks with some colleagues in the bar | charla con unos compañeros en el bar | xerra amb uns companys al bar
+
+
+
+doing reads_quietly
+in reading
+want 26+0.15*(me.attention-50)+0.1*(me.curiosity-50)
+lasts 6-14
+at seat
+pose sit
+holds book
+says reads a book | lee un libro | llegeix un llibre
+doing reads_same_page
+in reading
+want 14+0.2*(50-me.attention)
+lasts 3-7
+rest 20
+at seat
+pose sit
+holds book
+says has been on the same page for a while | lleva un rato en la misma página | fa estona que és a la mateixa pàgina
+doing reads_window
+in reading
+want 11+0.2*(50-me.attention)
+lasts 2-5
+rest 15
+at seat
+pose sit
+says looks out of the window with the book open | mira por la ventana con el libro abierto | mira per la finestra amb el llibre obert
+doing reads_yard_noise
+in reading
+want 9
+lasts 1-3
+rest 30
+at seat
+pose sit
+says listens to those who are in the yard | escucha a los que están en el patio | escolta els que són al pati
+doing reads_whispers
+in reading
+want 9+0.1*(me.sociability-50)
+lasts 1-4
+rest 15
+at seat
+with near
+pose sit
+bias chat+3
+says whispers something to {you} behind the book | le susurra algo a {you} detrás del libro | xiuxiueja alguna cosa a {you} darrere el llibre
+doing reads_head_down
+in reading
+if me.energy<45
+want 16
+lasts 4-9
+rest 60
+at seat
+pose sit
+says rests {me:his|her} head on the book | apoya la cabeza en el libro | recolza el cap al llibre
+doing reads_chooses
+in reading
+if sit.begun<8
+want 14
+lasts 1-3
+rest 300
+at seat
+pose sit
+holds book
+says looks for the page where {me:he|she} left off | busca la página en la que se quedó | busca la pàgina on es va quedar
+doing reads_too
+in reading
+by adult
+want 20
+lasts 5-10
+at table
+pose sit
+holds book
+says reads as well, at the table | lee también, en la mesa | llegeix també, a la taula
+doing reads_walks
+in reading
+by adult
+want 16
+lasts 2-5
+rest 8
+at around
+pose walk
+says walks between the desks in silence | pasea en silencio entre las mesas | passeja en silenci entre les taules
+doing reads_marks
+in reading
+by adult
+want 12
+lasts 4-8
+rest 20
+at table
+pose sit
+holds pen
+says marks exercises while they read | corrige ejercicios mientras leen | corregeix exercicis mentre llegeixen
+
+
+
+doing tutor_calls
+in tutoring
+by adult
+want 24
+lasts 5-12
+rest 20
+pose sit
+holds phone
+says talks to a family on the phone | habla por teléfono con una familia | parla per telèfon amb una família
+doing tutor_absences
+in tutoring
+by adult
+want 22
+lasts 5-10
+rest 60
+pose sit
+holds papers
+says goes over the absences of the group | repasa las faltas de asistencia del grupo | repassa les faltes d'assistència del grup
+doing tutor_notes
+in tutoring
+by adult
+want 20
+lasts 6-14
+rest 20
+pose sit
+holds papers
+says writes down how each pupil of the group is getting on | anota cómo va cada alumno del grupo | anota com va cada alumne del grup
+doing tutor_mails
+in tutoring
+by adult
+want 20
+lasts 5-12
+rest 20
+pose sit
+says answers messages from families | contesta mensajes de las familias | respon missatges de les famílies
+doing tutor_plans
+in tutoring
+by adult
+want 17
+lasts 8-15
+rest 60
+pose sit
+holds papers
+says prepares the next tutoring hour | prepara la próxima hora de tutoría | prepara la propera hora de tutoria
+doing charge_minutes
+in charge
+by adult
+want 18
+lasts 6-14
+rest 20
+pose sit
+holds papers
+says writes down what is pending | anota lo que queda pendiente | anota el que queda pendent
+doing charge_mails
+in charge
+by adult
+want 16
+lasts 5-10
+rest 20
+pose sit
+says sends messages to whoever has to know | envía mensajes a quien tiene que saberlo | envia missatges a qui ho ha de saber
+doing for_language
+in charge
+by adult
+if me.in_language
+want 30
+lasts 8-16
+rest 20
+pose sit
+holds papers
+says corrects the notices of the school | corrige los avisos del centro | corregeix els avisos del centre
+doing for_digital
+in charge
+by adult
+if me.in_digital
+want 30
+lasts 8-16
+rest 20
+pose sit
+says updates the laptops of a classroom | actualiza los portátiles de un aula | actualitza els portàtils d'una aula
+doing for_coexistence
+in charge
+by adult
+if me.in_coexistence
+want 30
+lasts 8-16
+rest 20
+pose sit
+holds papers
+says goes over the incidents of the week | repasa las incidencias de la semana | repassa les incidències de la setmana
+doing for_reading
+in charge
+by adult
+if me.in_reading
+want 30
+lasts 8-16
+rest 20
+pose sit
+holds papers
+says chooses books for the reading plan | elige libros para el plan lector | tria llibres per al pla lector
+doing for_festivities
+in charge
+by adult
+if me.in_festivities
+want 30
+lasts 8-16
+rest 20
+pose sit
+holds papers
+says shares out the tasks of the next celebration | reparte las tareas de la próxima fiesta | reparteix les tasques de la propera festa
+doing for_equality
+in charge
+by adult
+if me.in_equality
+want 30
+lasts 8-16
+rest 20
+pose sit
+holds papers
+says prepares an activity on equality | prepara una actividad sobre igualdad | prepara una activitat sobre igualtat
+doing for_green
+in charge
+by adult
+if me.in_green
+want 30
+lasts 8-16
+rest 20
+pose sit
+holds papers
+says looks at how much paper and light the school uses | mira cuánto papel y cuánta luz gasta el centro | mira quant paper i quanta llum gasta el centre
+doing for_communication
+in charge
+by adult
+if me.in_communication
+want 30
+lasts 8-16
+rest 20
+pose sit
+says puts up on the website what has been done this week | cuelga en la web lo que se ha hecho esta semana | penja al web el que s'ha fet aquesta setmana
+doing for_outings
+in charge
+by adult
+if me.in_outings
+want 30
+lasts 8-16
+rest 20
+pose sit
+holds papers
+says asks for the price of a coach | pide precio de un autocar | demana preu d'un autocar

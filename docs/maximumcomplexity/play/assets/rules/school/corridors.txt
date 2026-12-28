@@ -1,6 +1,7 @@
 
 
 act asks_toilet
+quiet
 tags asks_out
 w 1
 in lesson
@@ -104,6 +105,7 @@ en {me} takes a spare one out of the cupboard and leaves it on {you}'s table wit
 es {me} saca uno de repuesto del armario y lo deja en la mesa de {you} sin decir nada.
 ca {me} treu un de recanvi de l'armari i el deixa a la taula de {you} sense dir res.
 act walks_out
+quiet
 tags trouble walked_out
 w 4
 in lesson

@@ -298,7 +298,7 @@ ca {me} es pregunta què fan alguns amb tota la tarda per a ells sols. {you} s'e
 act teacher_disagree
 tags staff_row
 w 2.5
-in staff
+in staff department
 by adult
 to adult
 rest 18d
@@ -328,7 +328,7 @@ ca {me} demana a {you} que no el corregeixi davant dels alumnes. {you} li demana
 act teacher_shares
 tags staff_help
 w 2
-in staff
+in staff department
 by teacher
 to adult
 rest 5d
