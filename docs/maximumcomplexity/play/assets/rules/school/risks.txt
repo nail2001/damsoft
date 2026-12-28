@@ -142,8 +142,8 @@ in milestone
 at home
 do me.stress-10 me.mood+5 me.confidence+2
 en {x} doesn't shout. {x} tells {me} how many times {x:he|she} has tried to give it up, and that night they throw the packet away together.
-es {x} no grita. Le cuenta a {me} cuántas veces ha intentado dejarlo, y esa noche tiran el paquete juntos.
-ca {x} no crida. Explica a {me} quantes vegades ha provat de deixar-ho, i aquella nit llencen el paquet junts.
+es {x} no grita. Le cuenta a {me} cuántas veces ha intentado dejarlo, y esa noche {x} y {me} tiran el paquete.
+ca {x} no crida. Explica a {me} quantes vegades ha provat de deixar-ho, i aquella nit {x} i {me} llencen el paquet.
 act p_ci_shout
 tags plot mixed_end
 w 3

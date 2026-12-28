@@ -140,8 +140,8 @@ if you.missed>8
 want 0.35*you.missed+0.15*(me.faith-40) : worry
 do you.attends+1.2 you.punctual+2 you.stress+3
 en {me} tells {you} that from tomorrow they will leave home together.
-es {me} le dice a {you} que desde mañana saldrán juntos de casa.
-ca {me} diu a {you} que des de demà sortiran junts de casa.
+es {me} le dice a {you} que desde mañana saldrán {both:juntos|juntas} de casa.
+ca {me} diu a {you} que des de demà sortiran {both:junts|juntes} de casa.
 way
 en {me} rings {you} from work at half past seven: "Are you up?"
 es {me} llama a {you} desde el trabajo a las siete y media: «¿Ya estás en pie?».

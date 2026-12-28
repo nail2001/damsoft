@@ -325,8 +325,8 @@ rest 6h
 want 8+0.3*rel.closeness : friendship
 do rel.closeness+2 back.closeness+2 rel.known+4 back.known+4 me.mood+2
 en {me} and {you} walk part of the way together.
-es {me} y {you} hacen juntos parte del camino.
-ca {me} i {you} fan junts part del camí.
+es {me} y {you} hacen {both:juntos|juntas} parte del camino.
+ca {me} i {you} fan {both:junts|juntes} part del camí.
 
 act home_homework
 w 0

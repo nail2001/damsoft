@@ -87,8 +87,8 @@ want 0.2*(me.warmth-30)+0.1*(55-you.confidence)+0.1*(50-you.language) : warm
 want 0.1*(50-me.workload) : job
 do you.attention+12 back.trust+4 you.askhelp+0.8 you.confidence+0.5 you.stress-4
 en {me} sits down beside {you} to look at it together.
-es {me} se sienta al lado de {you} para verlo juntos.
-ca {me} seu al costat de {you} per mirar-ho junts.
+es {me} se sienta al lado de {you} para verlo {both:juntos|juntas}.
+ca {me} seu al costat de {you} per mirar-ho {both:junts|juntes}.
 way you.stress>55
 en {me} tells {you} to forget the sheet for a moment, and draws it.
 es {me} le dice a {you} que se olvide un momento de la ficha, y se lo dibuja.

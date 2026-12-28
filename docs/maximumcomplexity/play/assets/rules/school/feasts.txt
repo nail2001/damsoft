@@ -141,7 +141,7 @@ in milestone
 at school
 do all.mood+8 all.energy-10 all.belonging+4
 en Sports day: teachers against pupils in the last match. {me} plays in goal, with the glasses tied on with a string.
-es Día del deporte: profesorado contra alumnado en el último partido. {me} se pone de portero, con las gafas atadas con un cordón.
+es Día del deporte: profesorado contra alumnado en el último partido. {me} se pone de {me:portero|portera}, con las gafas atadas con un cordón.
 ca Dia de l'esport: professorat contra alumnat a l'últim partit. {me} es posa a la porteria, amb les ulleres lligades amb un cordó.
 act fe_graduation
 tags outside
@@ -618,8 +618,8 @@ if day.culture_week
 want 17 : curious
 do rel.known+10 back.known+10 rel.closeness+4 back.closeness+4 me.mood+5
 en {me} and {you} are put together in the chess workshop with those of other years. A girl from the first year beats them both.
-es A {me} y a {you} les toca el taller de ajedrez, con gente de otros cursos. Les gana a los dos una niña de primero.
-ca A {me} i a {you} els toca el taller d'escacs, amb gent d'altres cursos. Els guanya a tots dos una nena de primer.
+es A {me} y a {you} les toca el taller de ajedrez, con gente de otros cursos. Les gana {both:a los dos|a las dos} una niña de primero.
+ca A {me} i a {you} els toca el taller d'escacs, amb gent d'altres cursos. Els guanya a {both:tots dos|totes dues} una nena de primer.
 way
 en {me} teaches a workshop: how to fold the thing that everybody asks {me:him|her} for. {you} goes home with eleven paper frogs.
 es {me} da un taller: cómo se dobla eso que todo el mundo le pide. {you} se va a casa con once ranas de papel.
@@ -650,8 +650,8 @@ es {me} le firma la camiseta a {you} entre los hombros, donde no podrá leerlo h
 ca {me} signa la samarreta de {you} entre les espatlles, on no ho podrà llegir fins a la nit.
 way
 en "Four years, and I still can't open that window", says {me} to {you}. They open it between the two of them.
-es «Cuatro años, y sigo sin saber abrir esa ventana», le dice {me} a {you}. La abren entre los dos.
-ca «Quatre anys, i encara no sé obrir aquella finestra», diu {me} a {you}. L'obren entre tots dos.
+es «Cuatro años, y sigo sin saber abrir esa ventana», le dice {me} a {you}. La abren entre {both:los dos|las dos}.
+ca «Quatre anys, i encara no sé obrir aquella finestra», diu {me} a {you}. L'obren entre {both:tots dos|totes dues}.
 act fd_last_year_adult
 w 3
 in break lesson

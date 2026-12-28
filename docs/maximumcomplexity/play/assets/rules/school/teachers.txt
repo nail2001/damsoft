@@ -227,8 +227,8 @@ if me.motivation>60
 want 4+0.25*(me.motivation-60) : keen
 do me.mood+4 me.workload+3 you.motivation+0.5 rel.closeness+3 back.closeness+3
 en {me} draws on a napkin for {you} what the two of them could do together in spring.
-es {me} le dibuja a {you} en una servilleta lo que podrían hacer juntos en primavera.
-ca {me} dibuixa a {you} en un tovalló el que podrien fer junts a la primavera.
+es {me} le dibuja a {you} en una servilleta lo que podrían hacer {both:juntos|juntas} en primavera.
+ca {me} dibuixa a {you} en un tovalló el que podrien fer {both:junts|juntes} a la primavera.
 
 
 act su_arrives

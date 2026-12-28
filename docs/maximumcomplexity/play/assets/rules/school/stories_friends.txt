@@ -830,8 +830,8 @@ es {me} le confiesa a {x} que la carta era suya. {x} le dice que no, pero que si
 ca {me} confessa a {x} que la carta era seva. {x} li diu que no, però que si se la pot quedar: no n'hi havien escrit mai cap.
 plot same_person
 en Both of us
-es A los dos
-ca A tots dos
+es También a mí
+ca A mi també
 cast a pupil : 60*(self.smitten>0)-30
 cast b friend
 cast c pupil : 60*(yours.crush>0)-30

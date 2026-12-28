@@ -865,7 +865,7 @@ nothing in the hands, ever | nunca nada en las manos | mai res a les mans = 0.6 
 a supermarket bag with everybody's essays | una bolsa del súper con las redacciones | una bossa del súper amb les redaccions = 2 2
 a small case with chalk that nobody else may use | un estuche con sus propias tizas | un estoig amb els seus guixos = 1.5 1.5
 look costume
-a wizard with a paper beard | de mago con barba de papel | de mag amb barba de paper
+a wizard with a paper beard | de {me:mago|maga} con barba de papel | de {me:mag|maga} amb barba de paper
 a skeleton | de esqueleto | d'esquelet
 a bee | de abeja | d'abella
 a washing machine made of cardboard | de lavadora de cartón | de rentadora de cartró
@@ -876,7 +876,7 @@ a grandmother | de abuela | d'àvia = to 17
 a traffic light | de semáforo | de semàfor
 a ghost with trainers | de fantasma con zapatillas | de fantasma amb bambes
 an astronaut in silver foil | de astronauta de papel de plata | d'astronauta de paper de plata
-a head of studies | de jefe de estudios | de cap d'estudis = to 17
+a head of studies | de {me:jefe|jefa} de estudios | de cap d'estudis = to 17
 a painting in its frame | de cuadro con marco | de quadre amb marc
 a sandwich | de bocadillo | d'entrepà
 nothing: only a red nose | de nada: solo una nariz roja | de res: només un nas vermell
@@ -890,11 +890,11 @@ the jack of clubs from a pack of cards | de sota de bastos | de sota de bastos
 a scarecrow | de espantapájaros | d'espantaocells
 a jellyfish made with an umbrella | de medusa hecha con un paraguas | de medusa feta amb un paraigua
 a postbox | de buzón | de bústia
-a chef with a real ladle | de cocinero con un cucharón de verdad | de cuiner amb un cullerot de debò
+a chef with a real ladle | de {me:cocinero|cocinera} con un cucharón de verdad | de {me:cuiner|cuinera} amb un cullerot de debò
 a tree, in the first row | de árbol, en primera fila | d'arbre, a primera fila
 somebody else in the group | de alguien del grupo | d'algú del grup = to 17
 the headteacher's coat | del abrigo de dirección | de l'abric de direcció = to 17
 a video-game character that only three people recognise | de un personaje de videojuego que solo reconocen tres | d'un personatge de videojoc que només reconeixen tres
 a cloud with rain | de nube con lluvia | de núvol amb pluja
-a mechanic, with an uncle's overalls | de mecánico, con el mono de un tío | de mecànic, amb la granota d'un oncle
+a mechanic, with an uncle's overalls | de {me:mecánico|mecánica}, con el mono de un tío | de {me:mecànic|mecànica}, amb la granota d'un oncle
 a bat | de murciélago | de ratpenat

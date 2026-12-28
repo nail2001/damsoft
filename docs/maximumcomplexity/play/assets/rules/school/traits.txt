@@ -3384,7 +3384,7 @@ trait space
 not hugs
 en needs nobody to touch {me:him|her}
 es no soporta que le toquen
-ca no suporta que el toquin
+ca no suporta que {me:el|la} toquin
 own change break
 rest 11d
 en {me} stands at the end of the row, with a metre on each side.

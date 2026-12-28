@@ -142,8 +142,8 @@ thread close crush yours
 thread close smitten theirs
 thread open worry theirs 28
 en {me} tells {you} that {me:he|she} only wants to be friends.
-es {me} le dice a {you} que prefiere que sigan siendo solo amigos.
-ca {me} diu a {you} que prefereix que continuïn sent només amics.
+es {me} le dice a {you} que prefiere que sigan siendo solo {both:amigos|amigas}.
+ca {me} diu a {you} que prefereix que continuïn sent només {both:amics|amigues}.
 act says_no_badly
 tags refused mock
 w 3
@@ -170,8 +170,8 @@ want 34 : in_love
 do me.mood+7 you.mood+7 me.stress-5 you.stress-5 rel.closeness+3 back.closeness+3
 thread grow crush mine 5
 en {me} and {you} spend the time together, holding hands.
-es {me} y {you} pasan el rato juntos, cogidos de la mano.
-ca {me} i {you} passen l'estona junts, agafats de la mà.
+es {me} y {you} pasan el rato {both:juntos|juntas}, {both:cogidos|cogidas} de la mano.
+ca {me} i {you} passen l'estona {both:junts|juntes}, {both:agafats|agafades} de la mà.
 act couple_messages
 in home
 to pupil
