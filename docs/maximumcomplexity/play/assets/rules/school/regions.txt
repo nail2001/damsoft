@@ -9,18 +9,24 @@ ca Catalunya
 own_language
 first 8/9
 last 21/6
-holidays 11/9 12/10 2/11 7/12 8/12 22/12-7/1 22/1 8/2 20/3-29/3 30/4 17/5
+
+
+holidays 11/9 12/10 8/12 22/12-7/1 20/3-29/3
+own 2/11 7/12 8/2 30/4 local 22/1 17/5
+own 30/10 7/12 8/2 14/5 local 28/9 17/5
+own 7/12 8/2 30/4 14/5 local 28/9 17/5
+own 30/10 7/12 19/2 30/4 local 22/2 17/5
+own 30/10 7/12 8/2 30/4 local 29/10 17/5
+own 2/11 7/12 5/2 30/4 local 8/2 17/5
+own 25/9 7/12 8/2 30/4 local 24/9 17/5
+own 7/12 22/1 8/2 14/5 local 21/1 17/5
+own_name Chosen by the school | Libre disposición | Lliure disposició
+local_name Local holiday | Fiesta local | Festa local
 named 11/9 = National Day of Catalonia | Diada de Cataluña | Diada de Catalunya
 named 12/10 = National Day of Spain | Fiesta Nacional de España | Festa Nacional d'Espanya
-named 2/11 = Chosen by the school | Libre disposición | Lliure disposició
-named 7/12 = Chosen by the school | Libre disposición | Lliure disposició
 named 8/12 = Immaculate Conception | La Inmaculada | La Immaculada
 named 22/12-7/1 = Christmas holidays | Vacaciones de Navidad | Vacances de Nadal
-named 22/1 = Local holiday | Fiesta local | Festa local
-named 8/2 = Chosen by the school | Libre disposición | Lliure disposició
 named 20/3-29/3 = Easter holidays | Vacaciones de Semana Santa | Vacances de Setmana Santa
-named 30/4 = Chosen by the school | Libre disposición | Lliure disposició
-named 17/5 = Local holiday | Fiesta local | Festa local
 reports 15/12 16/3 15/6
 feast mental_health 9/10 fe_mental
 feast castanyada 30/10 fe_castanyada
