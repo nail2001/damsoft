@@ -62,8 +62,8 @@ in milestone
 at talkroom
 do me.stress-8 me.askhelp+2 you.stress+8 you.workload+6
 en A small room, two chairs, the phone switched off. {you} doesn't say "why" nor "you have everything". {you:He|She} says: "Thank you for telling me", and "I'll have to tell it to those who can look after you. We'll decide together how".
-es Una habitación pequeña, dos sillas, el teléfono apagado. {you} no dice «por qué» ni «si lo tienes todo». Dice: «Gracias por contármelo», y «Voy a tener que decírselo a quien te puede cuidar. Decidimos juntos cómo».
-ca Una habitació petita, dues cadires, el telèfon apagat. {you} no diu «per què» ni «si ho tens tot». Diu: «Gràcies per explicar-m'ho», i «Ho hauré de dir a qui et pot cuidar. Decidim junts com».
+es Una habitación pequeña, dos sillas, el teléfono apagado. {you} no dice «por qué» ni «si lo tienes todo». Dice: «Gracias por contármelo», y «Voy a tener que decírselo a quien te puede cuidar. Decidimos {both:juntos|juntas} cómo».
+ca Una habitació petita, dues cadires, el telèfon apagat. {you} no diu «per què» ni «si ho tens tot». Diu: «Gràcies per explicar-m'ho», i «Ho hauré de dir a qui et pot cuidar. Decidim {both:junts|juntes} com».
 act h_sl_family
 tags plot family_in
 w 4

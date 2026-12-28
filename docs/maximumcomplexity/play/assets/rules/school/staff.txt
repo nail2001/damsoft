@@ -324,7 +324,7 @@ ca {me} diu que és qüestió de normes, i {you} que és qüestió d'esmorzar.
 way
 en {me} asks {you} not to correct {me:him|her} in front of the pupils. {you} says the same.
 es {me} le pide a {you} que no le corrija delante de los alumnos. {you} le pide lo mismo.
-ca {me} demana a {you} que no el corregeixi davant dels alumnes. {you} li demana el mateix.
+ca {me} demana a {you} que no {me:el|la} corregeixi davant dels alumnes. {you} li demana el mateix.
 act teacher_shares
 tags staff_help
 w 2

@@ -150,7 +150,7 @@ step support c b
 within 30
 en {a} left {b} out; {b} hid from everyone, and {c} went to look for {b:him|her}.
 es {a} dejó de lado a {b}; {b} se escondió de todos, y {c} fue a buscar{b:lo|la}.
-ca {a} va deixar de banda {b}; {b} es va amagar de tothom, i {c} va anar a buscar-lo.
+ca {a} va deixar de banda {b}; {b} es va amagar de tothom, i {c} va anar a buscar-{b:lo|la}.
 story back_to_school 10
 step absence_meeting b a
 step absence_back c a

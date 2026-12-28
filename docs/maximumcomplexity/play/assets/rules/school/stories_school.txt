@@ -413,8 +413,8 @@ in milestone
 at talkroom
 do me.stress-4 rel.closeness-6 back.closeness-10 mx.trust+8
 en "I can't do this one: I'm your friend", says {me}, and leaves {me:his|her} chair to another. {you} takes it badly.
-es «Este caso no me toca: somos amigos», dice {me}, y le deja la silla a otra persona. A {you} le sienta mal.
-ca «Aquest cas no em toca: som amics», diu {me}, i deixa la cadira a una altra persona. A {you} li cau malament.
+es «Este caso no me toca: somos {both:amigos|amigas}», dice {me}, y le deja la silla a otra persona. A {you} le sienta mal.
+ca «Aquest cas no em toca: som {both:amics|amigues}», diu {me}, i deixa la cadira a una altra persona. A {you} li cau malament.
 act s_secret_keeper_sides
 tags plot
 w 3

@@ -67,8 +67,8 @@ if sit.english
 want 13+0.15*(me.sociability-45)+0.1*(me.words-45) : fun
 do me.k_english+0.5 you.k_english+0.4 rel.known+4 back.known+4
 en In the dialogue {me} is a waiter and {you} asks {me:him|her} for a boiled shoe. They carry on in English.
-es En el diálogo {me} hace de camarero y {you} le pide un zapato hervido. Siguen en inglés.
-ca Al diàleg {me} fa de cambrer i {you} li demana una sabata bullida. Continuen en anglès.
+es En el diálogo {me} hace de {me:camarero|camarera} y {you} le pide un zapato hervido. Siguen en inglés.
+ca Al diàleg {me} fa de {me:cambrer|cambrera} i {you} li demana una sabata bullida. Continuen en anglès.
 way
 en {me} and {you} practise asking for the way. At the end neither of them knows where they are, but they say it very well.
 es {me} y {you} practican cómo preguntar por una calle. Al final nadie sabe dónde está, pero lo dicen muy bien.
@@ -703,5 +703,5 @@ if sit.maths|sit.english|sit.catalan|sit.spanish
 want 13+0.15*(me.stress-35) : overload
 do me.stress+4 me.workload+2
 en In the same class {me} has one who reads like an adult and three who are learning to read. {me:He|She} has prepared four different sheets.
-es En la misma clase {me} tiene a quien lee como un adulto y a tres que están aprendiendo a leer. Ha preparado cuatro fichas distintas.
-ca A la mateixa classe {me} té qui llegeix com un adult i tres que estan aprenent a llegir. Ha preparat quatre fitxes diferents.
+es En la misma clase {me} tiene a quien lee como una persona adulta y a tres que están aprendiendo a leer. Ha preparado cuatro fichas distintas.
+ca A la mateixa classe {me} té qui llegeix com una persona adulta i tres que estan aprenent a llegir. Ha preparat quatre fitxes diferents.

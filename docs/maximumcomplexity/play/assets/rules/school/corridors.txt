@@ -59,7 +59,7 @@ want 0.3*(me.warmth-40) : warm
 do you.mood+6 you.energy-8 you.belonging+2 back.trust+6
 hook errand
 en {you} can't keep still any longer, and {me} sends {you:him|her} for {material}. It is an errand, and also a way out.
-es {you} ya no puede estarse quieto en la silla, y {me} {you:lo|la} manda a buscar {material}. Es un recado, y también una salida.
+es {you} ya no puede estarse {you:quieto|quieta} en la silla, y {me} {you:lo|la} manda a buscar {material}. Es un recado, y también una salida.
 ca {you} ja no pot estar-se a la cadira, i {me} l'envia a buscar {material}. És un encàrrec, i també una sortida.
 act without_material
 tags unready

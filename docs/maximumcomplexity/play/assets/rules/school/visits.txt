@@ -232,7 +232,7 @@ want 38 : job
 do me.stress+9 you.stress-6 back.trust+3
 en {me} finds {you} sitting on a bench at the exit. First {me:he|she} breathes, and then {me:he|she} tells {you:him|her} off.
 es {me} encuentra a {you} en un banco de la salida. Primero respira, y luego le riñe.
-ca {me} troba {you} en un banc de la sortida. Primer respira, i després el renya.
+ca {me} troba {you} en un banc de la sortida. Primer respira, i després {you:el|la} renya.
 act vi_lunch
 tags kindness invited
 w 2.5
@@ -1098,8 +1098,8 @@ es Las palomas se llevan el bocadillo de {me}. {you} le da las galletas.
 ca Els coloms s'emporten l'entrepà de {me}. {you} li dona les galetes.
 way
 en {me} and {you} spend the free hour lying on the grass without saying anything.
-es {me} y {you} se pasan la hora libre echados en el césped sin decir nada.
-ca {me} i {you} es passen l'hora lliure estirats a la gespa sense dir res.
+es {me} y {you} se pasan la hora libre {both:echados|echadas} en el césped sin decir nada.
+ca {me} i {you} es passen l'hora lliure {both:estirats|estirades} a la gespa sense dir res.
 act vk_bus_sleep
 w 1
 in break

@@ -696,8 +696,8 @@ kind health body
 years 2 3 4
 weight 1.6
 en a workshop on relationships and the body, with the nurse
-es un taller sobre las relaciones y el cuerpo, con la enfermera
-ca un taller sobre les relacions i el cos, amb la infermera
+es un taller sobre las relaciones y el cuerpo, con enfermería
+ca un taller sobre les relacions i el cos, amb infermeria
 outing talk_periods
 here
 kind health body

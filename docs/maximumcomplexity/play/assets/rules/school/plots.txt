@@ -1256,8 +1256,8 @@ in milestone
 at corner
 do me.perseverance+2.5 me.mood+8 rel.closeness+7
 en {you} is planting again when {me} arrives. They finish it together.
-es {you} está plantando otra vez cuando llega {me}. Acaban entre los dos.
-ca {you} torna a plantar quan arriba {me}. Acaben entre tots dos.
+es {you} está plantando otra vez cuando llega {me}. Acaban entre {both:los dos|las dos}.
+ca {you} torna a plantar quan arriba {me}. Acaben entre {both:tots dos|totes dues}.
 act p_ga_grows
 tags plot good_end pride
 w 3
