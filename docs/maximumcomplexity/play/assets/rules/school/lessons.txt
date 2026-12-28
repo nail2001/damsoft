@@ -119,6 +119,7 @@ rest 4h
 want 0.25*(60-me.selfcontrol) : impulse
 want 0.2*(45-me.attention) : bored
 do back.tension+4 sit.noise+8 all.attention-2 me.stress-2
+if me.year<5
 en {me} throws a ball of paper at {you}.
 es {me} le tira una bola de papel a {you}.
 ca {me} llança una bola de paper a {you}.
@@ -452,6 +453,7 @@ rest 2d
 want 0.25*(55-me.selfcontrol)+0.1*(50-me.empathy) : fun
 want 0.3*mine.grudge : grudge
 do back.tension+9 you.stress+6 you.mood-5 all.mood+1 sit.noise+6
+if me.year<5
 en {me} hides {you}'s pencil case.
 es {me} le esconde el estuche a {you}.
 ca {me} amaga l'estoig a {you}.

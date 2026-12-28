@@ -1,0 +1,501 @@
+
+
+
+
+
+
+working 17 0.35
+
+reason university
+base 2.4
+when expect+0.02 homework+0.015
+gives perseverance+4 homework+4 stress+3
+en wants to go to university, and knows what mark is needed
+es quiere ir a la universidad y sabe qué nota necesita
+ca vol anar a la universitat i sap quina nota necessita
+reason vocational
+base 1.3
+when independence+0.015
+gives perseverance+2
+en wants to do an advanced vocational course afterwards, and it asks for this first
+es quiere hacer después un ciclo de grado superior, y antes le piden esto
+ca vol fer després un cicle de grau superior, i abans li demanen això
+reason calling
+base 1
+when curiosity+0.03
+gives curiosity+4 perseverance+4 homework+2
+en knows what job {me:he|she} wants, and this is the way there
+es sabe de qué quiere trabajar, y el camino pasa por aquí
+ca sap de què vol treballar, i el camí passa per aquí
+reason first
+base 0.8
+when expect+0.02
+gives perseverance+5 stress+4
+en will be the first at home to do it, and at home they say it to everybody
+es será la primera persona de su casa que lo haga, y en casa se lo cuentan a todo el mundo
+ca serà la primera persona de casa seva que ho faci, i a casa ho expliquen a tothom
+reason undecided
+base 1.6
+when worrying+0.01 perseverance-0.01
+gives perseverance-3 worrying+3
+en didn't know what to do, and this left most doors open
+es no sabía qué hacer, y esto dejaba más puertas abiertas
+ca no sabia què fer, i això deixava més portes obertes
+reason friends
+base 0.7
+when approval+0.03 sociability+0.01
+gives homework-3 belonging+6
+en is here because the others were staying too
+es está aquí porque los demás también se quedaban
+ca és aquí perquè els altres també es quedaven
+reason home
+base 0.9
+when expect+0.04 independence-0.01
+gives stress+5 perseverance-3
+en would have chosen something else, but at home they wanted this
+es habría elegido otra cosa, pero en casa querían esto
+ca hauria triat una altra cosa, però a casa volien això
+reason no_place
+base 0.6
+gives perseverance-4 confidence-2
+en asked for a vocational course and got no place
+es pidió plaza en un ciclo de grado medio y se quedó fuera
+ca va demanar plaça en un cicle de grau mitjà i es va quedar fora
+
+work shop
+base 1.5
+gives energy-4 homework-3 sleep-2 independence+3
+en serves in a clothes shop on Saturdays
+es despacha en una tienda de ropa los sábados
+ca despatxa en una botiga de roba els dissabtes
+work supermarket
+base 1.5
+gives energy-6 homework-4 sleep-3 independence+3
+en stacks shelves in a supermarket, two evenings and Saturdays
+es repone en un supermercado dos tardes y los sábados
+ca reposa en un supermercat dues tardes i els dissabtes
+work bar
+base 1.3
+gives energy-8 homework-5 sleep-6 independence+4
+en waits on tables at weekends
+es sirve mesas los fines de semana
+ca serveix taules els caps de setmana
+work family
+base 1.2
+when duties+0.03
+gives energy-5 homework-4
+en helps in the family business, some afternoons and at weekends
+es ayuda en el negocio de la familia, algunas tardes y los fines de semana
+ca ajuda al negoci de la família, algunes tardes i els caps de setmana
+work children
+base 1.1
+when patience+0.02
+gives energy-2 homework-2 independence+2
+en looks after two children when they come out of school
+es cuida a dos niños cuando salen del colegio
+ca té cura de dues criatures quan surten de l'escola
+work lessons
+base 0.7
+when homework+0.03
+gives energy-2 confidence+3
+en gives revision lessons to children of primary school
+es da clases de repaso a niños de primaria
+ca fa classes de repàs a criatures de primària
+work coach
+base 0.8
+when sport+0.02 leadership+0.02
+gives energy-2 homework-2 confidence+2 leadership+2
+en trains the youngest ones of a club, two afternoons and Saturday mornings
+es entrena a los más pequeños de un club dos tardes y los sábados por la mañana
+ca entrena els més petits d'un club dues tardes i els dissabtes al matí
+work bakery
+base 0.8
+gives energy-7 homework-3 sleep-7 independence+3
+en is at the counter of a bakery at weekends, from seven in the morning
+es está en el mostrador de una panadería los fines de semana desde las siete de la mañana
+ca és al taulell d'un forn els caps de setmana des de les set del matí
+
+
+topic noise
+for physics maths
+en the noise in the street, measured hour by hour
+es el ruido de la calle, medido hora a hora
+ca el soroll del carrer, mesurat hora a hora
+topic water
+for physics biology
+en what the water from the tap carries
+es lo que lleva el agua del grifo
+ca què porta l'aigua de l'aixeta
+topic pigeons
+for biology
+en the pigeons of the square and how many there really are
+es las palomas de la plaza y cuántas hay en realidad
+ca els coloms de la plaça i quants n'hi ha de debò
+topic sleep
+for biology scientific
+en how many hours people of their age sleep
+es cuántas horas duerme la gente de su edad
+ca quantes hores dorm la gent de la seva edat
+topic bridges
+for physics tech
+en bridges made of spaghetti and how much they bear
+es puentes de espaguetis y cuánto aguantan
+ca ponts d'espaguetis i quant aguanten
+topic odds
+for maths
+en the odds in betting shops, and who always wins
+es la probabilidad en las casas de apuestas, y quién gana siempre
+ca la probabilitat a les cases d'apostes, i qui hi guanya sempre
+topic buses
+for maths social
+en how long people wait for the bus in each neighbourhood
+es cuánto se espera el autobús en cada barrio
+ca quant s'espera l'autobús a cada barri
+topic app
+for tech digital
+en an app to share out the housework
+es una aplicación para repartir las tareas de casa
+ca una aplicació per repartir les feines de casa
+topic robot
+for robotics tech
+en an arm that waters plants by itself
+es un brazo que riega las plantas solo
+ca un braç que rega les plantes tot sol
+topic sun
+for physics tech
+en an oven that cooks with the sun
+es un horno que cocina con el sol
+ca un forn que cuina amb el sol
+topic soap
+for physics scientific
+en soap made with used oil
+es jabón hecho con aceite usado
+ca sabó fet amb oli usat
+topic bread
+for biology physics
+en why bread rises
+es por qué sube el pan
+ca per què puja el pa
+topic faces
+for digital maths
+en how a machine recognises a face, and when it gets it wrong
+es cómo reconoce una cara una máquina, y cuándo se equivoca
+ca com reconeix una cara una màquina, i quan s'equivoca
+topic rent
+for economy social
+en what a flat costs in the neighbourhood, from their grandparents' day until now
+es lo que cuesta un piso en el barrio, de la época de sus abuelos a hoy
+ca què costa un pis al barri, de l'època dels avis fins ara
+topic shops
+for economy enterprise
+en the shops that have closed in the main street
+es las tiendas que han cerrado en la calle mayor
+ca les botigues que han tancat al carrer major
+topic war
+for social
+en the civil war as it was lived in three streets
+es la guerra civil tal como se vivió en tres calles
+ca la guerra civil tal com es va viure en tres carrers
+topic arrivals
+for social spanish
+en those who came to the neighbourhood sixty years ago, and those who come now
+es quienes llegaron al barrio hace sesenta años, y quienes llegan ahora
+ca els qui van arribar al barri fa seixanta anys, i els qui arriben ara
+topic factory
+for social tech
+en the factory that gave the neighbourhood its work
+es la fábrica que daba trabajo al barrio
+ca la fàbrica que donava feina al barri
+topic care
+for social values
+en who looks after whom in ten homes
+es quién cuida a quién en diez casas
+ca qui cuida qui en deu cases
+topic jury
+for philosophy values
+en whether it is fair to punish a whole class
+es si es justo castigar a toda una clase
+ca si és just castigar tota una classe
+topic lies
+for philosophy social
+en how a false piece of news travels
+es cómo viaja una noticia falsa
+ca com viatja una notícia falsa
+topic words
+for spanish catalan
+en the words that young people use and their teachers don't know
+es las palabras que usan los jóvenes y sus profesores no conocen
+ca les paraules que fan servir els joves i els professors no coneixen
+topic languages
+for catalan english
+en the languages that are spoken on one staircase
+es las lenguas que se hablan en una sola escalera
+ca les llengües que es parlen en una sola escala
+topic subtitles
+for english french
+en what is lost when a film is translated
+es lo que se pierde al traducir una película
+ca què es perd quan es tradueix una pel·lícula
+topic novel
+for spanish expression
+en a short novel, and the diary of how it was written
+es una novela corta, y el diario de cómo se escribió
+ca una novel·la curta, i el diari de com es va escriure
+topic songs
+for music social
+en what the songs of each generation say about love
+es lo que dicen del amor las canciones de cada generación
+ca què diuen de l'amor les cançons de cada generació
+topic instrument
+for music physics
+en an instrument made with pipes from a building site
+es un instrumento hecho con tubos de obra
+ca un instrument fet amb tubs d'obra
+topic walls
+for arts social
+en the paintings on the walls of the neighbourhood and who made them
+es las pintadas del barrio y quién las hizo
+ca les pintades del barri i qui les va fer
+topic clothes
+for arts economy
+en where the clothes in their wardrobe were made
+es dónde se hizo la ropa de su armario
+ca on es va fer la roba del seu armari
+topic colour
+for arts scientific
+en paints made with vegetables and spices
+es pinturas hechas con verduras y especias
+ca pintures fetes amb verdures i espècies
+topic knee
+for sport biology
+en what happens to a knee when somebody runs
+es lo que le pasa a una rodilla al correr
+ca què li passa a un genoll quan algú corre
+topic women_sport
+for sport social
+en the first women's team in the neighbourhood
+es el primer equipo femenino del barrio
+ca el primer equip femení del barri
+topic myths
+for classics latin
+en the myths that hide behind the names of brands
+es los mitos que se esconden tras las marcas
+ca els mites que s'amaguen darrere les marques
+topic herbs
+for biology scientific
+en the herbs that grandmothers use as medicine, and what is known about them
+es las hierbas que las abuelas usan de medicina, y qué se sabe de ellas
+ca les herbes que les àvies fan servir de medicina, i què se'n sap
+topic ramps
+for tech values
+en a map of the places where a wheelchair can't go
+es un mapa de los sitios por donde no pasa una silla de ruedas
+ca un mapa dels llocs on no passa una cadira de rodes
+topic food
+for biology economy
+en the food that the school canteen throws away
+es la comida que tira el comedor escolar
+ca el menjar que llença el menjador escolar
+
+
+degree nursing
+branch science
+for biology
+mark 11
+en Nursing
+es Enfermería
+ca Infermeria
+degree medicine
+branch science
+for biology scientific
+mark 12.8
+en Medicine
+es Medicina
+ca Medicina
+degree physiotherapy
+branch science
+for biology sport
+mark 10.6
+en Physiotherapy
+es Fisioterapia
+ca Fisioteràpia
+degree biology
+branch science
+for biology
+mark 9.4
+en Biology
+es Biología
+ca Biologia
+degree chemistry
+branch science
+for physics
+mark 7.6
+en Chemistry
+es Química
+ca Química
+degree computing
+branch science
+for maths digital
+mark 9.8
+en Computer Engineering
+es Ingeniería Informática
+ca Enginyeria Informàtica
+degree mechanics
+branch science
+for maths physics
+mark 7.8
+en Mechanical Engineering
+es Ingeniería Mecánica
+ca Enginyeria Mecànica
+degree maths
+branch science
+for maths
+mark 11.8
+en Mathematics
+es Matemáticas
+ca Matemàtiques
+degree architecture
+branch science
+for maths arts
+mark 8.4
+en Architecture
+es Arquitectura
+ca Arquitectura
+degree environment
+branch science
+for biology physics
+mark 6.4
+en Environmental Science
+es Ciencias Ambientales
+ca Ciències Ambientals
+degree food_science
+branch science
+for biology physics
+mark 5.6
+en Food Science
+es Ciencia de los Alimentos
+ca Ciència dels Aliments
+degree infants
+for social values
+mark 7.9
+en Infant Education
+es Educación Infantil
+ca Educació Infantil
+degree primary
+for social values
+mark 8.2
+en Primary Education
+es Educación Primaria
+ca Educació Primària
+degree psychology
+for social philosophy
+mark 9.3
+en Psychology
+es Psicología
+ca Psicologia
+degree sport_science
+for sport
+mark 9
+en Sport Science
+es Ciencias del Deporte
+ca Ciències de l'Esport
+degree law
+branch humanities
+for social
+mark 8.6
+en Law
+es Derecho
+ca Dret
+degree business
+branch humanities
+for economy
+mark 7
+en Business Management
+es Administración de Empresas
+ca Administració d'Empreses
+degree journalism
+branch humanities
+for spanish social
+mark 8.9
+en Journalism
+es Periodismo
+ca Periodisme
+degree social_work
+branch humanities
+for social values
+mark 6.8
+en Social Work
+es Trabajo Social
+ca Treball Social
+degree translation
+branch humanities
+for english french
+mark 9.1
+en Translation
+es Traducción
+ca Traducció
+degree history
+branch humanities
+for social
+mark 6.2
+en History
+es Historia
+ca Història
+degree philology
+branch humanities
+for spanish catalan
+mark 5
+en Language and Literature
+es Filología
+ca Filologia
+degree tourism
+branch humanities
+for english social
+mark 5.4
+en Tourism
+es Turismo
+ca Turisme
+cycle lab_work
+branch science
+for biology physics
+en Laboratory Analysis
+es Laboratorio de Análisis
+ca Laboratori d'Anàlisi
+cycle imaging
+branch science
+for biology
+en Medical Imaging
+es Imagen para el Diagnóstico
+ca Imatge per al Diagnòstic
+cycle web
+for digital maths
+en Web Development
+es Desarrollo de Aplicaciones Web
+ca Desenvolupament d'Aplicacions Web
+cycle nursery
+for social values
+en Nursery School Work
+es Educación Infantil de primer ciclo
+ca Educació Infantil de primer cicle
+cycle integration
+for social values
+en Social Inclusion
+es Integración Social
+ca Integració Social
+cycle accounts
+branch humanities
+for economy
+en Administration and Finance
+es Administración y Finanzas
+ca Administració i Finances
+cycle trade
+branch humanities
+for english economy
+en International Trade
+es Comercio Internacional
+ca Comerç Internacional
+cycle training
+for sport
+en Sports Coaching
+es Enseñanza Deportiva
+ca Ensenyament Esportiu

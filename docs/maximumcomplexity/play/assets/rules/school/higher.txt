@@ -1,0 +1,534 @@
+
+act he_doubts
+tags later
+w 4
+in milestone
+do me.stress-3 me.worrying+1
+en {me} says out loud that {me:he|she} doesn't know if batxillerat is for {me:him|her}. The tutor puts two chairs together and takes out a sheet of paper: what goes well, what doesn't, and what else there is.
+es {me} dice en voz alta que no sabe si el bachillerato es lo suyo. Quien tutoriza el grupo junta dos sillas y saca una hoja: qué va bien, qué no y qué más hay.
+ca {me} diu en veu alta que no sap si el batxillerat és per a {me:ell|ella}. Qui porta la tutoria ajunta dues cadires i treu un full: què va bé, què no i què més hi ha.
+way
+en "And if I stop?", asks {me}. Nobody says it is nonsense. They agree to talk again in some weeks.
+es «¿Y si lo dejo?», pregunta {me}. Nadie le dice que sea una tontería. Quedan en volver a hablar dentro de unas semanas.
+ca «I si ho deixo?», pregunta {me}. Ningú no li diu que sigui una bestiesa. Queden a tornar-ne a parlar d'aquí a unes setmanes.
+act he_changes
+tags later leaves
+w 6
+in milestone
+do me.mood+6 me.stress-10
+en {me} leaves batxillerat. {me:He|She} has a date to enrol in a vocational course, and until then will prepare the entrance with the guidance counsellor's papers.
+es {me} deja el bachillerato. Tiene fecha para matricularse en un ciclo formativo, y hasta entonces lo preparará con los papeles que le ha dado orientación.
+ca {me} deixa el batxillerat. Té data per matricular-se en un cicle formatiu, i fins aleshores s'ho prepararà amb els papers que li han donat a orientació.
+way
+en {me} hands back the books in a pile. In September {me:he|she} starts a vocational course: this time {me:he|she} has chosen it.
+es {me} devuelve los libros en una pila. En septiembre empieza un ciclo: esta vez lo ha elegido {me:él|ella}.
+ca {me} torna els llibres en una pila. Al setembre comença un cicle: aquest cop l'ha triat {me:ell|ella}.
+act he_works
+tags later leaves
+w 6
+in milestone
+do me.mood+2 me.stress-8
+en They have offered {me} more hours at work, and {me:he|she} leaves batxillerat. The door stays open, they say: at night, or by distance.
+es A {me} le han ofrecido más horas en el trabajo y deja el bachillerato. La puerta queda abierta, le dicen: nocturno o a distancia.
+ca A {me} li han ofert més hores a la feina i deixa el batxillerat. La porta queda oberta, li diuen: nocturn o a distància.
+act he_leaves
+tags later leaves
+w 6
+in milestone
+do me.mood-6 me.stress-6 me.confidence-2
+en {me} stops coming for good. The tutor rings three times, and the third time {me:he|she} answers: thank you, but no.
+es {me} deja de venir del todo. Le llaman tres veces desde tutoría, y a la tercera contesta: gracias, pero no.
+ca {me} deixa de venir del tot. Li truquen tres vegades des de tutoria, i a la tercera contesta: gràcies, però no.
+way
+en {me} signs the paper to leave, and asks if {me:he|she} may say goodbye to the class. It takes longer than the paper.
+es {me} firma la baja y pregunta si puede despedirse de la clase. Eso dura más que el papel.
+ca {me} signa la baixa i pregunta si es pot acomiadar de la classe. Això dura més que el paper.
+act he_passes
+tags report year_end
+w 5
+in milestone
+at home
+do me.mood+16 me.confidence+2 me.stress-14
+en {me} passes first of batxillerat. The hardest one, everybody says, until they do the second.
+es {me} aprueba primero de bachillerato. El más difícil, dicen todos, hasta que hacen segundo.
+ca {me} aprova primer de batxillerat. El més difícil, diuen tots, fins que fan segon.
+act he_passes_pending
+tags report year_end
+w 5
+in milestone
+at home
+do me.mood+6 me.stress-5
+en {me} goes on to second of batxillerat with something left to pass: the exam to make up for it will be before Christmas.
+es {me} pasa a segundo de bachillerato con algo pendiente: la recuperación será antes de Navidad.
+ca {me} passa a segon de batxillerat amb alguna cosa pendent: la recuperació serà abans de Nadal.
+act he_chooses
+tags report year_end
+w 5
+in milestone
+at home
+do me.mood-6 me.stress+4
+en {me} has failed too much to go on to second. {me:He|She} may do all of first again, or only what is left. They give {me:him|her} until July to think about it.
+es {me} ha suspendido demasiado para pasar a segundo. Puede repetir primero entero o hacer solo lo que le queda. Le dan hasta julio para pensarlo.
+ca {me} ha suspès massa per passar a segon. Pot repetir primer sencer o fer només el que li queda. Li donen fins al juliol per pensar-s'ho.
+act he_repeats
+tags report year_end
+w 6
+in milestone
+at home
+do me.mood-14 me.confidence-3 me.stress+6
+en {me} will have to do first of batxillerat again, all of it.
+es {me} tendrá que repetir primero de bachillerato, entero.
+ca {me} haurà de repetir primer de batxillerat, sencer.
+act he_vocational
+tags report year_end leaves
+w 6
+in milestone
+at home
+do me.mood+4 me.stress-8
+en {me} won't go on with batxillerat: {me:he|she} has asked for a place in a vocational course for September, and this time there is one.
+es {me} no seguirá con el bachillerato: ha pedido plaza en un ciclo formativo para septiembre, y esta vez la hay.
+ca {me} no continuarà el batxillerat: ha demanat plaça en un cicle formatiu per al setembre, i aquest cop n'hi ha.
+act he_stops
+tags report year_end leaves
+w 6
+in milestone
+at home
+do me.mood-8 me.stress-4 me.confidence-2
+en After this report, {me} leaves batxillerat. {me:He|She} doesn't know yet what comes next. The guidance counsellor writes down a day in September to ring {me:him|her}.
+es Después de estas notas, {me} deja el bachillerato. Aún no sabe qué hará. En orientación apuntan un día de septiembre para llamarle.
+ca Després d'aquestes notes, {me} deixa el batxillerat. Encara no sap què farà. A orientació apunten un dia de setembre per trucar-li.
+act he_diploma
+tags report year_end
+w 6
+in milestone
+at home
+do me.mood+22 me.stress-18 me.confidence+3
+en {me} has finished batxillerat, with everything passed.
+es {me} ha acabado el bachillerato, con todo aprobado.
+ca {me} ha acabat el batxillerat, amb tot aprovat.
+way
+en {me} has the diploma of batxillerat. At home they put the paper on the fridge, under the magnet that held the drawings.
+es {me} tiene el título de bachillerato. En casa ponen el papel en la nevera, bajo el imán que sujetaba los dibujos.
+ca {me} té el títol de batxillerat. A casa posen el paper a la nevera, sota l'imant que aguantava els dibuixos.
+act he_diploma_one
+tags report year_end
+w 6
+in milestone
+at home
+do me.mood+18 me.stress-14
+en {me} has one subject failed, but came to every exam and the average is enough: the team votes, and {me:he|she} has the diploma of batxillerat.
+es A {me} le queda una materia, pero ha hecho todos los exámenes y la media le llega: el equipo vota, y tiene el título de bachillerato.
+ca A {me} li queda una matèria, però ha fet tots els exàmens i la mitjana li arriba: l'equip vota, i té el títol de batxillerat.
+act he_again
+tags report year_end
+w 6
+in milestone
+at home
+do me.mood-12 me.stress+4 me.confidence-2
+en {me} hasn't finished batxillerat: next year {me:he|she} will come only to the lessons of what is left.
+es {me} no ha acabado el bachillerato: el curso que viene vendrá solo a las clases de lo que le queda.
+ca {me} no ha acabat el batxillerat: el curs vinent vindrà només a les classes del que li queda.
+
+act he_june
+tags report
+w 5
+in milestone
+at home
+do me.mood-8 me.stress+10
+en {me} doesn't pass everything in May. There is another chance in June, and the tutor writes the dates on a card for {me:him|her}.
+es {me} no lo aprueba todo en mayo. En junio hay otra oportunidad, y desde tutoría le apuntan las fechas en una tarjeta.
+ca {me} no ho aprova tot al maig. Al juny hi ha una altra oportunitat, i des de tutoria li apunten les dates en una targeta.
+way
+en While the others talk about the entrance exams, {me} has a list of what has to be passed first, in June.
+es Mientras los demás hablan de la selectividad, {me} tiene una lista de lo que antes hay que aprobar, en junio.
+ca Mentre els altres parlen de la selectivitat, {me} té una llista del que abans cal aprovar, al juny.
+act he_resits
+tags report pride
+w 4
+in milestone
+do me.mood+12 me.stress-10 me.confidence+2
+en {me} sits the exams of what was left to pass, and passes it all.
+es {me} se examina de lo que le quedaba y lo recupera todo.
+ca {me} s'examina del que li quedava i ho recupera tot.
+way
+en Second chance: {me} comes out of the last exam and says "This time, yes". And it is so.
+es Segunda oportunidad: {me} sale del último examen y dice «Esta vez, sí». Y es que sí.
+ca Segona oportunitat: {me} surt de l'últim examen i diu «Aquest cop, sí». I és que sí.
+act he_resits_some
+tags report
+w 4
+in milestone
+do me.mood+2 me.stress+2
+en {me} sits the exams of what was left to pass. Some of it is passed now; the rest isn't.
+es {me} se examina de lo que le quedaba. Una parte ya está; la otra, no.
+ca {me} s'examina del que li quedava. Una part ja està; l'altra, no.
+act he_resits_none
+tags report
+w 4
+in milestone
+do me.mood-10 me.stress+4 me.confidence-2
+en {me} sits the exams of what was left to pass, and it goes as it had gone before.
+es {me} se examina de lo que le quedaba, y le va como le había ido.
+ca {me} s'examina del que li quedava, i li va com li havia anat.
+act gr_begins
+tags outside
+w 5
+in milestone
+at school
+do all.mood+12 all.belonging+4 all.stress-6
+en Graduation of second of batxillerat. {me} reads the names one by one, and each family claps a bit louder than the one before.
+es Graduación de segundo de bachillerato. {me} lee los nombres uno a uno, y cada familia aplaude un poco más que la anterior.
+ca Graduació de segon de batxillerat. {me} llegeix els noms un per un, i cada família aplaudeix una mica més que l'anterior.
+way
+en Tonight those of second of batxillerat graduate, in the yard. {me} has ironed a shirt and says that it isn't for the occasion.
+es Esta tarde se gradúan los de segundo de bachillerato, en el patio. {me} se ha planchado la camisa y dice que no es por eso.
+ca Aquest vespre es graduen els de segon de batxillerat, al pati. {me} s'ha planxat la camisa i diu que no és per això.
+act gr_speaks
+tags pride
+w 3
+in milestone
+at school
+do me.mood+10 me.confidence+3
+en {me} speaks for the class: thanks the cleaners first, then the canteen, and then everybody else.
+es {me} habla en nombre de la clase: da las gracias primero a quienes limpian, luego al comedor, y luego al resto.
+ca {me} parla en nom de la classe: dona les gràcies primer a qui neteja, després al menjador, i després a la resta.
+way
+en {me} had three pages written and says only one: "This is what we would have liked to be told on the first day".
+es {me} llevaba tres hojas y solo lee una: «Esto es lo que nos habría gustado que nos dijeran el primer día».
+ca {me} duia tres fulls i només en llegeix un: «Això és el que ens hauria agradat que ens diguessin el primer dia».
+act gr_first
+tags pride
+w 4
+in milestone
+at school
+to family
+do me.mood+14 you.mood+18 me.confidence+3
+en {me} is the first in the family to get this far. {you} has asked for the evening off, and has brought half the building.
+es {me} es la primera persona de la familia que llega hasta aquí. {you} ha pedido la tarde libre y ha traído a media escalera.
+ca {me} és la primera persona de la família que arriba fins aquí. {you} ha demanat la tarda lliure i ha portat mitja escala.
+act gr_pending
+tags second_chance
+w 3
+in milestone
+at school
+do me.mood+4 me.stress+3
+en {me} goes up to be photographed with the rest, though there are exams left for June. "The photo is today", {me:he|she} says.
+es {me} sube a hacerse la foto con los demás, aunque le queda junio. «La foto es hoy», dice.
+ca {me} puja a fer-se la foto amb els altres, tot i que li queda el juny. «La foto és avui», diu.
+act gr_missing
+tags distress
+w 3
+in milestone
+at home
+do me.mood-10
+en {me} doesn't go to the graduation: with exams left for June, {me:he|she} says, there is nothing to celebrate. At eleven three classmates ring the bell.
+es {me} no va a la graduación: con junio por delante, dice, no hay nada que celebrar. A las once llaman al timbre tres de su clase.
+ca {me} no va a la graduació: amb el juny al davant, diu, no hi ha res per celebrar. A les onze truquen al timbre tres de la seva classe.
+
+
+act pa_first
+tags later
+w 4
+in milestone
+at trip
+do me.stress+6
+en First exam of the entrance to university. {me} looks for {me:his|her} surname on a list on a door, among four hundred.
+es Primer examen de la selectividad. {me} busca su apellido en una lista pegada a una puerta, entre cuatrocientos.
+ca Primer examen de la selectivitat. {me} busca el seu cognom en una llista enganxada a una porta, entre quatre-cents.
+way
+en The entrance exams begin. {me} has brought four pens and lends three before going in.
+es Empieza la selectividad. {me} lleva cuatro bolígrafos y presta tres antes de entrar.
+ca Comença la selectivitat. {me} porta quatre bolígrafs i en deixa tres abans d'entrar.
+act pa_over
+tags later
+w 4
+in milestone
+at trip
+do me.stress-20 me.mood+14 me.energy-10
+en The entrance exams are over. {me} proposes the beach, somebody proposes sleeping, and in the end they sit on the kerb for two hours.
+es Se acabó la selectividad. {me} propone ir a la playa, alguien propone dormir, y al final se quedan dos horas en el bordillo.
+ca S'ha acabat la selectivitat. {me} proposa anar a la platja, algú proposa dormir, i al final s'estan dues hores a la vorera.
+way !area.coast
+en The entrance exams are over. {me} says that {me:he|she} will sleep until Sunday, and that night is the last to go home.
+es Se acabó la selectividad. {me} dice que va a dormir hasta el domingo, y esa noche es quien más tarde vuelve a casa.
+ca S'ha acabat la selectivitat. {me} diu que dormirà fins diumenge, i aquella nit és qui torna més tard a casa.
+act pa_passes
+tags access report
+w 5
+in milestone
+at home
+do me.mood+16 me.stress-14 me.confidence+2
+en {me} passes the entrance exams: {n} with the marks of the two years.
+es {me} aprueba la selectividad: un {n}, contando la nota de los dos cursos.
+ca {me} aprova la selectivitat: un {n}, comptant-hi la nota dels dos cursos.
+way
+en {me} opens the page with one eye closed. {n}. {me:He|She} reads it again with both.
+es {me} abre la página con un ojo cerrado. {n}. La vuelve a leer con los dos.
+ca {me} obre la pàgina amb un ull tancat. {n}. La torna a llegir amb tots dos.
+act pa_high
+tags access report pride
+w 6
+in milestone
+at home
+do me.mood+20 me.stress-16 me.confidence+4
+en {me} gets {n} for the entrance to university. The headteacher reads it out in the staffroom, and there is applause.
+es {me} saca un {n} de acceso a la universidad. En la sala de profesores lo leen en voz alta, y aplauden.
+ca {me} treu un {n} d'accés a la universitat. A la sala de professors ho llegeixen en veu alta, i aplaudeixen.
+act pa_review
+tags access report
+w 5
+in milestone
+at home
+do me.mood+4 me.stress+6
+en {me} passes with {n}, but one of the marks doesn't fit with what {me:he|she} wrote. {me:He|She} asks for it to be marked again.
+es {me} aprueba con un {n}, pero una de las notas no cuadra con lo que escribió. Pide la revisión.
+ca {me} aprova amb un {n}, però una de les notes no quadra amb el que va escriure. En demana la revisió.
+act pa_fails
+tags report later
+w 6
+in milestone
+at home
+do me.mood-18 me.stress+6 me.confidence-4
+en {me} doesn't pass the entrance exams. The tutor rings before {me:he|she} has told anybody: the diploma is {me:his|hers}, and there are other doors.
+es {me} no aprueba la selectividad. Le llaman desde tutoría antes de que se lo haya contado a nadie: el título ya es suyo, y hay otras puertas.
+ca {me} no aprova la selectivitat. Li truquen des de tutoria abans que ho hagi dit a ningú: el títol ja és seu, i hi ha altres portes.
+act pa_place
+tags studies later pride
+w 6
+in milestone
+at home
+do me.mood+20 me.confidence+3
+en {me} gets a place in what {me:he|she} wanted: {studies}.
+es {me} consigue plaza en lo que quería: {studies}.
+ca {me} aconsegueix plaça en el que volia: {studies}.
+way me.why_first
+en {studies}, first choice. {me} explains at home what a campus is, and they all want to go and see it on Sunday.
+es {studies}, primera opción. {me} explica en casa qué es un campus, y el domingo quieren ir todos a verlo.
+ca {studies}, primera opció. {me} explica a casa què és un campus, i diumenge tots el volen anar a veure.
+way me.means<34
+en {me} has a place: {studies}. That same afternoon {me:he|she} fills in the form for the grant, that asks for eleven papers.
+es {me} tiene plaza: {studies}. Esa misma tarde rellena la solicitud de la beca, que pide once papeles.
+ca {me} té plaça: {studies}. Aquella mateixa tarda omple la sol·licitud de la beca, que demana onze papers.
+act pa_second
+tags studies later
+w 5
+in milestone
+at home
+do me.mood+6
+en The first choice of {me} is out of reach by a few tenths. {me:He|She} has a place in another one: {studies}.
+es A {me} la primera opción se le escapa por unas décimas. Tiene plaza en otra: {studies}.
+ca A {me} la primera opció se li escapa per unes dècimes. Té plaça en una altra: {studies}.
+way
+en {studies}. It was fourth on {me}'s list. {me:He|She} spends the afternoon reading what subjects it has, and it doesn't look bad.
+es {studies}. Era la cuarta de la lista de {me}. Se pasa la tarde leyendo qué asignaturas tiene, y no pinta mal.
+ca {studies}. Era la quarta de la llista de {me}. Es passa la tarda llegint quines assignatures té, i no fa mala pinta.
+act pa_waits
+tags studies later
+w 5
+in milestone
+at home
+do me.mood-8 me.stress+6
+en {me} wanted {studies} and the mark isn't enough. {me:He|She} stays on the waiting list, with a job for the summer.
+es {me} quería {studies} y la nota no llega. Se queda en lista de espera, con un trabajo para el verano.
+ca {me} volia {studies} i la nota no hi arriba. Es queda en llista d'espera, amb una feina per a l'estiu.
+act pa_cycle
+tags studies later
+w 5
+in milestone
+at home
+do me.mood+12 me.confidence+2
+en {me} has a place in an advanced vocational course: {studies}.
+es {me} tiene plaza en un ciclo de grado superior: {studies}.
+ca {me} té plaça en un cicle de grau superior: {studies}.
+way
+en {studies}, two years, with work placements. {me} asks whether they are paid, and it is the first question that {me:he|she} is glad to ask.
+es {studies}, dos años, con prácticas en empresa. {me} pregunta si se cobran, y sonríe al preguntarlo.
+ca {studies}, dos anys, amb pràctiques en empresa. {me} pregunta si es cobren, i somriu en preguntar-ho.
+act se_trip
+tags outside
+w 3
+in milestone
+to pupil
+do me.mood+16 you.mood+16 rel.closeness+6 back.closeness+6
+en {me} and {you} have organised the end-of-year trip by themselves: a campsite, five days, eighteen people and one frying pan.
+es {me} y {you} han organizado por su cuenta el viaje de fin de curso: un camping, cinco días, dieciocho personas y una sartén.
+ca {me} i {you} han organitzat pel seu compte el viatge de fi de curs: un càmping, cinc dies, divuit persones i una paella.
+act se_trip_stays
+tags later
+w 2.5
+in milestone
+at home
+do me.mood-6
+en {me} doesn't go on the trip: {me:he|she} said that there was work. There is, but it could have waited.
+es {me} no va al viaje: dijo que tenía trabajo. Lo tiene, pero podía esperar.
+ca {me} no va al viatge: va dir que tenia feina. En té, però podia esperar.
+way
+en {me} says no to the trip on account of the money, just like that, and the others make sums again. It still doesn't work out.
+es {me} dice que no va al viaje por dinero, tal cual, y los demás vuelven a hacer cuentas. Siguen sin salir.
+ca {me} diu que no va al viatge per diners, així mateix, i els altres tornen a fer comptes. Continuen sense sortir.
+
+
+act tr_chooses
+tags later
+w 2.5
+in milestone
+to adult
+do me.curiosity+1 rel.known+6
+en {me} chooses what the research project will be about: {project}. {you} will guide it.
+es {me} elige el tema del trabajo de investigación: {project}. Lo guiará {you}.
+ca {me} tria el tema del treball de recerca: {project}. L'orientarà {you}.
+way
+en {me} had three ideas and {you} crosses out two. What is left: {project}.
+es {me} traía tres ideas y {you} tacha dos. Queda esta: {project}.
+ca {me} portava tres idees i {you} en ratlla dues. Queda aquesta: {project}.
+act tr_behind
+tags later
+w 3
+in milestone
+to adult
+do me.stress+8 you.workload+2
+en {you} asks {me} how the research project is going. There is a title, a contents page and very little under it.
+es {you} le pregunta a {me} cómo va el trabajo de investigación. Hay título, hay índice, y debajo muy poco.
+ca {you} pregunta a {me} com va el treball de recerca. Hi ha títol, hi ha índex, i a sota molt poc.
+way
+en {me} hasn't touched the project since July, and says so. {you} opens the diary and puts a date to each chapter.
+es {me} no ha tocado el trabajo desde julio, y lo dice. {you} abre la agenda y le pone fecha a cada capítulo.
+ca {me} no ha tocat el treball des del juliol, i ho diu. {you} obre l'agenda i posa data a cada capítol.
+act tr_ahead
+tags later pride
+w 2.5
+in milestone
+to adult
+do me.confidence+2 you.motivation+0.5
+en {me} already has half the project done: {project}. {you} takes it home to read, and not out of duty.
+es {me} ya tiene medio trabajo hecho: {project}. {you} se lo lleva a casa para leerlo, y no por obligación.
+ca {me} ja té mig treball fet: {project}. {you} se l'endú a casa per llegir-lo, i no per obligació.
+act tr_turns
+tags later
+w 2.5
+in milestone
+to adult
+do me.stress+3 me.curiosity+1
+en What {me} has measured says the opposite of what {me:he|she} expected. "Better", says {you}. "Now you have something to explain".
+es Lo que ha medido {me} dice lo contrario de lo que esperaba. «Mejor», dice {you}. «Ahora tienes algo que explicar».
+ca El que ha mesurat {me} diu el contrari del que esperava. «Millor», diu {you}. «Ara tens alguna cosa per explicar».
+way
+en {you} asks {me} for the sources. Half are the same page copied by others. Back to the library.
+es {you} le pide a {me} las fuentes. La mitad son la misma página copiada por otros. Vuelta a la biblioteca.
+ca {you} demana a {me} les fonts. La meitat són la mateixa pàgina copiada per altres. Torna-hi, a la biblioteca.
+act tr_hands
+tags later
+w 2.5
+in milestone
+to adult
+do me.stress-10 me.mood+8
+en {me} hands in the research project, bound, with an acknowledgement to {you} on the second page.
+es {me} entrega el trabajo de investigación, encuadernado, con un agradecimiento a {you} en la segunda página.
+ca {me} lliura el treball de recerca, enquadernat, amb un agraïment a {you} a la segona pàgina.
+act tr_night
+tags later
+w 3
+in milestone
+to adult
+do me.stress-6 me.energy-18
+en {me} has finished the project at five in the morning. The pages aren't numbered, but they are all there, and {you} signs for them.
+es {me} ha acabado el trabajo a las cinco de la mañana. Las páginas no van numeradas, pero están todas, y {you} firma la entrega.
+ca {me} ha acabat el treball a les cinc de la matinada. Les pàgines no van numerades, però hi són totes, i {you} signa el lliurament.
+way
+en The printer at the copy shop breaks down just today. {me} hands in the project at a minute to two, still warm.
+es La impresora de la copistería se estropea justo hoy. {me} entrega el trabajo a las dos menos un minuto, aún caliente.
+ca La impressora de la copisteria s'espatlla justament avui. {me} lliura el treball a les dues menys un minut, encara calent.
+act tr_late
+tags later
+w 3
+in milestone
+to adult
+do me.stress+10 me.confidence-2
+en The project of {me} isn't finished on the day it was due. {you} gives {me:him|her} until Monday, and it will count for less.
+es {me} no tiene el trabajo el día de la entrega. {you} le da hasta el lunes, y contará menos.
+ca {me} no té el treball el dia del lliurament. {you} li dona fins dilluns, i comptarà menys.
+act tr_shows
+tags access
+w 3
+in milestone
+to adult
+do me.mood+10 me.stress-10 me.confidence+2
+en {me} defends the project before the panel: {project}. Fifteen minutes, two questions from {you}, and {n}.
+es {me} defiende su trabajo ante el tribunal: {project}. Quince minutos, dos preguntas de {you}, y un {n}.
+ca {me} defensa el treball davant del tribunal: {project}. Quinze minuts, dues preguntes de {you}, i un {n}.
+way
+en {project}: {me} explains it to the panel without looking at the screen. {you} asks what {me:he|she} would do differently, and there is an answer. {n}.
+es {project}: {me} se lo explica al tribunal sin mirar la pantalla. {you} le pregunta qué haría de otra manera, y tiene respuesta. Un {n}.
+ca {project}: {me} ho explica al tribunal sense mirar la pantalla. {you} li pregunta què faria d'una altra manera, i té resposta. Un {n}.
+act tr_shines
+tags access pride
+w 4
+in milestone
+to adult
+do me.mood+16 me.stress-12 me.confidence+4
+en The panel puts its papers down to listen to {me}: {project}. {n}, and {you} asks for a copy for the library.
+es El tribunal deja los papeles para escuchar a {me}: {project}. Un {n}, y {you} pide una copia para la biblioteca.
+ca El tribunal deixa els papers per escoltar {me}: {project}. Un {n}, i {you} en demana una còpia per a la biblioteca.
+act tr_nerves
+tags access
+w 3
+in milestone
+to adult
+do me.stress-8 me.mood+4
+en {me} goes blank on the third slide of the project. {you} asks an easy question, and the thread comes back. {n}.
+es {me} se queda en blanco en la tercera diapositiva del trabajo. {you} le hace una pregunta fácil, y recupera el hilo. Un {n}.
+ca {me} es queda en blanc a la tercera diapositiva del treball. {you} li fa una pregunta fàcil, i recupera el fil. Un {n}.
+act tr_fails
+tags access
+w 4
+in milestone
+to adult
+do me.mood-12 me.stress+4 me.confidence-3
+en The panel asks {me} about a page of the project that {me:he|she} seems to be reading for the first time. {n}: it will have to be done again.
+es El tribunal le pregunta a {me} por una página del trabajo que parece leer por primera vez. Un {n}: habrá que rehacerlo.
+ca El tribunal pregunta a {me} per una pàgina del treball que sembla que llegeixi per primer cop. Un {n}: caldrà refer-lo.
+
+
+act fr_first
+tags change
+w 1.5
+in milestone
+at home
+do me.energy+4 me.mood+3
+en The teacher of the first hour isn't coming, and {me}'s group begins at the second. The message arrives when {me:he|she} is already on the way.
+es Falta quien da la primera hora, y el grupo de {me} empieza a la segunda. El mensaje le llega cuando ya va de camino.
+ca Falta qui fa la primera hora, i el grup de {me} comença a la segona. El missatge li arriba quan ja és pel camí.
+way
+en First hour falls through. {me} turns off the alarm and gets another forty minutes.
+es Hoy no hay primera hora. {me} apaga el despertador y duerme cuarenta minutos más.
+ca Avui no hi ha primera hora. {me} apaga el despertador i dorm quaranta minuts més.
+act fr_last
+tags change
+w 1.5
+in milestone
+at corridor
+do me.mood+4
+en There is nobody to give the last hour: those of batxillerat may leave. {me} is told in the corridor, and by the time {me:he|she} turns round half have gone.
+es No hay quien dé la última hora: los de bachillerato pueden irse. A {me} se lo dicen en el pasillo, y cuando se gira ya se ha ido la mitad.
+ca No hi ha qui faci l'última hora: els de batxillerat poden marxar. A {me} li ho diuen al passadís, i quan es gira ja n'ha marxat la meitat.
+way me.works
+en The last hour falls through. {me} rings work: {me:he|she} can go in earlier today.
+es No hay última hora. {me} llama al trabajo: hoy puede entrar antes.
+ca No hi ha última hora. {me} truca a la feina: avui pot entrar abans.
+act tu_eighteen
+tags birthday
+w 3
+in milestone
+at school
+do me.mood+9 me.independence+2
+en {me} turns 18 today. From now on {me:he|she} may sign {me:his|her} own absences, and the first thing {me:he|she} does is ask for the form.
+es {me} cumple hoy 18 años. Desde ahora puede firmarse las faltas, y lo primero que hace es pedir el impreso.
+ca {me} fa avui 18 anys. A partir d'ara es pot signar les faltes, i el primer que fa és demanar l'imprès.
+way
+en {me} is 18 today. In the office they ask whether the school may go on talking with the family. {me:He|She} thinks it over, and signs yes.
+es {me} cumple hoy 18. En secretaría le preguntan si el centro puede seguir hablando con su familia. Se lo piensa, y firma que sí.
+ca {me} fa avui 18 anys. A secretaria li pregunten si el centre pot continuar parlant amb la família. S'ho pensa, i signa que sí.
+way me.friends>2
+en {me} turns 18 and pays for breakfast for five at the bakery opposite. "Adults pay", they tell {me:him|her}.
+es {me} cumple 18 y paga el desayuno de cinco en la panadería de enfrente. «Los adultos pagan», le dicen.
+ca {me} fa 18 anys i paga l'esmorzar de cinc al forn del davant. «Els adults paguen», li diuen.

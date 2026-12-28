@@ -15,6 +15,18 @@ staff 1/9 30/6 31/7
 
 repeats 0 1.6 0 1 0 1.4 5.5 4.6 4.4 5.5
 
+repeats_upper 6 11
+
+
+upper_ends 14/5
+upper_board 19/5
+upper_graduation 21/5
+upper_june 16/6
+upper_pau 1/6 3/6 15/6 9/7
+upper_pau 6/7 8/7 14/7 28/7
+
+upper_project 22/2 16/10 13/1 27/1
+
 
 holidays 11/9 12/10 8/12 22/12-7/1 20/3-29/3 24/6
 own 2/11 7/12 8/2 30/4 local 22/1 17/5
@@ -80,6 +92,32 @@ choice4 tech 2 digital 2 paths 2
 choice4 expression 2 music 2 drama 2
 choice4 french 2 economy 2 classics 2
 choice4 physics 2 tech 2 digital 2
+
+
+
+upper5 catalan 2 spanish 2 english 3 sport 2 philosophy 2 tutoring 1
+split5 mixed 4 science:maths humanities:latin/applied_maths
+split5 mixed 4 science:physics humanities:economy
+split5 mixed 4 science:biology/tech/drawing humanities:past/literature
+split5 science 4 maths
+split5 science 4 physics
+split5 science 4 biology drawing/tech
+split5 humanities 4 latin/greek applied_maths
+split5 humanities 4 economy
+split5 humanities 4 past literature
+split5 all 3 biomedicine/coding psychology/enterprise
+split5 all 3 french/german robotics/classics/paths
+upper6 catalan 2 spanish 2 english 3 philosophy 3 past 3 tutoring 1
+split6 mixed 4 science:maths humanities:latin/applied_maths
+split6 mixed 4 science:pure_physics/biology humanities:business
+split6 mixed 4 science:chemistry humanities:geography/art_history
+split6 science 4 maths
+split6 science 4 pure_physics biology
+split6 science 4 chemistry drawing/tech/geology
+split6 humanities 4 latin applied_maths
+split6 humanities 4 business
+split6 humanities 4 geography art_history/literature
+split6 all 4 sustainable/french citizenship/psychology
 mark 0 not achieved | no logrado | no assoliment
 mark 4.5 satisfactory | satisfactorio | satisfactori
 mark 6.5 notable | notable | notable
@@ -95,6 +133,14 @@ last 18/6
 staff 1/9 30/6 31/7
 
 repeats 0 2.4 0 1.6 0 2 9.5 8 7.5 7.5
+repeats_upper 8 13
+
+upper_ends 7/5
+upper_board 12/5
+upper_graduation 20/5
+upper_june 15/6
+upper_pau 31/5 3/6 10/6 15/7
+upper_pau 29/6 1/7 8/7 28/7
 holidays 12/10 2/11 9/11 7/12 8/12 23/12-10/1 12/2 15/2 19/3-29/3
 named 12/10 = National Day of Spain | Fiesta Nacional de España | Festa Nacional d'Espanya
 named 2/11 = All Saints, moved to Monday | Traslado de Todos los Santos | Trasllat de Tots Sants
@@ -143,6 +189,29 @@ choice4 digital 3 tech 3 french 3 project 2
 choice4 economy 3 paths 3 digital 3 classics 2
 choice4 expression 3 music 3 paths 3 project 2
 choice4 latin 3 economy 3 french 3 philosophy 2
+
+upper5 spanish 4 english 4 philosophy 3 sport 2 religion 1
+split5 mixed 4 science:maths humanities:latin/applied_maths
+split5 mixed 4 science:physics humanities:economy
+split5 mixed 4 science:biology/tech/drawing humanities:past/literature
+split5 science 4 maths
+split5 science 4 physics
+split5 science 4 biology drawing/tech
+split5 humanities 4 latin/greek applied_maths
+split5 humanities 4 economy
+split5 humanities 4 past literature
+split5 all 4 coding/biomedicine french/psychology
+upper6 spanish 4 english 3 philosophy 3 past 4
+split6 mixed 4 science:maths humanities:latin/applied_maths
+split6 mixed 4 science:pure_physics/biology humanities:business
+split6 mixed 4 science:chemistry humanities:geography/art_history
+split6 science 4 maths
+split6 science 4 pure_physics biology
+split6 science 4 chemistry drawing/tech/geology
+split6 humanities 4 latin applied_maths
+split6 humanities 4 business
+split6 humanities 4 geography art_history/literature
+split6 all 4 sustainable/french psychology/coding
 mark 0 insufficient | insuficiente | insuficient
 mark 4.5 sufficient | suficiente | suficient
 mark 5.5 good | bien | bé

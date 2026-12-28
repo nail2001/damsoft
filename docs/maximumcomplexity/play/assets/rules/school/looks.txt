@@ -308,6 +308,38 @@ look need_project
 the project folder | la carpeta del proyecto | la carpeta del projecte
 look need_sport
 trainers, a towel and a clean T-shirt | zapatillas, una toalla y una camiseta limpia | bambes, una tovallola i una samarreta neta
+look need_past
+the history notes | los apuntes de historia | els apunts d'història
+look need_geography
+an atlas and a folder | un atlas y una carpeta | un atles i una carpeta
+look need_art_history
+a folder with pictures of buildings | una carpeta con láminas de edificios | una carpeta amb làmines d'edificis
+look need_literature
+a novel full of slips of paper | una novela llena de papelitos | una novel·la plena de paperets
+look need_greek
+the Greek dictionary | el diccionario de griego | el diccionari de grec
+look need_applied_maths
+a calculator | la calculadora | la calculadora
+look need_business
+the business folder | la carpeta de empresa | la carpeta d'empresa
+look need_psychology
+the psychology notes | los apuntes de psicología | els apunts de psicologia
+look need_drawing
+a set square and compasses | la escuadra y el compás | l'escaire i el compàs
+look need_chemistry
+a lab coat and the periodic table | la bata y la tabla periódica | la bata i la taula periòdica
+look need_pure_physics
+the physics folder and a calculator | la carpeta de física y la calculadora | la carpeta de física i la calculadora
+look need_geology
+a hand lens | una lupa | una lupa
+look need_coding
+the laptop | el portátil | el portàtil
+look need_biomedicine
+a lab coat | la bata | la bata
+look need_sustainable
+a folder with reports | una carpeta con informes | una carpeta amb informes
+look need_citizenship
+a newspaper | un periódico | un diari
 look snack
 a sandwich wrapped in foil | un bocadillo envuelto en papel de plata | un entrepà embolicat en paper de plata
 a sandwich in a cloth wrap | un bocadillo en un envoltorio de tela | un entrepà en un embolcall de roba

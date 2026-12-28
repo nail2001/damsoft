@@ -329,6 +329,7 @@ plot family_tree
 en The tree with empty boxes
 es El árbol con casillas vacías
 ca L'arbre amb caselles buides
+when me.year<5
 cast a pupil : 40*me.father_away+0.3*me.sensitivity
 cast b teacher
 cast c educator

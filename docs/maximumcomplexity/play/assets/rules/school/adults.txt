@@ -86,6 +86,7 @@ rest 25m
 want 0.2*(me.warmth-30)+0.1*(55-you.confidence)+0.1*(50-you.language) : warm
 want 0.1*(50-me.workload) : job
 do you.attention+12 back.trust+4 you.askhelp+0.8 you.confidence+0.5 you.stress-4
+if you.year<5
 en {me} sits down beside {you} to look at it together.
 es {me} se sienta al lado de {you} para verlo {both:juntos|juntas}.
 ca {me} seu al costat de {you} per mirar-ho {both:junts|juntes}.
@@ -338,7 +339,7 @@ at staffroom
 by tutor
 to pupil
 rest 2d
-if you.confidence<55&you.mood<65 & day.before<1
+if you.confidence<55&you.mood<65 & day.before<1 & (you.year<5)+(you.age<18)>0
 want 0.25*(me.warmth-35) : warm
 want 0.15*(60-me.workload) : warm
 do you.mood+10 you.confidence+2 back.trust+8 you.homework+2 me.workload+3
@@ -352,6 +353,7 @@ in staff
 at staffroom
 by tutor
 to concern
+if (you.year<5)+(you.age<18)>0
 rest 20h
 want 18 : job
 want 0.1*(50-me.workload) : job

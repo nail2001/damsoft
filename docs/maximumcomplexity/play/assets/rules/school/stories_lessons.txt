@@ -919,6 +919,7 @@ plot future_mechanic
 en What do you want to be?
 es ¿Qué quieres ser?
 ca Què vols ser?
+when me.year<5
 cast a pupil : 60-me.homework
 cast b tutor
 cast c teacher

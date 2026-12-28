@@ -1,0 +1,902 @@
+
+
+
+
+act hd_which_mark
+tags later
+in lesson
+to adult
+rest 14d
+if me.year>4
+want 6+0.12*(me.expect-50)+8*me.why_university : aims_high
+do me.stress+2
+en {me} asks {you} whether this will be in the entrance exams.
+es {me} le pregunta a {you} si esto entra en la selectividad.
+ca {me} pregunta a {you} si això entra a la selectivitat.
+way
+en {me} asks {you} how much this one counts. Three others stop writing to hear the answer.
+es {me} le pregunta a {you} cuánto cuenta este. Otros tres dejan de escribir para oír la respuesta.
+ca {me} pregunta a {you} quant compta aquest. Tres més deixen d'escriure per sentir la resposta.
+way
+en {me} wants to know whether half points are rounded up or down.
+es {me} quiere saber si los medios puntos se redondean hacia arriba o hacia abajo.
+ca {me} vol saber si els mitjos punts s'arrodoneixen cap amunt o cap avall.
+way
+en "And how many lines, more or less?", {me} asks. {you} answers: "The ones you need".
+es «¿Y cuántas líneas, más o menos?», pregunta {me}. {you} contesta: «Las que necesites».
+ca «I quantes línies, més o menys?», pregunta {me}. {you} respon: «Les que et calguin».
+act hd_types_notes
+quiet
+in lesson
+rest 8d
+if me.year>4
+want 8+0.1*(me.homework-50)+0.08*(me.tidiness-50) : tidy
+do me.attention+4
+en {me} takes notes on two colours of paper: what has been explained, and what still isn't clear.
+es {me} toma apuntes en hojas de dos colores: lo explicado, y lo que todavía no ve claro.
+ca {me} pren apunts en fulls de dos colors: el que s'ha explicat, i el que encara no veu clar.
+way
+en {me} gives up trying to write down every word, and begins to choose.
+es {me} deja de intentar apuntarlo todo, y empieza a elegir.
+ca {me} deixa d'intentar apuntar-ho tot, i comença a triar.
+way
+en {me} leaves a wide margin at each side. By the end of the week it will be full of arrows.
+es {me} deja un margen ancho a cada lado. Al acabar la semana estará lleno de flechas.
+ca {me} deixa un marge ample a cada costat. En acabar la setmana serà ple de fletxes.
+act hd_shares_notes
+tags kindness helped
+w 2
+in lesson change break
+to pupil
+rest 10d
+if me.year>4&rel.closeness>20&you.missed>4
+want 6+0.2*(me.empathy-45) : kind
+do you.stress-4 back.closeness+4 back.trust+3 you.mood+3
+en {me} sends {you} the notes of the days {you:he|she} missed, without being asked.
+es {me} le pasa a {you} los apuntes de los días que faltó, sin que se los pida.
+ca {me} passa a {you} els apunts dels dies que va faltar, sense que li ho demani.
+way
+en {me} photographs eleven pages for {you}. The last one is blurred, and {me:he|she} copies it out by hand.
+es {me} le hace a {you} fotos de once páginas. La última sale borrosa, y se la copia a mano.
+ca {me} fa fotos d'onze pàgines per a {you}. L'última surt borrosa, i li copia a mà.
+way
+en {me} explains to {you} in the corridor, in six minutes, the lesson that {you:he|she} missed. It had lasted fifty-five.
+es {me} le cuenta a {you} en el pasillo, en seis minutos, la clase que se perdió. Había durado cincuenta y cinco.
+ca {me} explica a {you} al passadís, en sis minuts, la classe que es va perdre. N'havia durat cinquanta-cinc.
+act hd_wont_share
+tags left_out
+w 2
+in lesson change
+to pupil
+rest 12d
+if me.year>4&me.empathy<48&you.missed>8
+want 0.2*(52-me.empathy)+0.1*(me.expect-50) : aims_high
+do back.closeness-4 back.tension+4 you.mood-3
+en {you} asks for the notes, and {me} answers that {me:he|she} doesn't come to class for two.
+es {you} pide los apuntes, y {me} contesta que no viene a clase por dos personas.
+ca {you} demana els apunts, i {me} contesta que no ve a classe per dues persones.
+act hd_yawns_work
+tags distress it_shows
+w 1.5
+in lesson
+rest 6d
+if me.year>4&me.works&me.energy<55
+want 6+0.2*(55-me.energy) : tired
+do me.attention-10 me.energy+2
+en {me} closed the till at eleven last night. First hour goes by in front of {me:him|her}, and little of it stays.
+es {me} cerró la caja anoche a las once. La clase le pasa por delante, y se le queda poco.
+ca {me} va tancar la caixa ahir a les onze. La classe li passa pel davant, i se n'hi queda poc.
+way
+en {me} has the work shirt on under the jumper: there is no time to change at three.
+es {me} lleva la camisa del trabajo debajo del jersey: a las tres no da tiempo a cambiarse.
+ca {me} porta la camisa de la feina sota el jersei: a les tres no hi ha temps de canviar-se.
+act hd_argues_well
+tags pride
+w 1.5
+talk 60
+in lesson
+to adult
+rest 14d
+if me.year>4&sit.interest>48
+want 4+0.12*(me.words-50)+0.12*(me.curiosity-50) : curious
+do me.confidence+1 me.mood+3 you.motivation+0.3
+en {me} doesn't agree with {you}, and explains why with an example. They go on until the bell.
+es {me} no está de acuerdo con {you}, y lo razona con un ejemplo. Siguen hasta el timbre.
+ca {me} no hi està d'acord amb {you}, i ho raona amb un exemple. Continuen fins al timbre.
+way sit.philosophy
+en {me} says that Plato's cave is a telephone. {you} was going to use another example, and drops it.
+es {me} dice que la caverna de Platón es un móvil. {you} traía otro ejemplo, y lo deja.
+ca {me} diu que la caverna de Plató és un mòbil. {you} portava un altre exemple, i el deixa estar.
+way sit.past
+en {me} asks {you} what was happening meanwhile in the neighbourhood. {you} doesn't know, and writes it down to look it up.
+es {me} le pregunta a {you} qué pasaba mientras tanto en el barrio. {you} no lo sabe, y se lo apunta para buscarlo.
+ca {me} pregunta a {you} què passava mentrestant al barri. {you} no ho sap, i s'ho apunta per buscar-ho.
+act hd_lost_level
+tags distress
+w 2
+in lesson
+rest 9d
+if me.year=5&day.number<45
+want 5+0.12*(me.worrying-50)-0.08*(me.confidence-50) : nervous
+do me.stress+5 me.confidence-1
+en {me} always passed this subject without studying. Today {me:he|she} hasn't understood a single step.
+es {me} siempre había aprobado esto sin estudiar. Hoy no ha entendido ni un paso.
+ca {me} sempre havia aprovat això sense estudiar. Avui no ha entès ni un pas.
+way
+en Four pages in one hour. {me} looks round to see whether the others are just as lost, and yes.
+es Cuatro páginas en una hora. {me} mira alrededor por si los demás van igual, y sí.
+ca Quatre pàgines en una hora. {me} mira al voltant per si els altres van igual, i sí.
+act hd_leaves_class
+tags truancy
+w 2
+in lesson
+rest 20d
+if me.year>4&me.age>17&sit.interest<46
+want 0.2*(52-me.homework)+0.12*(me.independence-50) : bored
+do me.mood+2 me.homework-1
+en {me} gets up in the middle of the lesson and says that {me:he|she} is of age. It is true, and it will count as an absence all the same.
+es {me} se levanta a media clase y dice que es mayor de edad. Es verdad, y le contará como falta igualmente.
+ca {me} s'aixeca a mitja classe i diu que és major d'edat. És veritat, i li comptarà com a falta igualment.
+act hd_practice_exam
+by teacher
+in opening
+rest 9d
+if sit.year=6&day.number>95
+want 16 : plans
+do all.stress+2
+en {me} hands out last year's entrance exam: "One hour and a half, as there. We'll mark it together".
+es {me} reparte la selectividad del año pasado: «Hora y media, como allí. Lo corregimos entre todos».
+ca {me} reparteix la selectivitat de l'any passat: «Hora i mitja, com allà. Ho corregim entre tots».
+way
+en {me} writes on the board how the examiners mark: half a point for the units. Everybody goes back to look at theirs.
+es {me} escribe en la pizarra cómo puntúan los correctores: medio punto por las unidades. Todos vuelven a mirar las suyas.
+ca {me} escriu a la pissarra com puntuen els correctors: mig punt per les unitats. Tothom torna a mirar les seves.
+act hd_how_many_days
+by teacher
+in opening
+rest 15d
+if sit.year=6&day.number>70&day.number<150
+want 13 : plans
+do all.stress+3 me.workload+1
+en {me} counts on the calendar the lessons that are left and the units that are left. There are more units.
+es {me} cuenta en el calendario las clases que quedan y los temas que quedan. Hay más temas.
+ca {me} compta al calendari les classes que queden i els temes que queden. Hi ha més temes.
+act hd_treats_adults
+by teacher
+in opening
+rest 20d
+if sit.year>4
+want 8+0.12*(me.warmth-50) : warm
+do all.belonging+1 all.mood+2
+en {me} asks the class to choose between two dates for the exam and to defend it. They do it better than expected.
+es {me} le pide a la clase que elija entre dos fechas de examen y que lo defienda. Lo hacen mejor de lo que esperaba.
+ca {me} demana a la classe que triï entre dues dates d'examen i que ho defensi. Ho fan millor del que esperava.
+way
+en {me} begins by asking who has worked this weekend. Seven hands go up. The deadline moves to Thursday.
+es {me} empieza preguntando quién ha trabajado este fin de semana. Se levantan siete manos. La entrega pasa al jueves.
+ca {me} comença preguntant qui ha treballat aquest cap de setmana. S'aixequen set mans. El lliurament passa a dijous.
+act hd_not_school_any_more
+by teacher
+in opening
+rest 25d
+if sit.year=5&day.number<60
+want 9+0.12*(me.demand-50) : strict
+do all.stress+3 all.homework+0.5
+en "Nobody is obliged to be here", {me} tells those of first. "That's why I'll ask you for more".
+es «Aquí no hay nadie por obligación», les dice {me} a los de primero. «Por eso os voy a pedir más».
+ca «Aquí no hi ha ningú per obligació», diu {me} als de primer. «Per això us demanaré més».
+act hd_grant_reminder
+by tutor
+tags support
+w 2
+in assembly opening
+rest 120d
+if sit.year>4&sit.tutoring
+want 14 : plans
+do all.stress-1
+en {me} projects the grant form and fills it in with them, box by box. Two take a photograph of each screen.
+es {me} proyecta el impreso de la beca y lo rellena con la clase, casilla a casilla. Dos hacen fotos de cada pantalla.
+ca {me} projecta l'imprès de la beca i l'omple amb la classe, casella a casella. Dos fan fotos de cada pantalla.
+act hd_former_pupil
+by tutor
+tags support
+w 2.5
+in assembly
+rest 200d
+if sit.year>4
+want 11 : plans
+do all.mood+4 all.confidence+1
+en {me} has brought somebody who was sitting there three years ago. They ask everything that they wouldn't ask {me}.
+es {me} ha traído a alguien que hace tres años se sentaba ahí. Le preguntan todo lo que a {me} no le preguntarían.
+ca {me} ha portat algú que fa tres anys seia allà. Li pregunten tot el que a {me} no li preguntarien.
+act hd_votes_date
+in assembly
+rest 40d
+talk 50
+if me.year>4
+want 8+0.12*(me.sociability-50)+0.1*(me.independence-50) : sociable
+do all.belonging+1 me.confidence+1
+en {me} brings a proposal to the tutor's hour: no two exams on the same day. It is put to the vote, and it goes to the teachers' meeting.
+es {me} trae una propuesta a la hora de tutoría: que no haya dos exámenes el mismo día. Se vota, y pasa a la reunión de profesores.
+ca {me} porta una proposta a l'hora de tutoria: que no hi hagi dos exàmens el mateix dia. Es vota, i passa a la reunió de professors.
+act hd_open_day
+in assembly
+rest 60d
+if me.year>4
+want 7+0.1*(me.curiosity-50) : curious
+do me.curiosity+1 me.mood+3
+en {me} went to a university open day on Saturday, and tells what surprised {me:him|her} most: nobody rings a bell.
+es {me} fue el sábado a una jornada de puertas abiertas de la universidad, y cuenta lo que más le extrañó: no suena ningún timbre.
+ca {me} va anar dissabte a unes portes obertes de la universitat, i explica el que li va estranyar més: no sona cap timbre.
+
+
+act hd_exam_week
+tags distress
+w 1.5
+in change street
+rest 8d
+if me.year>4&me.stress>48
+want 6+0.2*(me.stress-48) : nervous
+do me.stress+2
+en Exam week: {me} has had two since yesterday and there are four to go. {me:He|She} counts them on {me:his|her} fingers, twice.
+es Semana de exámenes: {me} lleva dos desde ayer y le quedan cuatro. Los cuenta con los dedos, dos veces.
+ca Setmana d'exàmens: {me} en porta dos des d'ahir i n'hi queden quatre. Els compta amb els dits, dues vegades.
+way
+en {me} no longer knows which subject the sheet in {me:his|her} hand belongs to.
+es {me} ya no sabe de qué asignatura es la hoja que lleva en la mano.
+ca {me} ja no sap de quina assignatura és el full que té a la mà.
+act hd_exam_plan
+in exam
+rest 14d
+if me.year>4&sit.begun<12
+want 7+0.12*(me.selfcontrol-50)+0.1*(me.homework-50) : tidy
+do me.stress-4
+en {me} reads the whole exam first and writes beside each question how many minutes it is worth.
+es {me} se lee primero el examen entero y apunta al lado de cada pregunta cuántos minutos vale.
+ca {me} es llegeix primer l'examen sencer i apunta al costat de cada pregunta quants minuts val.
+act hd_exam_extra_sheet
+in exam
+rest 16d
+if me.year>4&sit.begun>25
+want 5+0.15*(me.homework-52) : try_hard
+do me.confidence+1 me.energy-3
+en {me} asks for another sheet, and hears somebody sigh behind.
+es {me} pide otra hoja, y oye que alguien suspira detrás.
+ca {me} demana un altre full, i sent que algú sospira al darrere.
+way
+en {me} writes until the bell, and one line more.
+es {me} escribe hasta el timbre, y una línea más.
+ca {me} escriu fins al timbre, i una línia més.
+
+
+act hd_bakery
+in break
+at street
+rest 5d
+if me.year>4&me.means>30
+want 12+0.1*(me.hunger-30) : hungry
+do me.hunger-25 me.mood+3
+en {me} queues at the bakery. The assistant already knows: tuna, and no tomato.
+es {me} hace cola en la panadería. La dependienta ya lo sabe: atún, y sin tomate.
+ca {me} fa cua al forn. La dependenta ja ho sap: tonyina, i sense tomàquet.
+way
+en Two euros ten the sandwich, since Monday. {me} buys half.
+es Dos euros diez el bocadillo, desde el lunes. {me} compra medio.
+ca Dos euros deu l'entrepà, des de dilluns. {me} en compra mig.
+way
+en {me} arrives when only the olive bread is left. {me:He|She} discovers that {me:he|she} likes olive bread.
+es {me} llega cuando solo queda pan de olivas. Descubre que le gusta el pan de olivas.
+ca {me} arriba quan només queda pa d'olives. Descobreix que li agrada el pa d'olives.
+act hd_no_money_out
+in break
+at street
+rest 9d
+if me.year>4&me.means<34
+want 8 : hungry
+do me.mood-2 me.hunger+2
+en Everybody orders something. {me} says that {me:he|she} has already had breakfast.
+es Todos piden algo. {me} dice que ya ha desayunado.
+ca Tothom demana alguna cosa. {me} diu que ja ha esmorzat.
+act hd_treats
+tags kindness
+w 1.5
+in break
+at street
+to pupil
+rest 8d
+if me.year>4&rel.closeness>25&you.means<40
+want 5+0.15*(me.empathy-45) : kind
+do back.closeness+4 back.trust+3 you.hunger-20 you.mood+3
+en {me} asks for two and gives one to {you}: "They made me one too many".
+es {me} pide dos y le da uno a {you}: «Me han puesto uno de más».
+ca {me} en demana dos i en dona un a {you}: «Me n'han posat un de més».
+act hd_kerb_talk
+talk 50
+tags chat
+in break
+at street
+to pupil
+rest 1d
+if me.year>4
+want 13+0.12*(me.sociability-50)+0.15*rel.closeness : friendship
+do rel.closeness+2 back.closeness+2 rel.known+4 back.known+4 me.mood+3 you.mood+2 me.stress-3
+en {me} and {you} sit on the kerb and talk about what they will do when this is over.
+es {me} y {you} se sientan en el bordillo y hablan de lo que harán cuando esto se acabe.
+ca {me} i {you} seuen a la vorera i parlen del que faran quan això s'acabi.
+way
+en {me} and {you} share a coffee and a table meant for one.
+es {me} y {you} comparten un café y una mesa que es para uno.
+ca {me} i {you} comparteixen un cafè i una taula que és per a un.
+way me.works>0
+en {me} tells {you} that at work they have changed the shifts again.
+es {me} le cuenta a {you} que en el trabajo le han vuelto a cambiar los turnos.
+ca {me} explica a {you} que a la feina li han tornat a canviar els torns.
+way me.works<1
+en {me} and {you} work out how much a room in another city would cost. They do it again, with three people.
+es {me} y {you} calculan cuánto costaría una habitación en otra ciudad. Lo repiten, con tres personas.
+ca {me} i {you} calculen quant costaria una habitació en una altra ciutat. Hi tornen, amb tres persones.
+way
+en {me} and {you} put off going in until the last possible moment, over half a croissant.
+es {me} y {you} apuran hasta el último minuto antes de volver a entrar, con medio cruasán a medias.
+ca {me} i {you} apuren fins a l'últim minut abans de tornar a entrar, amb mig croissant a mitges.
+way
+en {me} and {you} walk round the block, twice. It isn't to get anywhere.
+es {me} y {you} le dan la vuelta a la manzana, dos veces. No es para ir a ningún sitio.
+ca {me} i {you} fan la volta a l'illa, dues vegades. No és per anar enlloc.
+way
+en {me} and {you} look for some sun against the wall across the street, and talk with their eyes closed.
+es {me} y {you} buscan el sol en la pared de enfrente y hablan con los ojos cerrados.
+ca {me} i {you} busquen el sol a la paret del davant i parlen amb els ulls tancats.
+act hd_smokes_out
+tags trouble
+in break
+at street
+rest 1d
+if me.year>4&me.vaping
+want 16 : habit
+do me.stress-4 me.energy-1
+en {me} crosses the road to smoke: at the gate it isn't allowed, and there they can still see {me:him|her} from the staffroom.
+es {me} cruza la calle para fumar: en la puerta no se puede, y allí aún {me:lo|la} ven desde la sala de profesores.
+ca {me} travessa el carrer per fumar: a la porta no es pot, i allà encara {me:el|la} veuen des de la sala de professors.
+act hd_back_late
+tags late
+w 1.5
+in break
+at street
+rest 9d
+if me.year>4&sit.left<6
+want 0.2*(55-me.punctual) : careless
+do me.stress+2
+flag me arrives_late 20m
+en {me} hears the bell from the corner with half a sandwich in {me:his|her} hand.
+es {me} oye el timbre desde la esquina con medio bocadillo en la mano.
+ca {me} sent el timbre des de la cantonada amb mig entrepà a la mà.
+act hd_phone_break
+in break
+rest 4d
+if me.year>4
+want 7+0.14*(me.phone-50) : bored
+do me.stress-1
+en {me} looks at the phone at the break. Those of batxillerat may, and a pupil of first of ESO points it out aloud.
+es {me} mira el móvil en el recreo. Los de bachillerato pueden, y alguien de primero de ESO lo protesta en voz alta.
+ca {me} mira el mòbil al pati. Els de batxillerat poden, i algú de primer d'ESO ho protesta en veu alta.
+way me.works>0
+en {me} answers a message from work: can {me:he|she} come in at four? {me:He|She} has an exam tomorrow.
+es {me} contesta un mensaje del trabajo: ¿puede entrar a las cuatro? Mañana tiene examen.
+ca {me} contesta un missatge de la feina: pot entrar a les quatre? Demà té examen.
+way
+en {me} looks for a train, a room and a timetable, all for a year from now, and closes everything.
+es {me} busca un tren, una habitación y un horario, todo para dentro de un año, y lo cierra todo.
+ca {me} busca un tren, una habitació i un horari, tot per d'aquí a un any, i ho tanca tot.
+way
+en {me} has forty messages in the class chat. Thirty-eight are about whether there is an exam.
+es {me} tiene cuarenta mensajes en el grupo de clase. Treinta y ocho son sobre si hay examen.
+ca {me} té quaranta missatges al grup de classe. Trenta-vuit són sobre si hi ha examen.
+act hd_library_break
+in break
+at library
+rest 1d
+if me.year>4
+want 9+0.15*(me.homework-50)+0.1*(me.expect-50) : try_hard
+do me.stress-1 me.homework+0.4
+en {me} spends the break in the library, on the next subject.
+es {me} se pasa el recreo en la biblioteca, con la asignatura siguiente.
+ca {me} es passa el pati a la biblioteca, amb l'assignatura següent.
+way me.project>0
+en {me} looks for three books for the research project. One hasn't been borrowed since 1994.
+es {me} busca tres libros para el trabajo de investigación. Uno no se presta desde 1994.
+ca {me} busca tres llibres per al treball de recerca. Un no es presta des del 1994.
+act hd_helps_little
+tags kindness
+w 2
+in break change
+rest 40d
+if me.year>4&me.empathy>50
+want 4+0.14*(me.empathy-50) : kind
+do me.belonging+2 me.mood+3
+en A pupil of first of ESO can't find the lab. {me} takes {me:him|her} there, and remembers being that size.
+es Alguien de primero de ESO no encuentra el laboratorio. {me} lo acompaña, y se acuerda de cuando era así de pequeño.
+ca Algú de primer d'ESO no troba el laboratori. {me} l'hi acompanya, i es recorda de quan era així de petit.
+act hd_asks_degree
+in break change
+to pupil
+talk 50
+rest 16d
+if me.year>4&rel.closeness>12
+want 7+0.1*(me.worrying-50)+5*me.why_undecided : curious
+do rel.known+5 back.known+5 rel.closeness+1
+en "And you, what will you ask for?", says {me}. {you} answers with a shrug and two options.
+es «¿Y tú qué vas a pedir?», dice {me}. {you} se encoge de hombros y da dos opciones.
+ca «I tu què demanaràs?», diu {me}. {you} arronsa les espatlles i dona dues opcions.
+way
+en {me} and {you} compare what mark was needed last year for what each one wants. The numbers aren't friends of either.
+es {me} y {you} comparan la nota que pidieron el año pasado para lo que quiere cada cual. A nadie le salen las cuentas.
+ca {me} i {you} comparen la nota que van demanar l'any passat per al que vol cadascú. A ningú no li surten els comptes.
+way
+en {me} tells {you} the name of a degree that {you} had never heard. They look it up: it exists.
+es {me} le dice a {you} el nombre de una carrera que no le suena de nada. La buscan: existe.
+ca {me} diu a {you} el nom d'una carrera que no li sona de res. La busquen: existeix.
+way
+en {me} has changed {me:his|her} mind again since last week. {you} has stopped keeping count.
+es {me} ha vuelto a cambiar de idea desde la semana pasada. {you} ya no lleva la cuenta.
+ca {me} ha tornat a canviar d'idea des de la setmana passada. {you} ja no en porta el compte.
+act hd_other_branch
+in change break
+rest 40d
+to pupil
+if me.year>4&rel.closeness>8
+want 5+0.1*(me.humour-50) : playful
+do me.mood+2 you.mood+2 rel.closeness+1 back.closeness+1
+en {me} tells {you} that at the other branch they do nothing. {you} says exactly the same.
+es {me} le dice a {you} que en la otra modalidad no dan golpe. {you} dice exactamente lo mismo.
+ca {me} diu a {you} que a l'altra modalitat no fan res. {you} diu exactament el mateix.
+way
+en {me} and {you} exchange an exercise from each branch. Neither can do the other's, and that settles it.
+es {me} y {you} se cambian un ejercicio de cada modalidad. A nadie le sale el del otro lado, y ahí acaba la discusión.
+ca {me} i {you} es canvien un exercici de cada modalitat. A ningú no li surt el de l'altra banda, i aquí s'acaba la discussió.
+act hd_new_from_outside
+tags kindness invited
+w 2
+in break change
+to pupil
+rest 20d
+if me.year=5&you.outsider&day.number<50&rel.known<45
+want 6+0.15*(me.empathy-45)+0.1*(me.sociability-50) : kind
+do rel.known+10 back.known+10 you.belonging+7 back.closeness+5 you.mood+4
+en {you} did ESO at another school and eats by {you:himself|herself}. {me} shows {you:him|her} where they really go at the break.
+es {you} hizo la ESO en otro centro y desayuna por su cuenta. {me} le enseña adónde se va de verdad en el recreo.
+ca {you} va fer l'ESO en un altre centre i esmorza pel seu compte. {me} li ensenya on es va de debò a l'hora del pati.
+
+
+act hd_wants_out
+tags confide
+w 2
+in break street
+to friend
+rest 25d
+if me.year>4&me.stress>52
+want 5+0.2*(me.stress-52)+5*me.why_home : tired
+do me.stress-6 back.closeness+3 back.trust+3
+en {me} tells {you} that {me:he|she} is here because at home they wanted it. It is the first time {me:he|she} says it aloud.
+es {me} le cuenta a {you} que está aquí porque en casa querían. Es la primera vez que lo dice en voz alta.
+ca {me} explica a {you} que és aquí perquè a casa ho volien. És el primer cop que ho diu en veu alta.
+way me.why_home<1
+en "I can't keep up", {me} says to {you}. {you} doesn't give advice: {you:he|she} asks which subject to begin with.
+es «No llego», le dice {me} a {you}. {you} no da consejos: le pregunta por qué asignatura empiezan.
+ca «No hi arribo», diu {me} a {you}. {you} no dona consells: li pregunta per quina assignatura comencen.
+act hd_studies_night
+in home
+rest 4d
+if me.year>4&day.course
+want 9+0.2*(me.homework-50)+0.1*(me.expect-50) : try_hard
+do me.homework+0.4 me.energy-5 me.stress-1
+flag me did_homework 12h
+en {me} studies with the door closed. At midnight {me:he|she} is still on the same unit.
+es {me} estudia con la puerta cerrada. A medianoche sigue en el mismo tema.
+ca {me} estudia amb la porta tancada. A mitjanit encara és al mateix tema.
+way
+en {me} explains the unit aloud to the wall. If the wall understands it, tomorrow will go well.
+es {me} le explica el tema en voz alta a la pared. Si la pared lo entiende, mañana irá bien.
+ca {me} explica el tema en veu alta a la paret. Si la paret l'entén, demà anirà bé.
+way me.siblings>1
+en {me} studies in the kitchen from eleven on, when the others are asleep and the table is free.
+es {me} estudia en la cocina a partir de las once, cuando los demás duermen y la mesa queda libre.
+ca {me} estudia a la cuina a partir de les onze, quan els altres dormen i la taula queda lliure.
+way
+en {me} makes a summary, and then a summary of the summary. By eleven it all fits on one card.
+es {me} hace un resumen, y luego un resumen del resumen. A las once cabe todo en una ficha.
+ca {me} fa un resum, i després un resum del resum. A les onze cap tot en una fitxa.
+way
+en {me} says "ten more minutes" to {me:himself|herself} four times. It is the best hour of the evening.
+es {me} se dice «diez minutos más» cuatro veces. Le sale la mejor hora de la tarde.
+ca {me} es diu «deu minuts més» quatre vegades. Li surt la millor hora del vespre.
+way
+en {me} does the exercises that nobody asked for, the ones at the end of the unit, with no answers.
+es {me} hace los ejercicios que nadie ha pedido: los del final del tema, los que no traen solución.
+ca {me} fa els exercicis que ningú no ha demanat: els del final del tema, els que no porten solució.
+act hd_study_call
+tags support
+w 1.5
+in home
+rest 9d
+if me.year>4&day.course&me.friends>0
+want 7+0.12*(me.sociability-50)+0.06*(me.homework-50) : sociable
+do me.stress-4 me.homework+0.3 me.mood+3
+flag me did_homework 12h
+en Four of them study on a video call with the sound off. Every half hour, {me} turns it on for five minutes.
+es Estudian cuatro por videollamada, sin sonido. Cada media hora, {me} lo pone cinco minutos.
+ca Estudien quatre per videotrucada, sense so. Cada mitja hora, {me} el posa cinc minuts.
+way
+en {me} shares the screen by mistake with a film on it. They all vote to leave it five minutes.
+es {me} comparte pantalla sin querer, con una película puesta. Votan dejarla cinco minutos.
+ca {me} comparteix pantalla sense voler, amb una pel·lícula posada. Voten deixar-la cinc minuts.
+act hd_shift
+in home
+rest 7d
+if me.year>4&me.works
+want 13 : tired
+do me.energy-10 me.homework-0.5 me.duties+1
+en {me} comes home from work at half past ten and has dinner standing up.
+es {me} llega de trabajar a las diez y media y cena de pie.
+ca {me} arriba de treballar a dos quarts d'onze i sopa a peu dret.
+way
+en {me} studies on the bus on the way back from work: eleven stops, one page.
+es {me} estudia en el autobús, volviendo del trabajo: once paradas, una página.
+ca {me} estudia a l'autobús, tornant de la feina: onze parades, una pàgina.
+act hd_payday
+tags pride
+w 1.5
+in home
+rest 60d
+if me.year>4&me.works
+want 8 : proud
+do me.mood+8 me.confidence+2
+en First of the month: {me} pays {me:his|her} own phone, and something is left.
+es Día de cobro: {me} se paga el teléfono, y aún le queda algo.
+ca Dia de cobrament: {me} es paga el telèfon, i encara li queda alguna cosa.
+act hd_worries_money
+tags later
+w 1.5
+in home
+rest 40d
+if me.year>4&me.means<38&me.why_university+me.why_first+me.why_calling>0
+want 8 : worry
+do me.stress+5 me.worrying+0.5
+en {me} looks up what enrolment costs, and then what it costs with a grant. {me:He|She} closes the page and says nothing at dinner.
+es {me} mira cuánto cuesta la matrícula, y luego cuánto con beca. Cierra la página y no dice nada en la cena.
+ca {me} mira quant costa la matrícula, i després quant amb beca. Tanca la pàgina i no diu res a l'hora de sopar.
+act hd_project_night
+in home
+rest 6d
+if me.project>0
+want 8+0.12*(me.curiosity-50)+0.1*(me.homework-50) : curious
+do me.curiosity+0.3 me.stress-1 me.energy-3
+en {me} spends the evening on the research project: {project}. For the first time {me:he|she} looks at the clock because it has gone by quickly.
+es {me} dedica la tarde al trabajo de investigación: {project}. Por una vez mira el reloj porque el tiempo ha pasado deprisa.
+ca {me} dedica el vespre al treball de recerca: {project}. Per una vegada mira el rellotge perquè el temps ha passat de pressa.
+way
+en {me} interviews a neighbour for the project. It was going to be twenty minutes, and there are two hours recorded.
+es {me} entrevista a una vecina para el trabajo. Iban a ser veinte minutos, y hay dos horas grabadas.
+ca {me} entrevista una veïna per al treball. Havien de ser vint minuts, i hi ha dues hores enregistrades.
+way
+en {me} has a folder called "final version", and another called "final version, the good one".
+es {me} tiene una carpeta que se llama «versión final», y otra que se llama «versión final, la buena».
+ca {me} té una carpeta que es diu «versió final», i una altra que es diu «versió final, la bona».
+way
+en {me} finds a figure that contradicts half of chapter two. {me:He|She} is annoyed for a while, and then interested.
+es {me} encuentra un dato que contradice medio capítulo dos. Le fastidia un rato, y luego le interesa.
+ca {me} troba una dada que contradiu mig capítol dos. Li fa ràbia una estona, i després li interessa.
+act hd_project_blank
+tags distress
+w 1.5
+in home
+rest 12d
+if me.project>0&me.project<45
+want 7+0.15*(me.stress-45) : nervous
+do me.stress+4
+en {me} changes the type of letter of the project's title for the fourth time. The rest of the page is still white.
+es {me} le cambia el tipo de letra al título del trabajo por cuarta vez. El resto de la página sigue en blanco.
+ca {me} canvia el tipus de lletra del títol del treball per quarta vegada. La resta de la pàgina continua en blanc.
+act hd_driving
+tags pride
+w 1.5
+in home
+rest 400d
+if me.year>4&me.age>17&me.means>40
+want 7 : proud
+do me.mood+7 me.confidence+2
+en {me} passes the theory test for driving, with one mistake. The car, for now, is still the bus.
+es {me} aprueba el teórico del carné, con un fallo. El coche, de momento, sigue siendo el autobús.
+ca {me} aprova el teòric del carnet, amb un error. El cotxe, de moment, continua sent l'autobús.
+act hd_votes
+w 1.5
+in home
+rest 400d
+if me.year>4&me.age>17
+want 4+0.1*(me.curiosity-50) : curious
+do me.independence+1
+en The electoral card arrives in the name of {me}. At home they put it on the fridge, beside the one of the vaccines.
+es Llega la tarjeta censal a nombre de {me}. En casa la ponen en la nevera, al lado de la de las vacunas.
+ca Arriba la targeta censal a nom de {me}. A casa la posen a la nevera, al costat de la de les vacunes.
+act hd_mornings_alone
+in morning
+rest 16d
+if me.year>4
+want 6+0.12*(me.independence-50) : independent
+do me.independence+0.3
+en {me} gets up without anybody calling, makes coffee and goes over a page before leaving.
+es {me} se levanta sin que nadie {me:lo|la} llame, hace café y repasa una hoja antes de salir.
+ca {me} es lleva sense que ningú {me:el|la} cridi, fa cafè i repassa un full abans de sortir.
+act hd_skips_first
+tags truancy absent
+w 2
+in morning
+rest 16d
+if me.year>4&me.attends<58
+want 0.25*(58-me.attends)+0.1*(50-me.energy) : tired
+do me.homework-0.5 me.stress+1
+flag me absent 140m
+en {me} looks at the time, looks at what there is in the first hour, and turns over.
+es {me} mira la hora, mira qué toca a primera, y se da la vuelta.
+ca {me} mira l'hora, mira què toca a primera, i es gira de costat.
+
+
+act hd_family_asks
+by family
+to pupil
+talk 45
+in family
+rest 24d
+if you.year>4&day.course
+want 24+0.1*(me.expect-50) : worry
+do you.stress+2 back.closeness+1
+en {me} asks {you} which mark is needed. {you} explains it with a drawing on a napkin.
+es {me} le pregunta a {you} qué nota hace falta. {you} se lo explica con un dibujo en una servilleta.
+ca {me} pregunta a {you} quina nota cal. {you} li ho explica amb un dibuix en un tovalló.
+way
+en {me} lowers the television at nine without being asked. {you} is studying.
+es {me} baja el volumen de la tele a las nueve sin que nadie se lo pida. {you} está estudiando.
+ca {me} abaixa el volum de la tele a les nou sense que ningú li ho demani. {you} està estudiant.
+way
+en {me} asks {you} if this week is an exam week. {you} says that they all are.
+es {me} le pregunta a {you} si esta semana es de exámenes. {you} dice que todas lo son.
+ca {me} pregunta a {you} si aquesta setmana és d'exàmens. {you} diu que totes ho són.
+way
+en {me} leaves a plate with cut fruit beside {you}'s books, and goes out without a sound.
+es {me} deja un plato de fruta cortada al lado de los libros de {you}, y sale sin hacer ruido.
+ca {me} deixa un plat de fruita tallada al costat dels llibres de {you}, i surt sense fer soroll.
+act hd_family_dream
+by family
+to pupil
+in family
+rest 30d
+if you.year>4&you.why_first&day.course
+want 24 : proud
+do you.stress+3 you.mood+5 back.closeness+2
+en {me} has told the whole building that {you} will go to university. {you} asks {me:him|her} to wait at least until June.
+es {me} le ha contado a toda la escalera que {you} irá a la universidad. {you} le pide que espere al menos hasta junio.
+ca {me} ha explicat a tota l'escala que {you} anirà a la universitat. {you} li demana que esperi almenys fins al juny.
+act hd_family_work
+by family
+to pupil
+in family
+rest 60d
+if you.year>4&me.means<36&you.works<1&day.course
+want 22 : worry
+do you.stress+4 back.closeness-1
+en {me} says that at the warehouse they are looking for people. {you} says "After June", and {me} nods without looking up.
+es {me} comenta que en el almacén buscan gente. {you} dice «Después de junio», y {me} asiente sin levantar la vista.
+ca {me} comenta que al magatzem busquen gent. {you} diu «Després del juny», i {me} fa que sí sense aixecar la vista.
+act hd_staff_marks
+by teacher
+in staff
+rest 12d
+if sit.year>4
+want 7+0.1*(me.workload-45) : tired
+do me.workload+1 me.stress+1
+en {me} has thirty exams of four pages to mark and the board is on Wednesday.
+es {me} tiene treinta exámenes de cuatro páginas por corregir y la evaluación es el miércoles.
+ca {me} té trenta exàmens de quatre pàgines per corregir i l'avaluació és dimecres.
+act hd_staff_projects
+by teacher
+in staff
+rest 20d
+if sit.year=6&day.number<95
+want 7+0.1*(me.motivation-50) : warm
+do me.workload+1 me.motivation+0.3
+en {me} is guiding a project about something {me:he|she} knew nothing about in July. Now {me:he|she} reads about it at night.
+es {me} guía un trabajo sobre algo de lo que en julio no sabía nada. Ahora lee sobre el tema por las noches.
+ca {me} guia un treball sobre una cosa de la qual al juliol no sabia res. Ara en llegeix a les nits.
+act hd_staff_old
+by teacher
+in staff
+rest 40d
+if sit.year>4
+want 6+0.1*(me.warmth-50) : warm
+do me.mood+4 me.motivation+0.4
+en {me} had one of those of second when {me:he|she} was in first of ESO. "The one who hid in the toilets", {me:he|she} says. Now they talk about engineering.
+es {me} tuvo a alguien de segundo cuando llegó a primero de ESO. «Se escondía en los lavabos», cuenta. Ahora hablan de ingeniería.
+ca {me} va tenir algú de segon quan va arribar a primer d'ESO. «S'amagava als lavabos», explica. Ara parlen d'enginyeria.
+act hd_guides_choice
+by guidance
+tags support
+w 2.5
+to concern
+in desk
+rest 6d
+want 6 : warm
+if you.year>4&day.course
+do you.stress-6 back.trust+5
+en {me} and {you} make a list with three columns: what {you:he|she} likes, what {you:he|she} is good at, and what there is.
+es {me} y {you} hacen una lista de tres columnas: lo que le gusta, lo que se le da bien, y lo que hay.
+ca {me} i {you} fan una llista de tres columnes: el que li agrada, el que se li dona bé, i el que hi ha.
+
+
+act hd_panel_asks
+in panel
+rest 60d
+if me.curiosity>50
+want 6+0.12*(me.curiosity-50) : curious
+do me.curiosity+0.5
+en {me} asks from the back row what nobody on the panel had thought of asking.
+es {me} pregunta desde la última fila algo que no se le había ocurrido a nadie del tribunal.
+ca {me} pregunta des de l'última fila una cosa que no se li havia acudit a ningú del tribunal.
+act hd_panel_claps
+tags support
+in panel
+rest 1d
+want 6+0.12*(me.empathy-50) : kind
+do me.belonging+1 all.mood+1
+en {me} begins the applause a second too early, and the rest follow.
+es {me} empieza el aplauso un segundo antes de tiempo, y el resto le sigue.
+ca {me} comença l'aplaudiment un segon abans d'hora, i la resta s'hi afegeix.
+act hd_panel_shakes
+tags distress
+in panel
+rest 5d
+if me.project>0
+want 8+0.2*(me.stress-45) : nervous
+do me.stress+3
+en {me} goes over the cards with {me:his|her} lips moving. {me:His|Her} turn is next hour.
+es {me} repasa las fichas moviendo los labios. Le toca la hora que viene.
+ca {me} repassa les fitxes movent els llavis. Li toca l'hora vinent.
+act hd_panel_jury
+by teacher
+in panel
+rest 1d
+want 8 : warm
+do all.stress-1
+en {me}, on the panel, pours water for whoever is about to begin and says that there is no hurry.
+es {me}, en el tribunal, le sirve agua a quien va a empezar y le dice que no hay prisa.
+ca {me}, al tribunal, serveix aigua a qui està a punt de començar i li diu que no hi ha pressa.
+
+
+act hd_pau_blank
+tags blank_pau distress
+w 2
+in pau
+rest 2d
+if sit.guided&sit.begun<25
+want 4+0.2*(me.stress-48)-0.1*(me.confidence-50) : nervous
+do me.stress+6
+en {me} turns the exam over and recognises nothing. {me:He|She} counts to twenty, and the second question looks familiar.
+es {me} le da la vuelta al examen y no reconoce nada. Cuenta hasta veinte, y la segunda pregunta ya le suena.
+ca {me} gira l'examen i no hi reconeix res. Compta fins a vint, i la segona pregunta ja li sona.
+act hd_pau_came_up
+in pau
+rest 2d
+if sit.guided&sit.begun<25
+want 6+0.12*(me.homework-50) : try_hard
+do me.stress-8 me.confidence+2
+en What {me} studied last has come up. {me:He|She} has to make an effort not to smile in the middle of four hundred people.
+es Ha salido lo último que estudió {me}. Tiene que esforzarse para no sonreír entre cuatrocientas personas.
+ca Ha sortit l'últim que va estudiar {me}. S'ha d'esforçar per no somriure entre quatre-centes persones.
+act hd_pau_last
+in pau
+rest 1d
+if sit.guided&sit.left<12
+want 6+0.12*(me.perseverance-50) : try_hard
+do me.energy-4
+en {me} is among the last to leave the hall. {me:He|She} has checked even the surname.
+es {me} sale de la sala entre los últimos. Ha repasado hasta el apellido.
+ca {me} surt de la sala entre els últims. Ha repassat fins i tot el cognom.
+act hd_pau_compares
+talk 40
+in pau
+to pupil
+rest 3h
+if sit.guided<1
+want 9+0.1*(me.worrying-50) : nervous
+do me.stress+2 you.stress+2
+en "What did you get in the third?", {me} asks {you}. They hadn't put the same, and now neither can stop thinking about it.
+es «¿Qué te ha dado la tercera?», le pregunta {me} a {you}. No habían puesto lo mismo, y ahora ya no pueden dejar de pensarlo.
+ca «Què t'ha donat la tercera?», pregunta {me} a {you}. No havien posat el mateix, i ara ja no poden deixar de pensar-hi.
+act hd_pau_forbids
+tags support
+in pau
+to pupil
+rest 1d
+if sit.guided<1&rel.closeness>20
+want 6+0.12*(me.empathy-50) : kind
+do you.stress-5 rel.closeness+2 back.closeness+3
+en {me} forbids talking about the exam that is over. {you} looks at {me:him|her}, grateful, and they talk about food.
+es {me} prohíbe hablar del examen que ya ha pasado. {you} lo agradece con la mirada, y hablan de comida.
+ca {me} prohibeix parlar de l'examen que ja ha passat. {you} ho agraeix amb la mirada, i parlen de menjar.
+act hd_pau_tutor
+by tutor teacher
+tags support
+w 1.5
+in pau
+rest 3h
+if sit.guided<1
+want 14 : warm
+do all.stress-4
+en {me} has come with them, with a bag full of water, tissues and spare pens.
+es {me} les ha acompañado, con una bolsa llena de agua, pañuelos y bolígrafos de repuesto.
+ca {me} els ha acompanyat, amb una bossa plena d'aigua, mocadors i bolígrafs de recanvi.
+way
+en {me} doesn't ask how it has gone. {me:He|She} asks if they have eaten.
+es {me} no pregunta cómo ha ido. Pregunta si han comido.
+ca {me} no pregunta com ha anat. Pregunta si han menjat.
+
+
+act c_att_warns
+tags with_pupil adult_talk case
+w 3
+in case
+at talkroom
+by tutor
+do you.attends+0.8 you.stress+4 back.trust+2
+en {me} shows {you} the sum of absences. In batxillerat nobody has to come by law, and for that very reason there is a limit.
+es {me} le enseña a {you} la suma de faltas. En bachillerato nadie está obligado por ley, y justo por eso hay un límite.
+ca {me} ensenya a {you} la suma de faltes. A batxillerat ningú no hi està obligat per llei, i justament per això hi ha un límit.
+act c_att_family
+tags family_call case
+w 3
+in case
+at office
+by tutor
+do you.attends+0.8 x.stress+5
+en {me} calls {x} about the absences of {you}. {x} thought that {you:he|she} was coming in every day.
+es {me} llama a {x} por las faltas de {you}. {x} creía que iba cada día.
+ca {me} truca a {x} per les faltes de {you}. {x} es pensava que hi anava cada dia.
+act c_att_alone
+tags with_pupil adult_talk case
+w 3
+in case
+at talkroom
+by tutor
+do you.attends+0.9 you.independence+1 back.trust+4
+en {you} is of age, and {me} asks {you:him|her} before anybody else: "Shall I ring home, or do we sort it out here?" They sort it out there.
+es {you} ya tiene dieciocho, y {me} pregunta antes que nada: «¿Llamo a casa, o lo arreglamos aquí?». Lo arreglan ahí.
+ca {you} ja té divuit anys, i {me} pregunta abans de res: «Truco a casa, o ho arreglem aquí?». Ho arreglen allà.
+act c_att_loses
+tags case loses_terms
+w 4
+in case
+at headroom
+by head
+do you.stress+9 you.mood-6 you.attends+1.2 me.workload+2
+en {me} signs it: with so many absences, {you} loses assessment by terms, and everything will depend on one exam in each subject.
+es {me} lo firma: con tantas faltas, {you} pierde la evaluación continua, y todo dependerá de un examen por materia.
+ca {me} ho signa: amb tantes faltes, {you} perd l'avaluació contínua, i tot dependrà d'un examen per matèria.
+act c_att_letter
+tags case
+w 5
+in case
+at office
+by secretary office
+do you.stress+8 x.stress+6 me.workload+1
+en {me} sends the registered letter: if {you} doesn't come back or give a reason within ten days, the enrolment is cancelled and the place goes to somebody else.
+es {me} envía la carta certificada: si {you} no vuelve ni lo justifica en diez días, se anula la matrícula y la plaza pasa a otra persona.
+ca {me} envia la carta certificada: si {you} no torna ni ho justifica en deu dies, s'anul·la la matrícula i la plaça passa a una altra persona.
+act c_att_returns
+tags with_pupil support case welcome_back absence_back
+w 4
+in case
+at classroom
+by tutor
+do you.attends+2 you.belonging+4 you.mood+5 you.stress-5 back.trust+5
+en {me} has put together for {you} what the group has done, on two sheets. "The rest, in class", {me:he|she} says.
+es {me} le ha juntado a {you} lo que ha hecho el grupo, en dos hojas. «Lo demás, en clase», dice.
+ca {me} ha aplegat per a {you} el que ha fet el grup, en dos fulls. «La resta, a classe», diu.
