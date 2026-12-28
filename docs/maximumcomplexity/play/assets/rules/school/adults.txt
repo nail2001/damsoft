@@ -47,6 +47,7 @@ en "That was good", {me} says to {you}. {you} looks behind to see who it was for
 es «Eso ha estado bien», le dice {me} a {you}. {you} mira detrás, a ver a quién se lo dice.
 ca «Això ha estat bé», diu {me} a {you}. {you} mira darrere, a veure a qui l'hi diu.
 act warns_pupil
+quiet
 tags warned
 w 1.5
 in lesson
@@ -61,6 +62,7 @@ en {me} calls {you} to attention.
 es {me} le llama la atención a {you}.
 ca {me} crida l'atenció a {you}.
 act moves_seat
+quiet
 tags moved
 w 2
 in lesson
@@ -163,6 +165,7 @@ en {me} brings an object in a bag and lets them guess. The lesson was about that
 es {me} trae un objeto en una bolsa y deja que lo adivinen. La clase iba de eso.
 ca {me} porta un objecte en una bossa i deixa que l'endevinin. La classe anava d'això.
 act loses_patience
+quiet
 tags outburst
 w 3
 in lesson
@@ -301,6 +304,7 @@ act private_talk
 tags adult_talk support
 w 4
 in staff
+at staffroom
 by integration tutor
 to concern
 rest 20h
@@ -315,6 +319,7 @@ act mediates
 tags mediation
 w 4
 in staff
+at staffroom
 by integration tutor head
 to concern
 rest 20h
@@ -329,6 +334,7 @@ act calls_family_well
 tags good_call
 w 3
 in staff
+at staffroom
 by tutor
 to pupil
 rest 2d
@@ -343,6 +349,7 @@ act calls_family
 tags family_call
 w 3
 in staff
+at staffroom
 by tutor
 to concern
 rest 20h
@@ -400,6 +407,7 @@ ca {me} i {you} tenen cinc minuts i un tema: {staffmatter}.
 act marks_work
 w 0
 in staff
+at staffroom
 by adult
 want 26 : job
 do me.workload-7 me.energy-3

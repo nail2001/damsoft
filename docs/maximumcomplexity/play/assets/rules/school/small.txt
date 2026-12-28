@@ -39,6 +39,7 @@ en There is no diploma. {me} says {me:he|she} already knew, and asks if {me:he|s
 es No hay título. {me} dice que ya lo sabía, y pregunta si se puede llevar la planta de la ventana.
 ca No hi ha títol. {me} diu que ja ho sabia, i pregunta si es pot endur la planta de la finestra.
 act z_window
+quiet
 w 0.6
 in lesson groupwork
 rest 9d
@@ -62,6 +63,7 @@ en {me} follows a fly over the map from Lisbon to Moscow.
 es {me} sigue a una mosca por el mapa, de Lisboa a Moscú.
 ca {me} segueix una mosca pel mapa, de Lisboa a Moscou.
 act z_desk
+quiet
 w 0.6
 in lesson groupwork
 rest 9d
@@ -85,6 +87,7 @@ en {me} practises a signature. For when it is needed.
 es {me} ensaya una firma. Para cuando haga falta.
 ca {me} assaja una signatura. Per quan calgui.
 act z_lend
+quiet
 tags kindness
 w 0.8
 in lesson groupwork

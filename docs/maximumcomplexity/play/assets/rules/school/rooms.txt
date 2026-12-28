@@ -81,6 +81,14 @@ bias chat+3 invited+4 left_out+2
 en the trip
 es la excursión
 ca l'excursió
+room bar
+watched 0
+noise 14
+size 40
+calm 2
+en the bar
+es el bar
+ca el bar
 room school
 watched 60
 size 500

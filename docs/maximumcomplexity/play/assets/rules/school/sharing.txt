@@ -137,7 +137,7 @@ ca {me} s'ha assabentat que un altre grup té més hores a {room}. {you} diu que
 act rf_same_hour
 tags short_room staff_split
 w 2.5
-in staff
+in staff department
 by teacher
 to rival
 rest 60d
@@ -162,7 +162,7 @@ ca {me} pregunta a {you} si els de primer entraran mai a {room}. «Quan facin qu
 act rf_had_enough
 tags short_room staff_split
 w 3
-in staff
+in staff department
 by teacher
 to rival
 rest 150d
@@ -177,7 +177,7 @@ ca «Els teus grups no són els únics d'aquest centre», diu {me} a {you}, per 
 act rf_left_like_that
 tags short_room
 w 2
-in staff
+in staff department
 by teacher
 to rival
 rest 70d
@@ -190,7 +190,7 @@ ca {me} explica a {you} com va quedar {room} l'hora anterior: {leftmess}. Amb ci
 act rf_gives_an_hour
 tags short_room staff_help
 w 2.5
-in staff
+in staff department
 by teacher
 to rival
 rest 60d

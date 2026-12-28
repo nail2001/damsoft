@@ -187,6 +187,7 @@ en {me} turns up at the school with a fan from home, and isn't the only one.
 es {me} se presenta en el instituto con un ventilador de casa, y no viene {me:solo|sola}.
 ca {me} es presenta a l'institut amb un ventilador de casa, i no ve {me:sol|sola}.
 act y_noise
+quiet
 only works
 w 1.5
 in lesson

@@ -1,5 +1,6 @@
 
 act whisper
+quiet
 talk 45
 in lesson
 to near
@@ -11,6 +12,7 @@ en {me} whispers something to {you}.
 es {me} le susurra algo a {you}.
 ca {me} xiuxiueja alguna cosa a {you}.
 act joke_aloud
+quiet
 talk 62
 tags laugh
 in lesson change
@@ -23,6 +25,7 @@ en {me} says something funny out loud and half the class laughs.
 es {me} suelta algo gracioso en voz alta y media clase se ríe.
 ca {me} deixa anar una cosa graciosa en veu alta i mitja classe riu.
 act stares
+quiet
 w 0.5
 in lesson
 want 0.4*(55-me.energy)+8 : tired
@@ -34,6 +37,7 @@ en {me} stares out of the window.
 es {me} mira por la ventana, con la cabeza en otra parte.
 ca {me} mira per la finestra, amb el cap en un altre lloc.
 act asleep
+quiet
 tags trouble
 w 2
 in lesson
@@ -46,6 +50,7 @@ en {me} falls asleep with {me:his|her} head on the desk.
 es {me} se queda {me:dormido|dormida} sobre la mesa.
 ca {me} es queda {me:adormit|adormida} damunt la taula.
 act phone_class
+quiet
 tags trouble
 in lesson
 rest 2h
@@ -105,6 +110,7 @@ en {me} takes a pen from {you}'s desk without asking.
 es {me} coge un boli de la mesa de {you} sin pedírselo.
 ca {me} agafa un boli de la taula de {you} sense demanar-l'hi.
 act throws_paper
+quiet
 tags trouble provoke
 w 1.5
 in lesson change
@@ -117,6 +123,7 @@ en {me} throws a ball of paper at {you}.
 es {me} le tira una bola de papel a {you}.
 ca {me} llança una bola de paper a {you}.
 act refuses
+quiet
 talk 38
 tags trouble refusal
 w 3
@@ -480,3 +487,86 @@ way
 en {me} asks to open the window. After lunch nobody argues about the cold.
 es {me} pide abrir la ventana. Después de comer nadie discute por el frío.
 ca {me} demana obrir la finestra. Havent dinat ningú no discuteix pel fred.
+
+
+
+act rd_hooked
+quiet
+w 0.8
+in lesson
+rest 9d
+if sit.reading&me.attention>55
+want 8+0.2*(me.curiosity-45)+8*me.likes_reading : curious
+do me.stress-4 me.mood+3 me.curiosity+0.1
+en The half hour is over, and {me} doesn't lift {me:his|her} eyes until the end of the paragraph.
+es Se acaba la media hora, y {me} no levanta la vista hasta el final del párrafo.
+ca S'acaba la mitja hora, i {me} no aixeca els ulls fins al final del paràgraf.
+way
+en {me} laughs alone with the book in {me:his|her} hands, and covers {me:his|her} mouth.
+es {me} se ríe a solas con el libro en las manos, y se tapa la boca.
+ca {me} riu {me:tot sol|tota sola} amb el llibre a les mans, i es tapa la boca.
+act rd_lends_book
+quiet
+tags kindness
+w 1
+in lesson
+to near
+rest 15d
+if sit.reading
+want 8+0.12*(me.helps-40)+6*me.likes_reading : habit
+do back.closeness+2 back.trust+2 rel.known+3 back.known+3 you.curiosity+0.2
+en {me} has finished the book, and leaves it on {you}'s desk without a word.
+es {me} ha terminado el libro, y lo deja en la mesa de {you} sin decir nada.
+ca {me} ha acabat el llibre, i el deixa a la taula de {you} sense dir res.
+act rd_same_line
+quiet
+w 0.5
+in lesson
+rest 6d
+if sit.reading&me.attention<48
+want 9+0.15*(50-me.attention) : bored
+do me.attention-3
+en {me} has read the same line four times, and couldn't say what it is about.
+es {me} ha leído la misma línea cuatro veces, y no sabría decir de qué trata.
+ca {me} ha llegit la mateixa línia quatre vegades, i no sabria dir de què va.
+way
+en {me} hasn't turned a page in twenty minutes.
+es {me} lleva veinte minutos sin pasar página.
+ca {me} fa vint minuts que no passa pàgina.
+act rd_hard_book
+quiet
+w 1
+in lesson
+rest 12d
+if sit.reading&me.language<55
+want 9+0.2*(55-me.language) : lost_words
+do me.language+0.3 me.stress+2
+en {me} reads with a finger under each word, and hides it when somebody looks.
+es {me} lee con el dedo debajo de cada palabra, y lo esconde cuando alguien mira.
+ca {me} llegeix amb el dit sota cada paraula, i l'amaga quan algú mira.
+act rd_teacher_too
+quiet
+w 0.8
+in lesson
+by teacher
+rest 12d
+if sit.reading
+want 9+0.1*(me.warmth-45) : warm
+do all.attention+2 sit.order+2
+en {me} reads as well, and turns the pages more slowly than anyone.
+es {me} también lee, y pasa las páginas más despacio que nadie.
+ca {me} també llegeix, i passa les pàgines més a poc a poc que ningú.
+act rd_brings_book
+quiet
+tags helped
+w 1
+in lesson
+by teacher
+to pupil
+rest 6d
+if sit.reading&you.attention<50
+want 10+0.12*(me.warmth-45) : warm
+do you.attention+8 back.trust+2 you.curiosity+0.2
+en {me} looks for another book in the cupboard, a shorter one, and puts it in front of {you}.
+es {me} busca otro libro en el armario, uno más corto, y se lo pone delante a {you}.
+ca {me} busca un altre llibre a l'armari, un de més curt, i el posa davant de {you}.

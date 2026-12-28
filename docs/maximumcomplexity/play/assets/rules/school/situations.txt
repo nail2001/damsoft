@@ -61,6 +61,7 @@ en {me} looks a word up in the paper dictionary, and stays there for ten more wo
 es {me} busca una palabra en el diccionario de papel, y se queda leyendo diez más.
 ca {me} busca una paraula al diccionari de paper, i s'hi queda llegint-ne deu més.
 act sit_window
+quiet
 w 2
 in lesson
 rest 25d
@@ -99,6 +100,7 @@ en {me} has the hiccups. After the ninth nobody can go on with the lesson.
 es {me} tiene hipo. A partir del noveno ya no hay quien siga la clase.
 ca {me} té singlot. A partir del novè ja no hi ha qui segueixi la classe.
 act sit_wasp
+quiet
 w 2
 in lesson
 rest 120d
@@ -401,6 +403,7 @@ ca {me} els fa sortir a mesurar l'ombra de l'edifici. Ningú no pregunta si entr
 act sit_photocopier
 w 2
 in staff
+at staffroom
 by teacher tutor
 rest 40d
 seldom 45d
@@ -413,6 +416,7 @@ act sit_cake
 tags staff_help
 w 2
 in staff
+at staffroom
 by adult
 rest 60d
 seldom 45d
