@@ -10,22 +10,37 @@ own_language
 first 8/9
 last 21/6
 holidays 11/9 12/10 2/11 7/12 8/12 22/12-7/1 22/1 8/2 20/3-29/3 30/4 17/5
+named 11/9 = National Day of Catalonia | Diada de Cataluña | Diada de Catalunya
+named 12/10 = National Day of Spain | Fiesta Nacional de España | Festa Nacional d'Espanya
+named 2/11 = Chosen by the school | Libre disposición | Lliure disposició
+named 7/12 = Chosen by the school | Libre disposición | Lliure disposició
+named 8/12 = Immaculate Conception | La Inmaculada | La Immaculada
+named 22/12-7/1 = Christmas holidays | Vacaciones de Navidad | Vacances de Nadal
+named 22/1 = Local holiday | Fiesta local | Festa local
+named 8/2 = Chosen by the school | Libre disposición | Lliure disposició
+named 20/3-29/3 = Easter holidays | Vacaciones de Semana Santa | Vacances de Setmana Santa
+named 30/4 = Chosen by the school | Libre disposición | Lliure disposició
+named 17/5 = Local holiday | Fiesta local | Festa local
 reports 15/12 16/3 15/6
 feast mental_health 9/10 fe_mental
 feast castanyada 30/10 fe_castanyada
+feast music_day 20/11 fe_music
 feast against_violence 25/11 fe_violence
 feast food_drive 27/11 fe_food
 feast winter_party 21/12 fe_winter
 feast peace_day 29/1 fe_peace
 feast carnival 4/2 fe_carnival
 feast science_day 11/2 fe_science
+feast languages_day 19/2 fe_languages
 feast womens_day 8/3 fe_women
 feast culture_week 18/3 fe_culture
 feast roma_day 8/4 fe_roma
 feast sant_jordi 23/4 fe_books
+feast diversity_day 17/5 fe_diversity
 feast earth_day 4/6 fe_earth
 feast sports_day 11/6 fe_sports
 feast graduation 18/6 fe_graduation
+feast farewell 21/6 fe_farewell
 always phones_banned
 hours1 catalan 3 spanish 2 english 3 maths 3 social 3 biology 2 arts 2 music 2 sport 2 religion 1 tutoring 1 project 4
 choice1 french 2
@@ -62,22 +77,35 @@ ca Comunitat de Madrid
 first 8/9
 last 18/6
 holidays 12/10 2/11 9/11 7/12 8/12 23/12-10/1 12/2 15/2 19/3-29/3
+named 12/10 = National Day of Spain | Fiesta Nacional de España | Festa Nacional d'Espanya
+named 2/11 = All Saints, moved to Monday | Traslado de Todos los Santos | Trasllat de Tots Sants
+named 9/11 = Our Lady of Almudena | La Almudena | L'Almudena
+named 7/12 = Constitution Day, moved to Monday | Traslado del Día de la Constitución | Trasllat del Dia de la Constitució
+named 8/12 = Immaculate Conception | La Inmaculada | La Immaculada
+named 23/12-10/1 = Christmas holidays | Vacaciones de Navidad | Vacances de Nadal
+named 12/2 = Day without lessons | Día no lectivo | Dia no lectiu
+named 15/2 = Day without lessons | Día no lectivo | Dia no lectiu
+named 19/3-29/3 = Easter holidays | Vacaciones de Semana Santa | Vacances de Setmana Santa
 reports 17/12 16/3 15/6
 feast mental_health 9/10 fe_mental
 feast halloween 30/10 fe_halloween
+feast music_day 20/11 fe_music
 feast against_violence 25/11 fe_violence
 feast food_drive 27/11 fe_food
 feast winter_party 22/12 fe_winter
 feast peace_day 29/1 fe_peace
 feast carnival 5/2 fe_carnival
 feast science_day 11/2 fe_science
+feast languages_day 19/2 fe_languages
 feast womens_day 8/3 fe_women
 feast culture_week 18/3 fe_culture
 feast roma_day 8/4 fe_roma
 feast book_day 23/4 fe_book_day
+feast diversity_day 17/5 fe_diversity
 feast earth_day 4/6 fe_earth
 feast sports_day 11/6 fe_sports
-feast graduation 18/6 fe_graduation
+feast graduation 17/6 fe_graduation
+feast farewell 18/6 fe_farewell
 always phones_banned
 hours1 spanish 5 english 3 maths 4 social 3 sport 3 biology 3 arts 2 music 2 religion 2 tutoring 1
 choice1 french 2
