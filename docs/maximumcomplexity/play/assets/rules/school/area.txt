@@ -71,7 +71,7 @@ tags effort
 w 1
 in home
 rest 2d
-if area.library>0 & me.lives_near & me.quiet<48 & me.homework>35
+if area.library>0 & me.lives_near & me.quiet<48 & me.homework>35 & day.course>0
 want 11+0.3*(48-me.quiet)+0.12*(me.homework-45) : no_place
 flag me did_homework 20h
 do me.homework+0.3 me.stress-4 me.energy-4

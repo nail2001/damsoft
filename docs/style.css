@@ -138,6 +138,8 @@ html:has(.big[open]) { overflow: hidden; }
 .frame { padding: 1rem; border: 1px solid var(--line); border-radius: 1.1rem; background: var(--card); }
 .details .frame h2 { margin: 0 0 0.8rem; font-size: 1.1rem; }
 .details .tell.frame { max-width: none; margin-top: 2.5rem; padding: 1.25rem; }
+/* an important warning, in a reddish frame */
+.details .notice { margin: 1.5rem 0; padding: 0.9rem 1.1rem; border: 1px solid rgba(255, 107, 107, 0.55); border-left-width: 5px; border-radius: 0.8rem; background: rgba(255, 80, 80, 0.13); color: #FFE1DE; }
 /* the play button and, beside it when there is room, the stores; the frame is as wide as two columns of 44 px tall badges */
 .get { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 1.5rem; }
 .get .play { flex: 1 1 12rem; }

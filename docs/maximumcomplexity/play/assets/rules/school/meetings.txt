@@ -417,9 +417,9 @@ by adult
 rest 40d
 want 24 : overload
 do me.energy-8
-en Twenty-six names in two hours: four and a half minutes each, and there is always one that takes twenty.
-es Veintiséis nombres en dos horas: cuatro minutos y medio cada uno, y siempre hay uno que se lleva veinte.
-ca Vint-i-sis noms en dues hores: quatre minuts i mig cadascun, i sempre n'hi ha un que se n'emporta vint.
+en Twenty-six names in one hour: two minutes and a bit each, and there is always one that takes ten.
+es Veintiséis nombres en una hora: dos minutos y pico cada uno, y siempre hay uno que se lleva diez.
+ca Vint-i-sis noms en una hora: dos minuts i escaig cadascun, i sempre n'hi ha un que se n'emporta deu.
 act board_sees
 tags board noticed
 w 3
@@ -694,12 +694,61 @@ es Nadie lo ha derogado, pero ya nadie se acuerda: {norm}. El aviso sigue en la 
 ca Ningú no ho ha derogat, però ja ningú no se'n recorda: {norm}. L'avís encara és a la porta.
 
 
+act man_next_groups
+tags management
+w 1.5
+in management
+by head coordinator
+rest 9d
+if day.course<1
+want 25 : job
+do me.workload+3
+en {me} puts next year's groups on the table. Two lists change three times, so that two people aren't together and two others are.
+es {me} pone sobre la mesa los grupos del curso que viene. Dos listas cambian tres veces, para separar a dos personas y no separar a otras dos.
+ca {me} posa sobre la taula els grups del curs vinent. Dues llistes canvien tres vegades, per separar dues persones i no separar-ne dues més.
+act man_next_staff
+tags management
+w 1.5
+in management
+by director head
+rest 9d
+if day.course<1
+want 25 : job
+do me.workload+2 me.stress+3
+en {me} reads the list of next year's staff: how many posts the department gives, and how many the school had asked for.
+es {me} lee la plantilla del curso que viene: cuántas plazas da el departamento y cuántas había pedido el centro.
+ca {me} llegeix la plantilla del curs vinent: quantes places dona el departament i quantes n'havia demanat el centre.
+act man_next_works
+tags management
+w 1.5
+in management
+by secretary
+rest 12d
+if day.course<1
+want 25 : job
+do me.workload+3
+en {me} brings three estimates for the works of the summer. The money is enough for the toilets or for the blinds.
+es {me} trae tres presupuestos para las obras del verano. El dinero alcanza para los lavabos o para las persianas.
+ca {me} porta tres pressupostos per a les obres de l'estiu. Els diners arriben per als lavabos o per a les persianes.
+act man_look_back
+tags management
+w 1.5
+in management
+by director coordinator
+rest 16d
+if day.course<1
+want 25 : job
+do me.stress-3 me.workload+2
+en {me} asks what each one would do again, and what not, of the year that has gone by. The second list is the one written down.
+es {me} pregunta qué volvería a hacer cada cual, y qué no, del curso que ha pasado. La lista que se apunta es la segunda.
+ca {me} pregunta què tornaria a fer cadascú, i què no, del curs que ha passat. La llista que s'apunta és la segona.
 act man_week
 tags management
 w 1.5
 in management
 by head
 rest 6d
+if day.course>0
 want 24 : job
 do me.workload+3
 en {me} goes over the week: who is missing, which groups have had trouble, and who will be in the corridors after the break.
@@ -715,7 +764,7 @@ want 25 : job
 do me.workload+3 me.stress+2
 en {me} has the accounts on the table: the paper, the boiler and three broken windows. The money from the department arrives in {month}.
 es {me} trae las cuentas: el papel, la caldera y tres cristales rotos. El dinero del departamento llega en {month}.
-ca {me} porta els comptes: el paper, la caldera i tres vidres trencats. Els diners del departament arriben el {month}.
+ca {me} porta els comptes: el paper, la caldera i tres vidres trencats. Data dels diners del departament: {month}.
 act man_case
 tags management noticed
 w 2.5
@@ -723,6 +772,7 @@ in management
 by coordinator
 to concern
 rest 10d
+if day.course>0
 want 26 : job
 do you.stress-2 me.workload+3
 flag you extra 30d
@@ -746,7 +796,7 @@ w 2
 in management
 by director head
 rest 20d
-if me.warmth>45
+if me.warmth>45 & day.course>0
 want 23 : warm
 do me.workload+2
 en "We are asking too much of the same people", says {me}, with the list of substitutions in hand.
@@ -759,7 +809,7 @@ in management
 by head
 to concern
 rest 14d
-if you.conduct>0.7
+if you.conduct>0.7 & day.course>0
 want 28 : job
 do me.workload+3
 en {me} brings the reports on {you}: five in two weeks, and all of them from the last hour. Punishing isn't going to be the first thing.

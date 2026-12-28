@@ -346,7 +346,7 @@ w 3
 in home
 rest 60d
 seldom 45d
-if me.language>50
+if me.language>50 & day.course>0
 want 0.2*(me.curiosity-45)+1 : curious
 do me.curiosity+0.8 me.mood+5 me.energy-3
 en {me} opens the class book to read the compulsory chapter, and turns out the light at the seventh.

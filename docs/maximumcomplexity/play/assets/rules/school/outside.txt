@@ -203,6 +203,18 @@ way
 en At {me}'s home they already ask about {you} by name.
 es En casa de {me} ya preguntan por {you} por su nombre.
 ca A casa de {me} ja pregunten per {you} pel seu nom.
+act m_apart_summer
+tags apart
+w 5
+in milestone
+do me.belonging-5 you.belonging-5 me.mood-5 you.mood-5
+en The summer goes by, and neither {me} nor {you} has written to the other.
+es Ha ido pasando el verano, y ni {me} ni {you} se han escrito.
+ca Ha anat passant l'estiu, i ni {me} ni {you} s'han escrit.
+way
+en {me} sees a photograph of {you} at the beach with other people, and doesn't put a heart on it.
+es {me} ve una foto de {you} en la playa con otra gente, y no le pone ningún corazón.
+ca {me} veu una foto de {you} a la platja amb altra gent, i no hi posa cap cor.
 act m_apart
 tags apart
 w 5
@@ -592,6 +604,7 @@ act m_passes
 tags report year_end
 w 5
 in milestone
+at home
 do me.mood+14 me.confidence+2 me.stress-12
 en {me} goes on to the next year.
 es {me} pasa de curso.
@@ -600,6 +613,7 @@ act m_passes_pending
 tags report year_end
 w 5
 in milestone
+at home
 do me.mood+4 me.stress-3
 en The team discusses it for a long time: {me} goes on to the next year, with subjects to make up.
 es El equipo lo discute mucho rato: {me} pasa de curso, con materias pendientes.
@@ -608,10 +622,56 @@ act m_repeats
 tags report year_end
 w 6
 in milestone
+at home
 do me.mood-14 me.confidence-3 me.stress+8
 en The team decides that {me} will repeat the year. {me:His|Her} family is heard first.
 es El equipo decide que {me} repita curso. Antes escuchan a la familia.
 ca L'equip decideix que {me} repeteixi curs. Abans escolten la família.
+act cl_empty
+tags year_end
+w 2
+in milestone
+at entrance
+do me.stress-6
+en The first morning without pupils. {me} opens the door out of habit at the usual time, and nobody comes in.
+es La primera mañana sin alumnado. {me} abre la puerta a la hora de siempre, por costumbre, y no entra nadie.
+ca El primer matí sense alumnat. {me} obre la porta a l'hora de sempre, per costum, i no entra ningú.
+act cl_lunch
+tags year_end
+w 3
+in milestone
+at staffroom
+do me.mood+6 me.stress-8
+en The last day of all the staff. {me} says a few words, reads the names of those who won't be here in September, and they all have lunch together.
+es El último día de todo el personal. {me} dice unas palabras, lee los nombres de quienes no estarán en septiembre, y comen todos juntos.
+ca L'últim dia de tot el personal. {me} diu unes paraules, llegeix els noms dels qui no hi seran al setembre, i dinen tots junts.
+act cl_enrols
+tags year_end
+w 2
+in milestone
+at office
+do me.workload+4
+en Enrolment. {me} has the families of next year's first-years at the counter, one after another: photographs, the health card, a signature missing.
+es Matrícula. {me} tiene en la ventanilla, una tras otra, a las familias del primero del curso que viene: fotos, la tarjeta sanitaria, una firma que falta.
+ca Matrícula. {me} té a la finestreta, l'una darrere l'altra, les famílies del primer del curs vinent: fotos, la targeta sanitària, una signatura que falta.
+act cl_timetable
+tags year_end
+w 2
+in milestone
+at headroom
+do me.workload+3 me.stress+2
+en {me} has next year's timetable almost done. There are two teachers still to be appointed, and one lab for three groups at the same time.
+es {me} tiene casi hecho el horario del curso que viene. Faltan dos docentes por nombrar, y hay un laboratorio para tres grupos a la vez.
+ca {me} té gairebé fet l'horari del curs vinent. Falten dos docents per nomenar, i hi ha un laboratori per a tres grups alhora.
+act cl_shuts
+tags year_end
+w 3
+in milestone
+at entrance
+do me.stress-14 me.mood+8
+en The last working day. {me} goes round the classrooms, turns off the lights and locks the door until September.
+es El último día de trabajo. {me} recorre las aulas, apaga las luces y cierra la puerta con llave hasta septiembre.
+ca L'últim dia de feina. {me} recorre les aules, apaga els llums i tanca la porta amb clau fins al setembre.
 act m_birthday
 tags birthday
 w 1.5

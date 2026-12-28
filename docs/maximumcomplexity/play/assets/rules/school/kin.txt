@@ -104,6 +104,7 @@ act kin_helps
 tags helped kindness
 w 2
 in home
+if day.course>0
 to kin
 rest 16d
 want 10+0.15*(me.patience-40)+0.12*(me.helps-30) : kin
