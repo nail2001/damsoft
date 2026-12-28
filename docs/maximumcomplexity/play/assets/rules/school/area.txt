@@ -108,7 +108,7 @@ es {me} juega en las pistas del barrio hasta que alguien apaga las luces.
 ca {me} juga a les pistes del barri fins que algú apaga els llums.
 way
 en On the courts there are people of thirty playing, and one is missing. {me} goes in.
-es En las pistas juegan gente de treinta años, y falta uno. Entra {me}.
+es En las pistas juega gente de treinta años, y falta uno. Entra {me}.
 ca A les pistes juga gent de trenta anys, i en falta un. Hi entra {me}.
 act n_park
 w 0.5

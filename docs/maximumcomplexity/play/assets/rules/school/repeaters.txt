@@ -1,0 +1,298 @@
+
+
+
+act rp_break
+tags chat kindness
+w 1.5
+in break
+to old
+rest 6d
+if rel.closeness>25 & back.closeness>20
+want 14+0.24*rel.closeness-0.08*me.belonging : olds
+do me.mood+4 me.loneliness-4 rel.closeness+3 back.closeness+2 you.mood+1
+en {me} crosses the yard to be with {you}, as last year.
+es {me} cruza el patio para estar con {you}, como el año pasado.
+ca {me} creua el pati per estar amb {you}, com l'any passat.
+way me.repeater>0
+en At the break {me} goes straight to where {you} is. {you:He|She} moves over on the bench without saying anything.
+es En el recreo {me} va directo a donde está {you}, que le hace sitio en el banco sin decir nada.
+ca A l'esbarjo {me} va de dret on és {you}, que li fa lloc al banc sense dir res.
+way me.repeater>0
+en {me} and {you} share a packet of sunflower seeds and talk about anything except school.
+es {me} y {you} comparten una bolsa de pipas y hablan de todo menos de las clases.
+ca {me} i {you} comparteixen una bossa de pipes i parlen de tot menys de les classes.
+way you.repeater>0
+en {me} calls {you} over from the other end of the yard: they have kept {you:him|her} a place.
+es {me} llama a {you} desde la otra punta del patio: le han guardado sitio.
+ca {me} crida {you} des de l'altra punta del pati: li han guardat lloc.
+act rp_other_things
+tags distance
+w 2
+in break
+to old
+rest 20d
+if me.repeater & day.week>1
+want 17+0.12*(me.sensitivity-50)+0.1*(60-rel.closeness) : olds
+do me.mood-5 me.loneliness+6 rel.closeness-4 back.closeness-2
+en {you} and the others talk about a trip that {me} hasn't been on. {me} laughs when they laugh.
+es {you} y los demás hablan de una salida a la que {me} no ha ido. {me} se ríe cuando se ríen.
+ca {you} i els altres parlen d'una sortida a la qual {me} no ha anat. {me} riu quan riuen.
+way
+en {you} complains about a teacher that {me} doesn't have. {me} asks who that is, and the conversation goes on without an answer.
+es {you} se queja de una profesora que {me} no tiene. {me} pregunta quién es, y la conversación sigue sin respuesta.
+ca {you} es queixa d'una professora que {me} no té. {me} pregunta qui és, i la conversa continua sense resposta.
+way
+en {you} has to go: there is an exam. {me} says "good luck" to somebody's back.
+es {you} se tiene que ir: hay examen. {me} dice «suerte» cuando ya está de espaldas.
+ca {you} se n'ha d'anar: hi ha examen. {me} diu «sort» quan ja és d'esquena.
+act rp_message
+tags chat
+w 1.2
+in home
+to old
+rest 8d
+if rel.closeness>28 & back.closeness>20
+want 6+0.17*rel.closeness : olds
+do me.mood+3 you.mood+2 me.loneliness-3 rel.closeness+2.5 back.closeness+2.5
+en {me} and {you} write to each other until late. It is easier than in the corridor.
+es {me} y {you} se escriben hasta tarde. Es más fácil que en el pasillo.
+ca {me} i {you} s'escriuen fins tard. És més fàcil que al passadís.
+way
+en {me} sends {you} a photograph of last year's class. {you} answers with three question marks and a laugh.
+es {me} le manda a {you} una foto de la clase del año pasado. {you} contesta con tres interrogantes y una risa.
+ca {me} envia a {you} una foto de la classe de l'any passat. {you} respon amb tres interrogants i una rialla.
+way
+en {me} and {you} play online for a while. Nobody there asks what year anybody is in.
+es {me} y {you} juegan un rato en línea. Allí nadie pregunta en qué curso está cada cual.
+ca {me} i {you} juguen una estona en línia. Allà ningú no pregunta a quin curs va cadascú.
+act rp_two_lists
+tags distance
+w 2.5
+in home
+to old
+rest 200d
+if me.repeater & day.before
+want 16+0.08*rel.closeness : repeats
+do me.mood-5 me.loneliness+5 rel.closeness+3 back.closeness+3
+en {me} asks {you} which group {you:he|she} has got. Then {me:he|she} says {me:his|hers}, which isn't of the same year.
+es {me} le pregunta a {you} qué grupo le ha tocado. Después dice el suyo, que no es del mismo curso.
+ca {me} pregunta a {you} quin grup li ha tocat. Després diu el seu, que no és del mateix curs.
+way
+en {you} promises {me} that nothing will change: they will see each other at every break. {me} says of course.
+es {you} le promete a {me} que no cambiará nada: se verán en cada recreo. {me} dice que claro.
+ca {you} promet a {me} que no canviarà res: es veuran a cada esbarjo. {me} diu que és clar.
+act rp_old_books
+tags school_talk
+w 1.5
+in home
+rest 200d
+if me.repeater & day.before
+want 17 : repeats
+do me.stress+3
+en {me} opens last year's folder to see what can be used again. The first pages are full, and the last ones are blank.
+es {me} abre la carpeta del año pasado para ver qué se puede aprovechar. Las primeras hojas están llenas, y las últimas, en blanco.
+ca {me} obre la carpeta de l'any passat per veure què es pot aprofitar. Els primers fulls són plens, i els últims, en blanc.
+way me.takes_determined>0
+en {me} buys a new diary, and writes the date of the first day of school on it.
+es {me} se compra una agenda nueva, y apunta la fecha del primer día de clase.
+ca {me} es compra una agenda nova, i hi apunta la data del primer dia de classe.
+way me.takes_ashamed>0
+en A neighbour asks {me} what year {me:he|she} is starting. {me} says the right one, and looks at the lift.
+es Una vecina le pregunta a {me} qué curso empieza. {me} lo dice, y mira el ascensor.
+ca Una veïna pregunta a {me} quin curs comença. {me} ho diu, i mira l'ascensor.
+act rp_knows
+tags participates
+w 1.5
+in lesson
+rest 16d
+if me.repeater & sit.covered<1
+want 28+0.12*(me.confidence-40)+0.08*(me.homework-45) : repeats
+do me.confidence+0.6 me.mood+3 me.belonging+1 sit.interest+1
+en {me} knows the answer before the question ends: it was the one that came up in last year's exam.
+es {me} sabe la respuesta antes de que acabe la pregunta: es la que cayó en el examen del año pasado.
+ca {me} sap la resposta abans que s'acabi la pregunta: és la que va sortir a l'examen de l'any passat.
+way
+en This time {me} understands it. {me:He|She} looks at the blackboard as if somebody had moved it closer.
+es Esta vez {me} lo entiende. Mira la pizarra como si alguien la hubiera acercado.
+ca Aquesta vegada {me} ho entén. Mira la pissarra com si algú l'hagués acostada.
+act rp_heard_before
+tags off_task
+w 1
+in lesson
+rest 14d
+apart 5d
+if me.repeater & me.attention<58
+want 30+0.12*(55-me.attention)-0.08*(me.perseverance-50) : repeats
+do me.attention-6 me.stress-1
+en {me} has already done this worksheet. It even has the same mistake in question four.
+es {me} ya ha hecho esta ficha. Hasta tiene la misma errata en la pregunta cuatro.
+ca {me} ja ha fet aquesta fitxa. Fins i tot té la mateixa errada a la pregunta quatre.
+way
+en They are shown the same video as last year. {me} knows at what minute the bell rings.
+es Ponen el mismo vídeo que el año pasado. {me} sabe en qué minuto suena el timbre.
+ca Posen el mateix vídeo que l'any passat. {me} sap a quin minut sona el timbre.
+act rp_helps
+tags helped kindness
+w 2
+in lesson groupwork
+to near
+rest 16d
+if me.repeater & me.empathy>38
+want 25+0.15*(me.empathy-45)+0.1*(me.generosity-50) : repeats
+do you.stress-4 you.mood+3 back.closeness+7 rel.closeness+5 back.trust+4 me.belonging+4 me.confidence+0.6
+en {me} explains it to {you} the way it was explained to {me:him|her} the second time, which is the one that worked.
+es {me} se lo explica a {you} como se lo explicaron a la segunda, que es cuando se entendió.
+ca {me} ho explica a {you} tal com l'hi van explicar la segona vegada, que és quan es va entendre.
+way
+en {me} tells {you} what this teacher always asks in the exam. {you} writes it down.
+es {me} le cuenta a {you} lo que siempre pregunta esta asignatura en el examen. {you} se lo apunta.
+ca {me} explica a {you} el que sempre surt a l'examen d'aquesta matèria. {you} s'ho apunta.
+act rp_asked_about_teachers
+tags chat
+w 1.2
+in change break
+by pupil
+to near
+rest 40d
+apart 9d
+if you.repeater & me.repeater<1 & day.week<6
+want 24+0.12*(me.curiosity-50) : curious
+do me.belonging+1 you.belonging+4 rel.closeness+5 back.closeness+5 you.mood+2
+en {me} asks {you} which teachers are strict. {you} goes through them one by one, and three more come closer to listen.
+es {me} le pregunta a {you} qué docentes son estrictos. {you} los va repasando, y se acercan tres más a escuchar.
+ca {me} pregunta a {you} quins docents són estrictes. {you} els va repassant, i s'hi acosten tres més a escoltar.
+way
+en {me} doesn't find the workshop. {you} takes {me:him|her} there: {you:he|she} already lost {you:his|her} way last year.
+es {me} no encuentra el taller. {you} le acompaña: el año pasado ya se perdió lo suyo.
+ca {me} no troba el taller. {you} l'hi acompanya: l'any passat ja s'hi va perdre prou.
+act rp_asked_why
+tags nosy
+w 2
+in change break
+by pupil
+to near
+rest 150d
+apart 30d
+if you.repeater & me.repeater<1 & day.week<12
+want 21+0.12*(me.frankness-50)-0.12*(me.empathy-50) : curious
+do you.stress+4 you.mood-4 rel.closeness+1
+en "And why are you repeating?" {me} asks {you}, with the whole row listening.
+es «¿Y tú por qué repites?», le pregunta {me} a {you}, con toda la fila escuchando.
+ca «I tu per què repeteixes?», pregunta {me} a {you}, amb tota la fila escoltant.
+way you.takes_ashamed>0
+en {me} asks {you} how old {you:he|she} is. {you} says it quickly, and changes the subject.
+es {me} le pregunta a {you} cuántos años tiene. {you} lo dice deprisa y cambia de tema.
+ca {me} pregunta a {you} quants anys té. {you} ho diu de pressa i canvia de tema.
+way you.takes_shrugs>0
+en {me} asks {you} what repeating is like. "Like the first time, but knowing where the toilets are."
+es {me} le pregunta a {you} cómo es eso de repetir. «Como la primera vez, pero sabiendo dónde están los lavabos.»
+ca {me} pregunta a {you} com és això de repetir. «Com la primera vegada, però sabent on són els lavabos.»
+act rp_invited
+tags kindness invited
+w 2
+in break change
+by pupil
+to near
+rest 30d
+apart 6d
+if you.repeater & me.repeater<1 & you.belonging<50 & day.week<20
+want 21+0.2*(me.empathy-45)+0.08*(me.sociability-50) : kind
+do you.belonging+7 you.loneliness-9 you.mood+5 back.closeness+8 rel.closeness+6 back.trust+4
+en {me} asks {you} if {you:he|she} is going with those of last year again, or wants to stay with them for once.
+es {me} le pregunta a {you} si vuelve a irse con la gente del año pasado, o si por una vez se queda.
+ca {me} pregunta a {you} si torna a anar-se'n amb la gent de l'any passat, o si per una vegada es queda.
+way
+en One is missing for the match, and {me} calls {you}. By the end of the break nobody remembers who is new.
+es Falta alguien para el partido, y {me} llama a {you}. Al acabar el recreo nadie se acuerda de quién es nuevo.
+ca Falta algú per al partit, i {me} crida {you}. En acabar l'esbarjo ningú no recorda qui és nou.
+act rp_old_door
+tags distance
+w 1.2
+in change
+rest 40d
+if me.repeater & me.friends<3 & day.week<14
+want 24+0.12*(me.sensitivity-50)+0.06*me.loneliness : repeats
+do me.mood-3 me.loneliness+3
+en {me} goes, without thinking, into last year's line. It takes {me:him|her} a moment to notice.
+es {me} se pone, sin pensar, en la fila del año pasado. Tarda un momento en darse cuenta.
+ca {me} es posa, sense pensar-hi, a la fila de l'any passat. Triga un moment a adonar-se'n.
+way me.takes_misses>0
+en {me} takes the long way round, so as to pass by the door of {me:his|her} old class.
+es {me} da un rodeo para pasar por la puerta de su antigua clase.
+ca {me} fa volta per passar per la porta de la seva antiga classe.
+act rp_again_angry
+tags complaint
+w 2
+in lesson
+rest 40d
+if me.repeater & me.takes_angry & day.week<20
+want 31+0.12*(me.temper-45)+0.08*(me.stress-40) : repeats
+do me.stress-3 me.attention-5 sit.order-1
+en "I already did this, and you failed me for it", says {me} aloud. The class waits to see what comes next.
+es «Esto ya lo hice, y me suspendieron», dice {me} en voz alta. La clase espera a ver qué pasa.
+ca «Això ja ho vaig fer, i em van suspendre», diu {me} en veu alta. La classe espera a veure què passa.
+act rp_teacher_new_page
+tags praise adult_talk
+w 2.5
+in lesson
+by teacher
+to pupil
+rest 40d
+apart 14d
+if you.repeater & me.warmth>42
+want 24+0.22*(me.warmth-45) : warm
+do you.confidence+1 you.mood+5 you.stress-4 back.trust+6 back.closeness+4
+en {me} stops by {you}'s table and says quietly that last year doesn't count here.
+es {me} se para junto a la mesa de {you} y le dice en voz baja que aquí lo del año pasado no cuenta.
+ca {me} s'atura al costat de la taula de {you} i li diu en veu baixa que aquí el de l'any passat no compta.
+way day.week>3
+en {me} puts an exercise of last year next to one of today's, for {you} to see the difference.
+es {me} pone un ejercicio del año pasado al lado de uno de hoy, para que {you} vea la diferencia.
+ca {me} posa un exercici de l'any passat al costat d'un d'avui, perquè {you} vegi la diferència.
+act rp_plan
+tags adult_talk support
+w 2.5
+in lesson
+by tutor
+to pupil
+rest 30d
+if you.repeater & sit.tutoring
+want 33+0.12*(me.warmth-45) : job
+do you.homework+2.5 you.confidence+0.8 you.stress-3 back.trust+5 me.workload+2
+en {me} goes over the plan with {you}: what was failed, what is being done differently this time, and who to ask.
+es {me} repasa el plan con {you}: qué quedó suspendido, qué se está haciendo distinto esta vez y a quién preguntar.
+ca {me} repassa el pla amb {you}: què va quedar suspès, què s'està fent diferent aquesta vegada i a qui preguntar.
+way
+en {me} asks {you} what would have helped last year. {you} thinks about it longer than {me} expected.
+es {me} le pregunta a {you} qué le habría ayudado el año pasado. {you} se lo piensa más de lo que {me} esperaba.
+ca {me} pregunta a {you} què l'hauria ajudat l'any passat. {you} s'ho pensa més del que {me} s'esperava.
+act m_apart_years
+tags apart
+w 4
+in milestone
+do me.loneliness+5 you.mood-2 me.mood-4
+en {me} and {you} don't look for each other in the yard any more. They were in the same class not long ago.
+es {me} y {you} ya no se buscan en el patio. Hace poco iban a la misma clase.
+ca {me} i {you} ja no es busquen al pati. Fa poc anaven a la mateixa classe.
+way
+en {me} and {you} still greet each other, but each has another year, other exams and other people.
+es {me} y {you} se siguen saludando, pero cada cual tiene otro curso, otros exámenes y otra gente.
+ca {me} i {you} encara se saluden, però cadascú té un altre curs, uns altres exàmens i una altra gent.
+act m_passes_by_law
+tags report year_end
+w 5
+in milestone
+at home
+do me.mood+2 me.confidence-2 me.stress+3
+en {me} goes on to the next year with most subjects failed: {me:he|she} has already repeated as much as the law allows. The team writes a support plan that will go with {me:him|her}.
+es {me} pasa de curso con la mayoría de las materias suspendidas: ya ha repetido lo que permite la ley. El equipo escribe un plan de apoyo que le acompañará.
+ca {me} passa de curs amb la majoria de les matèries suspeses: ja ha repetit el que permet la llei. L'equip escriu un pla de suport que l'acompanyarà.
+act m_leaves_4
+tags report year_end
+w 5
+in milestone
+at home
+do me.mood-12 me.stress+6 me.confidence-2
+en {me} leaves without the diploma, and can't do the year again. They look with {me:him|her} for a place in a basic training course, and give {me:him|her} the date of the exam for adults.
+es {me} se va sin el título, y no puede repetir más. Le buscan plaza en una formación profesional básica y le dan la fecha de la prueba para adultos.
+ca {me} se'n va sense el títol, i no pot repetir més. Li busquen plaça en un programa de formació i li donen la data de la prova per a adults.

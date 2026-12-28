@@ -338,7 +338,7 @@ at staffroom
 by tutor
 to pupil
 rest 2d
-if you.confidence<55&you.mood<65
+if you.confidence<55&you.mood<65 & day.before<1
 want 0.25*(me.warmth-35) : warm
 want 0.15*(60-me.workload) : warm
 do you.mood+10 you.confidence+2 back.trust+8 you.homework+2 me.workload+3
@@ -366,6 +366,7 @@ in staff
 by adult
 to adult
 rest 1d
+if day.before<1
 want 12+0.15*me.workload : overload
 do me.stress-7 rel.closeness+2 back.closeness+2
 hook shares

@@ -1,0 +1,182 @@
+
+
+
+
+
+
+
+
+
+
+
+current knowledge+7 belonging-9 loneliness+8 confidence-3
+
+reason habits
+base 2.2
+only eso
+when homework-0.06 perseverance-0.03 screens+0.02
+gives homework-7
+en hardly ever did the work at home, and studied only the night before
+es casi nunca hacía el trabajo en casa y solo estudiaba la noche antes
+ca gairebé mai no feia la feina a casa i només estudiava la nit abans
+reason absences
+base 0.7
+only eso
+when attends-0.05 missed+0.07
+gives attends-8 knowledge-3
+en missed too many lessons, and never caught up
+es faltó a demasiadas clases y ya no se puso al día
+ca va faltar a massa classes i ja no es va posar al dia
+reason ill
+base 0.6
+only before
+when health-0.04
+gives health-8 knowledge-2
+en was ill for weeks, and the marks never recovered
+es pasó semanas con una enfermedad y las notas no se recuperaron
+ca va passar setmanes amb una malaltia i les notes no es van recuperar
+reason language
+base 0
+only eso
+when late+9
+gives knowledge-3
+en arrived with the year already begun, and the lessons were in a language still to be learnt
+es llegó con el curso empezado, y las clases eran en una lengua que aún tenía que aprender
+ca va arribar amb el curs començat, i les classes eren en una llengua que encara havia d'aprendre
+reason home
+base 1
+only before
+when stress+0.02 quiet-0.02
+gives stress+6 mood-4
+en had a very hard year at home, and no head left for school
+es tuvo un año muy difícil en casa y no le quedaba cabeza para las clases
+ca va tenir un any molt difícil a casa i no li quedava cap per a les classes
+reason duties
+base 0.3
+only eso
+when duties+0.05
+gives energy-6
+en had too much to see to at home in the afternoons, and too little time to study
+es tenía demasiadas cosas de las que ocuparse en casa por las tardes y muy poco tiempo para estudiar
+ca tenia massa coses de què ocupar-se a casa a les tardes i molt poc temps per estudiar
+reason bullied
+base 0.4
+only eso
+when hurt+0.12 courage-0.02
+gives trusting-9 shyness+7 attends-5
+en had a bad time with some classmates, and stopped wanting to come
+es lo pasó mal con gente de clase y dejó de querer venir
+ca ho va passar malament amb gent de classe i va deixar de voler venir
+reason unseen
+base 0.9
+only before
+when support-0.02 perseverance+0.02
+gives confidence-6 knowledge-3
+en had trouble with reading that nobody noticed until spring, and there was no help until then
+es tenía dificultades con la lectura que nadie detectó hasta la primavera, y hasta entonces no hubo ayuda
+ca tenia dificultats amb la lectura que ningú no va detectar fins a la primavera, i fins llavors no hi va haver ajuda
+reason basics
+base 1.3
+only eso
+when words-0.03 numbers-0.03
+gives knowledge-5
+en had been carrying gaps from earlier years, above all in maths and languages
+es arrastraba lagunas de cursos anteriores, sobre todo en matemáticas y lenguas
+ca arrossegava llacunes de cursos anteriors, sobretot en matemàtiques i llengües
+reason moved
+base 0.6
+only before eso
+when adaptability-0.02
+gives trusting-3
+en changed schools halfway through the year, and lost the thread
+es cambió de instituto a mitad de curso y perdió el hilo
+ca va canviar d'institut a mig curs i va perdre el fil
+reason step
+base 1.4
+only step
+when independence-0.03 tidiness-0.03
+gives confidence-3
+en got lost in the change from primary school: too many teachers and too many things to keep track of
+es se perdió en el cambio desde primaria: demasiados docentes y demasiadas cosas que controlar
+ca es va perdre en el canvi des de primària: massa docents i massa coses per controlar
+reason spirits
+base 0.5
+only eso
+when worrying+0.03 stress+0.03 mood-0.03
+gives worrying+5 stress+5
+en went through months of anxiety, and an exam was enough to go blank
+es pasó meses de ansiedad, y bastaba un examen para quedarse en blanco
+ca va passar mesos d'ansietat, i n'hi havia prou amb un examen per quedar-se en blanc
+reason gave_up
+base 1
+only eso
+when perseverance-0.05 optimism-0.03
+gives confidence-4 perseverance-4
+en failed several subjects at Christmas, and from then on saw no point in trying
+es suspendió varias materias en Navidad y desde entonces no le vio sentido a esforzarse
+ca va suspendre diverses matèries per Nadal i des de llavors no va veure sentit a esforçar-se
+reason trouble
+base 0.1
+only eso
+when selfcontrol-0.04 conduct+1.2
+gives selfcontrol-3
+en spent a good part of the year sent out of class or suspended
+es pasó buena parte del curso fuera de clase o con expulsiones
+ca va passar bona part del curs fora de classe o amb expulsions
+reason reading
+base 3
+only little
+gives confidence-2
+en needed one more year to learn to read with ease
+es necesitó un año más para aprender a leer con soltura
+ca va necessitar un any més per aprendre a llegir amb facilitat
+reason slower
+base 2
+only primary
+gives knowledge-2
+en needed more time, and the school and the family agreed on it
+es necesitaba más tiempo, y la escuela y la familia lo acordaron
+ca necessitava més temps, i l'escola i la família ho van acordar
+
+take ashamed
+base 1.3
+when selfrespect-0.03 approval+0.03 shyness+0.02
+gives confidence-6 mood-6 shyness+3 belonging-4
+en feels ashamed of it, and would rather nobody mentioned it
+es le da vergüenza, y prefiere que nadie lo mencione
+ca li fa vergonya, i prefereix que ningú no en parli
+take angry
+base 0.7
+when temper+0.04 forgiveness-0.03 trouble+1
+gives stress+7 mood-5 temper+3
+en thinks it was unfair, and is still angry about it
+es cree que fue injusto, y aún le dura el enfado
+ca creu que va ser injust, i encara li dura l'enuig
+take misses
+base 1.2
+when sociability+0.03 sensitivity+0.02
+gives mood-5 loneliness+9
+en minds one thing above all: that their friends are a year ahead now
+es lo que peor lleva es que sus amistades vayan ahora un curso por delante
+ca el que porta pitjor és que les seves amistats vagin ara un curs endavant
+take relieved
+base 0.5
+when bullied+3 spirits+1.5 ill+1.5 worrying+0.01
+gives stress-7 mood+4 belonging+4
+en is relieved, more than anything: another group, and another chance
+es siente sobre todo alivio: otro grupo y otra oportunidad
+ca sent sobretot alleujament: un altre grup i una altra oportunitat
+take determined
+base 0.9
+when perseverance+0.04 optimism+0.03
+gives homework+8 confidence+2
+en has decided that this time it will go well
+es ha decidido que esta vez le irá bien
+ca ha decidit que aquesta vegada li anirà bé
+take shrugs
+base 0.8
+when worrying-0.03 approval-0.03 independence+0.02
+gives perseverance-2
+en says that it is all the same, and doesn't seem to be pretending
+es dice que le da igual, y no parece que finja
+ca diu que tant li fa, i no sembla que ho fingeixi

@@ -1,0 +1,152 @@
+
+act op_first
+tags year_start
+w 2
+in milestone
+at entrance
+do me.mood+3
+en The first of September. {me} opens the door, and the building smells of floor wax and of being shut.
+es Uno de septiembre. {me} abre la puerta, y el edificio huele a cera y a cerrado.
+ca U de setembre. {me} obre la porta, i l'edifici fa olor de cera i de tancat.
+act op_welcome
+tags year_start
+w 3
+in milestone
+at library
+do me.workload+4 me.stress+3
+en {me} welcomes everybody, introduces those who are new, and says how many posts are still to be filled.
+es {me} da la bienvenida, presenta a quienes llegan este año y dice cuántas plazas quedan por cubrir.
+ca {me} dona la benvinguda, presenta els qui arriben aquest any i diu quantes places queden per cobrir.
+act op_timetables
+tags year_start
+w 2
+in milestone
+at staffroom
+do me.workload+5 me.stress+5
+en {me} hands out the timetables. For ten minutes nobody talks; then everybody does.
+es {me} reparte los horarios. Durante diez minutos nadie habla; después, todo el mundo.
+ca {me} reparteix els horaris. Durant deu minuts ningú no parla; després, tothom.
+act op_primary
+tags year_start
+w 2
+in milestone
+at staffroom
+do me.workload+4
+en {me} passes on to the first-year team what the primary schools have told of those who are coming: who reads with difficulty, who shouldn't be together, who was a help.
+es {me} traslada al equipo de primero lo que han contado las escuelas de quienes llegan: a quién le cuesta leer, quién es mejor que no esté con quién, quién ayudaba.
+ca {me} trasllada a l'equip de primer el que han explicat les escoles dels qui arriben: a qui li costa llegir, qui és millor que no estigui amb qui, qui ajudava.
+act op_books
+tags year_start
+w 1.5
+in milestone
+at office
+do me.workload+4
+en {me} has the lists up to date, for today. Three families have moved in August, and one hasn't told anybody where.
+es {me} tiene las listas al día, por hoy. Tres familias se han mudado en agosto, y una no ha dicho adónde.
+ca {me} té les llistes al dia, per avui. Tres famílies s'han mudat a l'agost, i una no ha dit on.
+act op_ready
+tags year_start
+w 2.5
+in milestone
+at entrance
+do me.stress+4 me.mood+3
+en The lists of the groups are on the door. {me} goes through the classrooms one last time and counts chairs.
+es Las listas de los grupos ya están en la puerta. {me} recorre las aulas por última vez y cuenta sillas.
+ca Les llistes dels grups ja són a la porta. {me} recorre les aules per última vegada i compta cadires.
+act op_list
+tags year_start
+w 1.5
+in milestone
+at staffroom
+do me.workload+3
+en {me} reads the list of the new group, and learns the names before the faces.
+es {me} lee la lista del grupo nuevo, y se aprende los nombres antes que las caras.
+ca {me} llegeix la llista del grup nou, i s'aprèn els noms abans que les cares.
+act op_repeater
+tags year_start
+w 2.5
+in milestone
+at staffroom
+do me.workload+4
+en In the list of {me}'s new group there is {you}, who is doing the year again. {me} asks what was tried last year, to begin with something else.
+es En la lista del grupo nuevo de {me} está {you}, que repite curso. {me} pregunta qué se intentó el año pasado, para empezar por otra cosa.
+ca A la llista del grup nou de {me} hi ha {you}, que repeteix curs. {me} pregunta què es va provar l'any passat, per començar per una altra cosa.
+way
+en Last year's tutor tells {me} about {you}, who is doing the year again: not the marks, which are in the file, but what makes {you:him|her} laugh.
+es Quien llevó la tutoría el año pasado le habla a {me} de {you}, que repite curso: no de las notas, que están en el expediente, sino de lo que le hace reír.
+ca Qui va portar la tutoria l'any passat parla a {me} de {you}, que repeteix curs: no de les notes, que són a l'expedient, sinó del que {you:el|la} fa riure.
+way
+en {me} reads {you}'s personal plan, as {you:he|she} is doing the year again. It has four pages, and the second is the useful one.
+es {me} lee el plan personalizado de {you}, que repite curso. Tiene cuatro páginas, y la útil es la segunda.
+ca {me} llegeix el pla personalitzat de {you}, que repeteix curs. Té quatre pàgines, i la útil és la segona.
+act op_summer
+tags chat
+w 1.2
+in staff
+by adult
+to adult
+rest 4d
+if day.before
+want 20+0.1*(me.sociability-50) : start
+do me.mood+3 you.mood+3 rel.closeness+3 back.closeness+3
+en {me} and {you} tell each other their summers in four sentences, and the fifth is about the timetable.
+es {me} y {you} se cuentan el verano en cuatro frases, y la quinta ya es sobre el horario.
+ca {me} i {you} s'expliquen l'estiu en quatre frases, i la cinquena ja és sobre l'horari.
+way
+en {you} is still tanned. {me} says that it will last until the first meeting.
+es {you} aún está con el moreno. {me} dice que le durará hasta la primera reunión.
+ca {you} encara està {you:bru|bruna}. {me} diu que li durarà fins a la primera reunió.
+act op_who_is_coming
+tags school_talk
+w 1.5
+in staff
+by teacher
+to adult
+rest 6d
+if day.before
+want 19+0.1*(me.worrying-50) : start
+do me.stress+2 rel.closeness+1
+en {me} asks {you} about a group that {you} had last year. {you} begins with the good things, and takes a while.
+es {me} le pregunta a {you} por un grupo que tuvo el año pasado. {you} empieza por lo bueno, y se toma su tiempo.
+ca {me} pregunta a {you} per un grup que va tenir l'any passat. {you} comença per les coses bones, i s'hi entreté.
+act op_split
+tags staff_help
+w 1.5
+in department
+by teacher
+to adult
+rest 5d
+if day.before
+want 21 : start
+do me.workload+2 you.workload-2 rel.closeness+2 back.closeness+3
+en {me} and {you} share out who prepares which unit, and swear that this year it will be ready before the day.
+es {me} y {you} se reparten qué unidad prepara cada cual, y juran que este año estará antes del día.
+ca {me} i {you} es reparteixen quina unitat prepara cadascú, i juren que aquest any serà a punt abans del dia.
+way
+en {me} proposes to {you} to begin the year with a week of getting to know them, and the book afterwards.
+es {me} le propone a {you} empezar el curso con una semana para conocer a la gente, y el libro, después.
+ca {me} proposa a {you} començar el curs amb una setmana per conèixer la gent, i el llibre, després.
+act op_all_plan
+tags cloister
+w 2
+in cloister
+by director head
+rest 60d
+if day.before
+want 26 : start
+do me.workload+3
+en {me} goes over the calendar of the year, the groups and the duties. Everybody looks first for the long weekends.
+es {me} repasa el calendario del curso, los grupos y las guardias. Todo el mundo busca primero los puentes.
+ca {me} repassa el calendari del curs, els grups i les guàrdies. Tothom busca primer els ponts.
+act op_man_groups
+tags management
+w 1.5
+in management
+by head coordinator
+rest 6d
+if day.before
+want 26 : start
+do me.workload+3 me.stress+2
+en Four pupils have enrolled since Monday. {me} moves names from one list to another until no group has more than it can have.
+es Desde el lunes se han matriculado cuatro más. {me} mueve nombres de una lista a otra hasta que ningún grupo pasa de lo que puede.
+ca Des de dilluns se n'han matriculat quatre més. {me} mou noms d'una llista a una altra fins que cap grup no passa del que pot.
