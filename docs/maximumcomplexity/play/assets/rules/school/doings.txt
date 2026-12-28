@@ -3237,3 +3237,97 @@ lasts 4-8
 rest 12
 pose stand
 says joins in with the pupils | participa con el alumnado | participa amb l'alumnat
+
+
+
+doing pau_notes
+in pau
+want 20+0.15*(me.worrying-50)
+lasts 5-14
+pose sit
+holds paper
+says goes over the notes of the next exam | repasa los apuntes del examen siguiente | repassa els apunts del proper examen
+doing pau_compares
+in pau
+want 16+0.12*(me.sociability-50)
+lasts 3-8
+with friend
+both
+pose stand
+says compares answers with {you} | compara respuestas con {you} | compara respostes amb {you}
+doing pau_eats
+in pau
+want 10+0.15*(me.hunger-30)
+lasts 4-9
+rest 90
+pose sit
+holds food
+says eats a sandwich on the steps | come un bocadillo en las escaleras | menja un entrepà a les escales
+doing pau_away
+in pau
+want 11+0.2*(me.stress-45)
+lasts 3-8
+pose walk
+says walks up and down outside | camina arriba y abajo por la entrada | camina amunt i avall per l'entrada
+doing pau_adult
+in pau
+by adult
+want 20
+lasts 4-10
+pose stand
+says goes from one to another asking how it went | va de uno a otro preguntando cómo ha ido | va d'un a l'altre preguntant com ha anat
+doing pau_adult_water
+in pau
+by adult
+want 12
+lasts 2-5
+rest 25
+pose walk
+says hands out water and pens | reparte agua y bolígrafos | reparteix aigua i bolígrafs
+doing pn_listens
+in panel
+want 22+0.1*(me.empathy-50)
+lasts 5-14
+pose sit
+says listens to whoever is presenting | escucha a quien expone | escolta qui exposa
+doing pn_rehearses
+in panel
+if me.project>0
+want 20+0.2*(me.stress-45)
+lasts 3-8
+pose sit
+holds paper
+says goes over the cards of {me:his|her} own presentation | repasa las fichas de su exposición | repassa les fitxes de la seva exposició
+doing pn_whispers
+in panel
+want 10+0.12*(me.answerback-45)
+lasts 1-3
+with friend
+both
+pose sit
+says whispers something to {you} | le susurra algo a {you} | xiuxiueja alguna cosa a {you}
+doing pn_claps
+in panel
+want 9
+lasts 1-2
+rest 15
+pose sit
+says claps | aplaude | aplaudeix
+doing pn_marks
+in panel
+by adult
+want 22
+lasts 4-10
+at table
+pose sit
+holds paper
+says fills in the marking sheet | rellena la hoja de evaluación | omple el full d'avaluació
+doing pn_asks
+in panel
+by adult
+want 15
+lasts 1-3
+rest 8
+at table
+pose sit
+says asks whoever is presenting a question | le hace una pregunta a quien expone | fa una pregunta a qui exposa

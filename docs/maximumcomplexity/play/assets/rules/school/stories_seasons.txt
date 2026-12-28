@@ -729,7 +729,7 @@ es {x} firma al final, y antes lee lo que han puesto. Escribe lo que le habría 
 ca {x} signa al final, i abans llegeix el que hi han posat. Escriu el que li hauria agradat dir a {me} fa mesos. És lletra petita, i ocupa tot el marge.
 plot goodbye_suit
 weight 5
-when me.year>3 & day.week>28
+when me.year=4 & day.week>28
 en The jacket for the ceremony
 es El traje de la graduación
 ca El vestit de la graduació

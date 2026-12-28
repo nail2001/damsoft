@@ -89,6 +89,14 @@ calm 2
 en the bar
 es el bar
 ca el bar
+room street
+watched 0
+noise 12
+size 120
+calm 3
+en the street outside
+es la calle
+ca el carrer
 room school
 watched 60
 size 500

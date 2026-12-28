@@ -1260,7 +1260,7 @@ beat told g_sc_told 1-1 > boots
 beat boots g_sc_boots 8-14 > works
 beat works g_sc_works 12-24 > stays leaves
 beat stays g_sc_stays 14-28 odds 0.62
-beat leaves g_sc_leaves 14-28
+beat leaves g_sc_leaves 14-28 if me.year<5
 act g_sc_falls
 tags plot grave loss
 w 5

@@ -785,6 +785,7 @@ plot ten_early
 en Ten minutes early
 es Diez minutos antes
 ca Deu minuts abans
+when me.year<5
 cast a pupil : me.duties-40
 needs me.small_brother>0
 cast b teacher : 0.4*me.strictness

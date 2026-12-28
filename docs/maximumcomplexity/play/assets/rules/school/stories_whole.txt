@@ -292,6 +292,7 @@ plot wet_mattress
 en The first night away
 es La primera noche fuera
 ca La primera nit fora
+when me.year<5
 cast a pupil : me.sensitivity-35
 cast b friend
 cast c tutor

@@ -499,6 +499,7 @@ weight 1.1
 en The ones on the wall
 es Los del muro
 ca Els del mur
+when me.year<5
 cast a pupil : 0.5*me.approval-0.3*me.belonging
 cast b friend
 cast c educator

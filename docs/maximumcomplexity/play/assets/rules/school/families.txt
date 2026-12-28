@@ -23,7 +23,7 @@ in family
 by family
 to pupil
 rest 5d
-if you.homework<60 & day.course>0
+if you.homework<60 & day.course>0&you.year<5
 want 0.2*(me.warmth-20)+0.15*(60-me.workload)+4 : warm
 do you.homework+1.5 you.perseverance+0.4 back.closeness+3
 en {me} sits down with {you} at the kitchen table until the homework is done.

@@ -751,6 +751,7 @@ weight 1
 en The sweet trade
 es El negocio de las chuches
 ca El negoci de les llaminadures
+when me.year<5
 cast a pupil : 0.3*me.sociability-0.3*me.means+15
 cast b rival
 cast c concierge

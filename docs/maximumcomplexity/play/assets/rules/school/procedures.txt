@@ -4,7 +4,7 @@ procedure absence
 en Absence
 es Absentismo
 ca Absentisme
-opens me.missed>26
+opens me.missed>26&me.year<5
 closes me.missed<7
 urgent 20
 again 25
@@ -96,6 +96,21 @@ step c_dis_listens 1d
 step c_dis_family 3d
 step c_dis_referral 5d if me.stress>52
 step c_dis_visit 40d
+procedure attendance
+en Attendance in batxillerat
+es Asistencia en bachillerato
+ca Assistència a batxillerat
+opens me.missed>45&me.year>4&day.course
+closes me.missed<7
+urgent 14
+again 45
+other family
+step c_att_warns 2d
+step c_att_family 4d if me.age<18
+step c_att_alone 4d if me.age>17
+step c_att_loses 12d if me.missed>50
+step c_att_letter 15d if me.missed>70
+step c_att_returns 8d
 
 act c_abs_talk
 tags with_pupil adult_talk case
