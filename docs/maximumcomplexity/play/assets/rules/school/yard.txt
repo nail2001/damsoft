@@ -343,7 +343,7 @@ tags no_homework
 w 1
 in home
 rest 3d
-if me.quiet<35
+if me.quiet<35 & day.course>0
 want 16+0.3*(35-me.quiet) : no_place
 do me.stress+4 me.homework-0.4
 en {me} tries to do the homework in the kitchen, with everyone around, and gives up.

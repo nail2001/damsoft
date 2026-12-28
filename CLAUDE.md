@@ -47,11 +47,13 @@ Apps: Roll or Spin (../rollorspin).
   (seed 7101, on black, the black made transparent by its brightness); the movement is CSS.
 - A game that isn't out yet can have a card and page marked as a pre-release, with a note (`.early`) in place of the stores.
 - Maximum Complexity (../maximumcomplexity) has an alpha in `docs/maximumcomplexity/`, for a few people: nothing on the site links to it, its pages say `noindex`, and it isn't in the lists of
-  games, until the user says that it is public.
+  games, until the user says that it is public. With each alpha: its number and texts, `versions/`, and its screenshots (`screens/`, from the game's driver, the same school in the three languages) when what they show has changed.
 - `docs/<game>/versions/` is the game's version history: with each new version, add it on top with its date and what changes for
   the player, in the three languages, short and without technical details.
 - Each game's card and page show its newest published version in small grey letters after its name (`.version`, in the three languages): change both when
   its `play/` folder gets a new version.
+- Every time a new version of a game is published, go over the texts of its page too, in the three languages: what it says that one can do, what is still missing, and what is new.
+- What a page has to warn of, such as that a game isn't for children, goes in a reddish frame (`.notice`).
 - The home page has two sections: "New releases" (for about four weeks after a game's 1.0, newest on top) and "Latest
   updates" (the rest, by the date of their last published version, most recent first). Check both each time a game
   gets a new version.

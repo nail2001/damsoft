@@ -3,11 +3,11 @@ act m_passes_4
 tags report year_end
 w 4
 in milestone
-at classroom
+at home
 do me.mood+22 me.stress-20 me.confidence+2
-en {me} has the diploma. {me:He|She} takes a photo of the sheet of paper, sends it to {me:his|her} family, and folds it in four.
-es {me} tiene el título. Le hace una foto a la hoja, se la manda a su familia, y la dobla en cuatro.
-ca {me} té el títol. Fa una foto al full, l'envia a la seva família, i el plega en quatre.
+en {me} has the diploma. {me:He|She} reads it on the phone, sends it to {me:his|her} family, and reads it again.
+es {me} tiene el título. Lo lee en el móvil, se lo manda a su familia, y lo vuelve a leer.
+ca {me} té el títol. Ho llegeix al mòbil, ho envia a la seva família, i ho torna a llegir.
 way
 en {me} finishes compulsory school. In {me:his|her} family {me:he|she} is the first to do it with a paper that says so.
 es {me} acaba la secundaria obligatoria. En su familia nadie lo había hecho antes con un papel que lo diga.
@@ -20,7 +20,7 @@ act m_passes_pending_4
 tags report year_end
 w 4
 in milestone
-at classroom
+at home
 do me.mood+14 me.stress-12
 en With two subjects failed, but {me} gets the diploma: the teaching team has voted that {me:he|she} is ready to go on.
 es Con materias suspendidas, pero {me} tiene el título: el equipo docente ha votado que está en condiciones de seguir.
@@ -29,7 +29,7 @@ act m_repeats_4
 tags report year_end
 w 4
 in milestone
-at classroom
+at home
 do me.mood-16 me.stress+8 me.confidence-2
 en {me} finishes fourth year without the diploma. They tell {me:him|her} the three ways that are left: to repeat, a basic training course, or the exam for adults at eighteen.
 es {me} acaba cuarto sin el título. Le explican los caminos que quedan: repetir, una formación profesional básica o la prueba para adultos a los dieciocho.
@@ -236,6 +236,7 @@ ca {me} compta el que hi ha a la llauna de galetes per a les bambes. Falten cato
 act z_adult_home
 w 0.8
 in home
+if day.course>0
 rest 9d
 apart 4d
 by adult

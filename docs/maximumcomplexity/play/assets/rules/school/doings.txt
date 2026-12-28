@@ -1692,7 +1692,7 @@ pose stand
 holds papers
 says makes the photocopies that have been ordered | hace las fotocopias que le han encargado | fa les fotocòpies que li han encarregat
 doing desk_phone
-in desk
+in desk closing
 by concierge office
 want 20
 lasts 2-6
@@ -1725,7 +1725,7 @@ at door
 pose stand
 says sees to somebody at the counter | atiende a alguien en la ventanilla | atén algú a la finestreta
 doing desk_bills
-in desk
+in desk closing
 by secretary
 want 24
 lasts 8-20
@@ -1749,7 +1749,7 @@ pose sit
 holds papers
 says reads the reports of incidents | lee los partes de incidencias | llegeix els informes d'incidències
 doing desk_ministry
-in desk
+in desk closing
 by director
 want 23
 lasts 8-20
@@ -1757,7 +1757,7 @@ pose sit
 holds computer
 says answers the education department | contesta al departamento de educación | respon al departament d'educació
 doing desk_calls
-in desk
+in desk closing
 by director head coordinator social
 want 18
 lasts 4-10
@@ -1823,7 +1823,7 @@ at door
 pose walk
 says goes out to see how things are | sale a ver cómo está todo | surt a veure com està tot
 doing cleans_floor
-in desk
+in desk closing
 by cleaner
 want 26
 lasts 8-20
@@ -1832,7 +1832,7 @@ pose walk
 holds broom
 says mops the floor | friega el suelo | frega el terra
 doing cleans_windows
-in desk
+in desk closing
 by cleaner
 want 17
 lasts 8-18
@@ -1849,6 +1849,175 @@ at around
 pose walk
 holds bag
 says empties the bins | vacía las papeleras | buida les papereres
+
+
+doing cl_memory
+in closing
+by teacher
+want 22
+lasts 10-25
+pose sit
+holds computer
+says writes what the department has done this year | escribe la memoria del departamento | escriu la memòria del departament
+doing cl_signs
+in closing
+by tutor
+want 19
+lasts 6-14
+pose sit
+holds papers
+says signs the reports and the minutes | firma los informes y las actas | signa els informes i les actes
+doing cl_boxes
+in closing
+by teacher
+want 19
+lasts 8-20
+pose stand
+holds bag
+says puts the year's material away in boxes | guarda en cajas el material del curso | guarda en capses el material del curs
+doing cl_walls
+in closing
+by tutor
+want 17
+lasts 6-15
+pose stand
+holds papers
+says takes down the posters of the year | descuelga los murales del curso | despenja els murals del curs
+doing cl_summer_work
+in closing
+by teacher
+want 18
+lasts 8-18
+pose sit
+holds computer
+says prepares the summer work of those who have something to make up | prepara el trabajo de verano de quienes tienen algo pendiente | prepara la feina d'estiu dels qui tenen alguna cosa pendent
+doing cl_next_year
+in closing
+by teacher
+want 19
+lasts 10-25
+pose sit
+holds computer
+says prepares next year's lessons | prepara las clases del curso que viene | prepara les classes del curs vinent
+doing cl_books
+in closing
+by teacher coordinator
+want 15
+lasts 6-14
+pose stand
+holds book
+says counts the books that have been returned | cuenta los libros devueltos | compta els llibres que han tornat
+doing cl_talks
+in closing
+by adult
+with near
+both
+want 15+0.08*(me.sociability-50)
+lasts 4-10
+pose stand
+says talks with {you} about the summer | habla con {you} del verano | parla amb {you} de l'estiu
+doing cl_rest
+in closing
+by adult
+want 11
+lasts 4-8
+pose stand
+holds cup
+says has a coffee, with no bell to hurry for | toma un café, sin timbre que meta prisa | pren un cafè, sense timbre que faci córrer
+doing cl_timetables
+in closing
+by head coordinator
+want 25
+lasts 10-30
+pose sit
+holds computer
+says works on next year's timetables | trabaja en los horarios del curso que viene | treballa en els horaris del curs vinent
+doing cl_groups
+in closing
+by head coordinator social
+want 21
+lasts 8-20
+pose sit
+holds papers
+says makes next year's groups | hace los grupos del curso que viene | fa els grups del curs vinent
+doing cl_plan
+in closing
+by director coordinator
+want 23
+lasts 10-25
+pose sit
+holds computer
+says writes the plan for next year | escribe la programación general del curso que viene | escriu la programació general del curs vinent
+doing cl_accounts
+in closing
+by secretary
+want 23
+lasts 10-25
+pose sit
+holds computer
+says closes the year's accounts | cierra las cuentas del curso | tanca els comptes del curs
+doing cl_enrolment
+in closing
+by office secretary
+want 26
+lasts 6-15
+pose sit
+holds papers
+says enrols a pupil for next year | matricula a alguien para el curso que viene | matricula algú per al curs vinent
+doing cl_certificates
+in closing
+by office
+want 20
+lasts 6-14
+pose sit
+holds papers
+says prepares certificates and diplomas | prepara certificados y títulos | prepara certificats i títols
+doing cl_family_door
+in closing
+by concierge
+want 20
+lasts 3-8
+pose stand
+says tells a family where the office is | indica a una familia dónde está la secretaría | indica a una família on és la secretaria
+doing cl_furniture
+in closing
+by concierge
+want 22
+lasts 10-25
+pose walk
+says moves tables from one classroom to another | lleva mesas de un aula a otra | porta taules d'una aula a una altra
+doing cl_lost
+in closing
+by concierge
+want 15
+lasts 5-12
+pose stand
+holds bag
+says sorts out the lost property of the year | ordena los objetos perdidos del curso | endreça els objectes perduts del curs
+doing cl_repairs
+in closing
+by concierge
+want 18
+lasts 8-20
+pose stand
+holds tool
+says mends what the year has broken | arregla lo que el curso ha roto | arregla el que el curs ha trencat
+doing cl_handover
+in closing
+by social
+want 24
+lasts 8-20
+pose sit
+holds computer
+says writes down for next year how each pupil they look after is doing | deja escrito para el curso que viene cómo está cada alumno que atiende | deixa escrit per al curs vinent com està cada alumne que atén
+doing cl_primary
+in closing
+by social coordinator
+want 18
+lasts 6-14
+pose sit
+holds phone
+says talks with a primary school about those who come in September | habla con una escuela de primaria sobre quienes llegan en septiembre | parla amb una escola de primària sobre els qui arriben al setembre
 
 
 doing walks_to_school
@@ -1968,6 +2137,7 @@ holds food
 says has lunch at home | come en casa | dina a casa
 doing homework_home
 in afternoon evening midday
+if day.course>0
 want 14+0.24*(me.homework-50)+0.08*(me.support-50)-0.06*(50-me.quiet)
 lasts 20-55
 rest 40
@@ -1976,6 +2146,7 @@ holds pen
 says does homework | hace los deberes | fa els deures
 doing studies_home
 in afternoon evening dayoff
+if (day.course>0 | me.fails>0)
 want 7+0.16*(me.homework-50)+7*me.aim_marks+6*me.aim_university
 lasts 25-60
 rest 60
@@ -2111,7 +2282,7 @@ pose sit
 says is at the youth centre | está en el centro juvenil | és al casal de joves
 doing public_library
 in afternoon dayoff
-if area.library>0 & me.lives_near & day.hour>10
+if area.library>0 & me.lives_near & day.hour>10 & day.course>0
 want 6+0.2*(me.homework-50)+0.2*(50-me.quiet)
 lasts 40-100
 rest 300
@@ -2219,6 +2390,32 @@ lasts 15-45
 rest 100
 pose lie
 says rests on the sofa | descansa en el sofá | descansa al sofà
+doing summer_pool
+in dayoff
+if day.course<1 & day.rain<1 & day.hour>11 & day.hour<20
+want 17+0.1*(me.sociability-50)
+lasts 80-170
+rest 900
+pose stand
+says is at the swimming pool | está en la piscina | és a la piscina
+doing summer_street
+in evening
+by pupil adult family
+if day.course<1 & day.rain<1 & day.hour<23
+want 13+0.1*(me.sociability-50)
+lasts 30-80
+rest 900
+pose stand
+says is out in the street, now that it is cooler | está en la calle, ahora que refresca | és al carrer, ara que refresca
+doing summer_plans
+in dayoff
+by pupil adult family
+if day.course<1
+want 12
+lasts 15-40
+rest 2000
+pose sit
+says makes plans for the holidays | hace planes para las vacaciones | fa plans per a les vacances
 doing family_outing
 in dayoff
 by pupil adult family
@@ -2285,6 +2482,7 @@ says sits down for a while | se sienta un rato | seu una estona
 doing marks_home
 in afternoon evening dayoff midday
 by teacher
+if day.course>0
 want 14+0.16*(me.workload-50)
 lasts 40-90
 rest 60

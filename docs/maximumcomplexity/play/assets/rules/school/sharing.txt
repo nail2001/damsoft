@@ -223,7 +223,7 @@ in home
 by teacher
 rest 25d
 apart 10d
-if me.without>1
+if me.without>1 & day.course>0
 want 8+0.2*(me.motivation-50)+0.1*(me.workload-45) : keen
 do me.energy-6 me.workload+2 me.stress+2
 en {me} cuts thirty pieces on the kitchen table, so that tomorrow the group can do in the classroom what should be done in {room}.
@@ -267,7 +267,7 @@ in management
 by head
 rest 90d
 apart 40d
-if school.short>0
+if school.short>0 & day.course>0
 want 26+0.4*school.short : job
 do me.stress+5 me.workload+4
 en {me} has moved forty coloured squares to find one more hour in {room}. It appears on Friday, at the last hour, and it costs somebody else theirs.
@@ -298,7 +298,7 @@ by family
 to pupil
 rest 120d
 apart 60d
-if you.without>0&day.number>30
+if you.without>0&day.number>30 & day.course>0
 want 8+0.1*(me.warmth-45) : curious
 do me.faith-1 back.closeness+1
 en {me} asks {you} what they have made this term. {you} shows {me:him|her} {termwork}.

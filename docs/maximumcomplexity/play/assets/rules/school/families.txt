@@ -23,7 +23,7 @@ in family
 by family
 to pupil
 rest 5d
-if you.homework<60
+if you.homework<60 & day.course>0
 want 0.2*(me.warmth-20)+0.15*(60-me.workload)+4 : warm
 do you.homework+1.5 you.perseverance+0.4 back.closeness+3
 en {me} sits down with {you} at the kitchen table until the homework is done.
@@ -61,6 +61,7 @@ act family_row
 tags home_row
 w 2.5
 in family
+if day.course>0
 by family
 to pupil
 rest 16d
@@ -136,7 +137,7 @@ in family
 by family
 to pupil
 rest 5d
-if you.missed>8
+if you.missed>8 & day.course>0
 want 0.35*you.missed+0.15*(me.faith-40) : worry
 do you.attends+1.2 you.punctual+2 you.stress+3
 en {me} tells {you} that from tomorrow they will leave home together.
@@ -161,7 +162,7 @@ in family
 by family
 to pupil
 rest 8d
-if you.missed>12
+if you.missed>12 & day.course>0
 want 0.3*(50-me.faith)+6 : distrusts
 do you.attends-1 me.faith-1
 en {me} writes a note that says {you} was ill. {you:He|She} wasn't.
@@ -171,6 +172,7 @@ act family_writes
 tags family_message
 w 1.5
 in family
+if day.course>0
 by family
 to tutor
 rest 8d
@@ -186,7 +188,7 @@ in family
 by family
 to tutor
 rest 20d
-if me.faith<42&me.stress>40
+if me.faith<42&me.stress>40 & day.course>0
 want 0.4*(45-me.faith)+0.2*(me.strictness-40) : distrusts
 do you.stress+10 you.mood-6 rel.tension+12 back.tension+8 you.workload+5
 flag me complained 190d
@@ -202,7 +204,7 @@ in family
 by family
 to tutor
 rest 60d
-if me.not_heard>0&me.complained_now=0&you.workload<75
+if me.not_heard>0&me.complained_now=0&you.workload<75 & day.course>0
 want 12+0.2*(you.warmth-40) : worry
 do me.faith+6 me.stress-6 rel.tension-12 back.tension-6 rel.trust+6 you.workload+4
 en {you} calls {me} about the complaint, and this time does most of the listening.
@@ -219,7 +221,7 @@ in family
 by family
 to tutor
 rest 120d
-if me.complained>0&me.complained_now=0&me.faith>51
+if me.complained>0&me.complained_now=0&me.faith>51 & day.course>0
 want 4+0.4*(me.faith-51) : trusts
 do you.stress-10 you.mood+14 rel.closeness+8 back.closeness+8 rel.tension-10
 flag me complained 1m
@@ -237,7 +239,7 @@ in family
 by family
 to tutor
 rest 25d
-if me.faith>66
+if me.faith>66 & day.course>0
 want 0.3*(me.faith-50) : trusts
 do you.stress-10 you.mood+12 rel.closeness+6 back.closeness+6
 en {me} writes to {you} just to say thank you.
@@ -250,7 +252,7 @@ in family
 by family
 to pupil
 rest 14d
-if you.fails<1&you.homework>55
+if you.fails<1&you.homework>55 & day.course>0
 want 0.2*(me.warmth-20) : proud
 do you.confidence+1.4 you.mood+8 back.closeness+5
 en {me} puts {you}'s work on the fridge door.
@@ -304,7 +306,7 @@ in family
 by family
 to pupil
 rest 9d
-if me.language<45
+if me.language<45 & day.course>0
 want 20 : lost_words
 do you.stress+4 you.confidence+0.4 you.duties+0.4 back.closeness+3
 en {you} reads the school's letter to {me}, and leaves out the part about {you:himself|herself}.
