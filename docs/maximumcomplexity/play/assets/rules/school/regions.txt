@@ -10,7 +10,10 @@ own_language
 first 8/9
 last 21/6
 
-staff 30/6 31/7
+staff 1/9 30/6 31/7
+
+
+repeats 0 1.6 0 1 0 1.4 5.5 4.6 4.4 5.5
 
 
 holidays 11/9 12/10 8/12 22/12-7/1 20/3-29/3 24/6
@@ -89,7 +92,9 @@ es Comunidad de Madrid
 ca Comunitat de Madrid
 first 8/9
 last 18/6
-staff 30/6 31/7
+staff 1/9 30/6 31/7
+
+repeats 0 2.4 0 1.6 0 2 9.5 8 7.5 7.5
 holidays 12/10 2/11 9/11 7/12 8/12 23/12-10/1 12/2 15/2 19/3-29/3
 named 12/10 = National Day of Spain | Fiesta Nacional de España | Festa Nacional d'Espanya
 named 2/11 = All Saints, moved to Monday | Traslado de Todos los Santos | Trasllat de Tots Sants

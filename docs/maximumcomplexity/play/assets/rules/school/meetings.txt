@@ -441,6 +441,7 @@ w 2
 in cloister
 by director head
 rest 60d
+if day.before<1
 want 24 : job
 do me.workload+3
 en {me} reads out the figures for the term. Nobody looks up until the one about sick leave.
@@ -452,7 +453,7 @@ w 2.5
 in cloister
 by teacher
 rest 60d
-if me.stress>42
+if me.stress>42 & day.before<1
 want 0.4*(me.stress-32) : overload
 do me.stress-8
 en {me} asks for the floor and says in front of everyone that {me:he|she} can't keep up. Several look down. One claps.
@@ -465,6 +466,7 @@ in cloister
 by adult
 to adult
 rest 60d
+if day.before<1
 want 7+0.25*(me.warmth-40) : warm
 do you.stress-9 you.mood+9 back.closeness+8
 en Before finishing, {me} thanks {you} in front of everyone for something that nobody had seen.
@@ -700,7 +702,7 @@ w 1.5
 in management
 by head coordinator
 rest 9d
-if day.course<1
+if day.course<1 & day.before<1
 want 25 : job
 do me.workload+3
 en {me} puts next year's groups on the table. Two lists change three times, so that two people aren't together and two others are.
@@ -712,7 +714,7 @@ w 1.5
 in management
 by director head
 rest 9d
-if day.course<1
+if day.course<1 & day.before<1
 want 25 : job
 do me.workload+2 me.stress+3
 en {me} reads the list of next year's staff: how many posts the department gives, and how many the school had asked for.
@@ -724,7 +726,7 @@ w 1.5
 in management
 by secretary
 rest 12d
-if day.course<1
+if day.course<1 & day.before<1
 want 25 : job
 do me.workload+3
 en {me} brings three estimates for the works of the summer. The money is enough for the toilets or for the blinds.
@@ -736,7 +738,7 @@ w 1.5
 in management
 by director coordinator
 rest 16d
-if day.course<1
+if day.course<1 & day.before<1
 want 25 : job
 do me.stress-3 me.workload+2
 en {me} asks what each one would do again, and what not, of the year that has gone by. The second list is the one written down.
@@ -760,6 +762,7 @@ w 1.5
 in management
 by secretary
 rest 12d
+if day.before<1
 want 25 : job
 do me.workload+3 me.stress+2
 en {me} has the accounts on the table: the paper, the boiler and three broken windows. The money from the department arrives in {month}.

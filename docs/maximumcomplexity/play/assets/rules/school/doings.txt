@@ -2020,6 +2020,152 @@ holds phone
 says talks with a primary school about those who come in September | habla con una escuela de primaria sobre quienes llegan en septiembre | parla amb una escola de primària sobre els qui arriben al setembre
 
 
+doing op_programme
+in opening
+by teacher
+want 22
+lasts 10-25
+pose sit
+holds computer
+says writes the syllabus of the year | escribe la programación del curso | escriu la programació del curs
+doing op_first_day
+in opening
+by tutor
+want 22
+lasts 8-20
+pose sit
+holds papers
+says prepares the first day with the new group | prepara el primer día con el grupo nuevo | prepara el primer dia amb el grup nou
+doing op_classroom
+in opening
+by tutor
+want 19
+lasts 8-18
+pose stand
+holds papers
+says gets the classroom ready: tables, posters, a list on the door | prepara el aula: mesas, carteles, una lista en la puerta | prepara l'aula: taules, cartells, una llista a la porta
+doing op_materials
+in opening
+by teacher
+want 18
+lasts 8-18
+pose stand
+holds book
+says sorts out the material for the first weeks | ordena el material de las primeras semanas | endreça el material de les primeres setmanes
+doing op_files
+in opening
+by teacher tutor
+want 17
+lasts 8-18
+pose sit
+holds papers
+says reads the files of the new pupils | lee los expedientes del alumnado nuevo | llegeix els expedients de l'alumnat nou
+doing op_coffee
+in opening
+by adult
+want 11
+lasts 4-8
+pose stand
+holds cup
+says has a coffee, still without a bell | toma un café, todavía sin timbre | pren un cafè, encara sense timbre
+doing op_changes
+in opening
+by head coordinator
+want 25
+lasts 10-30
+pose sit
+holds computer
+says moves hours in the timetables | cambia horas de los horarios | mou hores dels horaris
+doing op_groups
+in opening
+by head coordinator social
+want 20
+lasts 8-20
+pose sit
+holds papers
+says goes over the lists of the groups | repasa las listas de los grupos | repassa les llistes dels grups
+doing op_calls
+in opening
+by director head
+want 23
+lasts 6-15
+pose sit
+holds phone
+says calls the department about the posts to be filled | llama al departamento por las plazas por cubrir | truca al departament per les places per cobrir
+doing op_orders
+in opening
+by secretary
+want 23
+lasts 10-25
+pose sit
+holds computer
+says orders the material of the year | pide el material del curso | demana el material del curs
+doing op_enrolment
+in opening
+by office secretary
+want 25
+lasts 6-15
+pose sit
+holds papers
+says enrols those who have come out of time | matricula a quienes llegan fuera de plazo | matricula els qui arriben fora de termini
+doing op_keys
+in opening
+by concierge
+want 20
+lasts 6-14
+pose walk
+holds bag
+says gives out keys, and notes down whose they are | reparte llaves, y apunta de quién son | reparteix claus, i apunta de qui són
+doing op_furniture
+in opening
+by concierge
+want 22
+lasts 10-25
+pose walk
+says carries tables until each classroom has its own | lleva mesas hasta que cada aula tiene las suyas | porta taules fins que cada aula té les seves
+doing op_repairs
+in opening
+by concierge
+want 17
+lasts 8-20
+pose stand
+holds tool
+says tries every light and every blind | prueba todas las luces y todas las persianas | prova tots els llums i totes les persianes
+doing op_social
+in opening
+by social
+want 24
+lasts 8-20
+pose sit
+holds phone
+says calls the families they were already with last year | llama a las familias que ya acompañaba el año pasado | truca a les famílies que ja acompanyava l'any passat
+doing op_support
+in opening
+by social coordinator
+want 19
+lasts 6-14
+pose sit
+holds computer
+says shares out the hours of support | reparte las horas de apoyo | reparteix les hores de suport
+doing op_monitor
+in opening
+by adult
+want 9
+lasts 5-12
+pose sit
+holds papers
+says reads the papers of the beginning of the year | lee los papeles de principio de curso | llegeix els papers de començament de curs
+doing op_talks
+in opening
+by adult
+with near
+both
+want 15+0.08*(me.sociability-50)
+lasts 4-10
+pose stand
+says talks with {you} about the year that is about to begin | habla con {you} del curso que está a punto de empezar | parla amb {you} del curs que és a punt de començar
+
+
 doing walks_to_school
 in journey
 by pupil adult
@@ -2407,10 +2553,19 @@ lasts 30-80
 rest 900
 pose stand
 says is out in the street, now that it is cooler | está en la calle, ahora que refresca | és al carrer, ara que refresca
+doing summer_last
+in dayoff
+by pupil family
+if day.before
+want 12
+lasts 15-40
+rest 2000
+pose sit
+says gets the things for school ready | prepara las cosas del instituto | prepara les coses de l'institut
 doing summer_plans
 in dayoff
 by pupil adult family
-if day.course<1
+if day.course<1 & day.before<1
 want 12
 lasts 15-40
 rest 2000

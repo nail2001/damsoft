@@ -407,6 +407,7 @@ at staffroom
 by teacher tutor
 rest 40d
 seldom 45d
+if day.before<1
 want 6 : overload
 do me.stress+5
 en The photocopier swallows {me}'s exam eight minutes before it begins. It will be dictated.
