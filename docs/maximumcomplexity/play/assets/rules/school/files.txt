@@ -1,0 +1,39 @@
+
+
+say up = {me} has improved clearly since the last report. | {me} ha mejorado claramente desde el informe anterior. | {me} ha millorat clarament des de l'informe anterior.
+say up = Good progress: {me:he|she} has caught up in several subjects. | Buen progreso: se ha puesto al día en varias materias. | Bon progrés: s'ha posat al dia en diverses matèries.
+say down = {me}'s results have gone down, and we would like to understand why. | Los resultados de {me} han bajado, y nos gustaría entender por qué. | Els resultats de {me} han baixat, i ens agradaria entendre per què.
+say down = It has been harder than before; we are still in time to turn it round. | Le ha costado más que antes; estamos a tiempo de darle la vuelta. | Li ha costat més que abans; som a temps de capgirar-ho.
+say good = {me} keeps up a very good level. | {me} mantiene un nivel muy bueno. | {me} manté un nivell molt bo.
+say even = {me} keeps going at a steady pace. | {me} sigue a un ritmo constante. | {me} segueix a un ritme constant.
+say low = {me} is finding most subjects hard, and needs support. | A {me} le cuesta la mayoría de las materias, y necesita apoyo. | A {me} li costen la majoria de les matèries, i necessita suport.
+say first_good = {me} has begun very well. | {me} ha empezado muy bien. | {me} ha començat molt bé.
+say first = {me} is finding {me:his|her} place and {me:his|her} pace. | {me} va encontrando su sitio y su ritmo. | {me} va trobant el seu lloc i el seu ritme.
+say works = {me:He|She} works every day, and it shows. | Trabaja a diario, y se nota. | Treballa cada dia, i es nota.
+say works = {me:He|She} hands everything in, and asks when something isn't clear. | Lo entrega todo, y pregunta cuando algo no queda claro. | Ho lliura tot, i pregunta quan alguna cosa no queda clara.
+say wavers = There are good weeks and others in which little is handed in. | Hay semanas buenas y otras en que entrega poco. | Hi ha setmanes bones i d'altres en què lliura poc.
+say little = A daily routine of homework would help {me:him|her} a lot. | Una rutina diaria de deberes le ayudaría mucho. | Una rutina diària de deures l'ajudaria molt.
+say absent = {me:He|She} has missed many days, and it can't all be made up. | Ha faltado muchos días, y no todo se puede recuperar. | Ha faltat molts dies, i no tot es pot recuperar.
+say language = {me:He|She} is still learning the language: the marks don't yet show all that {me:he|she} knows. | Todavía está aprendiendo la lengua: las notas aún no muestran todo lo que sabe. | Encara està aprenent la llengua: les notes encara no mostren tot el que sap.
+say second = Doing the year again is being useful. | Repetir curso le está sirviendo. | Repetir curs li està servint.
+say best = {me:He|She} stands out in {s}. | Destaca en {s}. | Destaca en {s}.
+say best = What {me:he|she} does best: {s}. | Lo que mejor se le da: {s}. | El que li va més bé: {s}.
+say needs = What needs most work: {s}. | Lo que más tiene que trabajar: {s}. | El que més ha de treballar: {s}.
+
+say welcome = Joined the reception class on arriving in the country. | Entró en el aula de acogida al llegar al país. | Va entrar a l'aula d'acollida en arribar al país.
+say plan = Had an individual support plan. | Tuvo un plan individual de apoyo. | Va tenir un pla individual de suport.
+say grant = Had a study grant. | Tuvo beca de estudios. | Va tenir beca d'estudis.
+say absence = Procedure for absences: a plan was agreed with the family. | Protocolo de absentismo: se acordó un plan con la familia. | Protocol d'absentisme: es va acordar un pla amb la família.
+say meeting = Meeting with the family about how the year was going. | Reunión con la familia sobre la marcha del curso. | Reunió amb la família sobre com anava el curs.
+say services = The school told social services what it had seen. They followed the family for some months, and closed it. | El centro informó a servicios sociales de lo que había visto. Siguieron a la familia unos meses, y lo cerraron. | El centre va informar els serveis socials del que havia vist. Van seguir la família uns mesos, i ho van tancar.
+
+say severe = Suspended for three days for a fight at the break. Both came back with an agreement. | Tres días de expulsión por una pelea en el recreo. Se volvió con un acuerdo entre las dos partes. | Tres dies d'expulsió per una baralla a l'esbarjo. Es va tornar amb un acord entre les dues parts.
+say severe = Disciplinary file for repeated insults to a teacher. Put right with an apology and work for the school. | Expediente por insultos repetidos a un docente. Se reparó con una disculpa y trabajo para el centro. | Expedient per insults repetits a un docent. Es va reparar amb una disculpa i feina per al centre.
+say severe = Suspended for five days for breaking the changing room door. The damage was paid for in instalments. | Cinco días de expulsión por romper la puerta del vestuario. Los daños se pagaron a plazos. | Cinc dies d'expulsió per trencar la porta del vestidor. Els danys es van pagar a terminis.
+say severe = Disciplinary file for filming in class and sharing it. The video was deleted in front of the families. | Expediente por grabar en clase y difundirlo. El vídeo se borró delante de las familias. | Expedient per gravar a classe i difondre-ho. El vídeo es va esborrar davant de les famílies.
+
+say joined = Joined the school. | Llegada al centro. | Arribada al centre.
+say provisional = Provisional post. | Plaza provisional. | Plaça provisional.
+say permanent = Got a permanent post at the school. | Obtuvo plaza definitiva en el centro. | Va obtenir plaça definitiva al centre.
+say was_tutor = Tutor of a group. | Tutoría de un grupo. | Tutoria d'un grup.
+say away = Long leave. | Baja larga. | Baixa llarga.

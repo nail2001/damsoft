@@ -113,6 +113,23 @@ step c_att_loses 12d if me.missed>50
 step c_att_letter 15d if me.missed>70
 step c_att_returns 8d
 
+
+procedure protection
+en Protection of a pupil
+es Protección de un alumno o alumna
+ca Protecció d'un alumne o alumna
+opens me.at_risk>0
+urgent 34
+again 60
+other family
+step c_pr_writes 1d
+step c_pr_family 2d if me.home_harm=0
+step c_pr_helps 2d if me.hard_month>0
+step c_pr_services 2d if me.beyond_school>0
+step c_pr_visit 16d if me.beyond_school>0&me.home_cause>0
+step c_pr_other 1d if me.beyond_school>0
+step c_pr_follow 14d
+
 act c_abs_talk
 tags with_pupil adult_talk case
 w 3

@@ -67,6 +67,7 @@ k_scientific = Scientific Culture | Cultura Científica | Cultura Científica
 k_expression = Artistic Expression | Expresión Artística | Expressió Artística
 k_drama = Performing Arts and Dance | Artes Escénicas y Danza | Arts Escèniques i Dansa
 k_philosophy = Philosophy | Filosofía | Filosofia
+s_environment = Environment | Conocimiento del medio | Coneixement del medi
 s_past = History | Historia | Història
 s_geography = Geography | Geografía | Geografia
 s_art_history = History of Art | Historia del Arte | Història de l'Art
