@@ -32,9 +32,14 @@ w 3
 in milestone
 at school
 do all.empathy+0.2
+words home
 en Twenty-fifth of November. At eleven the whole school goes down to the yard. They read out a name for each woman murdered this year, and it takes a long time.
 es Veinticinco de noviembre. A las once todo el instituto baja al patio. Leen un nombre por cada mujer asesinada este año, y se tarda mucho.
 ca Vint-i-cinc de novembre. A les onze tot l'institut baixa al pati. Llegeixen un nom per cada dona assassinada enguany, i es triga molt.
+way instead
+en Twenty-fifth of November. At eleven the whole school goes down to the yard, with something purple on. A manifesto is read in turns, and then there is a minute without a sound.
+es Veinticinco de noviembre. A las once todo el instituto baja al patio, con algo morado puesto. Se lee un manifiesto por turnos, y luego hay un minuto sin un solo ruido.
+ca Vint-i-cinc de novembre. A les onze tot l'institut baixa al pati, amb alguna cosa lila posada. Es llegeix un manifest per torns, i després hi ha un minut sense cap soroll.
 act fe_food
 tags outside
 w 2.5
@@ -485,9 +490,14 @@ apart 40d
 if day.against_violence
 want 16+0.2*(me.empathy-45) : kind
 do me.empathy+0.6 me.mood-2
+words home
 en {me} reads the name that falls to {me:him|her}. It is the same as {me:his|her} aunt's.
 es {me} lee el nombre que le toca. Es el mismo que el de su tía.
 ca {me} llegeix el nom que li toca. És el mateix que el de la seva tieta.
+way instead
+en {me} reads {me:his|her} line of the manifesto. {me:He|She} had practised it at home, and even so {me:he|she} has to stop halfway.
+es {me} lee su frase del manifiesto. La había ensayado en casa, y aun así tiene que parar a la mitad.
+ca {me} llegeix la seva frase del manifest. L'havia assajat a casa, i tot i així ha de parar a la meitat.
 act fd_kilo
 w 2
 in break lesson

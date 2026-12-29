@@ -715,6 +715,7 @@ en Seven weeks, not five. {me} doesn't understand what they are talking about in
 es Siete semanas, no cinco. En la mitad de las materias {me} no entiende de qué hablan, y disimula. {you} pide dos horas de refuerzo por semana. Le dan una.
 ca Set setmanes, no cinc. A la meitat de les matèries {me} no entén de què parlen, i dissimula. {you} demana dues hores de reforç per setmana. N'hi donen una.
 plot old_dog
+matter deaths
 en Fourteen years with the dog
 es Catorce años con la perra
 ca Catorze anys amb la gossa

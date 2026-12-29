@@ -1,6 +1,7 @@
 
 
 plot mother_ill
+matter deaths
 weight 1.2
 en The other timetable
 es El otro horario
@@ -124,9 +125,9 @@ w 3.5
 in milestone
 at staffroom
 do me.stress-24 me.mood+22 me.energy+10
-en {me} has passed. {you} opens a bottle of something without alcohol in the staff room.
-es {me} ha aprobado. {you} abre una botella de algo sin alcohol en la sala de profesores.
-ca {me} ha aprovat. {you} obre una ampolla d'alguna cosa sense alcohol a la sala de professors.
+en {me} has passed. {you} opens a bottle of grape juice in the staff room.
+es {me} ha aprobado. {you} abre una botella de mosto en la sala de profesores.
+ca {me} ha aprovat. {you} obre una ampolla de most a la sala de professors.
 act p_px_fail
 tags plot bad_end staff_low
 w 3.5
@@ -395,6 +396,7 @@ en Somebody did come for {you}'s post, on the first day, and has read the notes.
 es Para la plaza de {you} sí que ha venido alguien, desde el primer día. Llega una fotografía, y {me} la proyecta en la pizarra: tres kilos doscientos.
 ca Per a la plaça de {you} sí que ha vingut algú, des del primer dia. Arriba una fotografia, i {me} la projecta a la pissarra: tres quilos dos-cents.
 plot match_bets
+matter betting
 weight 1
 en Double or nothing
 es Doble o nada
@@ -495,6 +497,7 @@ en {me} has rung the number that {x} had written on a piece of paper months ago.
 es {me} ha llamado al número que {x} le apuntó en un papel hace tiempo. Aún lo tenía, dentro de la funda del móvil.
 ca {me} ha trucat al número que {x} li va apuntar en un paper fa temps. Encara el tenia, dins de la funda del mòbil.
 plot older_friends
+matter drugs gangs
 weight 1.1
 en The ones on the wall
 es Los del muro
@@ -575,6 +578,7 @@ en {me} no longer comes in at the gate: {me:he|she} waits on the wall, with them
 es {me} ya no entra por la puerta: espera en el muro, con ellos. {x} sale a saludar{me:lo|la} cada día.
 ca {me} ja no entra per la porta: s'espera al mur, amb ells. {x} surt a saludar-{me:lo|la} cada dia.
 plot not_eating
+matter selfharm
 weight 0.9
 en The canteen tray
 es La bandeja

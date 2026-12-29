@@ -2,6 +2,7 @@
 
 
 plot vaper
+matter drugs
 weight 1.3
 en Just to try it
 es Solo por probar
@@ -95,6 +96,7 @@ en {me} says {me:he|she} could stop any day. Every hour, {me:he|she} asks to go 
 es {me} dice que podría dejarlo cualquier día. Cada hora pide ir al lavabo.
 ca {me} diu que ho podria deixar qualsevol dia. Cada hora demana anar al lavabo.
 plot cigarette
+matter drugs
 weight 1
 en Behind the gym
 es Detrás del gimnasio
@@ -163,6 +165,7 @@ en {me} and {you} remember the day of the bins and laugh. Neither of them has tr
 es {me} y {you} se acuerdan del día de los contenedores y se ríen. No han vuelto a probarlo. De momento.
 ca {me} i {you} recorden el dia dels contenidors i riuen. No ho han tornat a provar. De moment.
 plot gang
+matter gangs
 weight 1.1
 not older_friends gang_brother
 en The mark on the notebook
@@ -280,6 +283,7 @@ en {me}'s family moves in with an aunt, in another town, without telling anybody
 es La familia de {me} se muda a casa de una tía, en otra ciudad, sin dar la dirección a nadie. Solo {x} sabe por qué.
 ca La família de {me} marxa a casa d'una tia, en una altra ciutat, sense donar l'adreça a ningú. Només {x} sap per què.
 plot gang_brother
+matter gangs discrimination
 weight 0.9
 not older_friends gang
 en Somebody's brother
@@ -371,6 +375,7 @@ en On visiting days {me} misses the morning. {x} writes "justified" without aski
 es Los días de visita {me} falta por la mañana. {x} escribe «justificado» sin pedirle el papel.
 ca Els dies de visita {me} falta al matí. {x} escriu «justificat» sense demanar-li el paper.
 plot photo
+matter bullying
 weight 1.2
 en Without asking
 es Sin pedir permiso

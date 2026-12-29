@@ -33,16 +33,20 @@ room toilets 4-5.5 every
 
 
 
+
 extra heads 3.6-4.6 admin = the head of studies | jefatura de estudios | cap d'estudis
 extra kitchen 4-5.5 food = the kitchen | la cocina | la cuina
-extra department 3.5-4.2 staff each 4 = a department | un departamento | un departament
-extra computers 7.4-8.6 science = the computer room | el aula de informática | l'aula d'informàtica
+extra department 3.5-4.2 staff each 4 asked 1-9 staff = a department | un departamento | un departament
+extra digital 2.8-3.6 staff asked 0-1 staff = the digital coordinator's room | el despacho de coordinación digital | el despatx de coordinació digital
+extra computers 7.4-8.6 science usual 0 asked 0-2 science = the computer room | el aula de informática | l'aula d'informàtica
 extra changing 5-5 gym = the changing rooms | los vestuarios | els vestidors
 extra porch 4-4 yard = the porch | el porche | el porxo
-extra parents 3.5-5 below once = the families' association | la asociación de familias | l'associació de famílies
+extra hall 10-13 public usual 0 asked 0-1 public = the assembly hall | el salón de actos | la sala d'actes
+extra infirmary 3.4-4.2 admin usual 0 asked 0-1 admin = the infirmary | la enfermería | la infermeria
+extra parents 3.5-5 below once asked 0-1 public = the families' association | la asociación de familias | l'associació de famílies
 extra store 3.5-6 below = a storeroom | un almacén | un magatzem
 extra boiler 3.5-5 below once = the boiler room | la sala de calderas | la sala de calderes
-extra smallgroup 3.6-6 above = a small-group room | un aula de desdoblamiento | una aula de desdoblament
+extra smallgroup 3.6-6 above asked 0-4 class = a small-group room | un aula de desdoblamiento | una aula de desdoblament
 extra seminar 3.5-4.5 above = a department | un departamento | un departament
 extra shed 3-3 yard = the garden shed | la caseta del huerto | la caseta de l'hort
 extra cupboard 3.5-4.5 above = a storeroom | un almacén | un magatzem

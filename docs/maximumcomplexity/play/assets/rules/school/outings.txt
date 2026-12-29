@@ -677,6 +677,7 @@ en a talk on what being fourteen means for the law
 es una charla sobre qué supone para la ley tener catorce años
 ca una xerrada sobre què vol dir per a la llei tenir catorze anys
 outing talk_gangs
+matter gangs
 here
 kind police
 years 2 3 4
@@ -684,6 +685,7 @@ en a talk on violent groups, by the police unit that deals with them
 es una charla sobre grupos violentos, con la unidad de policía que los trata
 ca una xerrada sobre grups violents, amb la unitat de policia que se n'ocupa
 outing talk_hate
+matter discrimination
 here
 kind police respect
 years 3 4
@@ -706,6 +708,7 @@ en a workshop on the menstrual cycle, for everybody
 es un taller sobre el ciclo menstrual, para todos
 ca un taller sobre el cicle menstrual, per a tothom
 outing talk_smoke
+matter drugs
 here
 kind health
 years 1 2
@@ -713,6 +716,7 @@ en a workshop on tobacco and vapers
 es un taller sobre tabaco y vapeadores
 ca un taller sobre tabac i vapejadors
 outing talk_cannabis
+matter drugs
 here
 kind health
 years 3 4
@@ -720,6 +724,7 @@ en a workshop on cannabis
 es un taller sobre el cannabis
 ca un taller sobre el cànnabis
 outing talk_alcohol
+matter drugs
 here
 kind health
 years 3 4
@@ -772,6 +777,7 @@ en the story of somebody who had depression at sixteen, told by them
 es la historia de alguien que tuvo una depresión a los dieciséis, contada por esa persona
 ca la història d'algú que va tenir una depressió als setze, explicada per aquesta persona
 outing talk_bullying
+matter bullying
 here
 kind feelings respect
 years 1 2
@@ -787,6 +793,7 @@ en a workshop on arguing without hurting
 es un taller para discutir sin hacer daño
 ca un taller per discutir sense fer mal
 outing talk_gender
+matter home
 here
 kind respect feelings
 years 3 4
@@ -833,6 +840,7 @@ en a workshop on wages, rents and loans
 es un taller sobre sueldos, alquileres y préstamos
 ca un taller sobre sous, lloguers i préstecs
 outing talk_betting
+matter betting
 here
 kind money screens
 years 3 4
@@ -948,6 +956,7 @@ en a workshop on bicycles and scooters
 es un taller sobre bicicletas y patinetes
 ca un taller sobre bicicletes i patinets
 outing talk_wheels
+matter deaths
 here
 kind road
 years 3 4

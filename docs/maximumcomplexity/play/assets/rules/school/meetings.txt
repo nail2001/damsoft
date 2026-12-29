@@ -638,6 +638,23 @@ ca un carnet amb punts que es perden i que es poden recuperar
 against refusal backchat 28
 bias refuses-4 answer_back-4
 upkeep 4
+
+norm toilets_key
+first
+en keeping the toilets locked during lessons, and asking for the key
+es tener los lavabos cerrados durante las clases, y pedir la llave
+ca tenir els lavabos tancats durant les classes, i demanar la clau
+against asks_out 9999
+bias asks_toilet-2 lets_out-14 says_wait+14
+upkeep 1
+norm stays_in
+first
+higher
+en having those of batxillerat stay in at the break
+es que el alumnado de bachillerato no salga en el recreo
+ca que l'alumnat de batxillerat no surti a l'hora del pati
+against late 9999
+upkeep 1
 act n_proposed
 tags rule
 w 2.5

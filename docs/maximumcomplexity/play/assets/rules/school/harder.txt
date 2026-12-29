@@ -1,0 +1,89 @@
+
+
+
+
+strain quarrels
+en Quarrels with others
+es Peleas con otras personas
+ca Baralles amb altres persones
+pupils temper+20 patience-14 selfcontrol-14 forgiveness-14 empathy-6
+tension 30
+plots rivals split_up bad_friend jacket
+strain manners
+en Answering teachers back
+es Malas respuestas al profesorado
+ca Males respostes al professorat
+pupils answerback+24 selfcontrol-10 patience-8 daring+8
+plots wednesdays
+strain absences
+en Missing school and arriving late
+es Faltar y llegar tarde
+ca Faltar i arribar tard
+pupils attends-32 punctual-18
+plots closed_door present_please
+strain working
+en Not working
+es No trabajar
+ca No treballar
+pupils homework-26 perseverance-16 askhelp-8 tidiness-8
+plots four_in_morning
+strain alone
+en Being left on their own
+es Quedarse al margen
+ca Quedar-se al marge
+pupils sociability-16 shyness+16 loneliness+20 belonging-16 confidence-10
+apart 14
+plots nobody_came chat_without picked_last ghosted saved_seat
+strain home
+en Trouble at home
+es Problemas en casa
+ca Problemes a casa
+pupils support-18 sleep-10 stress+10 mood-6
+plots two_homes new_partner father_back
+strain worry
+en Being worried or feeling low
+es Preocupación o desánimo
+ca Preocupació o desànim
+pupils worrying+20 optimism-14 confidence-8 stress+14 mood-12
+plots stage_fright
+strain risks
+en Vaping, betting or bad company
+es Vapear, apostar o malas compañías
+ca Vapejar, apostar o males companyies
+pupils daring+14 approval+14 selfcontrol-8
+plots vaper cigarette match_bets older_friends gang
+strain tired
+en Tiredness
+es Cansancio
+ca Cansament
+staff stress+16 workload+14 energy-12
+plots burnout voice
+strain temper
+en Losing patience with the pupils
+es Perder la paciencia con el alumnado
+ca Perdre la paciència amb l'alumnat
+staff patience-20 temper+18 warmth-14 listening-14
+strain order
+en Trouble keeping order in class
+es Dificultades para mantener el orden en clase
+ca Dificultats per mantenir l'ordre a classe
+staff presence-22 strictness-16 confidence-10
+plots first_year_teacher
+strain colleagues
+en Trouble with colleagues
+es Roces con los compañeros
+ca Frecs amb els companys
+staff teamwork-16 forgiveness-14 temper+6
+tension 30
+strain keen
+en Being tired of the job
+es Desgana en el trabajo
+ca Desgana a la feina
+staff motivation-24 humour-6 mood-6
+plots came_back
+strain own_home
+en Trouble at home
+es Problemas en casa
+ca Problemes a casa
+staff stress+10 mood-8 sleep-10
+plots separation mother_ill

@@ -348,6 +348,7 @@ en {me} and {you} look for some sun against the wall across the street, and talk
 es {me} y {you} buscan el sol en la pared de enfrente y hablan con los ojos cerrados.
 ca {me} i {you} busquen el sol a la paret del davant i parlen amb els ulls tancats.
 act hd_smokes_out
+matter drugs
 tags trouble
 in break
 at street

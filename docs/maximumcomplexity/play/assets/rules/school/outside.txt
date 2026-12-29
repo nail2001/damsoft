@@ -510,6 +510,7 @@ en {me} has a baby sister since last night, and hasn't slept.
 es {me} tiene una hermana desde anoche, y no ha dormido.
 ca {me} té una germana des d'ahir a la nit, i no ha dormit.
 act w_loss
+matter deaths
 tags outside home_trouble
 w 4
 in world

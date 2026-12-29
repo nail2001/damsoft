@@ -60,6 +60,7 @@ en {me} insults {you} in front of everyone, and the yard goes quiet.
 es {me} insulta a {you} delante de todos, y se hace el silencio.
 ca {me} insulta {you} davant de tothom, i es fa el silenci.
 way
+words discrimination
 en {me} calls {you} something that {me:he|she} has only heard at home.
 es {me} le llama a {you} algo que solo ha oído en casa.
 ca {me} diu a {you} una cosa que només ha sentit a casa.

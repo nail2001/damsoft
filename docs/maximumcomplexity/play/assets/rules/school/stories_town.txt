@@ -337,6 +337,7 @@ en On rainy days {me} no longer goes. Nor on those after a rainy day. {you} leav
 es Los días de lluvia {me} ya no va. Los de después, tampoco. {you} sale a trabajar a las cinco, y se entera por una carta.
 ca Els dies de pluja {me} ja no hi va. Els de després, tampoc. {you} surt a treballar a les cinc, i se n'assabenta per una carta.
 plot film_crew
+matter drugs discrimination
 en They are filming here
 es Aquí se rueda
 ca Aquí es roda
@@ -776,6 +777,7 @@ en {x} mixes the two teams at half-time. {me} passes to {you} without thinking, 
 es En el descanso, {x} mezcla los dos equipos. {me} se la pasa a {you} sin pensar, y es canasta. Ya no se sabe quién ha ganado, y lo discuten toda la semana.
 ca A la mitja part, {x} barreja els dos equips. {me} la passa a {you} sense pensar, i és cistella. Ja no se sap qui ha guanyat, i ho discuteixen tota la setmana.
 plot little_one
+matter bullying
 weight 1.1
 when me.year>2 & day.week<26
 en The first-year at the door

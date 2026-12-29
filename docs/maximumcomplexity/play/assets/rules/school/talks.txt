@@ -39,6 +39,7 @@ en The questions go into a box, without a name. {me} recognises the handwriting 
 es Las preguntas van a una caja, sin nombre. {me} reconoce la letra de casi todas, y se calla.
 ca Les preguntes van a una capsa, sense nom. {me} reconeix la lletra de gairebé totes, i calla.
 way
+words drugs deaths
 en {me} says that at home everybody smokes and nobody has died. Then {me:he|she} remembers {me:his|her} grandfather.
 es {me} dice que en su casa fuman todos y no se ha muerto nadie. Luego se acuerda de su abuelo.
 ca {me} diu que a casa seva fuma tothom i no s'ha mort ningú. Després es recorda del seu avi.
@@ -185,9 +186,14 @@ apart 20d
 if sit.talk&sit.books
 want 16+0.2*(me.words-45) : curious
 do me.k_spanish+0.5 me.k_catalan+0.5 me.mood+4
+words deaths
 en {me} asks why the brother had to die. The author takes a while to answer: he really had a brother.
 es {me} pregunta por qué tenía que morir el hermano. La respuesta tarda: hubo un hermano de verdad.
 ca {me} pregunta per què s'havia de morir el germà. La resposta triga: hi va haver un germà de debò.
+way instead
+en {me} asks whether the brother is based on somebody. The author takes a while to answer: he really has a brother.
+es {me} pregunta si el hermano está sacado de alguien. La respuesta tarda: hay un hermano de verdad.
+ca {me} pregunta si el germà està tret d'algú. La resposta triga: hi ha un germà de debò.
 way
 en {me} asks for the book to be signed. It is from the library, so {me:he|she} asks for a paper to be signed too.
 es {me} pide que le firmen el libro. Es de la biblioteca, así que pide también una firma en un papel.
