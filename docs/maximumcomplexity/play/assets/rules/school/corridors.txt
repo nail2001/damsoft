@@ -218,6 +218,7 @@ en {me} finds {you} by the taps and stays there, saying nothing, until {you} was
 es {me} encuentra a {you} junto a los grifos y se queda, sin decir nada, hasta que {you} se lava la cara.
 ca {me} troba {you} al costat de les aixetes i es queda, sense dir res, fins que {you} es renta la cara.
 act out_vapes
+matter drugs
 tags trouble vaped
 w 2.5
 in out break
@@ -231,6 +232,7 @@ en There is a sweet smell in the toilets, and {me} waves a hand to make it go aw
 es En los lavabos huele a dulce, y {me} mueve la mano para que se vaya.
 ca Als lavabos fa olor de dolç, i {me} mou la mà perquè se'n vagi.
 act vape_found
+matter drugs
 tags caught
 w 4
 seeing actor vaped

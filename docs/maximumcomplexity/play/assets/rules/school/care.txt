@@ -1,8 +1,8 @@
 
 
 plot under_sleeves
+matter selfharm
 weight 0.3
-hard
 en Long sleeves
 es Manga larga
 ca Màniga llarga
@@ -112,8 +112,8 @@ en It has happened again. This time it is {me} who comes, the same morning. {you
 es Ha vuelto a pasar. Esta vez es {me} quien viene, la misma mañana. {you} le dice que no es volver a empezar: la otra vez tardó meses en decirlo.
 ca Ha tornat a passar. Aquesta vegada és {me} qui ve, el mateix matí. {you} li diu que no és tornar a començar: l'altra vegada va trigar mesos a dir-ho.
 plot not_be_here
+matter selfharm
 weight 0.25
-hard
 en The back page
 es La última página
 ca L'última pàgina

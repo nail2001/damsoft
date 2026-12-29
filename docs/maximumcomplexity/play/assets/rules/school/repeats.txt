@@ -60,6 +60,7 @@ en had too much to see to at home in the afternoons, and too little time to stud
 es tenía demasiadas cosas de las que ocuparse en casa por las tardes y muy poco tiempo para estudiar
 ca tenia massa coses de què ocupar-se a casa a les tardes i molt poc temps per estudiar
 reason bullied
+matter bullying
 base 0.4
 only eso
 when hurt+0.12 courage-0.02

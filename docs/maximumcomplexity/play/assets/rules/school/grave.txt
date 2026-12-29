@@ -2,6 +2,7 @@
 
 
 plot vanished
+matter deaths
 rare 0.45
 en The empty desk
 es El pupitre vacío
@@ -108,6 +109,7 @@ en The police don't close the case, but nobody works on it every day any more. N
 es La policía no cierra el caso, pero ya nadie trabaja en él cada día. No se ha sabido nada de {me}. {you} sigue escribiendo a un número que no contesta.
 ca La policia no tanca el cas, però ja ningú no hi treballa cada dia. No s'ha sabut res de {me}. {you} continua escrivint a un número que no contesta.
 plot the_road
+matter deaths
 rare 0.6
 en The road back
 es La carretera de vuelta
@@ -194,6 +196,7 @@ en Some mornings {me} doesn't get up, and {me:his|her} grandparents don't know h
 es Hay mañanas en que {me} no se levanta, y sus abuelos no saben cómo hacerlo. {x} ha pedido más horas para {me}. No hay hasta septiembre.
 ca Hi ha matins que {me} no es lleva, i els avis no saben com fer-s'ho. {x} ha demanat més hores per a {me}. No n'hi ha fins al setembre.
 plot the_river
+matter deaths
 rare 0.45
 when day.three_days>0&day.number>15
 en Nobody counted
@@ -314,6 +317,7 @@ en {me} comes back in a wheelchair, and nobody knows for how long. The ramp was 
 es {me} vuelve en silla de ruedas, y nadie sabe por cuánto tiempo. La rampa la pusieron la semana pasada. {you} ya ha medido por qué puertas cabe.
 ca {me} torna en cadira de rodes, i ningú no sap per quant de temps. La rampa la van posar la setmana passada. {you} ja ha mesurat per quines portes passa.
 plot long_illness
+matter deaths
 rare 0.5
 en The bed by the window
 es La cama de la ventana
@@ -398,6 +402,7 @@ en They don't want speeches. They play the list of songs that {me} had made in h
 es No quieren discursos. Ponen la lista de canciones que {me} había hecho en el hospital, entera, y nadie se va antes del final.
 ca No volen discursos. Posen la llista de cançons que {me} havia fet a l'hospital, tota sencera, i ningú no se'n va abans del final.
 plot second_hour
+matter deaths
 rare 0.5
 en The second hour
 es La segunda hora
@@ -450,6 +455,7 @@ en They give back the last exams that {me} had marked. On {you}'s there is a not
 es Devuelven los últimos exámenes que {me} había corregido. En el de {you} hay una nota al margen: «Sabía que podías». {you} lo dobla y no le enseña la nota a nadie.
 ca Tornen els últims exàmens que {me} havia corregit. Al de {you} hi ha una nota al marge: «Sabia que podies». {you} el plega i no ensenya la nota a ningú.
 plot crossing
+matter deaths
 rare 0.5
 en The crossing
 es El paso de peatones
@@ -503,6 +509,7 @@ es {me} vuelve con muletas. Ahora hay un semáforo. {me} deja pasar tres verdes 
 ca {me} torna amb crosses. Ara hi ha un semàfor. {me} deixa passar tres verds abans de travessar.
 
 plot the_fire
+matter deaths
 rare 0.5
 en What was in the flat
 es Lo que había en el piso
@@ -575,6 +582,7 @@ en They have been given a flat, two bus lines away. {me} shows {you} the keys, a
 es Les han dado un piso, a dos autobuses de aquí. {me} le enseña a {you} las llaves, y la única foto que tenía en el móvil, impresa en papel.
 ca Els han donat un pis, a dos autobusos d'aquí. {me} ensenya a {you} les claus, i l'única foto que tenia al mòbil, impresa en paper.
 plot the_door
+matter home
 rare 0.6
 en Two bags
 es Dos bolsas
@@ -788,6 +796,7 @@ en The other country's court says that {me} stays until there is a trial, and th
 es El juzgado del otro país dice que {me} se queda hasta que haya juicio, y el juicio no tiene fecha. Su madre pide las libretas. Quiere leer su letra.
 ca El jutjat de l'altre país diu que {me} s'hi queda fins que hi hagi judici, i el judici no té data. La seva mare demana les llibretes. Vol llegir-ne la lletra.
 plot the_sea
+matter deaths
 rare 0.4
 when area.coast & (day.number>135|day.number<20)
 en The green flag
@@ -841,6 +850,7 @@ en A letter from the group to the town hall: half of them can't swim. They ask f
 es Una carta del grupo al ayuntamiento: la mitad no sabe nadar. Piden diez clases en la piscina municipal. Abajo, entre las firmas, alguien ha puesto también el nombre de {me}.
 ca Una carta del grup a l'ajuntament: la meitat no sap nedar. Demanen deu classes a la piscina municipal. A baix, entre les signatures, algú hi ha posat també el nom de {me}.
 plot the_party
+matter drugs deaths
 rare 0.55
 en Forty minutes
 es Cuarenta minutos
@@ -903,6 +913,7 @@ en {x} comes to the class to explain how to lay somebody on their side and why o
 es {x} viene a clase a explicar cómo se pone a alguien de lado y por qué se llama siempre. {me} levanta la mano: «Podéis probar conmigo». Practican con {me:él|ella}.
 ca {x} ve a classe a explicar com es posa algú de costat i per què sempre es truca. {me} aixeca la mà: «Podeu provar amb mi». Practiquen amb {me:ell|ella}.
 plot the_storm
+matter deaths
 rare 0.45
 when day.number<60|day.number>100
 en The mark on the wall
@@ -967,6 +978,7 @@ en {x} doesn't paint over the line that the water left on the wall. {x:He|She} w
 es {x} no pinta encima de la línea que dejó el agua en la pared. Escribe al lado la fecha. {me} se mide con ella: le llega a la barbilla.
 ca {x} no pinta damunt de la línia que va deixar l'aigua a la paret. Hi escriu la data al costat. {me} s'hi mesura: li arriba a la barbeta.
 plot the_attack
+matter gangs deaths
 rare 0.5
 en The short way home
 es El camino corto
@@ -1039,6 +1051,7 @@ en {me} says that {me:he|she} isn't sure any more, and signs that {me:he|she} is
 es {me} dice que ya no tiene la certeza, y firma que no la tiene. Ha dejado de entrenar. A las cuatro de la tarde ya está en casa.
 ca {me} diu que ja no en té la certesa, i signa que no la té. Ha deixat d'entrenar. A les quatre de la tarda ja és a casa.
 plot the_knife
+matter gangs
 rare 0.45
 en Just in case
 es Por si acaso
@@ -1111,6 +1124,7 @@ en The families have asked for it in writing, and {me} is sent to another school
 es Las familias lo han pedido por escrito, y a {me} le asignan otro instituto, por su seguridad y la de todos. Es la segunda parada de la misma línea. {x} pregunta en voz alta si alguien ha pensado en quién sube en la primera.
 ca Les famílies ho han demanat per escrit, i a {me} li assignen un altre institut, per la seva seguretat i la de tothom. És la segona parada de la mateixa línia. {x} pregunta en veu alta si algú ha pensat en qui puja a la primera.
 plot the_ceiling
+matter deaths
 rare 0.35
 en Ten to eight
 es Las ocho menos diez
@@ -1173,6 +1187,7 @@ en The medical board decides that {me} can't go back to teaching. {me:He|She} co
 es El tribunal médico decide que {me} no puede volver a dar clase. Una tarde viene a buscar los libros. {you} {me:lo|la} ayuda con las cajas, y son muchas.
 ca El tribunal mèdic decideix que {me} no pot tornar a fer classe. Una tarda ve a buscar els llibres. {you} l'ajuda amb les capses, i n'hi ha moltes.
 plot the_fever
+matter deaths
 rare 0.45
 en Monday, a headache
 es El lunes, dolor de cabeza
@@ -1248,6 +1263,7 @@ en {you} still has the bottle. {x} tells {you:him|her}, with the leaflet in fron
 es {you} aún guarda la botella. {x} le explica, con el folleto delante, que pudo ser de cualquier sitio. {you} le pide que se lo diga otra vez.
 ca {you} encara guarda l'ampolla. {x} li explica, amb el fullet al davant, que va poder ser de qualsevol lloc. {you} li demana que l'hi digui un altre cop.
 plot the_scaffold
+matter deaths
 rare 0.5
 en His boots
 es Sus botas
@@ -1320,6 +1336,7 @@ en {me} is going to live with an uncle who has work for {me:him|her} "in the aft
 es {me} se va a vivir con un tío que tiene trabajo para {me:él|ella} «por las tardes». {x} escribe el mismo día a los servicios sociales del otro pueblo. {me} le devuelve a {you} los apuntes, sin una arruga.
 ca {me} se'n va a viure amb un oncle que té feina per a {me:ell|ella} «a les tardes». {x} escriu el mateix dia als serveis socials de l'altre poble. {me} torna a {you} els apunts, sense una arruga.
 plot the_whistle
+matter deaths
 rare 0.45
 en The green box in the gym
 es La caja verde del gimnasio
@@ -1388,8 +1405,8 @@ ca {you} demana el curs que ensenya a fer servir la capsa verda. Al darrere s'hi
 
 
 plot the_attempt
+matter selfharm
 rare 0.5
-hard
 en What was said and what wasn't
 es Lo que se dijo y lo que no
 ca El que es va dir i el que no
@@ -1460,8 +1477,8 @@ en There are still bad days. Today was one, and {me} knocked on {x}'s door befor
 es Aún hay días malos. Hoy ha sido uno, y {me} ha llamado a la puerta de {x} antes de que fuera a peor. Lo apuntan como lo que es: la mejor noticia del mes.
 ca Encara hi ha dies dolents. Avui n'ha estat un, i {me} ha trucat a la porta de {x} abans que anés a pitjor. Ho apunten com el que és: la millor notícia del mes.
 plot the_absence
+matter deaths selfharm
 rare 0.25
-hard
 en Those who are left
 es Quienes se quedan
 ca Els qui es queden

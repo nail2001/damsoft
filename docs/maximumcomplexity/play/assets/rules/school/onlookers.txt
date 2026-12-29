@@ -1,6 +1,7 @@
 
 
 act again_name
+matter bullying
 tags mock repeated
 w 2.5
 in break change street
@@ -17,6 +18,7 @@ en {me} doesn't say anything to {you}. {me:He|She} only holds {me:his|her} nose 
 es {me} no le dice nada a {you}. Solo se tapa la nariz cuando pasa.
 ca {me} no diu res a {you}. Només es tapa el nas quan passa.
 act again_things
+matter bullying
 tags humiliation repeated trouble
 w 3
 in break change
@@ -33,6 +35,7 @@ en {you}'s jacket has turned up in the bin. {me} asks aloud whose it is.
 es La chaqueta de {you} ha aparecido en la papelera. {me} pregunta en voz alta de quién es.
 ca La jaqueta de {you} ha aparegut a la paperera. {me} pregunta en veu alta de qui és.
 act again_room
+matter bullying
 tags left_out repeated
 w 2.5
 in break lunch change
@@ -45,6 +48,7 @@ en Wherever {you} sits down, {me} gets up, and waits for the rest to get up too.
 es Donde se sienta {you}, {me} se levanta, y espera a que se levanten los demás.
 ca On seu {you}, {me} s'aixeca, i espera que s'aixequin els altres.
 act again_night
+matter bullying
 tags online repeated
 w 3
 in home
@@ -169,6 +173,7 @@ en {me} tells {you} what is being done to a classmate, and asks {you:him|her} no
 es {me} le cuenta a {you} lo que le están haciendo a alguien de la clase, y le pide que no diga quién se lo ha dicho.
 ca {me} explica a {you} el que estan fent a algú de la classe, i li demana que no digui qui l'hi ha dit.
 act by_beside
+matter bullying
 tags kindness invited
 w 3
 in break change
@@ -181,6 +186,7 @@ en {me} sits down next to {you} as if {me:he|she} always sat there.
 es {me} se sienta al lado de {you} como si se sentara ahí siempre.
 ca {me} seu al costat de {you} com si hi segués sempre.
 act by_hides
+matter bullying
 tags distress
 w 3
 in break
@@ -192,6 +198,7 @@ en {me} spends the break near the door of the staff room. It is the only place w
 es {me} pasa el recreo cerca de la puerta de la sala de profesores. Es el único sitio donde no pasa nada.
 ca {me} passa l'esbarjo a prop de la porta de la sala de professors. És l'únic lloc on no passa res.
 act by_stomach
+matter bullying
 tags distress
 w 3
 in home

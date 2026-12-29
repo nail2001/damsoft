@@ -1071,6 +1071,7 @@ en On Fridays, now, the whole school puts {me} and {you}'s programme on.
 es Los viernes, ahora, todo el instituto pone el programa de {me} y {you}.
 ca Els divendres, ara, tot l'institut posa el programa de {me} i {you}.
 plot wrong_number
+matter bullying
 weight 1
 en The messages
 es Los mensajes
@@ -2249,6 +2250,7 @@ en There is another signature on the wall that {me} and {you} painted together. 
 es Hay otra firma en la pared que {me} y {you} pintaron a medias. No es suya. {you} no le pregunta nada, y eso es lo que le duele.
 ca Hi ha una altra signatura a la paret que {me} i {you} van pintar a mitges. No és seva. {you} no li pregunta res, i això és el que li fa mal.
 plot grandfather
+matter deaths
 weight 1.1
 en Room 214
 es Habitación 214

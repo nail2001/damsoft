@@ -1000,6 +1000,7 @@ en Nobody ever says anything. {x} now writes four different exams each time, and
 es Nadie dice nunca nada. {x} prepara ahora cuatro exámenes distintos cada vez, y {me} estudia sin compañía.
 ca Ningú no diu mai res. {x} prepara ara quatre exàmens diferents cada vegada, i {me} estudia sense companyia.
 plot account
+matter bullying
 weight 1.1
 en The account
 es La cuenta
@@ -1099,6 +1100,7 @@ en {x} has found out who it was. {you} thinks that {me} gave the name, and nothi
 es {x} ha averiguado quién era. {you} cree que {me} dio el nombre, y nada de lo que diga {me} lo cambiará.
 ca {x} ha descobert qui era. {you} es pensa que {me} va dir el nom, i res del que digui {me} no ho canviarà.
 plot shaker
+matter drugs
 weight 1
 en The shaker
 es El batido

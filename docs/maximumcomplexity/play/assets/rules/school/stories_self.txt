@@ -247,9 +247,14 @@ w 2.5
 in milestone
 at classroom
 do me.stress+10 me.mood-6
+words discrimination
 en Someone uses "that word" as an insult, for a bad pass. It isn't aimed at {me}. {x} says "what did you say?" before {me} has raised {me:his|her} eyes.
 es Alguien usa «esa palabra» como insulto, por un pase mal dado. No va por {me}. {x} dice «¿qué has dicho?» antes de que {me} levante la vista.
 ca Algú fa servir «aquella paraula» com a insult, per una passada mal feta. No va per {me}. {x} diu «què has dit?» abans que {me} aixequi els ulls.
+way instead
+en Somebody asks {me}, out loud and in the middle of everybody, who it is that {me:he|she} likes. {x} asks for help with an exercise before {me} has raised {me:his|her} eyes.
+es Alguien le pregunta a {me}, en voz alta y delante de todo el mundo, quién le gusta. {x} pide ayuda con un ejercicio antes de que {me} levante la vista.
+ca Algú pregunta a {me}, en veu alta i davant de tothom, qui li agrada. {x} demana ajuda amb un exercici abans que {me} aixequi els ulls.
 act s_like_that_home_word
 tags plot good_end
 w 3
@@ -639,9 +644,14 @@ w 3
 in milestone
 at home
 do me.mood-12
+words deaths
 en The call today wasn't on a Sunday. {me} has learnt eleven sentences and now says them to {you}, one after another, so that somebody hears them.
 es La llamada de hoy no era la del domingo: la abuela ha muerto. {me} se había aprendido once frases, y se las dice a {you}, una detrás de otra, para que alguien las oiga.
 ca La trucada d'avui no era la del diumenge: l'àvia ha mort. {me} s'havia après onze frases, i les diu a {you}, l'una darrere l'altra, perquè algú les senti.
+way instead
+en {me} had learnt eleven sentences, but {me:his|her} grandmother can no longer hear anything on the phone. {me:He|She} says them to {you}, one after another, so that somebody hears them.
+es {me} se había aprendido once frases, pero la abuela ya no oye nada por teléfono. Se las dice a {you}, una detrás de otra, para que alguien las oiga.
+ca {me} s'havia après onze frases, però l'àvia ja no sent res per telèfon. Les diu a {you}, l'una darrere l'altra, perquè algú les senti.
 plot bedbugs
 en What nobody says at the door
 es Lo que no se cuenta en la puerta
@@ -700,6 +710,7 @@ en They have thrown away the mattresses, and the four of them sleep on the kitch
 es Han tirado los colchones, y duermen en el suelo de la cocina hasta que cobren. {x} ha conseguido dos; faltan dos. {me} dice que es como ir de acampada, para que lo oigan los pequeños.
 ca Han llençat els matalassos, i dormen a terra a la cuina fins que cobrin. {x} n'ha aconseguit dos; en falten dos. {me} diu que és com anar d'acampada, perquè ho sentin els petits.
 plot bottle
+matter drugs home
 en Behind the bleach
 es Detrás de la lejía
 ca Darrere el lleixiu

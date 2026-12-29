@@ -1220,6 +1220,7 @@ es Entre exámenes e impresos, la lista se queda en la segunda. {x} la guarda en
 ca Entre exàmens i impresos, la llista es queda en la segona. {x} la guarda al mòbil: «Per quan vinguem de visita».
 
 plot h_group_chat
+matter bullying
 weight 4
 en What is said in the group
 es Lo que se dice en el grupo

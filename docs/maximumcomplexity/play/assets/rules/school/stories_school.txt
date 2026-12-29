@@ -228,6 +228,7 @@ en It is {me}'s last day. {me:He|She} thanks everyone, one by one, even those wh
 es Es el último día de {me}. Da las gracias a todo el mundo, uno por uno, también a quien no firmó. {you} no le suelta la mochila.
 ca És l'últim dia de {me}. Dona les gràcies a tothom, d'un en un, també a qui no va signar. {you} no li deixa anar la motxilla.
 plot mass_grave
+matter deaths
 weight 0.9
 en The name on the list
 es El nombre de la lista
@@ -508,9 +509,14 @@ w 3.5
 in milestone
 at school
 do me.mood-18 me.empathy+4 rel.closeness+8
+words deaths
 en The armchair is empty. A nurse gives {me} the pack of cards: there are five aces in it.
 es La butaca está vacía. Una enfermera le da a {me} la baraja: tiene cinco ases.
 ca La butaca és buida. Una infermera dona a {me} la baralla: té cinc asos.
+way instead
+en Carme has gone to live with her daughter, in another town. A nurse gives {me} the pack of cards she has left: there are five aces in it.
+es Carme se ha ido a vivir con su hija, a otra ciudad. Una enfermera le da a {me} la baraja que ha dejado: tiene cinco ases.
+ca La Carme se n'ha anat a viure amb la seva filla, en una altra ciutat. Una infermera dona a {me} la baralla que ha deixat: té cinc asos.
 plot understudy
 weight 1.1
 en The understudy

@@ -59,6 +59,7 @@ en {me} now has a list, a desk and a hook. In the yard, those of the other group
 es {me} ya tiene lista, mesa y percha. En el patio todavía {me:lo|la} llaman desde el otro grupo, y {x} tarda en entender por qué anda siempre entre los dos.
 ca {me} ja té llista, taula i penjador. Al pati encara {me:el|la} criden des de l'altre grup, i {x} triga a entendre per què està sempre entre tots dos.
 plot summer_changed
+matter bullying
 weight 4
 when day.week<4
 en Fourteen centimetres
@@ -295,6 +296,7 @@ en {you} looks round the class for the person who could have known that {you:he|
 es {you} busca con la mirada quién podía saber que colecciona llaveros. Pasa por {me} sin detenerse. {me} no dice nada.
 ca {you} busca amb la mirada qui podia saber que col·lecciona clauers. Passa per {me} sense aturar-se. {me} no diu res.
 plot first_christmas
+matter deaths
 weight 4
 when day.week>9 & day.week<13
 en One plate too many

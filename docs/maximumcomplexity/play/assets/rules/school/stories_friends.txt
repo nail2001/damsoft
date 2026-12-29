@@ -98,6 +98,7 @@ en {me} spends the breaks in the library. It isn't that {me:he|she} is reading a
 es {me} pasa los recreos en la biblioteca. No es que lea mucho: lleva en la misma página desde que sonó el timbre.
 ca {me} passa els patis a la biblioteca. No és que llegeixi gaire: és a la mateixa pàgina des que ha sonat el timbre.
 plot saved_seat
+matter bullying
 en This seat is taken
 es Este sitio está ocupado
 ca Aquest lloc està ocupat
@@ -329,6 +330,7 @@ en {me} is not in either of them. {me:He|She} finds out about exams a day late a
 es {me} no está en ninguno de los dos. De los exámenes se entera con un día de retraso, y del resto, nunca. Dice que duerme mejor.
 ca {me} no és a cap dels dos. Dels exàmens se n'assabenta amb un dia de retard, i de la resta, mai. Diu que dorm millor.
 plot picked_last
+matter bullying
 en The last one against the wall
 es Quien queda en la pared
 ca Qui queda a la paret
@@ -396,6 +398,7 @@ en {me} still runs badly, and still doesn't like it. But nobody stands against t
 es {me} sigue corriendo mal, y sigue sin gustarle. Pero en esa pared ya no se queda nadie, y a {you} le pesan los años que ha tardado.
 ca {me} continua corrent malament, i continua sense agradar-li. Però en aquella paret ja no s'hi queda ningú, i a {you} li pesen els anys que ha trigat.
 plot bad_friend
+matter bullying
 weight 1.1
 en Better than nobody
 es Mejor que nadie
@@ -1038,9 +1041,14 @@ w 3
 in milestone
 at home
 do me.mood-12 you.mood-12 me.empathy+4
+words drugs
 en {you} was found at two in the morning on a bench, very drunk and with no phone. {you:He|She} is all right. {me} counts the three hours {me:he|she} could have saved them.
 es A {you} {you:lo|la} encontraron de madrugada en un banco, con una borrachera enorme y sin móvil. Está bien. {me} cuenta las tres horas que les podría haber ahorrado.
 ca A {you} {you:l'han trobat|l'han trobada} de matinada en un banc, amb una borratxera enorme i sense mòbil. Està bé. {me} compta les tres hores que els hauria pogut estalviar.
+way instead
+en {you} was found at two in the morning on a bench, frozen stiff and with no phone. {you:He|She} is all right. {me} counts the three hours {me:he|she} could have saved them.
+es A {you} {you:lo|la} encontraron de madrugada en un banco, con un frío enorme y sin móvil. Está bien. {me} cuenta las tres horas que les podría haber ahorrado.
+ca A {you} {you:l'han trobat|l'han trobada} de matinada en un banc, amb un fred enorme i sense mòbil. Està bé. {me} compta les tres hores que els hauria pogut estalviar.
 act s_cover_story_home
 tags plot good_end relieved
 w 3
