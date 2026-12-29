@@ -1,0 +1,314 @@
+
+
+
+
+
+
+decision seats
+on group
+by tutor
+work 3
+again 21
+tires 1
+will -3
+en A new seating plan
+es Cambiar los sitios
+ca Canviar els llocs
+price = The tutor's time. Those who don't get on are put apart, and some who are friends too. | Tiempo de tutoría. Se separa a quienes no se llevan bien, y también a algunas amistades. | Temps de tutoria. Se separa els qui no s'avenen, i també algunes amistats.
+decision support
+on group
+work 0
+again 5
+tires 1.5
+en One more hour of support in a small group
+es Una hora más de refuerzo en grupo pequeño
+ca Una hora més de reforç en grup petit
+price = Another group loses it. | La pierde otro grupo. | La perd un altre grup.
+decision pairs
+on group
+by educator integration tutor
+work 3
+lasts 60
+again 60
+tires 0.7
+will 0
+en Pairs of pupils who help each other
+es Parejas de alumnos que se ayudan
+ca Parelles d'alumnes que s'ajuden
+price = Somebody has to follow them every week, for two months. Not every pair works. | Alguien tiene que seguirlas cada semana, durante dos meses. No todas las parejas funcionan. | Algú les ha de seguir cada setmana, durant dos mesos. No totes les parelles funcionen.
+decision meets
+on group
+work 0
+again 21
+tires 1
+en A meeting of all its teachers about the group
+es Reunir a todos sus docentes para hablar del grupo
+ca Reunir tots els seus docents per parlar del grup
+price = An afternoon of all of them. What each one knows, all will know. | Una tarde de todos ellos. Lo que sabe cada cual lo sabrán todos. | Una tarda de tots ells. El que sap cadascú ho sabran tots.
+decision first
+on case
+work 0
+again 0
+tires 0.4
+en A kind of case goes first
+es Un tipo de caso va primero
+ca Un tipus de cas va primer
+price = The others wait. | Los demás esperan. | Els altres esperen.
+decision propose
+on norm
+work 0
+again 0
+tires 1
+en Propose a rule
+es Proponer una norma
+ca Proposar una norma
+price = The staff vote on it in about a week, and may say no. Somebody will have to see that it is kept. | El claustro la vota en una semana más o menos, y puede decir que no. Alguien tendrá que hacerla cumplir. | El claustre la vota d'aquí a una setmana més o menys, i pot dir que no. Algú l'haurà de fer complir.
+decision drop
+on drop
+work 0
+again 0
+tires 0.7
+en Ask for a rule to be dropped
+es Pedir que se quite una norma
+ca Demanar que es tregui una norma
+price = The staff vote on it in about a week, and may want to keep it. | El claustro lo vota en una semana más o menos, y puede querer mantenerla. | El claustre ho vota d'aquí a una setmana més o menys, i pot voler mantenir-la.
+decision talk
+on talk
+work 0
+cost 150
+again 10
+tires 0.3
+en Have somebody come to give a talk or a workshop
+es Traer a alguien a dar una charla o un taller
+ca Portar algú a fer una xerrada o un taller
+price = An hour of lessons. | Una hora de clase. | Una hora de classe.
+decision outings_fund
+on school
+cost 400
+fund 400
+again 0
+en Put money aside for those who can't pay for the outings
+es Reservar dinero para quien no puede pagar las salidas
+ca Reservar diners per a qui no pot pagar les sortides
+price = It is spent as it is needed. | Se gasta según hace falta. | Es gasta a mesura que cal.
+decision breakfast
+on school
+cost 520
+lasts 90
+if me.means<30
+each mood+0.8 stress-0.7 homework+0.2 attends+0.25
+en Something to eat at the break for whoever comes without
+es Algo de comer en el recreo para quien viene sin nada
+ca Alguna cosa de menjar a l'esbarjo per a qui ve sense res
+price = For three months. Nobody has to say why they take it. | Durante tres meses. Nadie tiene que decir por qué lo coge. | Durant tres mesos. Ningú no ha de dir per què ho agafa.
+decision supplies
+on school
+cost 480
+lasts 150
+if me.means<30
+each stress-0.4 homework+0.45 belonging+0.15
+en Books, calculators and notebooks to lend
+es Libros, calculadoras y libretas para prestar
+ca Llibres, calculadores i llibretes per deixar
+price = For the rest of the year, or nearly. | Para el resto del curso, o casi. | Per a la resta del curs, o gairebé.
+decision study
+on school
+cost 950
+lasts 75
+if me.homework<45
+each homework+0.55 stress-0.3 confidence+0.15
+en Supervised study in the afternoons
+es Estudio acompañado por las tardes
+ca Estudi acompanyat a les tardes
+price = Two students of education, two afternoons a week, for two months and a half. | Dos estudiantes de educación, dos tardes por semana, durante dos meses y medio. | Dos estudiants d'educació, dues tardes per setmana, durant dos mesos i mig.
+decision materials
+on school
+cost 600
+lasts 150
+rooms 6
+staff motivation+0.06 stress-0.1
+en Materials for the workshop, the lab, art and music
+es Material para el taller, el laboratorio, plástica y música
+ca Material per al taller, el laboratori, plàstica i música
+price = It runs out before the end of the year. | Se acaba antes de final de curso. | S'acaba abans de final de curs.
+decision yard
+on school
+cost 430
+lasts 120
+bias excludes-3 invites+3 alone-5 forgets_friend-2
+en Balls, nets and board games for the break
+es Balones, redes y juegos de mesa para el recreo
+ca Pilotes, xarxes i jocs de taula per a l'esbarjo
+price = They get lost and wear out: about four months. | Se pierden y se gastan: unos cuatro meses. | Es perden i es gasten: uns quatre mesos.
+decision paint
+on school
+cost 700
+lasts 90
+each belonging+0.2 mood+0.15
+en Paint for the corridors, done by the pupils
+es Pintura para los pasillos, a manos del alumnado
+ca Pintura per als passadissos, a mans de l'alumnat
+price = Two Fridays, and somebody who comes to clean on Monday. | Dos viernes, y alguien que el lunes limpie lo demás. | Dos divendres, i algú que dilluns netegi la resta.
+decision staffroom
+on school
+cost 380
+lasts 90
+staff mood+0.7 stress-0.35 motivation+0.08
+en A new coffee machine and two armchairs for the staff room
+es Cafetera nueva y dos sillones para la sala de profesores
+ca Cafetera nova i dues butaques per a la sala de professors
+price = Some will ask why not for the pupils. | Habrá quien pregunte por qué no para el alumnado. | Hi haurà qui pregunti per què no per a l'alumnat.
+
+
+
+break heating
+where school
+cost 1900
+patch 380 25
+months 11-3
+likely 9
+pupils mood-1 stress+0.7
+staff mood-1 stress+0.7
+en the heating
+es la calefacción
+ca la calefacció
+says = The heating doesn't work, and people keep their coats on in class. | La calefacción no funciona, y en clase nadie se quita el abrigo. | La calefacció no funciona, i a classe ningú no es treu l'abric.
+break leak
+where group
+cost 1250
+patch 90 20
+months 10-5
+likely 10
+pupils mood-0.8 stress+0.6 homework-0.1
+staff stress+0.15
+en the leak in the classroom of {class}
+es la gotera del aula de {class}
+ca la gotera de l'aula de {class}
+says = Water comes through the ceiling of the classroom of {class}: there is a bucket between the desks. | Cae agua del techo del aula de {class}: hay un cubo entre las mesas. | Cau aigua del sostre de l'aula de {class}: hi ha una galleda entre les taules.
+break window
+where group
+cost 210
+patch 25 15
+months 9-6
+likely 13
+pupils mood-0.6 stress+0.4
+staff stress+0.05
+en the window in the classroom of {class}
+es la ventana del aula de {class}
+ca la finestra de l'aula de {class}
+says = A window in the classroom of {class} is broken, and the noise and the cold come in. | Hay una ventana rota en el aula de {class}, y entran el ruido y el frío. | Hi ha una finestra trencada a l'aula de {class}, i hi entren el soroll i el fred.
+break projector
+where group
+cost 460
+patch 60 25
+months 9-6
+likely 13
+pupils mood-0.2 homework-0.1
+staff stress+0.2 workload+0.1
+en the projector in the classroom of {class}
+es el proyector del aula de {class}
+ca el projector de l'aula de {class}
+says = The projector in the classroom of {class} doesn't turn on any more. | El proyector del aula de {class} ya no se enciende. | El projector de l'aula de {class} ja no s'engega.
+break blinds
+where group
+cost 340
+patch 20 20
+months 4-6
+likely 11
+pupils mood-0.6 stress+0.5
+staff stress+0.05
+en the blinds in the classroom of {class}
+es las persianas del aula de {class}
+ca les persianes de l'aula de {class}
+says = The blinds of the classroom of {class} have fallen down, and the sun is in there all morning. | Se han caído las persianas del aula de {class}, y el sol da dentro toda la mañana. | Han caigut les persianes de l'aula de {class}, i el sol hi toca tot el matí.
+break toilets
+where school
+cost 540
+patch 110 20
+months 9-6
+likely 11
+pupils mood-0.5 stress+0.6
+staff stress+0.2
+en the toilets on the ground floor
+es los lavabos de la planta baja
+ca els lavabos de la planta baixa
+says = The toilets on the ground floor are blocked and have been closed. There are queues at the others. | Los lavabos de la planta baja están atascados y se han cerrado. En los otros hay cola. | Els lavabos de la planta baixa estan embussats i s'han tancat. Als altres hi ha cua.
+break copier
+where staff
+cost 720
+patch 130 18
+months 9-6
+likely 11
+staff stress+0.6 workload+0.6
+en the photocopier
+es la fotocopiadora
+ca la fotocopiadora
+says = The photocopier chews up the paper, and there are exams to print. | La fotocopiadora se come el papel, y hay exámenes por imprimir. | La fotocopiadora es menja el paper, i hi ha exàmens per imprimir.
+break network
+where school
+cost 860
+patch 150 20
+months 9-6
+likely 10
+pupils homework-0.12 mood-0.2
+staff stress+0.6 workload+0.6
+en the computer network
+es la red informática
+ca la xarxa informàtica
+says = The network goes down several times a day: no register, no messages to families, no computers in class. | La red se cae varias veces al día: ni lista, ni mensajes a las familias, ni ordenadores en clase. | La xarxa cau diverses vegades al dia: ni llista, ni missatges a les famílies, ni ordinadors a classe.
+break lift
+where school
+needs lift
+cost 1350
+patch 260 20
+months 9-6
+likely 7
+staff stress+0.25 workload+0.2
+en the lift
+es el ascensor
+ca l'ascensor
+says = The lift has stopped. Whoever can't use the stairs has lessons on the ground floor for now. | El ascensor se ha parado. Quien no puede subir escaleras tiene clase en la planta baja, de momento. | L'ascensor s'ha aturat. Qui no pot pujar escales té classe a la planta baixa, de moment.
+break huts
+where school
+needs huts
+cost 980
+patch 140 20
+months 10-4
+likely 8
+pupils mood-0.3 stress+0.2
+staff stress+0.3
+en the floor of the huts
+es el suelo de los barracones
+ca el terra dels barracons
+says = The floor of the huts has given way in a corner: two desks can't be used. | El suelo de los barracones ha cedido en una esquina: hay dos mesas que no se pueden usar. | El terra dels barracons ha cedit en un racó: hi ha dues taules que no es poden fer servir.
+break gate
+where school
+cost 390
+patch 70 20
+months 9-6
+likely 9
+staff stress+0.35 workload+0.3
+en the lock of the gate
+es la cerradura de la verja
+ca el pany de la porta del carrer
+says = The gate doesn't lock, and somebody has to stand by it at the break. | La verja no cierra, y alguien tiene que quedarse al lado en el recreo. | La porta del carrer no tanca, i algú s'hi ha de quedar al costat a l'esbarjo.
+break workshop
+where school
+cost 640
+patch 90 20
+months 9-6
+likely 9
+pupils mood-0.15 homework-0.05
+staff stress+0.15
+en the extractor in the workshop
+es el extractor del taller
+ca l'extractor del taller
+says = The extractor in the workshop has burnt out: no sawing and no soldering until it is changed. | Se ha quemado el extractor del taller: ni serrar ni soldar hasta que se cambie. | S'ha cremat l'extractor del taller: ni serrar ni soldar fins que es canviï.
+
+
+bill energy 24 : 2 4 9 14 17 15 11 6 4 3 2 = Heating, electricity and water | Calefacción, luz y agua | Calefacció, llum i aigua
+bill contracts 15 : 1 1 1 1 1 1 1 1 1 1 1 = Contracts: boiler, lift, alarm, extinguishers | Contratos: caldera, ascensor, alarma, extintores | Contractes: caldera, ascensor, alarma, extintors
+bill copies 10 : 3 3 3 2 2 3 3 2 3 2 1 = Photocopies and paper | Fotocopias y papel | Fotocòpies i paper
+bill departments 12 : 5 4 1 1 2 2 1 1 1 0 0 = What the departments ask for | Lo que piden los departamentos | El que demanen els departaments
+bill cleaning 6 : 2 1 1 1 1 1 1 1 1 1 1 = Cleaning products and paper towels | Productos de limpieza y papel | Productes de neteja i paper
+bill office 4 : 3 1 1 1 1 1 1 1 1 1 1 = Office, telephone and insurance | Secretaría, teléfono y seguros | Secretaria, telèfon i assegurances

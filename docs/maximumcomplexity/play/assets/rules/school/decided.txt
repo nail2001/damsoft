@@ -1,0 +1,307 @@
+
+act dc_seats
+tags decided
+w 3
+in case
+at classroom
+by tutor
+do all.stress+0.5
+en {me} has moved the whole of {class} around: new places, and a plan stuck to the desk so that nobody goes back to the old ones.
+es {me} ha cambiado de sitio a todo {class}: hay un plano pegado a la mesa para que nadie vuelva al de antes.
+ca {me} ha canviat de lloc tot {class}: hi ha un plànol enganxat a la taula perquè ningú no torni al d'abans.
+act dc_seats_forced
+tags decided
+w 3
+in case
+at classroom
+by tutor
+do all.stress+1 all.mood-1
+en {me} reads out the new places of {class} in one go, without saying what they are for. Ten minutes are lost in protests.
+es {me} lee de corrido los sitios nuevos de {class}, sin decir para qué son. Se van diez minutos en protestas.
+ca {me} llegeix d'una tirada els llocs nous de {class}, sense dir per a què són. Se'n van deu minuts en protestes.
+act dc_support
+tags decided
+w 3
+in case
+at office
+by head
+en {me} moves an hour of support to {class}. There were none left over: it comes out of another group.
+es {me} pasa una hora de refuerzo a {class}. No sobraba ninguna: sale de otro grupo.
+ca {me} passa una hora de reforç a {class}. No en sobrava cap: surt d'un altre grup.
+act dc_support_lost
+tags decided
+w 2.5
+in case
+at staffroom
+by tutor
+do me.stress+3 me.motivation-0.6
+en {me} hears that {class} has lost an hour of support, and asks who is going to tell those five.
+es {me} se entera de que {class} ha perdido una hora de refuerzo, y pregunta quién se lo va a decir a esos cinco.
+ca {me} s'assabenta que {class} ha perdut una hora de reforç, i pregunta qui ho dirà a aquells cinc.
+act dc_pairs
+tags decided
+w 3
+in case
+at classroom
+by educator integration tutor
+en {me} puts together some pairs in {class}: one explains, the other asks, and twenty minutes a week are theirs.
+es {me} forma unas parejas en {class}: uno explica, el otro pregunta, y tienen veinte minutos a la semana para ello.
+ca {me} forma unes parelles a {class}: l'un explica, l'altre pregunta, i tenen vint minuts a la setmana per fer-ho.
+act dc_pairs_forced
+tags decided
+w 3
+in case
+at classroom
+by educator integration tutor
+en {me} pairs up {class} by the register, and hands out a sheet that explains the rest.
+es {me} empareja a {class} por orden de lista, y reparte una hoja que explica lo demás.
+ca {me} aparella {class} per ordre de llista, i reparteix un full que explica la resta.
+act dc_pair_works
+tags decided helped
+w 2.5
+in case
+at library
+by pupil
+do me.confidence+1.5 back.trust+4 rel.closeness+5
+en {me} explains the exercise to {you} with three sugar sachets. It is the third week, and {you} already asks without looking at the floor.
+es {me} le explica el ejercicio a {you} con tres sobres de azúcar. Es la tercera semana, y {you} ya pregunta sin mirar al suelo.
+ca {me} explica l'exercici a {you} amb tres sobres de sucre. És la tercera setmana, i {you} ja pregunta sense mirar a terra.
+act dc_pair_breaks
+tags decided
+w 2.5
+in case
+at library
+by pupil
+do me.mood-2 you.mood-2 rel.tension+4
+en {me} and {you} ask to stop being a pair: they spend the twenty minutes in silence.
+es {me} y {you} piden dejar de ser pareja de estudio: se pasan los veinte minutos en silencio.
+ca {me} i {you} demanen deixar de ser parella d'estudi: es passen els vint minuts en silenci.
+act dc_meets
+tags decided
+w 3
+in case
+at staffroom
+by tutor
+do me.workload+2
+en All the teachers of {class} have stayed this afternoon to talk about the group, one name after another. {me} has written down who does what.
+es Los docentes de {class} se han quedado esta tarde a hablar del grupo, un nombre tras otro. {me} ha apuntado quién hace qué.
+ca Els docents de {class} s'han quedat aquesta tarda a parlar del grup, un nom darrere l'altre. {me} ha apuntat qui fa què.
+act dc_first
+tags decided case_first
+w 2.5
+in case
+at office
+by coordinator
+en {me} puts these cases on top of the pile: {case}. The rest will have to wait.
+es {me} pone estos casos encima del montón: {case}. Los demás tendrán que esperar.
+ca {me} posa aquests casos al capdamunt de la pila: {case}. La resta s'haurà d'esperar.
+act dc_fedup
+tags decided
+w 3
+in case
+at staffroom
+by teacher tutor
+do me.stress+2 me.motivation-0.5
+en "Another change?" {me} says aloud in the staff room what several are thinking.
+es «¿Otro cambio?» {me} dice en voz alta en la sala de profesores lo que piensan varios.
+ca «Un altre canvi?» {me} diu en veu alta a la sala de professors el que pensen uns quants.
+act dc_buys
+tags decided purchase
+w 3
+in case
+at office
+by secretary
+en {me} signs the order: {thing}.
+es {me} firma el pedido: {thing}.
+ca {me} signa la comanda: {thing}.
+act dc_fund
+tags decided
+w 2.5
+in case
+at entrance
+by pupil
+do me.mood+3 me.belonging+2
+en {me} is going on the visit after all. The school has paid the part that was missing, and nobody has said so aloud.
+es Al final {me} va a la visita. El centro ha puesto lo que faltaba, y nadie lo ha dicho en voz alta.
+ca Al final {me} va a la visita. El centre ha posat el que faltava, i ningú no ho ha dit en veu alta.
+act n_drop_asked
+tags rule
+w 2.5
+in norm
+by head
+en {me} asks for something the school has been doing to be dropped: {norm}. It will be voted.
+es {me} pide que se deje algo que el centro venía haciendo: {norm}. Se votará.
+ca {me} demana que es deixi una cosa que el centre feia: {norm}. Es votarà.
+act n_drop_yes
+tags rule
+w 3
+in norm
+by director
+en The staff vote, and it is over: nobody will have to see to {norm} any more.
+es El claustro vota, y se acabó: ya nadie tendrá que encargarse de {norm}.
+ca El claustre vota, i s'ha acabat: ja ningú no s'haurà d'encarregar de {norm}.
+act n_drop_no
+tags rule
+w 3
+in norm
+by director
+en The staff vote to go on with it: {norm}. "It took us long enough to get used to it".
+es El claustro vota seguir con ello: {norm}. «Bastante nos costó acostumbrarnos».
+ca El claustre vota continuar-hi: {norm}. «Prou que ens va costar acostumar-nos-hi».
+act bk_new
+tags breakage
+w 3
+in case
+at office
+by secretary
+do me.workload+1.5 me.stress+1
+en {me} writes one more thing on the list of breakdowns: {thing}.
+es {me} apunta algo más en la lista de averías: {thing}.
+ca {me} apunta una cosa més a la llista d'avaries: {thing}.
+act bk_fixed
+tags breakage
+w 2.5
+in case
+at office
+by secretary
+do me.stress-1
+en Repaired: {thing}. {me} files the invoice.
+es Reparación hecha: {thing}. {me} archiva la factura.
+ca Reparació feta: {thing}. {me} arxiva la factura.
+act bk_patched
+tags breakage
+w 2.5
+in case
+at office
+by secretary
+en A makeshift repair: {thing}. {me} doesn't want to say how long it will hold.
+es Arreglo provisional: {thing}. {me} no quiere decir cuánto aguantará.
+ca Arranjament provisional: {thing}. {me} no vol dir quant aguantarà.
+act bk_waits
+tags breakage
+w 2.5
+in case
+at office
+by secretary
+do me.stress+1
+en Not for now: {thing}. {me} puts the estimate under the others.
+es De momento no: {thing}. {me} pone el presupuesto debajo de los demás.
+ca De moment no: {thing}. {me} posa el pressupost a sota dels altres.
+act bk_worse
+tags breakage
+w 3
+in case
+at office
+by secretary
+do me.stress+1.5
+en It has been left too long and it is worse: {thing}. The new estimate that {me} has on the table is higher.
+es Se ha dejado demasiado tiempo y está peor: {thing}. El presupuesto nuevo que tiene {me} en la mesa es más alto.
+ca S'ha deixat massa temps i està pitjor: {thing}. El pressupost nou que té {me} a la taula és més alt.
+act bg_unpaid
+tags decided money
+w 4
+in case
+at office
+by secretary
+do me.stress+7 me.workload+3
+en There isn't enough in the account for this month's bills. {me} calls the suppliers one by one to ask them to wait.
+es En la cuenta no hay bastante para los recibos de este mes. {me} llama a los proveedores, de uno en uno, para pedirles que esperen.
+ca Al compte no n'hi ha prou per als rebuts d'aquest mes. {me} truca als proveïdors, d'un en un, per demanar-los que esperin.
+act bg_money
+tags decided money
+w 3
+in case
+at office
+by secretary
+do me.stress-4 me.mood+4
+en The money from the department has come at last. {me} pays what was waiting and does the sums until the summer.
+es Por fin ha llegado el dinero del departamento. {me} paga lo que esperaba y echa cuentas hasta el verano.
+ca Per fi han arribat els diners del departament. {me} paga el que esperava i fa números fins a l'estiu.
+act we_rains_on
+tags outside
+w 2
+in case
+do all.mood-1.5 all.stress+2
+en Another day of rain, and another break indoors. Nobody knows what to do with the first years.
+es Otro día de lluvia, y otro recreo dentro. Nadie sabe ya qué hacer con los de primero.
+ca Un altre dia de pluja, i un altre esbarjo a dins. Ningú no sap ja què fer amb els de primer.
+way
+en It is still raining. The floor of the entrance is a puddle, the windows are steamed up, and tempers are short.
+es Sigue lloviendo. El suelo de la entrada es un charco, los cristales están empañados y todos saltan por nada.
+ca Continua plovent. El terra de l'entrada és un bassal, els vidres estan entelats i tothom salta per no res.
+way
+en It has rained for days: those who watch the corridors at the break have lost their voice.
+es Lleva días lloviendo: quienes vigilan los pasillos en el recreo se han quedado sin voz.
+ca Fa dies que plou: els qui vigilen els passadissos a l'esbarjo s'han quedat sense veu.
+act we_snow
+tags outside
+w 3
+in case
+do all.mood+3 all.attention-6 all.stress+1
+en It has snowed. The yard is closed because of the ice, and in every lesson they look out of the window.
+es Ha nevado. El patio está cerrado por el hielo, y en todas las clases miran por la ventana.
+ca Ha nevat. El pati és tancat pel glaç, i a totes les classes miren per la finestra.
+act we_hot
+tags outside
+w 3
+in case
+do all.energy-6 all.stress+2.5 all.attention-4
+en A heat wave begins. The classrooms are over twenty-seven degrees before the break, and there is a queue for water at the fountain.
+es Empieza una ola de calor. Las aulas pasan de los veintisiete grados antes del recreo, y en la fuente hay cola para beber.
+ca Comença una onada de calor. Les aules passen dels vint-i-set graus abans de l'esbarjo, i a la font hi ha cua per beure.
+way
+en Too hot for September or for June: the blinds are down, the windows open, and nobody can think.
+es Demasiado calor para dar clase: las persianas bajadas, las ventanas abiertas, y nadie puede pensar.
+ca Massa calor per fer classe: les persianes abaixades, les finestres obertes, i ningú no pot pensar.
+act we_hot_on
+tags outside
+w 2
+in case
+do all.energy-7 all.stress+3 all.attention-5
+en The heat goes on. {me} asks everybody to keep the pupils in the shade and to let them drink in class.
+es Sigue el calor. {me} pide a todos que tengan al alumnado a la sombra y que dejen beber en clase.
+ca La calor continua. {me} demana a tothom que tinguin l'alumnat a l'ombra i que deixin beure a classe.
+way
+en Another day of heat. Whoever has a classroom facing south has asked to change it.
+es Otro día de calor. Quienes tienen un aula orientada al sur han pedido cambiarla.
+ca Un altre dia de calor. Qui té una aula que mira a sud ha demanat canviar-la.
+act we_shut_wind
+tags outside
+w 5
+in case
+do all.stress+2 all.mood+2
+en Red alert for gales. Civil Protection suspends the lessons tomorrow in all the schools, and asks everybody to stay at home.
+es Alerta roja por viento. Protección Civil suspende mañana las clases en todos los centros, y pide que nadie salga de casa.
+ca Alerta vermella per vent. Protecció Civil suspèn demà les classes a tots els centres, i demana que ningú no surti de casa.
+act we_shut_storm
+tags outside
+w 5
+in case
+do all.stress+2 all.mood+2
+en Red alert for torrential rain. Civil Protection suspends the lessons tomorrow in all the schools of the area.
+es Alerta roja por lluvias torrenciales. Protección Civil suspende mañana las clases en todos los centros de la zona.
+ca Alerta vermella per pluges torrencials. Protecció Civil suspèn demà les classes a tots els centres de la zona.
+act we_shut_snow
+tags outside
+w 5
+in case
+do all.stress+1 all.mood+4
+en It is snowing hard, and the roads are blocked. There will be no lessons tomorrow: {me} writes to all the families.
+es Nieva con fuerza, y las carreteras están cortadas. Mañana no habrá clase: {me} escribe a todas las familias.
+ca Neva fort, i les carreteres són tallades. Demà no hi haurà classe: {me} escriu a totes les famílies.
+act we_shut_on
+tags outside
+w 4
+in case
+do all.stress+1.5
+en There won't be lessons tomorrow either: the pavements are ice and the buses aren't running.
+es Mañana tampoco habrá clase: las aceras son hielo y los autobuses no circulan.
+ca Demà tampoc no hi haurà classe: les voreres són glaç i els autobusos no circulen.
+act we_back
+tags outside
+w 3
+in case
+do all.stress+2 all.attention-3
+en Lessons again after the closure. The exams that couldn't be held have a new date, and the staff squeeze what was left undone into the days there are.
+es Vuelven las clases tras el cierre. Los exámenes que no se pudieron hacer tienen otra fecha, y el profesorado encaja lo que quedó por hacer en los días que hay.
+ca Tornen les classes després del tancament. Els exàmens que no es van poder fer tenen una altra data, i el professorat encaixa el que va quedar per fer en els dies que hi ha.

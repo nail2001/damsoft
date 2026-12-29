@@ -38,15 +38,19 @@ ca S'espatllen la llum i l'aigua calenta a mig edifici, i ningú sap per quant d
 act w_rain
 tags outside
 w 2
-in world
-tone neutral
-rest 5d
-want 16 : chance
-raise rain 9h
-do all.mood-1
+in case
+do all.mood-1 all.stress+1
 en It pours all day: nobody can go out to the yard.
 es Llueve a cántaros todo el día: no se puede salir al patio.
 ca Plou a bots i barrals tot el dia: no es pot sortir al pati.
+way
+en It rains, and it isn't going to stop: at the break everybody stays indoors, and the corridors are full.
+es Llueve, y no va a parar: en el recreo todo el mundo se queda dentro, y los pasillos están llenos.
+ca Plou, i no pararà: a l'esbarjo tothom es queda a dins, i els passadissos són plens.
+way
+en Rain since before dawn. There are wet coats on every chair, and no yard today.
+es Llueve desde antes del amanecer. Hay abrigos mojados en todas las sillas, y hoy no hay patio.
+ca Plou des d'abans de l'alba. Hi ha abrics molls a totes les cadires, i avui no hi ha pati.
 act w_teacher_away
 tags outside
 w 3

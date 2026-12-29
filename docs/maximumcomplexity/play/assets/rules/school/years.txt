@@ -133,9 +133,9 @@ tags outside breakdown
 w 3
 in world
 tone pressure
-rest 6d
-want 30 : chance
-if day.number<25|day.number>140
+rest 2d
+want 60 : chance
+if day.hot
 do all.energy-9 all.stress+4 all.attention-6
 en Thirty-four degrees in the classroom at ten in the morning.
 es Treinta y cuatro grados en el aula a las diez de la mañana.
@@ -152,7 +152,7 @@ in world
 tone pressure
 rest 40d
 want 22 : chance
-if me.pupil&(day.number<25|day.number>140)
+if me.pupil&day.hot
 pick 1
 do me.energy-25 me.stress+10 all.stress+3
 en {me} gets dizzy in class from the heat, and spends the rest of the morning lying down with {me:his|her} feet up.
@@ -166,7 +166,7 @@ in world
 tone relief
 rest 30d
 want 20 : chance
-if day.number<30|day.number>130
+if day.hot
 do all.mood+5 all.stress-4
 en Lessons move to the shade of the entrance, with the chairs carried down one by one.
 es Las clases se trasladan a la sombra de la entrada, con las sillas bajadas de una en una.
