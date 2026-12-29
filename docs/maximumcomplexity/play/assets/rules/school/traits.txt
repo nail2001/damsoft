@@ -58,9 +58,9 @@ en {me} marks the steps of a dance with two fingers on the table.
 es {me} marca los pasos de un baile con dos dedos sobre la mesa.
 ca {me} marca els passos d'un ball amb dos dits damunt la taula.
 way when break
-en {me} rehearses in the reflection of the canteen window.
-es {me} ensaya en el reflejo de la ventana del comedor.
-ca {me} assaja al reflex de la finestra del menjador.
+en {me} rehearses in the reflection of the lodge window.
+es {me} ensaya en el reflejo de la ventana de conserjería.
+ca {me} assaja al reflex de la finestra de consergeria.
 trait likes_drawing 2
 en likes drawing
 es le gusta dibujar
@@ -783,9 +783,9 @@ en {me} does the walk of somebody from the group, and even that person laughs.
 es {me} imita la manera de andar de alguien del grupo, y se ríe hasta esa persona.
 ca {me} imita la manera de caminar d'algú del grup, i en riu fins i tot aquella persona.
 way
-en {me} reads the notice about the canteen with a newsreader's voice.
-es {me} lee el aviso del comedor con voz de telediario.
-ca {me} llegeix l'avís del menjador amb veu de telenotícies.
+en {me} reads the notice about lost property with a newsreader's voice.
+es {me} lee el aviso de objetos perdidos con voz de telediario.
+ca {me} llegeix l'avís d'objectes perduts amb veu de telenotícies.
 way
 en {me} walks like the head of studies, folder and all, until somebody coughs.
 es {me} camina como en jefatura, con carpeta y todo, hasta que alguien tose.
@@ -1390,9 +1390,9 @@ en {me} finds a spelling mistake on the fire notice.
 es {me} encuentra una falta de ortografía en el cartel de incendios.
 ca {me} troba una falta d'ortografia al cartell d'incendis.
 way
-en {me} reads the canteen's list of allergens as if it were a poem.
-es {me} lee la lista de alérgenos del comedor como si fuera un poema.
-ca {me} llegeix la llista d'al·lèrgens del menjador com si fos un poema.
+en {me} reads the instructions of the fire extinguisher as if they were a poem.
+es {me} lee las instrucciones del extintor como si fueran un poema.
+ca {me} llegeix les instruccions de l'extintor com si fossin un poema.
 way
 en {me} asks why the poster for a play from 2019 is still there.
 es {me} pregunta por qué sigue ahí el cartel de una obra de 2019.
@@ -1598,9 +1598,9 @@ ca li agraden el rap i les rimes
 own break change street
 rest 75d
 do me.mood+3 me.stress-2
-en {me} makes up four lines about the canteen, and people ask for them again.
-es {me} se inventa cuatro versos sobre el comedor, y se los piden otra vez.
-ca {me} s'inventa quatre versos sobre el menjador, i els hi tornen a demanar.
+en {me} makes up four lines about the photocopier, and people ask for them again.
+es {me} se inventa cuatro versos sobre la fotocopiadora, y se los piden otra vez.
+ca {me} s'inventa quatre versos sobre la fotocopiadora, i els hi tornen a demanar.
 way
 en {me} is looking for a rhyme for "timetable". It has been two days.
 es {me} busca una rima para «recuperación». Lleva dos días.
@@ -2129,9 +2129,9 @@ en {me} knows which bus to take to anywhere, and what time the last one goes.
 es {me} sabe qué autobús va a cualquier sitio, y a qué hora sale el último.
 ca {me} sap quin autobús va a qualsevol lloc, i a quina hora surt l'últim.
 way when break
-en {me} draws an underground map of the school, with changes at the canteen.
-es {me} dibuja un plano de metro del instituto, con transbordo en el comedor.
-ca {me} dibuixa un plànol de metro de l'institut, amb transbord al menjador.
+en {me} draws an underground map of the school, with changes at the library.
+es {me} dibuja un plano de metro del instituto, con transbordo en la biblioteca.
+ca {me} dibuixa un plànol de metro de l'institut, amb transbord a la biblioteca.
 trait likes_garden 1
 en likes growing plants
 es le gusta cultivar plantas
@@ -3213,9 +3213,9 @@ ca nota les olors abans que ningú
 own change lesson
 when change
 rest 11d
-en {me} knows what there is for lunch from the other end of the corridor.
-es {me} sabe qué hay de comer desde la otra punta del pasillo.
-ca {me} sap què hi ha per dinar des de l'altra punta del passadís.
+en {me} knows from the other end of the corridor that somebody has opened an orange.
+es {me} sabe desde la otra punta del pasillo que alguien ha abierto una naranja.
+ca {me} sap des de l'altra punta del passadís que algú ha obert una taronja.
 way when change
 en {me} says "gas" in the lab. The tap was a little open.
 es {me} dice «gas» en el pasillo del laboratorio. Había una llave mal cerrada.
@@ -3240,9 +3240,9 @@ en {me} covers {me:his|her} ears when the bell goes. {me:He|She} knows the exact
 es {me} se tapa los oídos cuando suena el timbre. Sabe el segundo exacto.
 ca {me} es tapa les orelles quan sona el timbre. Sap el segon exacte.
 way
-en {me} eats lunch in ten minutes so as to leave the canteen.
-es {me} come en diez minutos para salir del comedor.
-ca {me} dina en deu minuts per sortir del menjador.
+en {me} eats in ten minutes so as to get away from the noise.
+es {me} come en diez minutos para alejarse del ruido.
+ca {me} menja en deu minuts per allunyar-se del soroll.
 way
 en {me} waits until the corridor empties, and then goes out.
 es {me} espera a que se vacíe el pasillo, y entonces sale.

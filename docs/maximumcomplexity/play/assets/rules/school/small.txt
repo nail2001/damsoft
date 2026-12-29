@@ -1,43 +1,4 @@
 
-act m_passes_4
-tags report year_end
-w 4
-in milestone
-at home
-do me.mood+22 me.stress-20 me.confidence+2
-en {me} has the diploma. {me:He|She} reads it on the phone, sends it to {me:his|her} family, and reads it again.
-es {me} tiene el título. Lo lee en el móvil, se lo manda a su familia, y lo vuelve a leer.
-ca {me} té el títol. Ho llegeix al mòbil, ho envia a la seva família, i ho torna a llegir.
-way
-en {me} finishes compulsory school. In {me:his|her} family {me:he|she} is the first to do it with a paper that says so.
-es {me} acaba la secundaria obligatoria. En su familia nadie lo había hecho antes con un papel que lo diga.
-ca {me} acaba la secundària obligatòria. A la seva família ningú no ho havia fet abans amb un paper que ho digui.
-way
-en {me} gets the diploma and asks if {me:he|she} can keep coming to the library in September.
-es A {me} le dan el título y pregunta si en septiembre podrá seguir viniendo a la biblioteca.
-ca A {me} li donen el títol i pregunta si al setembre podrà continuar venint a la biblioteca.
-act m_passes_pending_4
-tags report year_end
-w 4
-in milestone
-at home
-do me.mood+14 me.stress-12
-en With two subjects failed, but {me} gets the diploma: the teaching team has voted that {me:he|she} is ready to go on.
-es Con materias suspendidas, pero {me} tiene el título: el equipo docente ha votado que está en condiciones de seguir.
-ca Amb matèries suspeses, però {me} té el títol: l'equip docent ha votat que està en condicions de continuar.
-act m_repeats_4
-tags report year_end
-w 4
-in milestone
-at home
-do me.mood-16 me.stress+8 me.confidence-2
-en {me} finishes fourth year without the diploma. They tell {me:him|her} the three ways that are left: to repeat, a basic training course, or the exam for adults at eighteen.
-es {me} acaba cuarto sin el título. Le explican los caminos que quedan: repetir, una formación profesional básica o la prueba para adultos a los dieciocho.
-ca {me} acaba quart sense el títol. Li expliquen els camins que queden: repetir, un programa de formació o la prova per a adults als divuit.
-way
-en There is no diploma. {me} says {me:he|she} already knew, and asks if {me:he|she} may take home the plant from the windowsill.
-es No hay título. {me} dice que ya lo sabía, y pregunta si se puede llevar la planta de la ventana.
-ca No hi ha títol. {me} diu que ja ho sabia, i pregunta si es pot endur la planta de la finestra.
 act z_window
 quiet
 w 0.6

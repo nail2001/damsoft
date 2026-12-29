@@ -73,9 +73,9 @@ step c_sup_family 5d
 step c_sup_plan 8d
 step c_sup_small_group 6d
 procedure grant
-en Canteen and books grant
-es Beca de comedor y libros
-ca Beca de menjador i llibres
+en Study grant
+es Beca de estudios
+ca Beca d'estudis
 opens me.means<30&day.number>3
 urgent 8
 again 400

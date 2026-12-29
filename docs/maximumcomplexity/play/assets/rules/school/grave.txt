@@ -1322,9 +1322,9 @@ in milestone
 at classroom
 do me.mood+10 me.stress-14 me.belonging+8
 mark me perseverance+6 sensitivity+5
-en Between the pension, a grant and the canteen, the sum comes out. {me} goes back to being in class at eight. The boots stay at home, by the door.
-es Entre la pensión, una beca y el comedor, salen las cuentas. {me} vuelve a estar en clase a las ocho. Las botas se quedan en casa, junto a la puerta.
-ca Entre la pensió, una beca i el menjador, surten els comptes. {me} torna a ser a classe a les vuit. Les botes es queden a casa, al costat de la porta.
+en Between the pension, a grant and the town hall's help, the sum comes out. {me} goes back to being in class at eight. The boots stay at home, by the door.
+es Entre la pensión, una beca y la ayuda del ayuntamiento, salen las cuentas. {me} vuelve a estar en clase a las ocho. Las botas se quedan en casa, junto a la puerta.
+ca Entre la pensió, una beca i l'ajut de l'ajuntament, surten els comptes. {me} torna a ser a classe a les vuit. Les botes es queden a casa, al costat de la porta.
 act g_sc_leaves
 tags plot grave bad_end goodbye
 w 5

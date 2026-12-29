@@ -1,5 +1,6 @@
 
 plot bread
+matter lunch
 weight 1.1
 en Bread in the pockets
 es Pan en los bolsillos
@@ -216,9 +217,9 @@ w 3.5
 in milestone
 at lodge
 do me.mood+16 me.confidence+3 me.belonging+5 you.mood+8
-en The money was a mother's, for a term of canteen. She thanks {you}, thanks {me}, and pays the term that same morning.
-es El dinero era de una madre, para un trimestre de comedor. Da las gracias a {you} y a {me}, y esa misma mañana paga el trimestre.
-ca Els diners eren d'una mare, per a un trimestre de menjador. Dona les gràcies a {you} i a {me}, i aquell mateix matí paga el trimestre.
+en The money was a mother's, for the rent. She thanks {you}, thanks {me}, and pays it that same morning.
+es El dinero era de una madre, para el alquiler. Da las gracias a {you} y a {me}, y esa misma mañana lo paga.
+ca Els diners eren d'una mare, per al lloguer. Dona les gràcies a {you} i a {me}, i aquell mateix matí el paga.
 act s_envelope_reward
 tags plot mixed_end
 w 3
@@ -243,9 +244,9 @@ w 3
 in milestone
 at lodge
 do me.stress+14 me.mood-10
-en A woman is crying at the lodge: it was the canteen money. {me} walks past without turning {me:his|her} head.
-es En la conserjería llora una mujer: era el dinero del comedor. {me} pasa de largo sin girar la cabeza.
-ca A la consergeria hi plora una dona: eren els diners del menjador. {me} passa de llarg sense girar el cap.
+en A woman is crying at the lodge: it was the rent money. {me} walks past without turning {me:his|her} head.
+es En la conserjería llora una mujer: era el dinero del alquiler. {me} pasa de largo sin girar la cabeza.
+ca A la consergeria hi plora una dona: eren els diners del lloguer. {me} passa de llarg sense girar el cap.
 act s_envelope_back
 tags plot mixed_end repair_harm
 w 3.5

@@ -64,21 +64,17 @@ es {me} lee la lista del grupo nuevo, y se aprende los nombres antes que las car
 ca {me} llegeix la llista del grup nou, i s'aprèn els noms abans que les cares.
 act op_repeater
 tags year_start
-w 2.5
+w 2
 in milestone
 at staffroom
 do me.workload+4
-en In the list of {me}'s new group there is {you}, who is doing the year again. {me} asks what was tried last year, to begin with something else.
-es En la lista del grupo nuevo de {me} está {you}, que repite curso. {me} pregunta qué se intentó el año pasado, para empezar por otra cosa.
-ca A la llista del grup nou de {me} hi ha {you}, que repeteix curs. {me} pregunta què es va provar l'any passat, per començar per una altra cosa.
+en In {me}'s new group somebody is doing the year again. {me} asks what was tried last year, to begin with something else.
+es En el grupo nuevo de {me} hay quien repite curso. {me} pregunta qué se intentó el año pasado, para empezar por otra cosa.
+ca Al grup nou de {me} hi ha qui repeteix curs. {me} pregunta què es va provar l'any passat, per començar per una altra cosa.
 way
-en Last year's tutor tells {me} about {you}, who is doing the year again: not the marks, which are in the file, but what makes {you:him|her} laugh.
-es Quien llevó la tutoría el año pasado le habla a {me} de {you}, que repite curso: no de las notas, que están en el expediente, sino de lo que le hace reír.
-ca Qui va portar la tutoria l'any passat parla a {me} de {you}, que repeteix curs: no de les notes, que són a l'expedient, sinó del que {you:el|la} fa riure.
-way
-en {me} reads {you}'s personal plan, as {you:he|she} is doing the year again. It has four pages, and the second is the useful one.
-es {me} lee el plan personalizado de {you}, que repite curso. Tiene cuatro páginas, y la útil es la segunda.
-ca {me} llegeix el pla personalitzat de {you}, que repeteix curs. Té quatre pàgines, i la útil és la segona.
+en {me} reads the personal plans of the new group. Each has four pages, and the second is the useful one.
+es {me} lee los planes personalizados del grupo nuevo. Cada uno tiene cuatro páginas, y la útil es la segunda.
+ca {me} llegeix els plans personalitzats del grup nou. Cadascun té quatre pàgines, i la útil és la segona.
 act op_summer
 tags chat
 w 1.2
@@ -150,3 +146,73 @@ do me.workload+3 me.stress+2
 en Four pupils have enrolled since Monday. {me} moves names from one list to another until no group has more than it can have.
 es Desde el lunes se han matriculado cuatro más. {me} mueve nombres de una lista a otra hasta que ningún grupo pasa de lo que puede.
 ca Des de dilluns se n'han matriculat quatre més. {me} mou noms d'una llista a una altra fins que cap grup no passa del que pot.
+act op_material
+tags chat
+w 1.2
+in staff
+by teacher
+to adult
+rest 4d
+if day.before
+want 20+0.1*(me.sociability-50) : start
+do me.workload-1 rel.closeness+2 back.closeness+2
+en {me} and {you} go through the cupboard of the department. Half of it is thrown away, and a third of that comes back.
+es {me} y {you} revisan el armario del departamento. Tiran la mitad, y un tercio de esa mitad vuelve.
+ca {me} i {you} repassen l'armari del departament. En llencen la meitat, i un terç d'aquesta meitat torna.
+way
+en {me} shows {you} where everything is: the paper, the keys, and the socket that doesn't work.
+es {me} le enseña a {you} dónde está todo: el papel, las llaves y el enchufe que no funciona.
+ca {me} ensenya a {you} on és tot: el paper, les claus i l'endoll que no funciona.
+
+act bd_closed
+tags year_end
+w 2
+in milestone
+at staffroom
+do me.workload-3 me.stress-3
+en The last assessment of {group} is over. {me} reads the minutes aloud, and everybody signs.
+es Ha terminado la última evaluación de {group}. {me} lee el acta en voz alta, y se firma.
+ca S'ha acabat l'última avaluació de {group}. {me} llegeix l'acta en veu alta, i se signa.
+act bd_closed_again
+tags year_end
+w 2
+in milestone
+at staffroom
+do me.workload+2 me.stress-1
+en The last assessment of {group} is over. Somebody will do the year again, and {me} stays to write the reasons and a plan.
+es Ha terminado la última evaluación de {group}. Alguien repetirá curso, y {me} se queda a escribir los motivos y un plan.
+ca S'ha acabat l'última avaluació de {group}. Algú repetirà curs, i {me} es queda a escriure els motius i un pla.
+act cl_tidy
+tags chat
+w 1.2
+in staff
+by adult
+to adult
+rest 12d
+if day.course<1 & day.before<1
+want 20+0.1*(me.sociability-50) : ending
+do me.mood+2 you.mood+2 rel.closeness+2 back.closeness+2
+en {me} and {you} empty the shelves of the staffroom. They find a mug that nobody admits to.
+es {me} y {you} vacían las estanterías de la sala de profesores. Aparece una taza que nadie reconoce.
+ca {me} i {you} buiden les prestatgeries de la sala de professors. Hi apareix una tassa que ningú no reconeix.
+way
+en {me} asks {you} where to keep the papers of this year. {you} opens the cupboard: those of the last three are there.
+es {me} le pregunta a {you} dónde guardar los papeles de este año. {you} abre el armario: ahí están los de los tres últimos.
+ca {me} pregunta a {you} on desar els papers d'aquest any. {you} obre l'armari: hi ha els dels tres últims.
+act cl_report
+tags staff_help
+w 1.5
+in staff department
+by teacher
+to adult
+rest 10d
+if day.course<1 & day.before<1
+want 21 : ending
+do me.workload-2 rel.closeness+2 back.closeness+2
+en {me} and {you} write the report of the year together. What didn't work takes one line, and they make it two.
+es {me} y {you} escriben juntos la memoria del curso. Lo que no funcionó ocupa una línea, y la dejan en dos.
+ca {me} i {you} escriuen plegats la memòria del curs. El que no va funcionar ocupa una línia, i la deixen en dues.
+way
+en {me} leaves next year's syllabus begun, and asks {you} to read it now that there is quiet.
+es {me} deja empezada la programación del curso que viene, y le pide a {you} que la lea ahora que hay silencio.
+ca {me} deixa començada la programació del curs vinent, i demana a {you} que la llegeixi ara que hi ha silenci.

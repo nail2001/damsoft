@@ -17,6 +17,7 @@
 
 
 
+
 area old_town
 en an old town
 es un casco antiguo
@@ -101,7 +102,7 @@ heights 2-6
 floors 3 5 3 0.6 0
 near 0.66
 edge motorway 0.35
-edge fields 0.35
+edge fields 1
 has park 1.7
 has square 0.8
 has court 1
@@ -175,7 +176,6 @@ reach 190-260
 open 0.42
 ring woods 130
 edge river 0.45
-edge fields 0.35
 has park 0.25
 has square 1
 has court 0.6

@@ -131,7 +131,7 @@ in lesson
 by teacher
 apart 6d
 to pupil
-if you.mood<46&you.sociability<50
+if you.mood<46&you.sociability<50 & day.number>10
 want 7+0.15*(me.warmth-45) : worry
 do me.stress+4 rel.known+6 you.mood+3
 rest 9d

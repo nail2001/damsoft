@@ -177,7 +177,7 @@ in staff
 by teacher
 to adult
 rest 9d
-if me.experience>62&you.experience<42
+if me.experience>62&you.experience<42 & day.course>0
 want 7+0.2*(me.warmth-45)+0.1*(you.stress-40) : years_behind
 do you.stress-8 you.experience+1.5 you.motivation+0.5 back.trust+7 rel.closeness+3 back.closeness+5
 en {me} tells {you} what {me:his|her} own first year was like. {you} hadn't laughed since Monday.

@@ -1265,9 +1265,14 @@ w 3
 in milestone
 at canteen
 do me.mood+12 me.confidence+2 me.belonging+8 me.answerback-3
+words lunch
 en Today the canteen salad is from {me}'s garden, and it says so on the board.
 es Hoy la ensalada del comedor es del huerto de {me}, y lo pone en la pizarra.
 ca Avui l'amanida del menjador és de l'hort de {me}, i ho posa a la pissarra.
+way instead
+en {me} hands out the first lettuces from the garden at the gate. They are gone in five minutes.
+es {me} reparte en la puerta las primeras lechugas del huerto. En cinco minutos no queda ninguna.
+ca {me} reparteix a la porta els primers enciams de l'hort. En cinc minuts no en queda cap.
 plot first_year_teacher
 weight 1.1
 en The first year
@@ -1409,6 +1414,7 @@ en {me}'s brother rings from the university: he has failed three, and hasn't tol
 es El hermano de {me} llama desde la universidad: ha suspendido tres, y solo se lo ha contado a {me}.
 ca El germà de {me} truca des de la universitat: n'ha suspès tres, i només ho ha explicat a {me}.
 plot canteen_company
+matter lunch
 weight 0.8
 en The canteen contract
 es La contrata del comedor
