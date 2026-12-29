@@ -20,7 +20,7 @@ room lodge 3.6-4.5 front
 room office 4.6-6 admin +0.06
 room headroom 3.6-4.6 admin
 room library 7-9 public +0.3
-room canteen 6-9 food +0.7
+room canteen 6-9 food +0.7 asked 0-1 food
 room workshop 11-14 noisy +0.1
 room musicroom 7.4-9 music
 room staffroom 6-8 staff +0.2
@@ -36,7 +36,7 @@ room toilets 4-5.5 every
 
 extra heads 3.6-4.6 admin = the head of studies | jefatura de estudios | cap d'estudis
 extra kitchen 4-5.5 food = the kitchen | la cocina | la cuina
-extra department 3.5-4.2 staff each 4 asked 1-9 staff = a department | un departamento | un departament
+extra department 3.5-4.2 staff = a department | un departamento | un departament
 extra digital 2.8-3.6 staff asked 0-1 staff = the digital coordinator's room | el despacho de coordinación digital | el despatx de coordinació digital
 extra computers 7.4-8.6 science usual 0 asked 0-2 science = the computer room | el aula de informática | l'aula d'informàtica
 extra changing 5-5 gym = the changing rooms | los vestuarios | els vestidors
@@ -47,29 +47,30 @@ extra parents 3.5-5 below once asked 0-1 public = the families' association | la
 extra store 3.5-6 below = a storeroom | un almacén | un magatzem
 extra boiler 3.5-5 below once = the boiler room | la sala de calderas | la sala de calderes
 extra smallgroup 3.6-6 above asked 0-4 class = a small-group room | un aula de desdoblamiento | una aula de desdoblament
-extra seminar 3.5-4.5 above = a department | un departamento | un departament
 extra shed 3-3 yard = the garden shed | la caseta del huerto | la caseta de l'hort
 extra cupboard 3.5-4.5 above = a storeroom | un almacén | un magatzem
 
 
-field languages catalan spanish latin classics = languages | lenguas | llengües
-field foreign english french german = foreign languages | lenguas extranjeras | llengües estrangeres
-field maths maths = mathematics | matemáticas | matemàtiques
-field science biology physics scientific = science | ciencias | ciències
-field technology tech robotics digital = technology | tecnología | tecnologia
-field social social values economy enterprise religion philosophy project = social studies | ciencias sociales | ciències socials
-field arts arts music expression drama = arts and music | plástica y música | plàstica i música
-field sport sport = physical education | educación física | educació física
-field guidance paths tutoring = guidance | orientación | orientació
-share languages+foreign+maths+science+technology+social+arts+sport+guidance
-share languages+foreign+social+guidance maths+science+technology+arts+sport
-share languages+foreign maths+science+technology social+arts+sport+guidance
-share languages+foreign maths+science+technology social+guidance arts+sport
-share languages+foreign science+technology maths social+guidance arts+sport
-share languages foreign science+technology maths social+guidance arts+sport
-share languages foreign science maths technology social+guidance arts+sport
-share languages foreign science maths technology social+guidance arts sport
-share languages foreign science maths technology social arts sport guidance
+
+ambit languages = languages | lenguas | llengües
+ambit sciences = mathematics, science and technology | matemáticas, ciencias y tecnología | matemàtiques, ciències i tecnologia
+ambit society = social studies and guidance | ciencias sociales y orientación | ciències socials i orientació
+ambit body = arts, music and physical education | plástica, música y educación física | plàstica, música i educació física
+field catalan languages catalan = Catalan | catalán | català
+field spanish languages spanish literature = Spanish | castellano | castellà
+field classics languages higher+spanish latin classics greek = classics | lenguas clásicas | llengües clàssiques
+field foreign languages english french german = foreign languages | lenguas extranjeras | llengües estrangeres
+field maths sciences maths applied_maths = mathematics | matemáticas | matemàtiques
+field biology sciences biology scientific geology biomedicine sustainable = biology and geology | biología y geología | biologia i geologia
+field physics sciences physics chemistry pure_physics = physics and chemistry | física y química | física i química
+field technology sciences tech robotics digital coding = technology | tecnología | tecnologia
+field social society social values religion project past geography art_history citizenship = geography and history | geografía e historia | geografia i història
+field philosophy society higher+social philosophy psychology = philosophy | filosofía | filosofia
+field economy society higher+social economy enterprise business = economics | economía | economia
+field guidance society paths tutoring = guidance | orientación | orientació
+field arts body arts expression drawing = art | plástica | plàstica
+field music body music drama = music | música | música
+field sport body sport = physical education | educación física | educació física
 
 
 

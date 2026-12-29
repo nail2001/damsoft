@@ -43,42 +43,6 @@ way
 en {me} signs the paper to leave, and asks if {me:he|she} may say goodbye to the class. It takes longer than the paper.
 es {me} firma la baja y pregunta si puede despedirse de la clase. Eso dura más que el papel.
 ca {me} signa la baixa i pregunta si es pot acomiadar de la classe. Això dura més que el paper.
-act he_passes
-tags report year_end
-w 5
-in milestone
-at home
-do me.mood+16 me.confidence+2 me.stress-14
-en {me} passes first of batxillerat. The hardest one, everybody says, until they do the second.
-es {me} aprueba primero de bachillerato. El más difícil, dicen todos, hasta que hacen segundo.
-ca {me} aprova primer de batxillerat. El més difícil, diuen tots, fins que fan segon.
-act he_passes_pending
-tags report year_end
-w 5
-in milestone
-at home
-do me.mood+6 me.stress-5
-en {me} goes on to second of batxillerat with something left to pass: the exam to make up for it will be before Christmas.
-es {me} pasa a segundo de bachillerato con algo pendiente: la recuperación será antes de Navidad.
-ca {me} passa a segon de batxillerat amb alguna cosa pendent: la recuperació serà abans de Nadal.
-act he_chooses
-tags report year_end
-w 5
-in milestone
-at home
-do me.mood-6 me.stress+4
-en {me} has failed too much to go on to second. {me:He|She} may do all of first again, or only what is left. They give {me:him|her} until July to think about it.
-es {me} ha suspendido demasiado para pasar a segundo. Puede repetir primero entero o hacer solo lo que le queda. Le dan hasta julio para pensarlo.
-ca {me} ha suspès massa per passar a segon. Pot repetir primer sencer o fer només el que li queda. Li donen fins al juliol per pensar-s'ho.
-act he_repeats
-tags report year_end
-w 6
-in milestone
-at home
-do me.mood-14 me.confidence-3 me.stress+6
-en {me} will have to do first of batxillerat again, all of it.
-es {me} tendrá que repetir primero de bachillerato, entero.
-ca {me} haurà de repetir primer de batxillerat, sencer.
 act he_vocational
 tags report year_end leaves
 w 6
@@ -189,9 +153,9 @@ w 3
 in milestone
 at school
 do me.mood+10 me.confidence+3
-en {me} speaks for the class: thanks the cleaners first, then the canteen, and then everybody else.
-es {me} habla en nombre de la clase: da las gracias primero a quienes limpian, luego al comedor, y luego al resto.
-ca {me} parla en nom de la classe: dona les gràcies primer a qui neteja, després al menjador, i després a la resta.
+en {me} speaks for the class: thanks the cleaners first, then the lodge, and then everybody else.
+es {me} habla en nombre de la clase: da las gracias primero a quienes limpian, luego a conserjería, y luego al resto.
+ca {me} parla en nom de la classe: dona les gràcies primer a qui neteja, després a consergeria, i després a la resta.
 way
 en {me} had three pages written and says only one: "This is what we would have liked to be told on the first day".
 es {me} llevaba tres hojas y solo lee una: «Esto es lo que nos habría gustado que nos dijeran el primer día».
@@ -292,58 +256,6 @@ do me.mood-18 me.stress+6 me.confidence-4
 en {me} doesn't pass the entrance exams. The tutor rings before {me:he|she} has told anybody: the diploma is {me:his|hers}, and there are other doors.
 es {me} no aprueba la selectividad. Le llaman desde tutoría antes de que se lo haya contado a nadie: el título ya es suyo, y hay otras puertas.
 ca {me} no aprova la selectivitat. Li truquen des de tutoria abans que ho hagi dit a ningú: el títol ja és seu, i hi ha altres portes.
-act pa_place
-tags studies later pride
-w 6
-in milestone
-at home
-do me.mood+20 me.confidence+3
-en {me} gets a place in what {me:he|she} wanted: {studies}.
-es {me} consigue plaza en lo que quería: {studies}.
-ca {me} aconsegueix plaça en el que volia: {studies}.
-way me.why_first
-en {studies}, first choice. {me} explains at home what a campus is, and they all want to go and see it on Sunday.
-es {studies}, primera opción. {me} explica en casa qué es un campus, y el domingo quieren ir todos a verlo.
-ca {studies}, primera opció. {me} explica a casa què és un campus, i diumenge tots el volen anar a veure.
-way me.means<34
-en {me} has a place: {studies}. That same afternoon {me:he|she} fills in the form for the grant, that asks for eleven papers.
-es {me} tiene plaza: {studies}. Esa misma tarde rellena la solicitud de la beca, que pide once papeles.
-ca {me} té plaça: {studies}. Aquella mateixa tarda omple la sol·licitud de la beca, que demana onze papers.
-act pa_second
-tags studies later
-w 5
-in milestone
-at home
-do me.mood+6
-en The first choice of {me} is out of reach by a few tenths. {me:He|She} has a place in another one: {studies}.
-es A {me} la primera opción se le escapa por unas décimas. Tiene plaza en otra: {studies}.
-ca A {me} la primera opció se li escapa per unes dècimes. Té plaça en una altra: {studies}.
-way
-en {studies}. It was fourth on {me}'s list. {me:He|She} spends the afternoon reading what subjects it has, and it doesn't look bad.
-es {studies}. Era la cuarta de la lista de {me}. Se pasa la tarde leyendo qué asignaturas tiene, y no pinta mal.
-ca {studies}. Era la quarta de la llista de {me}. Es passa la tarda llegint quines assignatures té, i no fa mala pinta.
-act pa_waits
-tags studies later
-w 5
-in milestone
-at home
-do me.mood-8 me.stress+6
-en {me} wanted {studies} and the mark isn't enough. {me:He|She} stays on the waiting list, with a job for the summer.
-es {me} quería {studies} y la nota no llega. Se queda en lista de espera, con un trabajo para el verano.
-ca {me} volia {studies} i la nota no hi arriba. Es queda en llista d'espera, amb una feina per a l'estiu.
-act pa_cycle
-tags studies later
-w 5
-in milestone
-at home
-do me.mood+12 me.confidence+2
-en {me} has a place in an advanced vocational course: {studies}.
-es {me} tiene plaza en un ciclo de grado superior: {studies}.
-ca {me} té plaça en un cicle de grau superior: {studies}.
-way
-en {studies}, two years, with work placements. {me} asks whether they are paid, and it is the first question that {me:he|she} is glad to ask.
-es {studies}, dos años, con prácticas en empresa. {me} pregunta si se cobran, y sonríe al preguntarlo.
-ca {studies}, dos anys, amb pràctiques en empresa. {me} pregunta si es cobren, i somriu en preguntar-ho.
 act se_trip
 tags outside
 w 3

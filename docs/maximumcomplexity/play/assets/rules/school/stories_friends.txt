@@ -98,7 +98,7 @@ en {me} spends the breaks in the library. It isn't that {me:he|she} is reading a
 es {me} pasa los recreos en la biblioteca. No es que lea mucho: lleva en la misma página desde que sonó el timbre.
 ca {me} passa els patis a la biblioteca. No és que llegeixi gaire: és a la mateixa pàgina des que ha sonat el timbre.
 plot saved_seat
-matter bullying
+matter bullying lunch
 en This seat is taken
 es Este sitio está ocupado
 ca Aquest lloc està ocupat

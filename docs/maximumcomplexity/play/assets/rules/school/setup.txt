@@ -31,11 +31,6 @@ en How steady and rested the staff are
 es Lo estable y descansado que está el equipo
 ca Com és d'estable i descansat l'equip
 staff stress-7 workload-9 warmth+3
-dial hands
-en How many staff there are besides the teachers
-es Cuánto personal hay además del profesorado
-ca Quant personal hi ha a més del professorat
-hands 1
 dial arrivals
 en How many arrive with the year begun
 es Cuántos llegan con el curso empezado

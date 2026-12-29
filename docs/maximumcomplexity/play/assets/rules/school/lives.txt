@@ -578,7 +578,7 @@ en {me} no longer comes in at the gate: {me:he|she} waits on the wall, with them
 es {me} ya no entra por la puerta: espera en el muro, con ellos. {x} sale a saludar{me:lo|la} cada día.
 ca {me} ja no entra per la porta: s'espera al mur, amb ells. {x} surt a saludar-{me:lo|la} cada dia.
 plot not_eating
-matter selfharm
+matter selfharm lunch
 weight 0.9
 en The canteen tray
 es La bandeja

@@ -2538,6 +2538,7 @@ pose lie
 says rests on the sofa | descansa en el sofá | descansa al sofà
 doing summer_pool
 in dayoff
+by adult
 if day.course<1 & day.rain<1 & day.hour>11 & day.hour<20
 want 17+0.1*(me.sociability-50)
 lasts 80-170
@@ -2546,25 +2547,16 @@ pose stand
 says is at the swimming pool | está en la piscina | és a la piscina
 doing summer_street
 in evening
-by pupil adult family
+by adult
 if day.course<1 & day.rain<1 & day.hour<23
 want 13+0.1*(me.sociability-50)
 lasts 30-80
 rest 900
 pose stand
 says is out in the street, now that it is cooler | está en la calle, ahora que refresca | és al carrer, ara que refresca
-doing summer_last
-in dayoff
-by pupil family
-if day.before
-want 12
-lasts 15-40
-rest 2000
-pose sit
-says gets the things for school ready | prepara las cosas del instituto | prepara les coses de l'institut
 doing summer_plans
 in dayoff
-by pupil adult family
+by adult
 if day.course<1 & day.before<1
 want 12
 lasts 15-40

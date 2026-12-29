@@ -368,7 +368,7 @@ in staff
 by adult
 to adult
 rest 1d
-if day.before<1
+if day.course>0
 want 12+0.15*me.workload : overload
 do me.stress-7 rel.closeness+2 back.closeness+2
 hook shares

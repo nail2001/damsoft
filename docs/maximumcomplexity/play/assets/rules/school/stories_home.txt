@@ -1100,7 +1100,7 @@ en {x} has found out who it was. {you} thinks that {me} gave the name, and nothi
 es {x} ha averiguado quién era. {you} cree que {me} dio el nombre, y nada de lo que diga {me} lo cambiará.
 ca {x} ha descobert qui era. {you} es pensa que {me} va dir el nom, i res del que digui {me} no ho canviarà.
 plot shaker
-matter drugs
+matter drugs lunch
 weight 1
 en The shaker
 es El batido

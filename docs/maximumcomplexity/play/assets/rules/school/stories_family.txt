@@ -852,6 +852,7 @@ en {x} finds the brother a place in after-school care, with the fee paid. On the
 es {x} le consigue al hermano una plaza en la acogida de tarde, con la cuota pagada. La primera tarde libre {me} no sabe qué hacer, y va a buscarlo igualmente.
 ca {x} aconsegueix al germà una plaça a l'acollida de tarda, amb la quota pagada. La primera tarda lliure {me} no sap què fer, i el va a buscar igualment.
 plot mother_works_here
+matter lunch
 en A new face in the canteen
 es Una cara conocida en el comedor
 ca Una cara coneguda al menjador
@@ -929,6 +930,7 @@ en {me} said nothing in the canteen, and {you} noticed. At night {me} says it at
 es En el comedor {me} no dijo nada, y {you} lo notó. Por la noche lo suelta por fin: «Tendría que haber ido». «Habrá más días», contesta {you}.
 ca Al menjador {me} no va dir res, i {you} ho va notar. A la nit ho deixa anar per fi: «Hi hauria d'haver anat». «Hi haurà més dies», respon {you}.
 plot retainer
+matter lunch
 en What was in the napkin
 es Lo que había en la servilleta
 ca El que hi havia al tovalló

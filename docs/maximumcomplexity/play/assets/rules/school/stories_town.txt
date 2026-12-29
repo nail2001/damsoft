@@ -433,9 +433,9 @@ w 2.5
 in milestone
 at corner
 do me.mood+6 rel.trust+8 back.trust+8
-en {me} brings the leftovers from the canteen, {you} brings the sack. They agree on the turns with chalk marks on the wall.
-es {me} trae las sobras del comedor, y {you}, el saco de pienso. Se ponen de acuerdo con marcas de tiza en la pared.
-ca {me} porta les sobres del menjador, i {you}, el sac de pinso. Es posen d'acord amb marques de guix a la paret.
+en {me} brings the leftovers from dinner, {you} brings the sack. They agree on the turns with chalk marks on the wall.
+es {me} trae las sobras de la cena, y {you}, el saco de pienso. Se ponen de acuerdo con marcas de tiza en la pared.
+ca {me} porta les sobres del sopar, i {you}, el sac de pinso. Es posen d'acord amb marques de guix a la paret.
 act s_cat_yard_seen
 tags plot rule
 w 2.5

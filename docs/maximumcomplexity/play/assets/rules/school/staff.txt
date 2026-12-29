@@ -284,6 +284,7 @@ en "At my last school we finished at half past two", says {me}. {you} has heard 
 es «En mi último instituto acabábamos a las dos y media», dice {me}. {you} lo oye cada septiembre.
 ca «Al meu últim institut acabàvem a dos quarts de tres», diu {me}. {you} ho sent cada setembre.
 way day.split>0
+words lunch
 en {me} would sign tomorrow for free afternoons. {you} asks who would give lunch to those who only have it here.
 es {me} firmaría mañana mismo por tener las tardes libres. {you} pregunta quién daría de comer a los que solo comen aquí.
 ca {me} signaria demà mateix per tenir les tardes lliures. {you} pregunta qui donaria dinar als que només dinen aquí.
@@ -302,7 +303,7 @@ in staff department
 by adult
 to adult
 rest 18d
-if me.strictness>you.warmth+4
+if me.strictness>you.warmth+4 & day.course>0
 want 0.3*(me.strictness-you.warmth) : strict
 want 0.2*(me.stress-40) : overload
 do rel.tension+12 back.tension+12 me.stress+5 you.stress+5

@@ -434,6 +434,7 @@ by teacher
 to adult
 rest 40d
 seldom 45d
+if day.course>0
 want 0.12*me.warmth+1 : warm
 do rel.closeness+4 back.closeness+4 me.stress-3 you.stress-3
 en {me} asks {you} how {you:he|she} manages that hour with the group. {you} doesn't: {you:he|she} just hides it better.

@@ -46,9 +46,9 @@ w 2.5
 in milestone
 at corridor
 do me.mood+12
-en In somebody's round handwriting, under the forty-four, there are now four more: cleaning, reception, canteen and caretaking. With hearts on the i's.
-es Con letra redonda, debajo de los cuarenta y cuatro, alguien ha añadido a quienes limpian, a quien abre la puerta y a la gente del comedor. Con corazones en las íes.
-ca Amb lletra rodona, sota dels quaranta-quatre, algú hi ha afegit els qui netegen, qui obre la porta i la gent del menjador. Amb cors damunt de les is.
+en In somebody's round handwriting, under the forty-four, there are now four more: cleaning, reception, the office and caretaking. With hearts on the i's.
+es Con letra redonda, debajo de los cuarenta y cuatro, alguien ha añadido a quienes limpian, a quien abre la puerta y a la gente de secretaría. Con corazones en las íes.
+ca Amb lletra rodona, sota dels quaranta-quatre, algú hi ha afegit els qui netegen, qui obre la porta i la gent de secretaria. Amb cors damunt de les is.
 act s_not_on_list_adds
 tags plot good_end
 w 3

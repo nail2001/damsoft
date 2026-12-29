@@ -71,7 +71,7 @@ w 2.5
 in home
 to old
 rest 200d
-if me.repeater & day.before
+if me.repeater & day.number<21
 want 16+0.08*rel.closeness : repeats
 do me.mood-5 me.loneliness+5 rel.closeness+3 back.closeness+3
 en {me} asks {you} which group {you:he|she} has got. Then {me:he|she} says {me:his|hers}, which isn't of the same year.
@@ -86,7 +86,7 @@ tags school_talk
 w 1.5
 in home
 rest 200d
-if me.repeater & day.before
+if me.repeater & day.number<21
 want 17 : repeats
 do me.stress+3
 en {me} opens last year's folder to see what can be used again. The first pages are full, and the last ones are blank.
@@ -278,21 +278,3 @@ way
 en {me} and {you} still greet each other, but each has another year, other exams and other people.
 es {me} y {you} se siguen saludando, pero cada cual tiene otro curso, otros exámenes y otra gente.
 ca {me} i {you} encara se saluden, però cadascú té un altre curs, uns altres exàmens i una altra gent.
-act m_passes_by_law
-tags report year_end
-w 5
-in milestone
-at home
-do me.mood+2 me.confidence-2 me.stress+3
-en {me} goes on to the next year with most subjects failed: {me:he|she} has already repeated as much as the law allows. The team writes a support plan that will go with {me:him|her}.
-es {me} pasa de curso con la mayoría de las materias suspendidas: ya ha repetido lo que permite la ley. El equipo escribe un plan de apoyo que le acompañará.
-ca {me} passa de curs amb la majoria de les matèries suspeses: ja ha repetit el que permet la llei. L'equip escriu un pla de suport que l'acompanyarà.
-act m_leaves_4
-tags report year_end
-w 5
-in milestone
-at home
-do me.mood-12 me.stress+6 me.confidence-2
-en {me} leaves without the diploma, and can't do the year again. They look with {me:him|her} for a place in a basic training course, and give {me:him|her} the date of the exam for adults.
-es {me} se va sin el título, y no puede repetir más. Le buscan plaza en una formación profesional básica y le dan la fecha de la prueba para adultos.
-ca {me} se'n va sense el títol, i no pot repetir més. Li busquen plaça en un programa de formació i li donen la data de la prova per a adults.

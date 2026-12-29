@@ -203,18 +203,6 @@ way
 en At {me}'s home they already ask about {you} by name.
 es En casa de {me} ya preguntan por {you} por su nombre.
 ca A casa de {me} ja pregunten per {you} pel seu nom.
-act m_apart_summer
-tags apart
-w 5
-in milestone
-do me.belonging-5 you.belonging-5 me.mood-5 you.mood-5
-en The summer goes by, and neither {me} nor {you} has written to the other.
-es Ha ido pasando el verano, y ni {me} ni {you} se han escrito.
-ca Ha anat passant l'estiu, i ni {me} ni {you} s'han escrit.
-way
-en {me} sees a photograph of {you} at the beach with other people, and doesn't put a heart on it.
-es {me} ve una foto de {you} en la playa con otra gente, y no le pone ningún corazón.
-ca {me} veu una foto de {you} a la platja amb altra gent, i no hi posa cap cor.
 act m_apart
 tags apart
 w 5
@@ -601,33 +589,6 @@ do me.mood-9 me.confidence-1.5 me.stress+9
 en {me}'s report comes with {n} subjects not passed.
 es El boletín de {me} viene con {n} materias sin aprobar.
 ca L'informe de {me} arriba amb {n} matèries sense aprovar.
-act m_passes
-tags report year_end
-w 5
-in milestone
-at home
-do me.mood+14 me.confidence+2 me.stress-12
-en {me} goes on to the next year.
-es {me} pasa de curso.
-ca {me} passa de curs.
-act m_passes_pending
-tags report year_end
-w 5
-in milestone
-at home
-do me.mood+4 me.stress-3
-en The team discusses it for a long time: {me} goes on to the next year, with subjects to make up.
-es El equipo lo discute mucho rato: {me} pasa de curso, con materias pendientes.
-ca L'equip ho discuteix molta estona: {me} passa de curs, amb matèries pendents.
-act m_repeats
-tags report year_end
-w 6
-in milestone
-at home
-do me.mood-14 me.confidence-3 me.stress+8
-en The team decides that {me} will repeat the year. {me:His|Her} family is heard first.
-es El equipo decide que {me} repita curso. Antes escuchan a la familia.
-ca L'equip decideix que {me} repeteixi curs. Abans escolten la família.
 act cl_empty
 tags year_end
 w 2

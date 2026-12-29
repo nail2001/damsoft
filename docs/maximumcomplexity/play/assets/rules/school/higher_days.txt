@@ -692,7 +692,7 @@ act hd_staff_marks
 by teacher
 in staff
 rest 12d
-if sit.year>4
+if sit.year>4 & day.course>0
 want 7+0.1*(me.workload-45) : tired
 do me.workload+1 me.stress+1
 en {me} has thirty exams of four pages to mark and the board is on Wednesday.
