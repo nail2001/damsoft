@@ -1,0 +1,235 @@
+
+
+
+
+errand talk
+of pupil
+by tutor teacher integration educator guidance psychologist coordinator head director
+there
+will 0.15*(back.trust-45)
+suits story 9 alone 7 distress 6 bullying 5 homework 4 absence 5 marks 9 clothes 9 eating 8 weight 6 mood 9 protection 7
+en Talk calmly with {you}
+es Hablar con calma con {you}
+ca Parlar amb calma amb {you}
+errand praise
+of pupil
+by tutor teacher integration educator head director
+there
+will 6
+suits homework 5 conduct 3 mood 5
+en Tell {you} what is going well
+es Decirle a {you} lo que va bien
+ca Dir a {you} què va bé
+errand call
+of pupil
+by tutor integration educator guidance head coordinator
+x family
+will 0.1*(x.faith-50)
+suits absence 6 homework 7 story 5 conduct 5 support 4 clothes 4 eating 6 mood 6
+en Call {x}
+es Llamar a {x}
+ca Trucar a {x}
+errand meets
+of pupil
+by tutor integration educator guidance coordinator head director
+x family
+will -5
+suits absence 7 conduct 6 distress 4 support 5 story 4 clothes 6 eating 5 weight 9 protection 6
+en Sit down with {x} to talk about {you}
+es Reunirse con {x} para hablar de {you}
+ca Reunir-se amb {x} per parlar de {you}
+errand watch
+of pupil
+by integration educator guidance tutor teacher head coordinator
+if you.protected<1
+will 2
+suits bullying 9 alone 6 story 4 arrival 4 marks 8 eating 7 weight 5 mood 3 protection 6
+en Keep an eye on {you} at the breaks
+es Estar pendiente de {you} en los recreos
+ca Estar pendent de {you} als esbarjos
+errand seat
+of pupil
+by tutor
+there
+will 8
+suits conduct 5 homework 5 alone 4
+en Change where {you} sits
+es Cambiar de sitio a {you}
+ca Canviar de lloc {you}
+errand mediates
+of pupil
+by integration educator guidance tutor head coordinator
+x rival
+there
+if yx.tension>28&yx.bullies<1&rel.bullies<1
+will -4
+suits conduct 7 story 5
+en Mediate between {you} and {x}
+es Mediar entre {you} y {x}
+ca Mitjançar entre {you} i {x}
+errand adapts
+of pupil
+by guidance tutor teacher coordinator
+if you.fails>1|you.homework<40
+will -3
+suits support 9 homework 8
+en Go over what is being asked of {you} in class
+es Revisar lo que se le pide a {you} en clase
+ca Revisar què se li demana a {you} a classe
+errand joins
+of pupil
+by pupil
+there
+if rel.known>5
+will 0.25*(me.empathy-45)+0.3*rel.closeness-0.4*rel.tension-0.1*(me.shyness-50)
+suits alone 9 arrival 7 bullying 3 mood 4 eating 4
+en Ask {you} to join in at the break
+es Decirle a {you} que se venga en el recreo
+ca Dir a {you} que s'hi afegeixi a l'esbarjo
+errand helps
+of pupil
+by pupil
+there
+if rel.known>5&me.fails<3
+will 0.25*(me.helps-40)+0.3*rel.closeness-0.4*rel.tension
+suits homework 7 support 6
+en Help {you} with the schoolwork
+es Ayudar a {you} con los deberes
+ca Ajudar {you} amb els deures
+errand turns
+of adult
+by pupil
+there
+will 0.3*(me.openness-50)+0.25*(rel.trust-45)
+en Go and talk with {you}
+es Ir a hablar con {you}
+ca Anar a parlar amb {you}
+errand sorry
+of rival
+by pupil
+there
+if rel.tension>18|back.tension>18
+will 0.25*(me.empathy-50)-0.2*rel.tension
+en Say sorry to {you}
+es Pedirle perdón a {you}
+ca Demanar perdó a {you}
+errand relieves
+of staff
+by teacher tutor head coordinator secretary director guidance integration educator
+there
+if me.workload<62
+will 0.3*rel.closeness-0.4*rel.tension-3
+suits staff 8 story 3
+en Take on part of {you}'s work
+es Quedarse con parte del trabajo de {you}
+ca Quedar-se part de la feina de {you}
+errand cheers
+of staff
+by director head coordinator secretary guidance psychologist
+there
+will 6
+suits staff 6 story 9
+en Ask {you} how {you:he|she} is, and listen
+es Preguntarle a {you} cómo está, y escuchar
+ca Preguntar a {you} com està, i escoltar
+errand rests
+of me
+by teacher tutor head coordinator secretary director guidance integration educator welcome office concierge monitor nurse
+if me.stress>45
+will 0.4*(me.stress-55)
+suits staff 7
+en Take the next working day off
+es Tomarse libre el próximo día de trabajo
+ca Prendre's lliure el proper dia de feina
+
+
+step c_abs_talk = Ask {you} what makes it hard to come | Preguntarle a {you} qué le cuesta de venir | Preguntar a {you} què li costa de venir
+step c_abs_call = Call {x} about the days missed | Llamar a {x} por las faltas | Trucar a {x} per les faltes
+step c_abs_meeting = Meet {x} and agree on a plan | Reunirse con {x} y acordar un plan | Reunir-se amb {x} i acordar un pla
+step c_abs_commission = Take it to the social commission | Llevarlo a la comisión social | Portar-ho a la comissió social
+step c_abs_services = Tell social services | Informar a servicios sociales | Informar els serveis socials
+step c_abs_return = Get everything ready for {you} to come back | Preparar la vuelta de {you} | Preparar la tornada de {you}
+step c_hurt_listens = Listen to {you}, behind a closed door | Escuchar a {you}, a puerta cerrada | Escoltar {you}, a porta tancada
+step c_hurt_watch = Open the protocol to protect {you} | Abrir el protocolo para proteger a {you} | Obrir el protocol per protegir {you}
+step c_hurt_other = Speak with {x} about what has been going on | Hablar con {x} de lo que ha estado pasando | Parlar amb {x} del que ha estat passant
+step c_hurt_families = Call both families | Llamar a las dos familias | Trucar a les dues famílies
+step c_hurt_review = Ask {you} how things are now | Preguntarle a {you} cómo está ahora | Preguntar a {you} com està ara
+step c_cond_agree = Agree with {you} and {x} on how to put it right | Acordar con {you} y {x} cómo repararlo | Acordar amb {you} i {x} com reparar-ho
+step c_cond_opens = Open a disciplinary file on {you} | Abrir un expediente a {you} | Obrir un expedient a {you}
+step c_cond_hears = Hear {you}'s side | Escuchar la versión de {you} | Escoltar la versió de {you}
+step c_cond_suspends = Send {you} home for three days | Expulsar tres días a {you} | Expulsar tres dies {you}
+step c_cond_task = Find {you} something useful to do for the school | Buscarle a {you} una tarea útil para el centro | Buscar a {you} una feina útil per al centre
+step c_cond_back = Welcome {you} back at the door | Recibir a {you} en la puerta cuando vuelva | Rebre {you} a la porta quan torni
+step c_new_family = Show the school to {x} and {you} | Enseñar el centro a {x} y a {you} | Ensenyar el centre a {x} i a {you}
+step c_new_level = Find out what {you} already knows | Averiguar qué sabe ya {you} | Esbrinar què sap ja {you}
+step c_new_guide = Find {you} a companion in the group | Buscarle a {you} compañía en el grupo | Buscar a {you} companyia al grup
+step c_new_plan = Write {you}'s own plan | Escribir el plan individual de {you} | Escriure el pla individual de {you}
+step c_new_review = Look back with {you} on the first weeks | Repasar con {you} las primeras semanas | Repassar amb {you} les primeres setmanes
+step c_sup_team = Put {you} on the team's list | Poner a {you} en la lista del equipo | Posar {you} a la llista de l'equip
+step c_sup_family = Explain the report to {x} | Explicarle el informe a {x} | Explicar l'informe a {x}
+step c_sup_plan = Agree on a plan for {you} with the teachers | Acordar un plan para {you} con el profesorado | Acordar un pla per a {you} amb el professorat
+step c_sup_small_group = Find {you} a place in the small group | Buscarle a {you} sitio en el grupo pequeño | Buscar a {you} lloc al grup petit
+step c_grant_notices = Look into whether {you} needs a grant | Mirar si a {you} le hace falta una beca | Mirar si a {you} li cal una beca
+step c_grant_form = Fill in the grant form with {x} | Rellenar la solicitud de beca con {x} | Omplir la sol·licitud de beca amb {x}
+step c_grant_missing = Get the paper that the grant lacks | Conseguir el papel que le falta a la beca | Aconseguir el paper que falta a la beca
+step c_pr_writes = Write down what has been seen in {you} | Escribir lo que se ha visto en {you} | Escriure el que s'ha vist en {you}
+step c_pr_family = Ask {x} how they are managing at home | Preguntar a {x} cómo se apañan en casa | Preguntar a {x} com se'n surten a casa
+step c_pr_helps = Arrange meals and clothes for {you}, without fuss | Buscarle a {you} comida y ropa, con discreción | Buscar a {you} menjar i roba, amb discreció
+step c_pr_services = Tell social services about {you} | Informar a servicios sociales sobre {you} | Informar els serveis socials sobre {you}
+step c_pr_visit = Find out what social services have done | Averiguar qué han hecho servicios sociales | Esbrinar què han fet els serveis socials
+step c_pr_other = Find out what social services have seen | Averiguar qué han visto servicios sociales | Esbrinar què han vist els serveis socials
+step c_pr_follow = Ask {you} how things are now | Preguntarle a {you} cómo va todo ahora | Preguntar a {you} com va tot ara
+step c_dis_listens = Be with {you}, without asking for explanations | Estar con {you}, sin pedir explicaciones | Estar amb {you}, sense demanar explicacions
+step c_dis_family = Talk with {x} about how {you} is | Hablar con {x} de cómo está {you} | Parlar amb {x} de com està {you}
+step c_dis_referral = Ask for an appointment at the mental health centre | Pedir hora en el centro de salud mental | Demanar hora al centre de salut mental
+step c_dis_visit = Ask {you} how the visits are going | Preguntarle a {you} cómo van las visitas | Preguntar a {you} com van les visites
+step c_att_warns = Show {you} the absences added up | Enseñarle a {you} la suma de faltas | Ensenyar a {you} la suma de faltes
+step c_att_family = Call {x} about the absences | Llamar a {x} por las faltas | Trucar a {x} per les faltes
+step c_att_alone = Settle the absences with {you}, who is of age | Arreglar las faltas con {you}, que es mayor de edad | Arreglar les faltes amb {you}, que és major d'edat
+step c_att_loses = Take away {you}'s continuous assessment | Quitarle a {you} la evaluación continua | Treure a {you} l'avaluació contínua
+step c_att_letter = Send the registered letter | Enviar la carta certificada | Enviar la carta certificada
+step c_att_returns = Gather what {you} has missed | Reunir lo que {you} se ha perdido | Aplegar el que {you} s'ha perdut
+
+
+no work = I have more on my table than I can do. If I do this, something else won't get done. | Tengo más sobre la mesa de lo que puedo hacer. Si hago esto, otra cosa se queda sin hacer. | Tinc més damunt la taula del que puc fer. Si faig això, una altra cosa es queda sense fer.
+no work = When? Tell me at what time, because I can't find any. | ¿Cuándo? Dime a qué hora, porque yo no la encuentro. | Quan? Digues-me a quina hora, perquè jo no la trobo.
+no stress = Not now. I'm holding on by a thread. | Ahora no. Aguanto por un hilo. | Ara no. M'aguanto per un fil.
+no stress = I haven't slept properly for days. Ask somebody who can do it well. | Llevo días durmiendo mal. Pídeselo a alguien que pueda hacerlo bien. | Fa dies que dormo malament. Demana-ho a algú que ho pugui fer bé.
+no faith = And when I asked for something, who helped me? | Y cuando pedí algo yo, ¿quién me ayudó? | I quan vaig demanar alguna cosa jo, qui em va ajudar?
+no faith = It's easy to decide from the office. | Desde el despacho es fácil decidir. | Des del despatx és fàcil decidir.
+no often = Me again? There are more people in this school. | ¿Yo otra vez? En este centro hay más gente. | Jo una altra vegada? En aquest centre hi ha més gent.
+no often = That's the third thing this week. | Ya van demasiadas cosas esta semana. | Ja són massa coses aquesta setmana.
+no wants = I don't think that I'm the right person for this. | No creo que yo sea la persona adecuada para esto. | No crec que jo sigui la persona adequada per a això.
+no wants = That isn't what is needed, and I'd rather say so. | No es eso lo que hace falta, y prefiero decirlo. | No és això el que cal, i m'estimo més dir-ho.
+no own_faith = Why me? You only talk to me when you want something. | ¿Por qué yo? Solo me habláis cuando queréis algo. | Per què jo? Només em parleu quan voleu alguna cosa.
+no own_faith = I'm all right, thanks. | Estoy bien, gracias. | Estic bé, gràcies.
+no own_stress = Not today, please. | Hoy no, por favor. | Avui no, si us plau.
+no own_stress = I can't. I just can't. | No puedo. De verdad que no puedo. | No puc. De debò que no puc.
+no own_often = You're always sending me. | Siempre me mandáis a mí. | Sempre m'envieu a mi.
+no own_often = Again? | ¿Otra vez? | Una altra vegada?
+no own_wants = No way. We don't get on. | Ni hablar. No nos llevamos bien. | Ni parlar-ne. No ens portem bé.
+no own_wants = I'd be embarrassed. | Me da vergüenza. | Em fa vergonya.
+
+
+sign staff = {me} can't cope any more: it shows in the staff room and in class. | {me} ya no da más de sí: se nota en la sala de profesores y en clase. | {me} ja no pot més: es nota a la sala de professors i a classe.
+sign staff_work = {me} has work piled up for weeks, and goes on taking it home. | {me} acumula trabajo desde hace semanas, y se lo sigue llevando a casa. | {me} acumula feina des de fa setmanes, i se la continua enduent a casa.
+sign alone = Lately {me} is nearly always alone. Perhaps it's nothing. | Últimamente {me} está casi siempre a solas. Puede que no sea nada. | Últimament {me} està gairebé sempre a soles. Potser no és res.
+sign homework = {me} hardly hands anything in any more, and used to. | {me} ya casi no entrega nada, y antes sí. | {me} ja gairebé no lliura res, i abans sí.
+sign marks = There are marks on {me}, and what {me:he|she} says about them doesn't convince anybody. | {me} tiene marcas, y lo que cuenta de ellas no convence. | {me} té marques, i el que n'explica no convenç.
+sign clothes = {me} has been coming in the same dirty clothes for days. | {me} lleva días viniendo con la misma ropa sucia. | {me} fa dies que ve amb la mateixa roba bruta.
+sign eating = {me} never eats anything at the break. | {me} no come nada en los recreos. | {me} no menja res als esbarjos.
+sign weight = {me} has lost weight, and more than one teacher has noticed. | {me} ha adelgazado, y lo ha notado más de un docente. | {me} s'ha aprimat, i ho ha notat més d'un docent.
+sign mood = {me} isn't the same lately. It may be nothing. | {me} no es la misma persona últimamente. Puede que no sea nada. | {me} no és la mateixa persona últimament. Potser no és res.
+sign has_told = {me} has told {you} what is going on. | {me} le ha contado a {you} lo que pasa. | {me} ha explicat a {you} què passa.
+sign noticed_by = {you} has noticed it, and has asked. | {you} lo ha notado, y ha preguntado. | {you} ho ha notat, i ha preguntat.
+sign waits = Nobody has had time for it for {n} days. | Nadie ha tenido tiempo desde hace {n} días. | Ningú no ha tingut temps des de fa {n} dies.
+sign opened = It has just been opened. | Se acaba de abrir. | S'acaba d'obrir.
+sign turning = What comes next isn't decided yet. | Lo que venga ahora aún no está decidido. | El que vingui ara encara no està decidit.
+
+
+happens waits_silence starts_computer stuck whispers daydreams looks_window nods_off phone_under draws_margin folds_something rocks_chair hums_low
+happens checks_clock raises_hand reads_hidden writes_own gets_lost packs_up blank_page finished group_lets change_swaps change_door change_phone
+happens change_finishes change_wanders alone_break phone_break looks_ants toilet_stays copies_homework yawns_door phone_door says_goodbye out_phone out_whispers
+happens out_window out_looks lunch_queue lunch_picks argues argument_stands trip_behind trip_coach_sleeps night_talks night_games night_listens night_unpacks
+happens meeting_drifts receives_family at_meeting reads_same_page reads_window reads_yard_noise reads_whispers reads_head_down fs_waits_turn pau_away pn_whispers sleeps
+happens stays_in_bed listens takes_out

@@ -1,0 +1,368 @@
+
+
+
+act cm_talk
+tags with_pupil adult_talk support case
+w 3
+in case
+at talkroom
+by tutor teacher integration educator guidance psychologist coordinator head director
+do you.stress-6 you.mood+5 back.trust+6 you.askhelp+1.2
+flag you attended_to 16d
+en {me} has made time for {you}, and asks little and listens a lot.
+es {me} ha buscado un rato para {you}: pregunta poco y escucha mucho.
+ca {me} ha buscat una estona per a {you}: pregunta poc i escolta molt.
+way you.shyness>58
+en {me} walks around the yard with {you}, so that they needn't look at each other to talk.
+es {me} da una vuelta por el patio con {you}: así pueden hablar sin mirarse.
+ca {me} fa un tomb pel pati amb {you}: així poden parlar sense mirar-se.
+act cm_talk_forced
+tags with_pupil case
+w 2.5
+in case
+at talkroom
+by tutor teacher integration educator guidance psychologist coordinator head director
+do you.stress+2 back.trust-4
+en {me} talks with {you} standing up and looking at the clock. {you} says that everything is fine.
+es {me} habla con {you} de pie y mirando el reloj. {you} dice que todo va bien.
+ca {me} parla amb {you} {me:dret|dreta} i mirant el rellotge. {you} diu que tot va bé.
+act cm_praise
+tags with_pupil support case
+w 2.5
+in case
+at corridor
+by tutor teacher integration educator head director
+do you.mood+7 you.confidence+1.6 back.trust+4
+flag you attended_to 8d
+en {me} stops {you} in the corridor to say what {you:he|she} has done well these weeks, one thing after another.
+es {me} para a {you} en el pasillo para decirle lo que ha hecho bien estas semanas, una cosa tras otra.
+ca {me} atura {you} al passadís per dir-li què ha fet bé aquestes setmanes, una cosa darrere l'altra.
+act cm_praise_forced
+tags with_pupil case
+w 2
+in case
+at corridor
+by tutor teacher integration educator head director
+do you.mood+1
+en "Well done, keep it up", says {me} to {you} in passing. {you} doesn't know what it is about.
+es «Muy bien, sigue así», le dice {me} a {you} de paso. {you} no sabe a qué se refiere.
+ca «Molt bé, continua així», diu {me} a {you} de passada. {you} no sap a què es refereix.
+act cm_call
+tags family_call case
+w 3
+in case
+at office
+by tutor integration educator guidance head coordinator
+do x.faith+3 x.stress+2 you.attends+0.8 you.homework+0.8 me.workload+2
+flag you attended_to 12d
+en {me} calls {x} to say how {you} is doing, and begins with what is going well.
+es {me} llama a {x} para contarle cómo va {you}, y empieza por lo que va bien.
+ca {me} truca a {x} per explicar-li com va {you}, i comença pel que va bé.
+way
+en {me} and {x} talk about {you} on the phone for a good while, and agree to talk again in two weeks.
+es {me} y {x} hablan un buen rato por teléfono sobre {you}, y quedan en volver a hablar en dos semanas.
+ca {me} i {x} parlen una bona estona per telèfon sobre {you}, i queden que en tornaran a parlar d'aquí a dues setmanes.
+act cm_call_forced
+tags family_call case
+w 2.5
+in case
+at office
+by tutor integration educator guidance head coordinator
+do x.faith-4 x.stress+6 you.stress+3
+en {me} calls {x} between two lessons: what is wrong with {you}, one thing after another, in three minutes.
+es {me} llama a {x} entre dos clases: lo que va mal con {you}, una cosa tras otra, en tres minutos.
+ca {me} truca a {x} entre dues classes: el que va malament amb {you}, una cosa darrere l'altra, en tres minuts.
+act cm_meets
+tags family_in case
+w 3
+in case
+at talkroom
+by tutor integration educator guidance coordinator head director
+do x.faith+7 x.stress-4 you.attends+1.2 you.stress-2 me.workload+3
+flag you attended_to 20d
+en {me} sits down with {x} for a whole hour. They leave with two things to do at home and two at school for {you}.
+es {me} se sienta con {x} una hora entera. Salen con dos cosas que hacer en casa y dos en el centro por {you}.
+ca {me} seu amb {x} una hora sencera. En surten amb dues coses per fer a casa i dues al centre per {you}.
+act cm_meets_forced
+tags family_in case
+w 2.5
+in case
+at talkroom
+by tutor integration educator guidance coordinator head director
+do x.faith-3 x.stress+4 me.workload+3
+en {me} sees {x} because it had to be done. It is over in ten minutes, and {x} had asked for the morning off.
+es {me} recibe a {x} porque hay que hacerlo. En diez minutos han acabado, y {x} había pedido la mañana libre.
+ca {me} rep {x} perquè s'ha de fer. En deu minuts han acabat, i {x} havia demanat el matí lliure.
+act cm_watch
+tags protected case
+w 2.5
+in case
+at staffroom
+by integration educator guidance tutor teacher head coordinator
+flag you protected 12d
+do you.stress-3 me.workload+2
+en {me} keeps an eye on {you} from now on, at the breaks and in the corridors, without it being noticed.
+es {me} estará pendiente de {you} desde ahora, en los recreos y en los pasillos, sin que se note.
+ca {me} estarà pendent de {you} des d'ara, als esbarjos i als passadissos, sense que es noti.
+act cm_watch_forced
+tags protected case
+w 2
+in case
+at staffroom
+by integration educator guidance tutor teacher head coordinator
+flag you protected 3d
+do me.workload+2
+en {me} writes down that {you} has to be watched, and looks for a couple of days.
+es {me} apunta que hay que estar pendiente de {you}, y lo está un par de días.
+ca {me} apunta que cal estar pendent de {you}, i ho està un parell de dies.
+act cm_seat
+tags moved case
+w 2.5
+in case
+at classroom
+by tutor
+do you.attention+6 you.homework+0.6
+hook seat
+en {me} changes where {you} sits, after asking who {you:he|she} works well with.
+es {me} cambia de sitio a {you}, después de preguntarle con quién trabaja bien.
+ca {me} canvia de lloc {you}, després de preguntar-li amb qui treballa bé.
+act cm_seat_forced
+tags moved case
+w 2
+in case
+at classroom
+by tutor
+do you.mood-5 back.trust-3
+hook seat
+en {me} moves {you} to another seat in front of everybody, without saying why.
+es {me} cambia de sitio a {you} delante de todo el mundo, sin decir por qué.
+ca {me} canvia de lloc {you} davant de tothom, sense dir per què.
+act cm_mediates
+tags with_pupil mediation case
+w 3.5
+in case
+at talkroom
+by integration educator guidance tutor head coordinator
+do yx.tension-16 you.stress-4 x.stress-4 back.trust+3 me.workload+2
+flag you attended_to 12d
+en {me} sits {you} and {x} at the same table, and each one has to say what the other has just said before answering.
+es {me} sienta a {you} y a {x} a la misma mesa, y cada cual tiene que repetir lo que ha dicho la otra parte antes de contestar.
+ca {me} fa seure {you} i {x} a la mateixa taula, i cadascú ha de repetir el que ha dit l'altra part abans de contestar.
+act cm_mediates_forced
+tags with_pupil case
+w 3
+in case
+at talkroom
+by integration educator guidance tutor head coordinator
+do yx.tension-2 you.stress+5 x.stress+5 back.trust-3
+en {me} makes {you} and {x} shake hands. They do it without looking at each other.
+es {me} hace que {you} y {x} se den la mano. Lo hacen sin mirarse.
+ca {me} fa que {you} i {x} es donin la mà. Ho fan sense mirar-se.
+act cm_adapts
+tags support case
+w 2.5
+in case
+at staffroom
+by guidance tutor teacher coordinator
+do you.homework+1.4 you.confidence+1 you.stress-5 me.workload+3
+flag you attended_to 20d
+en {me} goes over what is being asked of {you} in each subject, and takes out what only got in the way.
+es {me} repasa lo que se le está pidiendo a {you} en cada materia, y quita lo que solo estorbaba.
+ca {me} repassa què se li demana a {you} en cada matèria, i treu el que només feia nosa.
+act cm_adapts_forced
+tags case
+w 2
+in case
+at staffroom
+by guidance tutor teacher coordinator
+do you.stress+1 me.workload+3
+en {me} fills in the sheet that says that {you} needs help. Nothing changes in class.
+es {me} rellena la hoja que dice que {you} necesita ayuda. En clase no cambia nada.
+ca {me} omple el full que diu que {you} necessita ajuda. A classe no canvia res.
+act cm_joins
+tags kindness case
+w 2.5
+in case
+at court
+by pupil
+do you.belonging+6 you.mood+4 rel.closeness+5 back.closeness+6 back.trust+4
+flag you attended_to 16d
+en At the break {me} goes up to {you}: "Are you coming with us?".
+es En el recreo {me} se acerca a {you}: «¿Te vienes?».
+ca A l'esbarjo {me} s'acosta a {you}: «Vens amb nosaltres?».
+act cm_joins_forced
+tags case
+w 2
+in case
+at court
+by pupil
+do you.belonging-2 you.mood-3 back.trust-3
+en {me} spends the break beside {you} because {me:he|she} has been told to, and {you} can tell.
+es {me} pasa el recreo al lado de {you} porque se lo han mandado, y {you} se da cuenta.
+ca {me} passa l'esbarjo al costat de {you} perquè li ho han manat, i {you} se n'adona.
+act cm_helps
+tags helped case
+w 2.5
+in case
+at library
+by pupil
+do you.homework+1.2 you.confidence+0.8 rel.closeness+3 back.closeness+4 back.trust+3 me.confidence+0.5
+flag you attended_to 14d
+en {me} explains to {you} what {you:he|she} hadn't understood, with other words than the teacher's.
+es {me} le explica a {you} lo que no había entendido, con otras palabras que las de clase.
+ca {me} explica a {you} el que no havia entès, amb unes altres paraules que les de classe.
+act cm_helps_forced
+tags case
+w 2
+in case
+at library
+by pupil
+do you.confidence-0.5 back.trust-1
+en {me} lets {you} copy the exercises, and that is the end of it.
+es {me} deja que {you} copie los ejercicios, y ya está.
+ca {me} deixa que {you} copiï els exercicis, i ja està.
+act cm_turns
+tags asked_for_help case
+w 3
+in case
+at talkroom
+by pupil
+do me.stress-6 me.askhelp+1.6 rel.trust+5
+flag me attended_to 16d
+en {me} goes to see {you} and, after a while, says what is going on.
+es {me} va a ver a {you} y, al cabo de un rato, cuenta lo que pasa.
+ca {me} va a veure {you} i, al cap d'una estona, explica què passa.
+act cm_turns_forced
+tags case
+w 2
+in case
+at talkroom
+by pupil
+do me.stress+3 rel.trust-4
+en {me} is sent to talk with {you}, and answers yes and no.
+es Mandan a {me} a hablar con {you}, y contesta con síes y noes.
+ca Envien {me} a parlar amb {you}, i contesta amb sís i nos.
+act cm_sorry
+tags apology case
+w 3
+in case
+at corridor
+by pupil
+do back.tension-14 rel.tension-8 you.mood+4 back.trust+3 me.empathy+0.6
+en {me} says sorry to {you}, without an audience and without excuses.
+es {me} le pide perdón a {you}, sin público y sin excusas.
+ca {me} demana perdó a {you}, sense públic i sense excuses.
+act cm_sorry_forced
+tags case
+w 2.5
+in case
+at headroom
+by pupil
+do back.tension+2 rel.tension+5 me.stress+4
+en "Sorry", says {me} to {you}, because there is an adult in front.
+es «Perdona», le dice {me} a {you}, porque hay un adulto delante.
+ca «Perdona», diu {me} a {you}, perquè hi ha un adult al davant.
+act cm_relieves
+tags staff_help case
+w 2.5
+in case
+at staffroom
+by teacher tutor head coordinator secretary director guidance integration educator
+do you.workload-11 you.stress-6 me.workload+6 rel.closeness+3 back.closeness+5 back.trust+4
+flag you attended_to 12d
+en {me} takes on part of what {you} had on the table. "You would do it for me".
+es {me} se queda con parte de lo que {you} tenía sobre la mesa. «Tú lo harías por mí».
+ca {me} es queda part del que {you} tenia damunt la taula. «Tu ho faries per mi».
+act cm_relieves_forced
+tags case
+w 2.5
+in case
+at staffroom
+by teacher tutor head coordinator secretary director guidance integration educator
+do you.workload-6 you.stress+1 me.workload+7 rel.tension+6
+en {me} is given part of {you}'s work, and says in the staff room what {me:he|she} thinks of it.
+es A {me} le cargan parte del trabajo de {you}, y en la sala de profesores dice lo que piensa.
+ca A {me} li carreguen part de la feina de {you}, i a la sala de professors diu què en pensa.
+act cm_cheers
+tags staff_help case
+w 2.5
+in case
+at headroom
+by director head coordinator secretary guidance psychologist
+do you.stress-6 you.motivation+1.6 you.mood+6 back.trust+7
+flag you attended_to 14d
+en {me} asks {you} how {you:he|she} is, closes the door, and doesn't look at the clock.
+es {me} le pregunta a {you} cómo está, cierra la puerta y no mira el reloj.
+ca {me} pregunta a {you} com està, tanca la porta i no mira el rellotge.
+act cm_cheers_forced
+tags case
+w 2
+in case
+at headroom
+by director head coordinator secretary guidance psychologist
+do you.stress+2 back.trust-3
+en {me} tells {you} that everybody is tired, and that it's only until the holidays.
+es {me} le dice a {you} que todo el mundo está cansado, y que solo es hasta las vacaciones.
+ca {me} diu a {you} que tothom està cansat, i que només és fins a les vacances.
+act cm_rests
+tags case
+w 3
+in case
+at staffroom
+by teacher tutor head coordinator secretary director guidance integration educator welcome office concierge monitor nurse psychologist
+do me.stress-13 me.workload-9 me.mood+7
+hook rests
+flag me attended_to 7d
+en {me} takes the next working day off, as agreed with the management. Somebody will have to cover for {me:him|her}.
+es {me} se toma libre el próximo día de trabajo, de acuerdo con la dirección. Alguien tendrá que cubrir su ausencia.
+ca {me} es pren lliure el proper dia de feina, d'acord amb la direcció. Algú haurà de cobrir la seva absència.
+act cm_rests_forced
+tags case
+w 3
+in case
+at staffroom
+by teacher tutor head coordinator secretary director guidance integration educator welcome office concierge monitor nurse psychologist
+do me.stress-5 me.workload-5 me.mood-4
+hook rests
+en {me} is sent home for the next working day, and takes it as if {me:he|she} weren't good enough.
+es Mandan a {me} a casa el próximo día de trabajo, y se lo toma como si no sirviera.
+ca Envien {me} a casa el proper dia de feina, i s'ho pren com si no servís.
+act cm_obeys
+tags case
+w 3
+in case
+at school
+by teacher tutor head coordinator secretary director guidance integration educator welcome office concierge monitor nurse psychologist cleaner
+do me.stress+8 me.mood-9 me.workload+2
+mark me motivation-2.5
+en {me} had said no, and is told that it wasn't a question.
+es {me} había dicho que no, y le responden que no era una pregunta.
+ca {me} havia dit que no, i li responen que no era una pregunta.
+act cm_obeys_pupil
+tags case
+w 2.5
+in case
+at school
+by pupil
+do me.stress+6 me.mood-8 me.belonging-3 me.answerback+0.8
+en {me} had said no, and is made to do it.
+es {me} había dicho que no, y le obligan a hacerlo.
+ca {me} havia dit que no, i l'obliguen a fer-ho.
+
+
+act smells_vape
+matter drugs
+tags noticed
+w 2.5
+in case
+at toilets
+by adult
+raise smelled 5d
+do me.workload+1
+en {me} opens the door of the toilets: nobody there, and a sweet smell. Somebody has just been vaping.
+es {me} abre la puerta de los lavabos: no hay nadie, y huele a dulce. Alguien acaba de vapear.
+ca {me} obre la porta dels lavabos: no hi ha ningú, i fa olor de dolç. Algú acaba de vapejar.
+way
+en {me} stops by the door of the toilets. It smells of vaping, and whoever it was has already gone.
+es {me} se para delante de los lavabos. Huele a vapeador, y quien fuera ya se ha ido.
+ca {me} s'atura davant dels lavabos. Fa olor de vapejador, i qui fos ja se n'ha anat.

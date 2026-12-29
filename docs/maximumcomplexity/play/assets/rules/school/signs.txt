@@ -1,0 +1,318 @@
+
+
+
+
+sign marks
+harm 4
+plots the_door
+nothing 1.2
+shows 45
+sign clothes
+real me.home_bad|me.grieving|me.hard_month
+nothing 0.4
+shows 14
+sign eating
+real moved.stress>26|me.home_bad|me.hard_month
+plots not_eating
+nothing 0.8
+at break
+shows 16
+sign weight
+plots not_eating
+lasts 30
+shows 10
+sign mood
+real moved.mood<-18|moved.stress>26
+shows 12
+
+act sg_marks
+tags noticed
+w 2.5
+in case
+at classroom
+by adult
+en {me} sees a bruise on {you}'s arm, and {you} pulls down the sleeve.
+es {me} ve un moratón en el brazo de {you}, y {you} se baja la manga.
+ca {me} veu un blau al braç de {you}, i {you} s'abaixa la màniga.
+way
+en {you} has a mark by the eye that wasn't there yesterday. {me} sees it when taking the register.
+es {you} tiene una marca junto al ojo que ayer no estaba. {me} la ve al pasar lista.
+ca {you} té una marca vora l'ull que ahir no hi era. {me} la veu en passar llista.
+act sg_marks_shrugs
+tags noticed
+w 3
+in case
+at corridor
+by adult
+do you.stress+2
+en "And that?", asks {me}. "I bumped into a door", says {you}, too quickly.
+es «¿Y eso?», pregunta {me}. «Me di con una puerta», dice {you}, demasiado deprisa.
+ca «I això?», pregunta {me}. «Em vaig donar un cop amb una porta», diu {you}, massa de pressa.
+act sg_clothes
+tags noticed
+w 2.5
+in case
+at classroom
+by adult
+en {me} realises that {you} is wearing the same jersey again, with the same stain.
+es {me} se da cuenta de que {you} lleva otra vez el mismo jersey, con la misma mancha.
+ca {me} s'adona que {you} torna a portar el mateix jersei, amb la mateixa taca.
+way
+en {you} comes in with muddy trousers and hair that nobody has combed. It isn't like {you:him|her}, thinks {me}.
+es {you} llega con los pantalones llenos de barro y sin peinar. No es propio de {you:él|ella}, piensa {me}.
+ca {you} arriba amb els pantalons plens de fang i sense pentinar. No és propi {you:d'ell|d'ella}, pensa {me}.
+act sg_clothes_shrugs
+tags noticed
+w 2.5
+in case
+at corridor
+by adult
+do you.stress+2 you.mood-2
+en {me} asks {you} on {you:his|her} own if everything is all right at home. "The washing machine is broken", says {you}, and looks at the floor.
+es {me} le pregunta a {you} aparte si en casa va todo bien. «Se ha roto la lavadora», dice {you}, mirando al suelo.
+ca {me} pregunta a {you} a part si a casa va tot bé. «S'ha espatllat la rentadora», diu {you}, mirant a terra.
+way
+en "Do you need anything? Clean clothes, anything?", asks {me} in a low voice. {you} says no, and thanks.
+es «¿Necesitas algo? ¿Ropa limpia, lo que sea?», pregunta {me} en voz baja. {you} dice que no, y gracias.
+ca «Necessites res? Roba neta, el que sigui?», pregunta {me} en veu baixa. {you} diu que no, i gràcies.
+act sg_eating
+tags noticed
+w 2.5
+in case
+at court
+by adult
+en {me} notices that {you} spends the break without eating anything.
+es {me} se fija en que {you} pasa el recreo sin comer nada.
+ca {me} es fixa que {you} passa l'esbarjo sense menjar res.
+way
+en Everybody has something in their hands except {you}. {me} sees it from the other side of the yard.
+es Todo el mundo tiene algo en las manos menos {you}. {me} lo ve desde la otra punta del patio.
+ca Tothom té alguna cosa a les mans menys {you}. {me} ho veu des de l'altra punta del pati.
+act sg_eating_shrugs
+tags noticed
+w 2.5
+in case
+at court
+by adult
+do you.stress+1
+en "Aren't you having anything?", asks {me}. "I'm not hungry", says {you}, as on the other days.
+es «¿No comes nada?», pregunta {me}. «No tengo hambre», dice {you}, como los otros días.
+ca «No menges res?», pregunta {me}. «No tinc gana», diu {you}, com els altres dies.
+act sg_weight
+matter selfharm
+tags noticed
+w 3
+in case
+at classroom
+by adult
+en {me} looks at {you} at the board and thinks that those clothes used to fit.
+es {me} mira a {you} en la pizarra y piensa que esa ropa antes le iba bien.
+ca {me} mira {you} a la pissarra i pensa que aquella roba abans li anava bé.
+act sg_weight_shrugs
+matter selfharm
+tags noticed
+w 3
+in case
+at corridor
+by adult
+do you.stress+3
+en {me} asks {you} how {you:he|she} has been feeling lately, without saying anything about how {you:he|she} looks. "Fine", says {you}. "Why?".
+es {me} le pregunta a {you} cómo se encuentra últimamente, sin decirle nada de su aspecto. «Bien», dice {you}. «¿Por qué?».
+ca {me} pregunta a {you} com es troba últimament, sense dir-li res del seu aspecte. «Bé», diu {you}. «Per què?».
+act sg_mood
+tags noticed
+w 2.5
+in case
+at classroom
+by adult
+en {me} finds {you} changed: {you:he|she} used to join in, and now {you:he|she} jumps at the least thing or says nothing.
+es {me} nota un cambio en {you}: antes participaba, y ahora salta por cualquier cosa o no dice nada.
+ca {me} nota un canvi en {you}: abans participava, i ara salta per qualsevol cosa o no diu res.
+act sg_mood_shrugs
+tags noticed
+w 2.5
+in case
+at corridor
+by adult
+do you.stress+1
+en "Is anything wrong?", asks {me}. "No", says {you}, without stopping.
+es «¿Te pasa algo?», pregunta {me}. «No», dice {you}, sin pararse.
+ca «Et passa res?», pregunta {me}. «No», diu {you}, sense aturar-se.
+way
+en {me} asks {you} to stay a moment. "It's nothing, I slept badly", says {you}, already by the door.
+es {me} le pide a {you} que se quede un momento. «No es nada, he dormido mal», dice {you}, ya en la puerta.
+ca {me} demana a {you} que es quedi un moment. «No és res, he dormit malament», diu {you}, ja a la porta.
+act sg_told
+tags noticed
+w 4
+in case
+at talkroom
+by adult
+do you.stress-6 you.mood+4 back.trust+6 you.askhelp+1 me.workload+1.5
+en {me} asks {you} what is going on, and waits. {you} takes a while, and tells {me:him|her}.
+es {me} le pregunta a {you} qué le pasa, y espera. {you} tarda un rato, y se lo cuenta.
+ca {me} pregunta a {you} què li passa, i espera. {you} triga una estona, i li ho explica.
+act sg_nothing
+tags noticed
+w 2
+in case
+at corridor
+by adult
+do back.trust+1
+en {me} asks {you}, just in case. {you} laughs and explains it: this time there is nothing behind it.
+es {me} le pregunta a {you}, por si acaso. {you} se ríe y se lo explica: esta vez no hay nada detrás.
+ca {me} pregunta a {you}, per si de cas. {you} riu i li ho explica: aquesta vegada no hi ha res al darrere.
+
+
+act hm_month
+tags home_trouble
+w 3
+in case
+at home
+by pupil
+do me.stress+7 me.mood-6
+flag me hard_month 25d
+en The money has run out at {me}'s home, and there are ten days left. {me} says nothing about it to anybody.
+es En casa de {me} se ha acabado el dinero, y quedan diez días de mes. {me} no se lo cuenta a nadie.
+ca A casa de {me} s'han acabat els diners, i queden deu dies de mes. {me} no ho explica a ningú.
+way
+en At {me}'s home it is either the rent or the shopping. This month it is the rent.
+es En casa de {me} es el alquiler o la compra. Este mes es el alquiler.
+ca A casa de {me} és el lloguer o la compra. Aquest mes és el lloguer.
+way
+en The washing machine at {me}'s home has broken, and there is nothing to mend it with until next month.
+es Se ha estropeado la lavadora en casa de {me}, y hasta el mes que viene no hay con qué arreglarla.
+ca S'ha espatllat la rentadora a casa de {me}, i fins al mes que ve no hi ha amb què arreglar-la.
+
+act sg_adds_up
+tags noticed
+w 3
+in case
+at staffroom
+by adult
+flag you at_risk 30d
+en {me} tells the team what {me:he|she} has seen in {you}, and that at home they need a hand.
+es {me} cuenta al equipo lo que ha visto en {you}, y que en casa necesitan que les echen una mano.
+ca {me} explica a l'equip què ha vist en {you}, i que a casa necessiten que els donin un cop de mà.
+act sg_worries
+tags noticed
+w 4
+in case
+at staffroom
+by adult
+do me.stress+4
+flag you at_risk 30d
+flag you beyond_school 60d
+en It is no longer one thing only. {me} puts together what several have seen in {you}, and it is more than a school can solve.
+es Ya no es una sola cosa. {me} junta lo que se ha ido viendo en {you}, y es más de lo que un instituto puede resolver.
+ca Ja no és una sola cosa. {me} ajunta el que s'ha anat veient en {you}, i és més del que un institut pot resoldre.
+act sg_fears
+matter home
+tags noticed
+w 5
+in case
+at staffroom
+by adult
+do me.stress+7
+flag you at_risk 30d
+flag you beyond_school 60d
+flag you home_harm 60d
+en {me} shuts the door and tells about the marks on {you}. Where they come from isn't for the school to find out, but it can't keep quiet either.
+es {me} cierra la puerta y cuenta lo de las marcas de {you}. Averiguar de dónde vienen no le toca al centro, pero callárselo tampoco.
+ca {me} tanca la porta i explica això de les marques de {you}. Esbrinar d'on vénen no li toca al centre, però callar-ho tampoc.
+
+act c_pr_writes
+tags paperwork case
+w 3
+in case
+at office
+by integration educator coordinator tutor
+do me.workload+3
+en {me} writes down what has been seen in {you}: days, facts and {you:his|her} own words. No guesses.
+es {me} escribe lo que se ha visto en {you}: días, hechos y sus propias palabras. Sin suposiciones.
+ca {me} escriu què s'ha vist en {you}: dies, fets i les seves paraules. Sense suposicions.
+act c_pr_family
+tags family_in case
+w 4
+in case
+at talkroom
+by integration educator tutor
+do x.stress+2 x.faith+6 me.workload+3
+en {me} asks {x} how they are managing, and says first that nobody is there to judge. {x} looks at the coat on {x:his|her} knees, and begins.
+es {me} le pregunta a {x} cómo se apañan, y antes le dice que allí nadie juzga a nadie. {x} se mira el abrigo que tiene en las rodillas, y empieza.
+ca {me} pregunta a {x} com se'n surten, i abans li diu que allà ningú no jutja ningú. {x} es mira l'abric que té als genolls, i comença.
+act c_pr_helps
+tags support case
+w 4
+in case
+at school
+by integration educator tutor coordinator
+hook canteen
+flag you hard_month 1m
+do you.stress-6 you.mood+4 x.stress-7 x.faith+6 me.workload+3
+en {me} arranges it so that nobody has to ask: lunch at school, breakfast before the first lesson and a bag of clothes that {you} takes home in the rucksack.
+es {me} lo arregla sin que nadie tenga que pedirlo: comida en el centro, desayuno antes de la primera clase y una bolsa de ropa que {you} se lleva en la mochila.
+ca {me} ho arregla sense que ningú ho hagi de demanar: dinar al centre, esmorzar abans de la primera classe i una bossa de roba que {you} s'endú a la motxilla.
+act c_pr_services
+tags referral case
+w 5
+in case
+at headroom
+by integration educator coordinator director
+do x.stress+9 x.faith-5 me.stress+4 me.workload+4
+en {me} tells social services about {you}: what has been seen, and what the school has done so far. Finding out why, and what can be done, is their work.
+es {me} informa a servicios sociales sobre {you}: qué se ha visto y qué ha hecho ya el centro. Averiguar por qué, y qué se puede hacer, es trabajo suyo.
+ca {me} informa els serveis socials sobre {you}: què s'ha vist i què ha fet ja el centre. Esbrinar per què, i què s'hi pot fer, és feina seva.
+way
+en The letter to social services about {you} goes out today. {me} has read it aloud twice, to be sure that every line is a fact.
+es El escrito a servicios sociales sobre {you} sale hoy. {me} lo ha leído dos veces en voz alta, para asegurarse de que cada línea es un hecho.
+ca L'escrit als serveis socials sobre {you} surt avui. {me} l'ha llegit dues vegades en veu alta, per assegurar-se que cada línia és un fet.
+act c_pr_visit
+tags support case
+w 4
+in case
+at talkroom
+by integration educator coordinator tutor
+flag you hard_month 1m
+flag you beyond_school 1m
+flag you home_cause 1m
+do you.stress-8 you.mood+5 x.stress-10 x.faith+7 x.means+4
+en Social services have been to {you}'s home. There will be help, and somebody who goes every week. {me} notes down whom to call.
+es Servicios sociales ha ido a casa de {you}. Habrá ayuda, y alguien que irá cada semana. {me} apunta a quién llamar.
+ca Els serveis socials han anat a casa de {you}. Hi haurà ajuda, i algú que hi anirà cada setmana. {me} apunta a qui trucar.
+act c_pr_other
+tags support case
+w 3
+in case
+at talkroom
+by integration educator coordinator tutor
+flag you beyond_school 1m
+do x.stress-5 me.stress-2
+en Social services have spoken with {you}'s family and find nothing that needs them for now. "You did well to tell us", they say to {me}.
+es Servicios sociales ha hablado con la familia de {you} y de momento no ve nada que requiera su intervención. «Hicisteis bien en avisar», le dicen a {me}.
+ca Els serveis socials han parlat amb la família de {you} i de moment no veuen res que demani la seva intervenció. «Vau fer bé d'avisar», diuen a {me}.
+act c_pr_follow
+tags with_pupil support adult_talk case
+w 3
+in case
+at corridor
+by integration educator tutor
+do you.stress-4 back.trust+6 you.askhelp+2
+en {me} asks {you} how things are, in passing, so that nobody turns round. {you} says better, and this time it seems true.
+es {me} le pregunta a {you} cómo va todo, de pasada, para que nadie se gire. {you} dice que mejor, y esta vez parece verdad.
+ca {me} pregunta a {you} com va tot, de passada, perquè ningú no es giri. {you} diu que millor, i aquesta vegada sembla veritat.
+
+act fl_reads
+tags file_read
+w 2
+in case
+at office
+by adult
+do me.workload+0.5
+en {me} looks for {you}'s file and reads it from the first page.
+es {me} busca el expediente de {you} y lo lee desde la primera página.
+ca {me} busca l'expedient de {you} i el llegeix des de la primera pàgina.
+way
+en Before saying anything, {me} wants to know what is already written about {you}. The file is out on the table for a while.
+es Antes de decir nada, {me} quiere saber qué hay ya escrito sobre {you}. El expediente está un rato encima de la mesa.
+ca Abans de dir res, {me} vol saber què hi ha ja escrit sobre {you}. L'expedient està una estona damunt la taula.
