@@ -660,6 +660,49 @@ en What was done for {me} hasn't been enough: {me:he|she} still can't cope. {you
 es Lo que se hizo por {me} no ha bastado: sigue sin dar abasto. {you} cree que hay que probar otra cosa.
 ca El que es va fer per {me} no ha estat prou: continua sense donar l'abast. {you} creu que cal provar una altra cosa.
 
+act gr_forced
+tags spreads
+w 5
+in case
+en {me} tells {you} in the staff room that {me:he|she} was made to do something {me:he|she} had said {me:he|she} couldn't do, that it went badly, and that {me:he|she} won't offer to help again.
+es {me} le cuenta a {you} en la sala de profesores que le obligaron a hacer algo que ya había dicho que no podía hacer, que salió mal, y que no volverá a ofrecerse.
+ca {me} explica a {you} a la sala de professors que li van fer fer una cosa que ja havia dit que no podia fer, que va sortir malament, i que no s'hi tornarà a oferir.
+act gr_staff
+tags spreads
+w 5
+in case
+en {me} still can't cope, and now {you} is doing part of {me:his|her} work as well. {you} says that {you:he|she} can't go on like this either.
+es {me} sigue sin dar abasto, y ahora {you} hace también una parte de su trabajo. {you} dice que tampoco puede seguir así.
+ca {me} continua sense donar l'abast, i ara {you} fa també una part de la seva feina. {you} diu que tampoc no pot continuar així.
+act gr_away
+tags spreads
+w 5
+in case
+en {me} has begun to miss school on the days {me:he|she} finds hardest. {you} notices that it began after what happened these weeks.
+es {me} ha empezado a faltar los días que se le hacen más difíciles. {you} se da cuenta de que empezó después de lo de estas semanas.
+ca {me} ha començat a faltar els dies que se li fan més difícils. {you} s'adona que va començar després del d'aquestes setmanes.
+act gr_silent
+tags spreads
+w 5
+in case
+en {you} asks {me} how {me:he|she} is, and {me:he|she} answers that everything is fine and leaves. Since what was done, {me} doesn't tell any adult anything.
+es {you} le pregunta a {me} cómo está; contesta que todo va bien y se va. Desde lo que se hizo, {me} no le cuenta nada a ningún adulto.
+ca {you} pregunta a {me} com està; respon que tot va bé i se'n va. Des del que es va fer, {me} no explica res a cap adult.
+act gr_family
+tags spreads
+w 5
+in case
+en {me} calls {you} to complain: at home they have seen their child getting worse for weeks, and they say that the school hasn't known how to deal with it.
+es {me} llama a {you} para quejarse: en casa ven que la situación empeora desde hace semanas, y dice que el centro no ha sabido llevarla.
+ca {me} truca a {you} per queixar-se: a casa veuen que la situació empitjora des de fa setmanes, i diu que el centre no l'ha sabut portar.
+act gr_friend
+tags spreads
+w 5
+in case
+en {me} has been trying for weeks to help {you} without any adult's help, and can't any more: now {me} isn't sleeping well or doing {me:his|her} homework either.
+es {me} lleva semanas intentando ayudar a {you} sin la ayuda de ningún adulto, y ya no puede más: ahora tampoco duerme bien ni hace los deberes.
+ca {me} fa setmanes que intenta ajudar {you} sense l'ajuda de cap adult, i ja no pot més: ara tampoc no dorm bé ni fa els deures.
+
 
 act insults_hateful
 matter discrimination
