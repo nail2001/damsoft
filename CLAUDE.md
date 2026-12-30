@@ -40,8 +40,8 @@ Apps: Roll or Spin (../rollorspin).
 - Another School Day (../anotherschoolday): its icon is a copy of the game's `android/ic_launcher-web.png`. Its app on Google Play is also in
   the older account: keep its grey "Coming soon" button until it is in DAMSoft's.
 - Roll or Spin (../rollorspin) is an app: its texts say "use", not "play". Its icon is a copy of `icon/icon-512.png`, its `play/` folder of
-  `shared/build/web-dist` (`gradlew :shared:webDist`), and its `screens/` come from `store/pictures/<language>/wide-1` to `4`. Its four stores say "Coming soon"
-  until it is out in each.
+  `shared/build/web-dist` (`gradlew :shared:webDist`), and its `screens/` come from `store/pictures/<language>/wide-1` to `4`. It is out in the Microsoft Store,
+  the Snap Store and itch.io; Google Play says "Coming soon" until it is in DAMSoft's account.
 - The play button is a glass bubble without words on the cards (their text is `.unseen`, for screen readers). Its picture
   `docs/assets/play-bubble.webp` comes from `src/play-bubble.png`, made with Qwen-Image-2512 and its Lightning 4-step LoRA
   (seed 7101, on black, the black made transparent by its brightness); the movement is CSS.
