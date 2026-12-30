@@ -71,13 +71,13 @@ en {me} tells the others not to make room for {you}.
 es {me} les dice a los demás que no le hagan sitio a {you}.
 ca {me} diu als altres que no facin lloc a {you}.
 way
-en {me} puts a bag on the free seat when {you} comes near.
-es {me} pone la mochila en el sitio libre cuando se acerca {you}.
-ca {me} posa la motxilla al lloc lliure quan s'acosta {you}.
+en {me} puts a bag on the free seat when {you} comes near, so that {you:he|she} can't sit there.
+es {me} pone una mochila en el sitio libre cuando se acerca {you}, para que no se siente.
+ca {me} posa una motxilla al lloc lliure quan s'acosta {you}, perquè no s'hi assegui.
 way
-en {me} says that the teams are already made, and {you} can count: there is one missing.
-es {me} dice que los equipos ya están hechos, y {you} sabe contar: falta alguien.
-ca {me} diu que els equips ja estan fets, i {you} sap comptar: falta algú.
+en {me} tells {you} that the teams are already made. It isn't true, there is a player missing: they don't want {you:him|her}.
+es {me} le dice a {you} que los equipos ya están hechos. Es mentira, les falta gente: no quieren que juegue.
+ca {me} diu a {you} que els equips ja estan fets. És mentida, els falta gent: no volen que jugui.
 act forgets_friend
 tags let_down
 w 2
@@ -91,21 +91,21 @@ en {me} goes off with others and forgets that {you} was waiting.
 es {me} se va con otros y se olvida de que {you} esperaba.
 ca {me} se'n va amb altres i s'oblida que {you} esperava.
 way
-en {you} waits by the fence for ten minutes. {me} is laughing on the other side.
-es {you} espera diez minutos junto a la valla. {me} se ríe al otro lado.
-ca {you} espera deu minuts al costat de la tanca. {me} riu a l'altra banda.
+en {me} had agreed to meet {you} at the break, and hasn't gone: {me:he|she} is with others, and {you} waits by the fence for ten minutes.
+es {me} había quedado con {you} en el recreo, y no ha ido: está con otra gente, y {you} espera diez minutos junto a la valla.
+ca {me} havia quedat amb {you} a l'esbarjo, i no hi ha anat: és amb una altra gent, i {you} s'espera deu minuts al costat de la tanca.
 way
 en {me} had said to {you} "see you at the break". {me:He|She} hasn't remembered.
 es {me} le había dicho a {you} «nos vemos en el recreo». No se ha acordado.
 ca {me} havia dit a {you} «ens veiem a l'esbarjo». No se n'ha recordat.
 way
-en {you} keeps a place for {me} until the last bell.
-es {you} le guarda el sitio a {me} hasta el último timbre.
-ca {you} guarda el lloc a {me} fins a l'últim timbre.
+en {you} keeps a place for {me} for the whole break, but {me} doesn't come.
+es {you} le guarda sitio a {me} todo el recreo, pero {me} no viene.
+ca {you} guarda lloc a {me} tot l'esbarjo, però {me} no ve.
 way
-en {me} says "see you later" to {you}, and later {me:he|she} is with others.
-es {me} le dice «luego nos vemos» a {you}, y luego está con otros.
-ca {me} diu «després ens veiem» a {you}, i després és amb uns altres.
+en {me} tells {you} that they'll see each other later, but then goes off with others and leaves {you:him|her} alone.
+es {me} le dice a {you} que se ven luego, pero después se va con otra gente y {you:lo|la} deja a solas.
+ca {me} diu a {you} que es veuen després, però llavors se'n va amb una altra gent i {you:el|la} deixa a soles.
 act alone
 w 1
 in break
@@ -168,17 +168,17 @@ if me.home_bad>0&me.askhelp<50
 want 16+0.4*(50-me.askhelp) : private
 do me.stress+5 rel.trust-1
 flag me home_kept 25d
-en {you} asks {me} if something is wrong. {me} says it's just tiredness, and talks about something else. About home, not a word.
-es {you} le pregunta a {me} si le pasa algo. {me} dice que es cansancio, y cambia de tema. De casa, ni una palabra.
-ca {you} pregunta a {me} si li passa res. {me} diu que és cansament, i canvia de tema. De casa, ni una paraula.
+en {me} has problems at home. {you} asks what is wrong, and {me} hides it: says that it is just tiredness.
+es {me} tiene problemas en casa. {you} le pregunta qué le pasa, y {me} lo oculta: dice que solo es cansancio.
+ca {me} té problemes a casa. {you} li pregunta què li passa, i {me} ho amaga: diu que només és cansament.
 way
-en "How are things at home?", asks {you}. "Fine, as always", says {me}. They aren't fine.
-es «¿Qué tal en casa?», pregunta {you}. «Bien, como siempre», dice {me}. No van bien.
-ca «Com va per casa?», pregunta {you}. «Bé, com sempre», diu {me}. No va bé.
+en {you} asks how things are at home. {me} says fine, as always, but it is a lie: they are having a bad time.
+es {you} le pregunta cómo van las cosas en casa. {me} dice que bien, como siempre, pero es mentira: lo están pasando mal.
+ca {you} li pregunta com van les coses a casa. {me} diu que bé, com sempre, però és mentida: ho estan passant malament.
 way
-en {me} is about to tell {you} what is going on at home. The words don't come, and {me:he|she} asks for the time instead.
-es {me} está a punto de contarle a {you} lo que pasa en casa. No le salen las palabras, y le pregunta la hora.
-ca {me} està a punt d'explicar a {you} què passa a casa. No li surten les paraules, i li pregunta l'hora.
+en {me} wants to tell {you} about the problems at home, but doesn't dare, and asks for the time instead.
+es {me} quiere contarle a {you} los problemas que tiene en casa, pero no se atreve, y le pregunta la hora.
+ca {me} vol explicar a {you} els problemes que té a casa, però no gosa, i li pregunta l'hora.
 act home_shows
 tags distress it_shows
 w 3
@@ -187,13 +187,13 @@ rest 40d
 if me.home_kept>0&me.stress>48
 want 0.45*(me.stress-40) : nervous
 do me.stress-8 me.askhelp+2
-en Somebody only asks {me} to pass the ball, and {me:his|her} eyes fill with tears. It isn't about the ball.
-es Alguien solo le pide a {me} que le pase el balón, y se le llenan los ojos de lágrimas. No es por el balón.
-ca Algú només demana a {me} que li passi la pilota, i se li omplen els ulls de llàgrimes. No és per la pilota.
+en {me} bursts into tears when somebody asks for the ball. The real reason is what is going on at home.
+es {me} se echa a llorar cuando alguien le pide la pelota. La verdadera razón es lo que está pasando en casa.
+ca {me} es posa a plorar quan algú li demana la pilota. La veritable raó és el que està passant a casa.
 way
-en {me} has been sitting on the same step for the whole break, rucksack on, without opening the sandwich.
-es {me} lleva todo el recreo en el mismo escalón, con la mochila puesta y sin abrir el bocadillo.
-ca {me} porta tot el pati al mateix esglaó, amb la motxilla posada i sense obrir l'entrepà.
+en {me} is so worried about home that {me:he|she} spends the break sitting on a step, without eating or talking to anybody.
+es {me} tiene tanta preocupación por lo de casa que pasa el recreo en un escalón, sin comer ni hablar con nadie.
+ca {me} té tanta preocupació per les coses de casa que passa l'esbarjo en un esglaó, sense menjar ni parlar amb ningú.
 act confides
 talk 45
 tags confide
@@ -219,13 +219,13 @@ en {me} walks round the block twice with {you} before saying what is wrong.
 es {me} da dos vueltas a la manzana con {you} antes de decir qué le pasa.
 ca {me} fa dues voltes a l'illa amb {you} abans de dir què li passa.
 way
-en {me} starts to tell {you} three times. The fourth time it comes out.
-es {me} empieza a contárselo a {you} tres veces. A la cuarta le sale.
-ca {me} comença a explicar-ho a {you} tres vegades. A la quarta li surt.
+en {me} tries three times to tell {you} what is worrying {me:him|her}. The fourth time {me:he|she} manages it.
+es {me} intenta tres veces contarle a {you} lo que le preocupa. A la cuarta lo consigue.
+ca {me} intenta tres vegades explicar a {you} el que li preocupa. A la quarta ho aconsegueix.
 way
-en "It's a friend's thing", says {me}. {you} listens as if {you:he|she} believed it.
-es «Es de una amistad mía», dice {me}. {you} escucha como si se lo creyera.
-ca «És d'una amistat meva», diu {me}. {you} escolta com si s'ho cregués.
+en {me} tells {you} a problem as if it were a friend's. {you} realises that it is {me:his|her} own, and listens without saying so.
+es {me} le cuenta a {you} un problema como si fuera de otra persona. {you} se da cuenta de que es suyo, y escucha sin decírselo.
+ca {me} explica a {you} un problema com si fos d'una altra persona. {you} s'adona que és seu, i escolta sense dir-l'hi.
 way
 en {me} writes it to {you} on a paper, because aloud {me:he|she} can't.
 es {me} se lo escribe a {you} en un papel, porque en voz alta no puede.
@@ -248,9 +248,9 @@ en {me} tells {you} what {x} had asked {me:him|her} not to tell.
 es {me} le cuenta a {you} lo que {x} le había pedido que no contara.
 ca {me} explica a {you} el que {x} li havia demanat que no expliqués.
 way rel.tension>15
-en {you} wouldn't let it go, and {me} ends up saying what {x} had asked {me:him|her} to keep.
-es {you} no para de insistir, y {me} acaba diciendo lo que {x} le había pedido que guardara.
-ca {you} no para d'insistir, i {me} acaba dient el que {x} li havia demanat que guardés.
+en {you} wouldn't stop asking, and {me} ends up telling {you:him|her} the secret that {x} had asked {me:him|her} to keep.
+es {you} no paraba de preguntar, y {me} acaba contándole el secreto que {x} le había pedido que guardara.
+ca {you} no parava de preguntar, i {me} acaba explicant-li el secret que {x} li havia demanat que guardés.
 way me.selfcontrol<40
 en "Don't tell anyone", says {me} to {you}, and tells {you:him|her} what {x} had confided.
 es «No se lo digas a nadie», le dice {me} a {you}, y le cuenta lo que {x} le había confiado.
@@ -311,13 +311,13 @@ en {me} and {you} agree on a time and a corner. It is the first time they have m
 es {me} y {you} quedan a una hora y en una esquina. Es la primera vez que se ven fuera del instituto.
 ca {me} i {you} queden a una hora i en una cantonada. És la primera vegada que es veuen fora de l'institut.
 way
-en {me} and {you} agree to meet, and agree on what to say at home.
-es {me} y {you} quedan, y quedan también en qué decir en casa.
-ca {me} i {you} queden, i queden també en què dir a casa.
+en {me} and {you} agree to meet, and agree on the lie they'll tell at home.
+es {me} y {you} quedan, y se ponen de acuerdo en la mentira que dirán en casa.
+ca {me} i {you} queden, i es posen d'acord en la mentida que diran a casa.
 way
-en {me} asks {you} what {you:he|she} is doing on Saturday, looking at the ground.
-es {me} le pregunta a {you} qué hace el sábado, mirando al suelo.
-ca {me} pregunta a {you} què fa dissabte, mirant a terra.
+en {me} is embarrassed, but asks {you} to meet on Saturday.
+es A {me} le da vergüenza, pero le pide a {you} quedar el sábado.
+ca A {me} li fa vergonya, però demana a {you} de quedar dissabte.
 act walks_together
 in street
 to pupil
@@ -407,21 +407,21 @@ en {me} tells it at home while washing the dishes, without looking at anyone.
 es {me} lo cuenta en casa mientras friega los platos, sin mirar a nadie.
 ca {me} ho explica a casa mentre renta els plats, sense mirar ningú.
 way me.stress>60
-en {me} tells it at home at last, late at night, from the kitchen door.
-es {me} por fin lo cuenta en casa, de noche, desde la puerta de la cocina.
-ca {me} per fi ho explica a casa, de nit, des de la porta de la cuina.
+en {me} can't keep it in any longer, and late at night tells them at home what is wrong.
+es {me} no aguanta más, y por la noche, tarde, cuenta en casa lo que le pasa.
+ca {me} no ho aguanta més, i a la nit, tard, explica a casa què li passa.
 way
-en They ask {me} at home how it went, and today {me:he|she} doesn't say "fine".
-es En casa le preguntan a {me} qué tal, y hoy no contesta «bien».
-ca A casa pregunten a {me} com ha anat, i avui no contesta «bé».
+en When they ask {me} at home how it went, today {me:he|she} tells the truth: badly, and why.
+es Cuando en casa le preguntan a {me} cómo ha ido, hoy dice la verdad: mal, y por qué.
+ca Quan a casa pregunten a {me} com ha anat, avui diu la veritat: malament, i per què.
 way
-en {me} tells it while washing up, with {me:his|her} back turned. It is easier like that.
-es {me} lo cuenta fregando los platos, de espaldas. Así es más fácil.
-ca {me} ho explica rentant els plats, d'esquena. Així és més fàcil.
+en {me} tells them what is wrong while washing up, because it is easier without looking at anybody.
+es {me} cuenta lo que le pasa mientras friega, porque es más fácil sin mirar a nadie.
+ca {me} explica el que li passa mentre renta els plats, perquè és més fàcil sense mirar ningú.
 way
-en In the car, with nobody looking at anybody, {me} says it.
-es En el coche, sin que nadie mire a nadie, {me} lo dice.
-ca Al cotxe, sense que ningú miri ningú, {me} ho diu.
+en In the car, where nobody has to look at anybody, {me} tells the family what is wrong.
+es En el coche, donde nadie tiene que mirarse, {me} le cuenta a la familia lo que le pasa.
+ca Al cotxe, on ningú s'ha de mirar, {me} explica a la família el que li passa.
 act comes
 w 0
 in morning
@@ -534,14 +534,14 @@ en {me} doesn't come today. Nobody has called.
 es {me} no viene hoy. No ha llamado nadie.
 ca {me} no ve avui. No ha trucat ningú.
 way me.stress>55
-en {me} gets as far as the corner of the school, and turns round.
-es {me} llega hasta la esquina del instituto, y da media vuelta.
-ca {me} arriba fins a la cantonada de l'institut, i fa mitja volta.
+en {me} gets as far as the corner of the school, feels unable to go in, and turns back.
+es {me} llega hasta la esquina del instituto, no se ve capaz de entrar, y se da la vuelta.
+ca {me} arriba fins a la cantonada de l'institut, no es veu capaç d'entrar, i fa mitja volta.
 way me.quiet<40
-en {me} isn't in class today. Somebody has seen {me:him|her} on a bench, with the bag.
-es {me} no está hoy en clase. Alguien {me:lo|la} ha visto en un banco, con la mochila.
-ca {me} avui no és a classe. Algú {me:l'ha vist|l'ha vista} en un banc, amb la motxilla.
+en {me} is skipping school today. Somebody has seen {me:him|her} on a bench, with the school bag.
+es {me} se ha saltado las clases hoy. Alguien le ha visto en un banco, con la mochila.
+ca {me} s'ha saltat les classes avui. Algú {me:l'ha vist|l'ha vista} en un banc, amb la motxilla.
 way
-en {me}'s chair is empty again.
-es La silla de {me} vuelve a estar vacía.
-ca La cadira de {me} torna a estar buida.
+en {me} has missed school again without giving any reason.
+es {me} ha vuelto a faltar sin dar ninguna explicación.
+ca {me} ha tornat a faltar sense donar cap explicació.

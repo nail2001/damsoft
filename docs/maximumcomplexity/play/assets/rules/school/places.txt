@@ -8,9 +8,9 @@ rest 1d
 if me.friends<2
 want 14+0.25*(60-me.belonging) : lonely
 do me.stress-7 me.mood+2
-en {me} spends the break in the library, at the table nobody uses.
-es {me} pasa el recreo en la biblioteca, en la mesa que no usa nadie.
-ca {me} passa l'esbarjo a la biblioteca, a la taula que no fa servir ningú.
+en {me} has nobody to be with, and hides in the library during the break.
+es {me} no tiene con quién estar, y se esconde en la biblioteca durante el recreo.
+ca {me} no té amb qui estar, i s'amaga a la biblioteca durant l'esbarjo.
 act library_book
 w 1.5
 in break
@@ -55,9 +55,9 @@ rest 2d
 if me.stress>50
 want 0.4*(me.stress-40) : nervous
 do me.stress-6 me.belonging-1.5
-en {me} shuts {me:himself|herself} in the toilets until the bell rings.
-es {me} se encierra en los lavabos hasta que suena el timbre.
-ca {me} es tanca als lavabos fins que sona el timbre.
+en {me} feels bad and doesn't want to be seen: shuts {me:himself|herself} in the toilets until the bell rings.
+es {me} se siente mal y no quiere que le vean: se encierra en el baño hasta que suena el timbre.
+ca {me} se sent malament i no vol que {me:el|la} vegin: es tanca al lavabo fins que sona el timbre.
 act toilets_phone
 tags trouble
 w 1.5
@@ -67,9 +67,9 @@ rest 1d
 if day.phones_banned
 want 0.35*(me.phone-35) : habit
 do me.phone+0.4 me.mood+2
-en {me} takes the phone out in the toilets, where nobody checks.
-es {me} saca el móvil en los lavabos, donde nadie mira.
-ca {me} treu el mòbil als lavabos, on no mira ningú.
+en {me} breaks the rule about phones, and uses it in the toilets, where nobody checks.
+es {me} se salta la norma del móvil, y lo usa en el baño, donde nadie vigila.
+ca {me} se salta la norma del mòbil, i el fa servir al lavabo, on ningú vigila.
 act toilets_comforts
 tags support kindness
 w 3
@@ -77,21 +77,21 @@ seeing actor distress
 to any
 want 0.4*(me.empathy-35)+0.2*rel.closeness+10 : kind
 do you.mood+7 you.stress-7 back.closeness+9 back.trust+8 rel.closeness+5
-en {me} knocks softly on the door and waits until {you} comes out.
-es {me} llama flojito a la puerta y espera hasta que {you} sale.
-ca {me} truca fluixet a la porta i espera fins que {you} surt.
+en {you} is crying in the toilets. {me} knocks softly on the door and waits until {you:he|she} comes out.
+es {you} está llorando en el baño. {me} llama flojito a la puerta y espera hasta que sale.
+ca {you} està plorant al lavabo. {me} truca fluixet a la porta i espera fins que surt.
 way
-en {me} passes paper under the door. {you} takes it.
-es {me} pasa papel por debajo de la puerta. {you} lo coge.
-ca {me} passa paper per sota de la porta. {you} l'agafa.
+en {you} is crying in the toilets, and {me} passes {you:him|her} paper under the door.
+es {you} está llorando en el baño, y {me} le pasa papel por debajo de la puerta.
+ca {you} està plorant al lavabo, i {me} li passa paper per sota la porta.
 way
-en {me} tells {you}, through the door, something silly that happened in class.
-es {me} le cuenta a {you}, a través de la puerta, una tontería que ha pasado en clase.
-ca {me} explica a {you}, a través de la porta, una ximpleria que ha passat a classe.
+en {you} is crying in the toilets. {me} tells {you:him|her} something silly through the door, to cheer {you:him|her} up.
+es {you} está llorando en el baño. {me} le cuenta una tontería a través de la puerta, para animarle.
+ca {you} està plorant al lavabo. {me} li explica una ximpleria a través de la porta, per animar-l{you:o|a}.
 way
-en {me} turns on the tap so that nobody else hears {you}.
-es {me} abre el grifo para que nadie más oiga a {you}.
-ca {me} obre l'aixeta perquè ningú més no senti {you}.
+en {you} is crying in the toilets, and {me} turns on the tap so that nobody else hears {you:him|her}.
+es {you} está llorando en el baño, y {me} abre el grifo para que nadie más le oiga.
+ca {you} està plorant al lavabo, i {me} obre l'aixeta perquè ningú més {you:el|la} senti.
 act corner_dare
 talk 38
 tags dare
@@ -123,9 +123,9 @@ after dare
 to any
 want 0.35*(me.confidence-40)+6 : sure
 do me.confidence+0.8
-en {me} says no to {you}, and nothing happens.
-es {me} le dice que no a {you}, y no pasa nada.
-ca {me} diu que no a {you}, i no passa res.
+en {you} dares {me} to do something forbidden. {me} says no, and nobody makes fun of {me:him|her}.
+es {you} reta a {me} a hacer algo prohibido. {me} dice que no, y nadie se burla.
+ca {you} repta {me} a fer una cosa prohibida. {me} diu que no, i ningú se'n burla.
 act lab_spill
 tags accident
 w 2
@@ -212,9 +212,9 @@ to pupil
 rest 9d
 want 0.3*(50-you.sport)+0.1*rel.tension-0.2*rel.closeness-3 : near
 do you.belonging-4 you.mood-6 you.confidence-0.6
-en Teams are picked, and {me} leaves {you} for last.
-es Se hacen los equipos, y {me} deja a {you} para el final.
-ca Es fan els equips, i {me} deixa {you} per al final.
+en When teams are picked in PE, {me} leaves {you} for last, and {you} notices.
+es Al hacer equipos en Educación Física, {me} deja a {you} para el final, y {you} se da cuenta.
+ca En fer equips a Educació Física, {me} deixa {you} per al final, i {you} se n'adona.
 act gym_passes
 tags kindness invited
 w 2
@@ -224,9 +224,9 @@ to pupil
 rest 4d
 want 0.25*(me.empathy-35)+0.15*(55-you.belonging) : kind
 do back.closeness+6 you.belonging+4 you.mood+5 rel.closeness+3
-en {me} passes the ball to {you}, who never gets it.
-es {me} le pasa la pelota a {you}, que no la toca nunca.
-ca {me} passa la pilota a {you}, que no la toca mai.
+en {me} passes the ball to {you}, who normally isn't passed it by anybody.
+es {me} le pasa la pelota a {you}, a quien normalmente nadie se la pasa.
+ca {me} passa la pilota a {you}, a qui normalment ningú la passa.
 act lunch_queue
 tags provoke trouble
 w 2
@@ -243,21 +243,21 @@ en {me} says that somebody was keeping the place, and gets in front of {you}.
 es {me} dice que le guardaban el sitio, y se pone delante de {you}.
 ca {me} diu que li guardaven el lloc, i es posa davant de {you}.
 way room.crowd>60
-en In the crush of the queue, {me} ends up in front of {you}, and not by chance.
-es En los empujones de la cola, {me} acaba delante de {you}, y no por casualidad.
-ca Amb les empentes de la cua, {me} acaba davant de {you}, i no per casualitat.
+en {me} takes advantage of the crowd in the canteen queue to get in front of {you}.
+es {me} se aprovecha del barullo de la cola del comedor para colarse delante de {you}.
+ca {me} s'aprofita de l'embolic de la cua del menjador per colar-se davant de {you}.
 way
-en {me} is "just asking something" in front of {you}, and stays there.
-es {me} «solo va a preguntar una cosa» delante de {you}, y ahí se queda.
-ca {me} «només va a preguntar una cosa» davant de {you}, i allà es queda.
+en {me} says it is only to ask something, and jumps the canteen queue in front of {you}.
+es {me} dice que solo va a preguntar una cosa, y se cuela delante de {you} en el comedor.
+ca {me} diu que només va a preguntar una cosa, i es cola davant de {you} al menjador.
 way
 en {you} puts an elbow out, and {me} gets through on the other side.
 es {you} saca el codo, y {me} se cuela por el otro lado.
 ca {you} treu el colze, i {me} es cola per l'altra banda.
 way
-en {me} says that {you} was keeping {me:his|her} place. {you} hears it for the first time.
-es {me} dice que {you} le guardaba el sitio. {you} se entera ahora.
-ca {me} diu que {you} li guardava el lloc. {you} se n'assabenta ara.
+en {me} jumps the queue by lying: says that {you} was keeping {me:his|her} place.
+es {me} se cuela mintiendo: dice que {you} le estaba guardando el sitio.
+ca {me} es cola mentint: diu que {you} li estava guardant el lloc.
 way
 en {me} gets in front of {you} while pretending to look at today's menu.
 es {me} se pone delante de {you} haciendo como que mira el menú.
@@ -309,49 +309,49 @@ rest 3d
 if me.friends<2
 want 12+0.25*(50-me.belonging) : lonely
 do me.mood-5 me.belonging-2
-en {me} eats quickly, at the end of a table, looking at the plate.
-es {me} come deprisa, en la punta de una mesa, mirando el plato.
-ca {me} menja de pressa, a la punta d'una taula, mirant el plat.
+en {me} has nobody to have lunch with, and eats quickly at the end of a table.
+es {me} no tiene con quién comer, y come deprisa en la punta de una mesa.
+ca {me} no té amb qui dinar, i menja de pressa a la punta d'una taula.
 way
-en {me} waits for a table to be free before sitting down.
-es {me} espera a que quede libre una mesa para sentarse.
-ca {me} espera que quedi lliure una taula per seure.
+en {me} has nobody to have lunch with, and waits for a table to be free before sitting down.
+es {me} no tiene con quién comer, y espera a que se quede libre una mesa para sentarse.
+ca {me} no té amb qui dinar, i espera que quedi lliure una taula per seure.
 way me.belonging<35
-en {me} says at the canteen door that {me:he|she} isn't hungry.
-es {me} dice en la puerta del comedor que no tiene hambre.
-ca {me} diu a la porta del menjador que no té gana.
+en {me} says at the canteen door that {me:he|she} isn't hungry. The truth is that {me:he|she} doesn't want to eat alone.
+es {me} dice en la puerta del comedor que no tiene hambre. La verdad es que no quiere comer a solas.
+ca {me} diu a la porta del menjador que no té gana. La veritat és que no vol menjar sense companyia.
 way
-en {me} reads the back of the milk carton from top to bottom.
-es {me} se lee el cartón de leche de arriba abajo.
-ca {me} es llegeix el cartró de llet de dalt a baix.
+en {me} has lunch alone, and reads the milk carton so as to look busy.
+es {me} come sin compañía, y lee el cartón de leche para parecer que hace algo.
+ca {me} dina sense companyia, i llegeix el cartró de llet per fer veure que fa alguna cosa.
 way
-en {me} reads the label on the water jug from beginning to end.
-es {me} lee la etiqueta de la jarra de agua de principio a fin.
-ca {me} llegeix l'etiqueta de la gerra d'aigua de cap a cap.
+en {me} has lunch alone, and reads the label on the water jug to pass the time.
+es {me} come sin compañía, y lee la etiqueta de la jarra de agua para pasar el rato.
+ca {me} dina sense companyia, i llegeix l'etiqueta de la gerra d'aigua per passar l'estona.
 way
-en {me} has eaten in six minutes, and there are forty left.
-es {me} ha comido en seis minutos, y quedan cuarenta.
-ca {me} ha dinat en sis minuts, i en queden quaranta.
+en {me} has lunch alone in six minutes, and doesn't know what to do with the forty that are left.
+es {me} come sin compañía en seis minutos, y no sabe qué hacer con los cuarenta que quedan.
+ca {me} dina sense companyia en sis minuts, i no sap què fer amb els quaranta que queden.
 way
-en {me} sits near a group, close enough for it to look as if they were together.
-es {me} se sienta cerca de un grupo, lo bastante para que parezca que van juntos.
-ca {me} seu a prop d'un grup, prou a la vora perquè sembli que van junts.
+en {me} has lunch alone, but sits near a group so that it doesn't show.
+es {me} come sin compañía, pero se sienta cerca de un grupo para que no se note.
+ca {me} dina sense companyia, però s'asseu a prop d'un grup perquè no es noti.
 way
-en {me} chooses the table by the door, the one with a wobbly leg, where nobody asks for the other chair.
-es {me} elige la mesa de la puerta, la que cojea, donde nadie pide la otra silla.
-ca {me} tria la taula de la porta, la que balla, on ningú no demana l'altra cadira.
+en {me} has lunch alone, at the table by the door, where nobody ever sits.
+es {me} come sin compañía, en la mesa de la puerta, donde nunca se sienta nadie.
+ca {me} dina sense companyia, a la taula de la porta, on mai no seu ningú.
 way
-en {me} eats with the phone leaning on the glass, watching somebody else have lunch.
-es {me} come con el móvil apoyado en el vaso, viendo comer a otra persona.
-ca {me} menja amb el mòbil recolzat al got, mirant com dina una altra persona.
+en {me} has lunch alone, watching videos on the phone.
+es {me} come sin compañía, viendo vídeos en el móvil.
+ca {me} dina sense companyia, mirant vídeos al mòbil.
 way
-en {me} takes as long as possible with the orange.
-es {me} tarda todo lo que puede en pelar la naranja.
-ca {me} triga tant com pot a pelar la taronja.
+en {me} has lunch alone, and eats slowly so as not to have to go out to the yard, where {me:he|she} has nobody either.
+es {me} come sin compañía, y come despacio para no salir al patio, donde tampoco tiene a nadie.
+ca {me} dina sense companyia, i menja a poc a poc per no sortir al pati, on tampoc té ningú.
 way
-en {me} finishes in six minutes and asks if {me:he|she} may go out now.
-es {me} acaba en seis minutos y pregunta si ya puede salir.
-ca {me} acaba en sis minuts i pregunta si ja pot sortir.
+en {me} has lunch alone, and after six minutes asks to go out because {me:he|she} is uncomfortable.
+es {me} come sin compañía, y a los seis minutos pide salir porque está incómod{me:o|a}.
+ca {me} dina sense companyia, i al cap de sis minuts demana sortir perquè està incòmod{me:e|a}.
 way
 en {me} eats without company, and looks at {looked}.
 es {me} come sin compañía, y mira {looked}.

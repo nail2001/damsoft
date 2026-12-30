@@ -6,9 +6,9 @@ w 3
 in turn
 want 20 : chance
 do me.confidence+2 me.mood+8
-en It was a small thing: "{about}". {me} has thought about it every day since.
-es Fue una cosa pequeña: «{about}». {me} lo ha pensado todos los días desde entonces.
-ca Va ser una cosa petita: «{about}». {me} hi ha pensat cada dia des d'aleshores.
+en {me} keeps thinking about something small that did {me:him|her} good: "{about}".
+es {me} sigue pensando en algo pequeño que le hizo bien: «{about}».
+ca {me} continua pensant en una cosa petita que li va fer bé: «{about}».
 way
 en {me} tells it at home at dinner, with all the details: "{about}".
 es {me} lo cuenta en casa a la hora de cenar, con todos los detalles: «{about}».
@@ -20,22 +20,22 @@ in turn
 if me.perseverance>45
 want 0.4*(me.perseverance-40)+8 : try_hard
 do me.perseverance+2 me.energy+4
-en {me} makes up {me:his|her} mind about something, and tells nobody. It began here: "{about}".
-es {me} toma una decisión y no se la cuenta a nadie. Empezó aquí: «{about}».
-ca {me} pren una decisió i no l'explica a ningú. Va començar aquí: «{about}».
+en Something that happened has made {me} decide to try harder: "{about}".
+es Algo que pasó ha hecho que {me} decida esforzarse más: «{about}».
+ca Una cosa que va passar ha fet que {me} decideixi esforçar-s'hi més: «{about}».
 act turn_sting
 tags for_bad
 w 3
 in turn
 want 20 : hurt
 do me.mood-8 me.stress+8 me.confidence-1.5
-en Everyone has forgotten it except {me}: "{about}".
-es Todo el mundo lo ha olvidado menos {me}: «{about}».
-ca Tothom ho ha oblidat menys {me}: «{about}».
+en {me} is still hurt by something that everyone else has forgotten: "{about}".
+es A {me} todavía le duele algo que el resto ya ha olvidado: «{about}».
+ca A {me} encara li fa mal una cosa que la resta ja ha oblidat: «{about}».
 way
-en {me} goes over it again in bed, and this time knows what to answer: "{about}".
-es {me} le vuelve a dar vueltas en la cama, y esta vez sabe qué contestar: «{about}».
-ca {me} hi torna a donar voltes al llit, i aquesta vegada sap què contestar: «{about}».
+en {me} can't sleep for thinking of what {me:he|she} should have answered: "{about}".
+es {me} no puede dormir pensando en lo que tendría que haber contestado: «{about}».
+ca {me} no pot dormir pensant en el que hauria d'haver contestat: «{about}».
 act turn_teased
 tags for_bad
 w 3
@@ -43,9 +43,9 @@ in turn
 if you.staff
 want 26 : chance
 do me.mood-6 me.stress+6 me.belonging-6 rel.closeness-6
-en Because of that, some have begun to call {me} the teachers' favourite: "{about}".
-es Por aquello, algunos han empezado a llamar a {me} {me:el favorito|la favorita} de los profes: «{about}».
-ca Per allò, alguns han començat a dir que {me} és {me:el preferit|la preferida} dels profes: «{about}».
+en Some have begun to call {me} the teachers' favourite, to annoy {me:him|her}, because of this: "{about}".
+es Hay quien se mete con {me} y le dice que es el ojito derecho del profesorado, por esto: «{about}».
+ca N'hi ha que es fiquen amb {me} i li diuen que és la nineta dels ulls del professorat, per això: «{about}».
 
 act out_delegate
 tags for_good pride
@@ -57,9 +57,9 @@ if me.sociability>45
 want 0.4*(me.sociability-35)+6 : sociable
 do me.mood+12 me.belonging+10
 mark me confidence+7 sociability+4 helps+8
-en {me} stands for class delegate, and wins by three votes. Nobody knows that it comes from that day: "{about}".
-es {me} se presenta a la delegación de clase, y gana por tres votos. Nadie sabe que viene de aquel día: «{about}».
-ca {me} es presenta a la delegació de classe, i guanya per tres vots. Ningú no sap que ve d'aquell dia: «{about}».
+en {me} stands for class delegate, and wins by three votes. What gave {me:him|her} the confidence to do it was this: "{about}".
+es {me} se presenta a delegad{me:o|a}, y gana por tres votos. Lo que le dio confianza para hacerlo fue esto: «{about}».
+ca {me} es presenta a delegad{me:o|a}, i guanya per tres vots. El que li va donar confiança per fer-ho va ser això: «{about}».
 act out_studies
 tags for_good pride
 w 4
@@ -68,9 +68,9 @@ rest 400d
 want 0.3*(me.perseverance-35)+10 : try_hard
 do me.mood+7
 mark me homework+14 perseverance+6 askhelp+6
-en {me} has gone three weeks without leaving anything undone. If somebody asked why, {me:he|she} would have to go back to that: "{about}".
-es {me} lleva tres semanas sin dejar nada por hacer. Si alguien le preguntara por qué, tendría que volver a aquello: «{about}».
-ca {me} fa tres setmanes que no deixa res per fer. Si algú li preguntés per què, hauria de tornar a allò: «{about}».
+en {me} has done all the homework for three weeks. What made {me:him|her} begin was this: "{about}".
+es {me} lleva tres semanas haciendo todos los deberes. Lo que hizo que empezara fue esto: «{about}».
+ca {me} fa tres setmanes que fa tots els deures. El que va fer que comencés va ser això: «{about}».
 act out_comes
 tags for_good
 w 4
@@ -80,9 +80,9 @@ if me.missed>12
 want 40 : try_hard
 do me.mood+6 me.belonging+6
 mark me attends+20 punctual+8
-en {me} used to be away one day in four, and has been coming every day for three weeks. The school calls it a success of the protocol. {me} remembers something else: "{about}".
-es {me} faltaba un día de cada cuatro, y lleva tres semanas viniendo siempre. El centro lo llama un éxito del protocolo. {me} se acuerda de otra cosa: «{about}».
-ca {me} faltava un dia de cada quatre, i fa tres setmanes que ve sempre. El centre en diu un èxit del protocol. {me} es recorda d'una altra cosa: «{about}».
+en {me} used to miss one day in four, and has come every day for three weeks. The reason isn't the school's protocol, but this: "{about}".
+es {me} faltaba un día de cada cuatro, y lleva tres semanas viniendo siempre. La razón no es el protocolo del centro, sino esto: «{about}».
+ca {me} faltava un dia de cada quatre, i fa tres setmanes que ve sempre. La raó no és el protocol del centre, sinó això: «{about}».
 act out_does_same
 tags for_good kindness
 w 4
@@ -92,9 +92,9 @@ if me.empathy>42
 want 0.35*(me.empathy-30)+6 : kind
 do me.mood+8 me.belonging+5
 mark me empathy+6 helps+14
-en {me} spends the breaks with those who have just arrived. Somebody did something like that once: "{about}".
-es {me} pasa los recreos con quienes acaban de llegar. Una vez alguien hizo algo así: «{about}».
-ca {me} passa els esbarjos amb qui acaba d'arribar. Una vegada algú va fer una cosa així: «{about}».
+en {me} spends the breaks with those who have just arrived, because somebody once helped {me:him|her} in the same way: "{about}".
+es {me} pasa los recreos con quienes acaban de llegar, porque una vez alguien le ayudó así: «{about}».
+ca {me} passa els esbarjos amb qui acaba d'arribar, perquè una vegada algú {me:el|la} va ajudar així: «{about}».
 act out_quiet
 tags for_bad
 w 4
@@ -103,9 +103,9 @@ rest 400d
 want 0.3*(me.sensitivity-30)+8 : hurt
 do me.mood-10 me.belonging-10
 mark me askhelp-13 confidence-7 sociability-4
-en {me} hasn't put up a hand for weeks. The teachers think it is the age. It is this: "{about}".
-es {me} lleva semanas sin levantar la mano. El profesorado cree que es la edad. Es esto: «{about}».
-ca {me} fa setmanes que no aixeca la mà. El professorat es pensa que és l'edat. És això: «{about}».
+en {me} hasn't spoken in class for weeks. The teachers think it is the age, but it is because of this: "{about}".
+es {me} lleva semanas sin hablar en clase. El profesorado cree que es la edad, pero es por esto: «{about}».
+ca {me} fa setmanes que no parla a classe. El professorat creu que és l'edat, però és per això: «{about}».
 act out_first
 tags for_bad
 w 4
@@ -115,9 +115,9 @@ if me.selfcontrol<60
 want 0.35*(62-me.selfcontrol)+8 : grudge
 do me.mood-4 me.stress+6
 mark me empathy-5 answerback+12 selfcontrol-6
-en {me} has decided to be the one who starts, always, so that nobody else can: "{about}".
-es {me} ha decidido ser siempre quien empieza, para que no pueda hacerlo nadie más: «{about}».
-ca {me} ha decidit ser sempre qui comença, perquè no ho pugui fer ningú més: «{about}».
+en {me} now attacks others before they can attack {me:him|her}, because of this: "{about}".
+es {me} ahora ataca antes de que puedan atacarle, por esto: «{about}».
+ca {me} ara ataca abans que {me:el|la} puguin atacar, per això: «{about}».
 act out_away
 tags for_bad
 w 4
@@ -126,9 +126,9 @@ rest 400d
 want 0.3*(60-me.attends)+8 : hurt
 do me.mood-7 me.belonging-9
 mark me attends-14 homework-7
-en {me} has begun to miss Mondays. On the form it says "stomach ache". Nobody has written this down: "{about}".
-es {me} ha empezado a faltar los lunes. En el parte pone «dolor de barriga». Nadie ha apuntado esto: «{about}».
-ca {me} ha començat a faltar els dilluns. Al full hi posa «mal de panxa». Ningú no ha apuntat això: «{about}».
+en {me} has begun to skip school on Mondays, and says it is a stomach ache. The real reason is this, and the school doesn't know: "{about}".
+es {me} ha empezado a faltar los lunes, y dice que le duele la barriga. La verdadera razón es esta, y el centro no la sabe: «{about}».
+ca {me} ha començat a faltar els dilluns, i diu que té mal de panxa. La veritable raó és aquesta, i el centre no la sap: «{about}».
 act out_gives_up
 tags for_bad
 w 4
@@ -137,6 +137,6 @@ rest 400d
 want 0.3*(55-me.perseverance)+9 : give_up
 do me.mood-7
 mark me perseverance-6 homework-10
-en {me} has left the thing {me:he|she} was good at. Asked why, {me:he|she} says {me:he|she} got tired of it. It wasn't that: "{about}".
-es {me} ha dejado lo que se le daba bien. Si le preguntan, dice que se cansó. No fue eso: «{about}».
-ca {me} ha deixat allò que feia bé. Si li pregunten, diu que se'n va cansar. No va ser això: «{about}».
+en {me} has given up the thing {me:he|she} was good at. {me:He|She} says {me:he|she} got tired of it, but it was because of this: "{about}".
+es {me} ha dejado aquello que se le daba bien. Dice que se cansó, pero fue por esto: «{about}».
+ca {me} ha deixat allò que se li donava bé. Diu que se'n va cansar, però va ser per això: «{about}».

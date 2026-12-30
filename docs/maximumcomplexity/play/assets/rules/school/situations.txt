@@ -211,9 +211,9 @@ rest 40d
 seldom 45d
 want 0.2*(me.empathy-40)+2 : kind
 do rel.closeness+5 back.closeness+6 back.trust+3
-en {me} walks {you} to the corner, even though it is the other way. Neither of them says so.
-es {me} acompaña a {you} hasta la esquina, aunque no le pille de camino. Nadie lo menciona.
-ca {me} acompanya {you} fins a la cantonada, encara que no li vagi de camí. Ningú no ho esmenta.
+en {me} goes out of {me:his|her} way to walk {you} to the corner, because {me:he|she} likes being with {you:him|her}.
+es {me} da un rodeo para acompañar a {you} hasta la esquina, porque le gusta estar con {you:él|ella}.
+ca {me} fa volta per acompanyar {you} fins a la cantonada, perquè li agrada estar amb {you:ell|ella}.
 act sit_lost_bus
 w 2
 in street
@@ -281,9 +281,9 @@ seldom 45d
 if me.means<38
 want 0.2*(42-me.means)+2 : hungry
 do me.energy+3 me.stress+2
-en {me} puts two bread rolls in a pocket. The cook sees it, and puts a third on the tray.
-es {me} se guarda dos panecillos en el bolsillo. Quien sirve lo ve, y le pone un tercero en la bandeja.
-ca {me} es guarda dos panets a la butxaca. Qui serveix ho veu, i li'n posa un tercer a la safata.
+en {me} puts two bread rolls in a pocket to take home. The cook sees it, and instead of telling {me:him|her} off gives {me:him|her} a third.
+es {me} se guarda dos panecillos en el bolsillo para llevarlos a casa. En la cocina lo ven y, en vez de reñirle, le dan otro.
+ca {me} es guarda dos panets a la butxaca per endur-se'ls a casa. A la cuina ho veuen i, en comptes de renyar-l{me:o|a}, li'n donen un altre.
 act sit_power_cut
 w 3
 in home
@@ -292,9 +292,9 @@ seldom 45d
 if me.means<45
 want 5 : chance
 do me.stress+5 me.homework-1
-en The power goes at {me}'s home. {me} finishes the exercise with the torch of the phone, until that goes too.
-es Se va la luz en casa de {me}. Termina el ejercicio con la linterna del móvil, hasta que también se apaga.
-ca Se'n va el llum a casa de {me}. Acaba l'exercici amb la llanterna del mòbil, fins que també s'apaga.
+en The electricity goes off at {me}'s home, and {me:he|she} finishes the exercise with the torch of the phone.
+es Se va la luz en casa de {me}, y acaba el ejercicio con la linterna del móvil.
+ca Se'n va el llum a casa de {me}, i acaba l'exercici amb la llanterna del mòbil.
 act sit_cooks
 tags duty
 w 2
@@ -315,9 +315,9 @@ seldom 45d
 if me.sensitivity>50
 want 0.15*(me.sensitivity-40) : nervous
 do me.stress+3
-en {me} changes clothes three times and leaves in the first ones.
-es {me} se cambia de ropa tres veces y sale con lo primero que se había puesto.
-ca {me} es canvia de roba tres vegades i surt amb la primera que s'havia posat.
+en {me} changes clothes three times before going out, because {me:he|she} doesn't like how {me:he|she} looks in any.
+es {me} se cambia tres veces de ropa antes de salir, porque no se gusta con ninguna.
+ca {me} es canvia tres vegades de roba abans de sortir, perquè no s'agrada amb cap.
 act sit_can_sleep
 w 2
 in home
@@ -326,9 +326,9 @@ seldom 45d
 if me.stress>55
 want 0.2*(me.stress-45) : nervous
 do me.energy-7
-en It is two in the morning, and {me} is thinking about something {me:he|she} said in October.
-es Son las dos de la mañana, y {me} piensa en algo que dijo hace mucho.
-ca Són les dues de la matinada, i {me} pensa en una cosa que va dir fa molt.
+en It is two in the morning, and {me} can't sleep: {me:he|she} is ashamed of something {me:he|she} said in October.
+es Son las dos de la madrugada, y {me} no puede dormir: le da vergüenza algo que dijo en octubre.
+ca Són les dues de la matinada, i {me} no pot dormir: li fa vergonya una cosa que va dir a l'octubre.
 act sit_video_family
 tags kindness
 w 2
@@ -437,6 +437,6 @@ seldom 45d
 if day.course>0
 want 0.12*me.warmth+1 : warm
 do rel.closeness+4 back.closeness+4 me.stress-3 you.stress-3
-en {me} asks {you} how {you:he|she} manages that hour with the group. {you} doesn't: {you:he|she} just hides it better.
-es {me} le pregunta a {you} cómo consigue llevar esa hora con el grupo. {you} no lo consigue: lo disimula mejor.
-ca {me} pregunta a {you} com s'ho fa per portar aquella hora amb el grup. {you} no se'n surt: ho dissimula millor.
+en {me} asks {you} how {you:he|she} manages that hour with the group. {you} admits that {you:he|she} can't either, and only hides it better.
+es {me} le pregunta a {you} cómo consigue llevar al grupo a esa hora. {you} reconoce que tampoco puede, solo que lo disimula mejor.
+ca {me} pregunta a {you} com s'ho fa per portar el grup a aquella hora. {you} reconeix que tampoc no pot, només que ho dissimula millor.

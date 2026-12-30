@@ -35,9 +35,9 @@ w 3
 in milestone
 at school
 do me.mood-9 me.belonging-7 me.stress+4
-en The teachers have decided that {me} isn't going on the visit, because of these last weeks. {me:He|She} says {me:he|she} didn't want to go anyway.
-es El equipo docente ha decidido que {me} no va a la visita, por cómo han ido las últimas semanas. Dice que tampoco quería ir.
-ca L'equip docent ha decidit que {me} no va a la visita, per com han anat les últimes setmanes. Diu que tampoc no hi volia anar.
+en The teachers have decided that {me} isn't going on the visit, because {me:he|she} has behaved badly these weeks. {me} is hurt, but says {me:he|she} didn't want to go.
+es El profesorado ha decidido que {me} no va a la salida, por su mal comportamiento de estas semanas. A {me} le duele, pero dice que no quería ir.
+ca El professorat ha decidit que {me} no va a la sortida, pel seu mal comportament d'aquestes setmanes. A {me} li dol, però diu que no hi volia anar.
 act v_covers
 tags covering
 w 1
@@ -75,9 +75,9 @@ apart 1d
 if sit.coach&me.belonging<42
 want 20+0.3*(42-me.belonging) : lonely
 do me.mood-7 me.belonging-4
-en Everybody has found somebody to sit with on the coach. {me} sits behind the driver.
-es En el autocar todo el mundo tiene con quién sentarse. {me} se sienta detrás del conductor.
-ca A l'autocar tothom té amb qui seure. {me} seu darrere del conductor.
+en Nobody has wanted to sit with {me} on the coach. {me:He|She} sits alone behind the driver.
+es Nadie ha querido sentarse con {me} en el autocar. Se sienta a solas detrás del conductor.
+ca Ningú ha volgut seure amb {me} a l'autocar. Seu a soles darrere del conductor.
 act vi_sick
 w 1.5
 in break
@@ -244,21 +244,21 @@ apart 20d
 if !sit.coach&!sit.guided
 want 10+0.2*(me.empathy-50)+0.1*(50-you.means) : kind
 do you.mood+7 you.belonging+6 rel.closeness+4 back.closeness+7 back.trust+4 you.hunger-25
-en {me} breaks the sandwich in two before {you} has to say that there isn't one in {you:his|her} bag.
-es {me} parte el bocadillo en dos antes de que {you} tenga que decir que no lleva.
-ca {me} parteix l'entrepà en dos abans que {you} hagi de dir que no en porta.
+en {me} realises that {you} hasn't brought any lunch, and gives {you:him|her} half the sandwich before {you:he|she} has to say so.
+es {me} se da cuenta de que {you} no ha traído comida, y le da medio bocadillo antes de que tenga que decirlo.
+ca {me} s'adona que {you} no ha portat dinar, i li dona mig entrepà abans que ho hagi de dir.
 way
-en {me} says {me:he|she} isn't hungry, and leaves the other half next to {you}.
-es {me} dice que no tiene hambre, y deja la otra mitad al lado de {you}.
-ca {me} diu que no té gana, i deixa l'altra meitat al costat de {you}.
+en {you} hasn't brought any lunch. {me} pretends not to be hungry, and leaves {you:him|her} half of the sandwich.
+es {you} no ha traído comida. {me} hace como que no tiene hambre, y le deja la mitad del bocadillo.
+ca {you} no ha portat dinar. {me} fa veure que no té gana, i li deixa la meitat de l'entrepà.
 way
 en {me} says that at home they always put in one too many, and holds it out to {you}.
 es {me} dice que en casa siempre le ponen uno de más, y se lo alarga a {you}.
 ca {me} diu que a casa sempre n'hi posen un de més, i l'allarga a {you}.
 way
-en {you} says {you:he|she} has left {you:his|her} lunch on the coach. {me} doesn't ask, and cuts the omelette in half.
-es {you} dice que se ha dejado la comida en el autocar. {me} no pregunta, y parte la tortilla por la mitad.
-ca {you} diu que s'ha deixat el dinar a l'autocar. {me} no pregunta, i parteix la truita per la meitat.
+en {you} says {you:he|she} has left {you:his|her} lunch on the coach, but {me} suspects that there wasn't any at home. {me:He|She} cuts the omelette in half.
+es {you} dice que se ha dejado la comida en el autocar, pero {me} sospecha que en casa no había. Parte la tortilla por la mitad.
+ca {you} diu que s'ha deixat el dinar a l'autocar, però {me} sospita que a casa no n'hi havia. Parteix la truita per la meitat.
 act vi_shop
 tags trouble took
 w 4
@@ -269,13 +269,13 @@ apart 120d
 if !sit.coach&!sit.guided&!sit.nature&!sit.walk&!sit.snow&!sit.water&me.selfcontrol<48
 want 4+0.25*(45-me.selfcontrol)+0.1*(me.approval-50) : impulse
 do me.stress+8
-en {me} comes out of the shop with a key ring that {me:he|she} hasn't paid for.
-es {me} sale de la tienda con un llavero que no ha pagado.
-ca {me} surt de la botiga amb un clauer que no ha pagat.
+en {me} steals a key ring from the shop.
+es {me} roba un llavero de la tienda.
+ca {me} roba un clauer de la botiga.
 way
-en {me} has a magnet in {me:his|her} pocket, and there isn't any receipt.
-es {me} lleva un imán en el bolsillo, y no hay ningún tique.
-ca {me} porta un imant a la butxaca, i no hi ha cap tiquet.
+en {me} steals a magnet from the shop, and hides it in a pocket.
+es {me} roba un imán de la tienda, y se lo esconde en el bolsillo.
+ca {me} roba un imant de la botiga, i se l'amaga a la butxaca.
 act vi_shop_seen
 tags second_chance
 w 3.5
@@ -284,9 +284,9 @@ by adult
 to pupil
 want 32 : job
 do me.stress+7 you.stress+10 you.selfcontrol+1
-en {me} doesn't say anything on the street. {me:He|She} goes back in with {you}, and {you} puts it on the counter.
-es {me} no dice nada en la calle. Vuelve a entrar con {you}, y {you} deja el llavero en el mostrador.
-ca {me} no diu res al carrer. Torna a entrar amb {you}, i {you} deixa el clauer al taulell.
+en {me} realises that {you} has stolen something from the shop. {me:He|She} goes back in with {you}, who returns it.
+es {me} se da cuenta de que {you} ha robado algo en la tienda. Vuelve a entrar con {you:él|ella}, para que lo devuelva.
+ca {me} s'adona que {you} ha robat una cosa a la botiga. Torna a entrar amb {you:ell|ella}, perquè la torni.
 act vi_others
 tags trouble
 w 3
@@ -297,13 +297,13 @@ apart 90d
 if !sit.coach&!sit.guided
 want 3+0.25*(50-me.selfcontrol)+0.15*(me.answerback-50) : impulse
 do me.stress+8 all.stress+3
-en {me} answers something that a pupil from another school has said, and two groups stand up at the same time.
-es {me} responde a algo que ha dicho alguien de otro instituto, y dos grupos se levantan a la vez.
-ca {me} respon a una cosa que ha dit algú d'un altre institut, i dos grups s'aixequen alhora.
+en {me} answers back to a pupil from another school who has made fun of them, and the two groups are about to fight.
+es {me} le contesta a alguien de otro instituto que se ha burlado, y los dos grupos están a punto de pelearse.
+ca {me} contesta a algú d'un altre institut que se n'ha burlat, i els dos grups estan a punt de barallar-se.
 way
-en There is another school in the same queue. In half a minute {me} is already squaring up to somebody.
-es Hay otro instituto en la misma cola. En medio minuto {me} ya se ha encarado con alguien.
-ca Hi ha un altre institut a la mateixa cua. En mig minut {me} ja s'ha encarat amb algú.
+en There is another school in the queue, and in half a minute {me} is already looking for a fight with one of its pupils.
+es Hay otro instituto en la cola, y en medio minuto {me} ya está buscando pelea con alguien.
+ca Hi ha un altre institut a la cua, i en mig minut {me} ja busca brega amb algú.
 act vi_photo
 tags invited
 w 2
@@ -654,9 +654,9 @@ apart 25d
 if sit.guided&sit.cave
 want 15+0.2*(me.sensitivity-45) : nervous
 do me.stress+6
-en At the entrance of the tunnel {me} says {me:he|she} is staying outside to look after the bags.
-es En la entrada del túnel {me} dice que se queda fuera, a cuidar de las mochilas.
-ca A l'entrada del túnel {me} diu que es queda a fora, a vigilar les motxilles.
+en {me} is afraid of going into the tunnel, and says {me:he|she} is staying outside to look after the bags.
+es A {me} le da miedo entrar en el túnel, y dice que se queda fuera para vigilar las mochilas.
+ca A {me} li fa por entrar al túnel, i diu que es queda fora per vigilar les motxilles.
 way
 en The guide turns off the lamp. {me} can't see {me:his|her} own hand, and laughs so as not to be afraid.
 es Quien guía apaga la lámpara. {me} no se ve ni la mano, y se ríe para no tener miedo.
@@ -768,9 +768,9 @@ en An old man teaches {me} to play dominoes, and cheats. {me} pretends not to se
 es Un señor mayor le enseña a {me} a jugar al dominó, y hace trampas. {me} hace como que no lo ve.
 ca Un senyor gran ensenya a {me} a jugar al dòmino, i fa trampes. {me} fa veure que no ho veu.
 way me.means<32
-en {me} recognises the boxes. They are the same as those that come home on Thursdays. {me:He|She} sorts tins faster than anybody.
-es {me} reconoce las cajas. Son las mismas que llegan a su casa los jueves. Clasifica latas más deprisa que nadie.
-ca {me} reconeix les capses. Són les mateixes que arriben a casa seva els dijous. Classifica llaunes més de pressa que ningú.
+en {me} is sorting food for families in need, and recognises the boxes: they are the ones they get at home on Thursdays. {me:He|She} tells nobody.
+es {me} clasifica comida para familias necesitadas, y reconoce las cajas: son las que reciben en casa los jueves. No se lo dice a nadie.
+ca {me} classifica menjar per a famílies necessitades, i reconeix les capses: són les que reben a casa els dijous. No ho diu a ningú.
 way
 en {me} asks whether {me:he|she} can come back another day, alone.
 es {me} pregunta si puede volver otro día, por su cuenta.
@@ -881,13 +881,13 @@ apart 25d
 if !sit.coach&sit.pool
 want 15+0.25*(me.sensitivity-48) : unsure
 do me.stress+7 me.mood-3
-en {me} doesn't take off the T-shirt all morning, and says the sun is bad for {me:his|her} skin.
-es {me} no se quita la camiseta en toda la mañana, y dice que el sol le va mal para la piel.
-ca {me} no es treu la samarreta en tot el matí, i diu que el sol no li va bé per a la pell.
+en {me} is ashamed of {me:his|her} body, and doesn't take off the T-shirt at the pool. {me:He|She} says that it is because of the sun.
+es A {me} le da vergüenza su cuerpo, y no se quita la camiseta en la piscina. Dice que es por el sol.
+ca A {me} li fa vergonya el seu cos, i no es treu la samarreta a la piscina. Diu que és pel sol.
 way
-en {me} stays by the bar with a book, dressed, looking at the water now and then.
-es {me} se queda junto al bar con un libro y con la ropa puesta, mirando el agua de vez en cuando.
-ca {me} es queda al costat del bar amb un llibre i amb la roba posada, mirant l'aigua de tant en tant.
+en {me} doesn't want to be seen in a swimsuit, and stays dressed by the bar with a book.
+es {me} no quiere que le vean en bañador, y se queda junto al bar con la ropa puesta y un libro.
+ca {me} no vol que {me:el|la} vegin en banyador, i es queda al costat del bar amb la roba posada i un llibre.
 act vk_pool_jump
 tags laugh
 w 1.5
@@ -927,9 +927,9 @@ apart 25d
 if !sit.coach&sit.rides&me.means<38
 want 18+0.3*(38-me.means) : unsure
 do me.mood-5 me.belonging-4 me.hunger+8
-en Lunch in the park costs eighteen euros. {me} says {me:he|she} has eaten on the coach.
-es Comer en el parque cuesta dieciocho euros. {me} dice que ya ha comido en el autocar.
-ca Dinar al parc costa divuit euros. {me} diu que ja ha menjat a l'autocar.
+en Lunch in the park costs eighteen euros. {me} hasn't got them, and says {me:he|she} has eaten on the coach.
+es Comer en el parque cuesta dieciocho euros. {me} no los tiene, y dice que ha comido en el autocar.
+ca Dinar al parc costa divuit euros. {me} no els té, i diu que ha dinat a l'autocar.
 act vk_contest
 w 2.5
 in break
@@ -1154,10 +1154,10 @@ w 3
 in milestone
 at school
 do me.mood-7 me.belonging-6 me.stress+4
-en {me} says {me:he|she} didn't feel like going on the visit. Nobody has said that it could be paid in three parts, or not paid.
-es {me} dice que no le apetecía ir a la visita. Nadie le ha dicho que se podía pagar en tres veces, o no pagar.
-ca {me} diu que no li venia de gust anar a la visita. Ningú no li ha dit que es podia pagar en tres vegades, o no pagar.
+en {me} hasn't gone on the visit because the family couldn't pay for it, and says {me:he|she} didn't feel like it. Nobody had told them that there was help.
+es {me} no ha ido a la salida porque la familia no podía pagarla, y dice que no le apetecía. Nadie les había dicho que había ayudas.
+ca {me} no ha anat a la sortida perquè la família no la podia pagar, i diu que no en tenia ganes. Ningú els havia dit que hi havia ajuts.
 way
-en {me} has kept the visit's payment slip in {me:his|her} bag for two weeks. Today {me:he|she} is in the library.
-es {me} ha llevado dos semanas el papel del pago de la visita en la mochila. Hoy está en la biblioteca.
-ca {me} ha dut dues setmanes el paper del pagament de la visita a la motxilla. Avui és a la biblioteca.
+en {me} is in the library while the rest are on the visit. {me:He|She} didn't dare to give them the payment slip at home, because there is no money.
+es {me} está en la biblioteca mientras el resto va a la salida. No se atrevió a dar el recibo en casa, porque no hay dinero.
+ca {me} és a la biblioteca mentre la resta és a la sortida. No va gosar donar el rebut a casa, perquè no hi ha diners.

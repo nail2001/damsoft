@@ -310,9 +310,9 @@ plot one_workshop
 weight 5
 when school.short_workshop>0
 needs me.without>0
-en The Thursday hour
-es La hora del jueves
-ca L'hora de dijous
+en Two groups for one workshop
+es Dos grupos para un taller
+ca Dos grups per a un taller
 cast a teacher
 cast b competitor
 cast c head
@@ -410,9 +410,9 @@ plot behind_the_boxes
 weight 3
 when school.short>3
 needs me.without>0
-en Behind the boxes
-es Detrás de las cajas
-ca Darrere les caixes
+en No room for small groups
+es Sin aula para grupos pequeños
+ca Sense aula per a grups petits
 cast a teacher : 0.4*me.motivation
 cast b concierge
 cast c secretary
@@ -480,9 +480,9 @@ plot letter_for_a_room
 weight 3
 needs me.without>0
 when school.short>2
-en A letter from the group
-es Una carta del grupo
-ca Una carta del grup
+en A group without special rooms
+es Un grupo sin aulas especiales
+ca Un grup sense aules especials
 cast a pupil : 0.4*me.curiosity+0.3*me.confidence
 cast b friend
 cast c director

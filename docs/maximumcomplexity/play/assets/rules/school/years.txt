@@ -36,9 +36,9 @@ want 14 : chance
 if me.pupil&me.means<45&day.number>25
 pick 1
 do me.mood-9 me.stress+7 me.belonging-4
-en {me} says at home that nobody asked for host families. At school {me:he|she} says that at home they'd rather not.
-es {me} dice en casa que nadie ha pedido familias de acogida. En el instituto dice que en casa prefieren que no.
-ca {me} diu a casa que ningú no ha demanat famílies d'acollida. A l'institut diu que a casa s'estimen més que no.
+en {me} doesn't want a guest in case they see how they live at home, and tells the school that it is the family who'd rather not.
+es {me} no quiere que venga nadie de intercambio y vea cómo viven en casa, y dice en el centro que es la familia quien prefiere que no.
+ca {me} no vol que vingui ningú d'intercanvi i vegi com viuen a casa, i diu al centre que és la família qui prefereix que no.
 act y_translates
 only exchange
 w 2
@@ -410,9 +410,9 @@ rest 60d
 want 16 : chance
 if day.number>45
 do all.mood-6 all.stress+3
-en One of the trees is found snapped on Monday. Nobody saw anything, and everyone has a name in mind.
-es El lunes uno de los árboles aparece partido. Nadie ha visto nada, y todo el mundo piensa en un nombre.
-ca Dilluns un dels arbres apareix trencat. Ningú no ha vist res, i tothom pensa en un nom.
+en Somebody has broken one of the trees over the weekend. Nobody saw it, but everyone suspects the same person without proof.
+es Alguien ha roto uno de los árboles durante el fin de semana. Nadie lo vio, pero todo el mundo sospecha de la misma persona sin pruebas.
+ca Algú ha trencat un dels arbres durant el cap de setmana. Ningú ho va veure, però tothom sospita de la mateixa persona sense proves.
 act y_first_leaf
 only green_yard
 tags outside good_end
@@ -468,9 +468,9 @@ want 12 : chance
 if me.pupil&me.empathy>45&day.number>20
 pick 1
 do me.stress+8 me.confidence-0.8 me.mood-5
-en The two whom {me} had sat down together leave the room worse than they came in.
-es Los dos que {me} había sentado a hablar salen de la sala peor que entraron.
-ca Els dos que {me} havia assegut a parlar surten de la sala pitjor que no hi han entrat.
+en The mediation that {me} was leading goes badly: the two pupils come out angrier with each other than they went in.
+es La mediación que llevaba {me} sale mal: las dos personas salen más enfadadas que cuando entraron.
+ca La mediació que portava {me} surt malament: les dues persones en surten més enfadades que quan hi van entrar.
 act y_second_teacher
 only two_teachers
 w 2

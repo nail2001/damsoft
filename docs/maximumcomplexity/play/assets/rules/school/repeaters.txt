@@ -34,17 +34,17 @@ rest 20d
 if me.repeater & day.week>1
 want 17+0.12*(me.sensitivity-50)+0.1*(60-rel.closeness) : olds
 do me.mood-5 me.loneliness+6 rel.closeness-4 back.closeness-2
-en {you} and the others talk about a trip that {me} hasn't been on. {me} laughs when they laugh.
-es {you} y los demás hablan de una salida a la que {me} no ha ido. {me} se ríe cuando se ríen.
-ca {you} i els altres parlen d'una sortida a la qual {me} no ha anat. {me} riu quan riuen.
+en {me} is repeating the year, and {you} and {me:his|her} other old classmates talk about a trip that {me} didn't go on. {me} feels left out.
+es {me} repite curso, y {you} y el resto de su antigua clase hablan de un viaje al que {me} no fue. Se siente fuera del grupo.
+ca {me} repeteix curs, i {you} i la resta de la seva antiga classe parlen d'un viatge al qual {me} no va anar. Se sent fora del grup.
 way
 en {you} complains about a teacher that {me} doesn't have. {me} asks who that is, and the conversation goes on without an answer.
 es {you} se queja de una profesora que {me} no tiene. {me} pregunta quién es, y la conversación sigue sin respuesta.
 ca {you} es queixa d'una professora que {me} no té. {me} pregunta qui és, i la conversa continua sense resposta.
 way
-en {you} has to go: there is an exam. {me} says "good luck" to somebody's back.
-es {you} se tiene que ir: hay examen. {me} dice «suerte» cuando ya está de espaldas.
-ca {you} se n'ha d'anar: hi ha examen. {me} diu «sort» quan ja és d'esquena.
+en {me}, who is repeating, wanted to talk with {you}, but {you} has to go: there is an exam in the year above.
+es {me}, que repite curso, quería hablar con {you}, pero {you} tiene que irse: hay examen en el curso de arriba.
+ca {me}, que repeteix curs, volia parlar amb {you}, però {you} se n'ha d'anar: hi ha examen al curs de dalt.
 act rp_message
 tags chat
 w 1.2
@@ -97,9 +97,9 @@ en {me} buys a new diary, and writes the date of the first day of school on it.
 es {me} se compra una agenda nueva, y apunta la fecha del primer día de clase.
 ca {me} es compra una agenda nova, i hi apunta la data del primer dia de classe.
 way me.takes_ashamed>0
-en A neighbour asks {me} what year {me:he|she} is starting. {me} says the right one, and looks at the lift.
-es Una vecina le pregunta a {me} qué curso empieza. {me} lo dice, y mira el ascensor.
-ca Una veïna pregunta a {me} quin curs comença. {me} ho diu, i mira l'ascensor.
+en A neighbour asks {me} what year {me:he|she} is starting. {me} is ashamed to say that {me:he|she} is repeating.
+es Una vecina le pregunta a {me} qué curso empieza. A {me} le da vergüenza decir que repite.
+ca Una veïna pregunta a {me} quin curs comença. A {me} li fa vergonya dir que repeteix.
 act rp_knows
 tags participates
 w 1.5
@@ -217,9 +217,9 @@ en {me} goes, without thinking, into last year's line. It takes {me:him|her} a m
 es {me} se pone, sin pensar, en la fila del año pasado. Tarda un momento en darse cuenta.
 ca {me} es posa, sense pensar-hi, a la fila de l'any passat. Triga un moment a adonar-se'n.
 way me.takes_misses>0
-en {me} takes the long way round, so as to pass by the door of {me:his|her} old class.
-es {me} da un rodeo para pasar por la puerta de su antigua clase.
-ca {me} fa volta per passar per la porta de la seva antiga classe.
+en {me} misses last year's class, and takes the long way round to pass by their door.
+es {me} echa de menos a la clase del año pasado, y da un rodeo para pasar por delante de su puerta.
+ca {me} troba a faltar la classe de l'any passat, i fa volta per passar per davant de la seva porta.
 act rp_again_angry
 tags complaint
 w 2

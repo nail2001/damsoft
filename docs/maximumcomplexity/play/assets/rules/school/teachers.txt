@@ -44,9 +44,9 @@ rest 2d
 if me.motivation<48
 want 10+0.4*(48-me.motivation) : no_heart
 do sit.interest-14 sit.order+2 me.energy+2
-en {me} hands out the same sheet as every year. It still has last year's date.
-es {me} reparte la misma hoja de todos los años. Aún lleva la fecha del curso pasado.
-ca {me} reparteix el mateix full de cada any. Encara porta la data del curs passat.
+en {me} hands out the same sheet as every year, without having prepared anything new. It still has last year's date.
+es {me} reparte la misma ficha de todos los años, sin haber preparado nada nuevo. Aún lleva la fecha del curso pasado.
+ca {me} reparteix la mateixa fitxa de cada any, sense haver preparat res de nou. Encara porta la data del curs passat.
 act te_again
 tags demanding
 w 1.5
@@ -74,9 +74,9 @@ rest 50m
 if me.demand<48
 want 12+0.35*(48-me.demand) : lets_be
 do you.stress-3 you.mood+2 you.homework-0.3
-en {you} hands in half of it. {me} says that half is fine.
-es {you} entrega la mitad. {me} dice que con la mitad ya vale.
-ca {you} lliura la meitat. {me} diu que amb la meitat ja està bé.
+en {you} hands in half of the work. {me} accepts it without asking for the rest: {me:he|she} no longer expects more.
+es {you} entrega la mitad del trabajo. {me} se lo acepta sin pedirle el resto: ya no espera más.
+ca {you} lliura la meitat de la feina. {me} l'hi accepta sense demanar-li la resta: ja no n'espera més.
 act te_lets_pass
 tags flexible
 w 1
@@ -87,9 +87,9 @@ rest 50m
 if me.strictness<45&you.attention<50
 want 10+0.3*(45-me.strictness) : lets_be
 do you.mood+2 back.trust+1 sit.noise+4
-en {me} sees {you} with the hood on, and carries on explaining.
-es {me} ve a {you} con la capucha puesta, y sigue explicando.
-ca {me} veu {you} amb la caputxa posada, i continua explicant.
+en {you} has the hood on, which isn't allowed. {me} sees it and says nothing, so as not to stop the lesson.
+es {you} lleva la capucha puesta, y no está permitido. {me} lo ve y no dice nada, para no parar la clase.
+ca {you} porta la caputxa posada, i no està permès. {me} ho veu i no diu res, per no aturar la classe.
 act te_joke_with
 tags teacher_joke
 w 1.5
@@ -113,9 +113,9 @@ rest 2d
 if me.warmth<42
 want 9+0.3*(42-me.warmth) : distance_kept
 do back.closeness-1 you.mood-2
-en {you} begins to tell {me} about the weekend. "Page {page}", says {me}.
-es {you} empieza a contarle a {me} el fin de semana. «Página {page}», dice {me}.
-ca {you} comença a explicar a {me} el cap de setmana. «Pàgina {page}», diu {me}.
+en {you} wants to tell {me} about the weekend, and {me} cuts {you:him|her} short: "Page {page}".
+es {you} quiere contarle a {me} su fin de semana, y {me} le corta: «Página {page}».
+ca {you} vol explicar a {me} el seu cap de setmana, i {me} li talla la conversa: «Pàgina {page}».
 act te_knows_how
 tags calmed
 w 2
@@ -126,21 +126,21 @@ rest 1d
 if me.experience>62&sit.noise>30
 want 14+0.25*(me.experience-62)+0.1*sit.noise : years_behind
 do sit.noise-22 sit.order+6 you.attention+8
-en {me} stops talking, and waits, looking at nobody. It takes eleven seconds. {you} is the last to notice.
-es {me} deja de hablar y espera, sin mirar a nadie. Tarda once segundos. {you} se da cuenta en último lugar.
-ca {me} deixa de parlar i espera, sense mirar ningú. Triga onze segons. {you} se n'adona en últim lloc.
+en {me} stops explaining and waits in silence until the class is quiet. {you} is the last to stop talking.
+es {me} deja de explicar y espera en silencio hasta que la clase se calla. {you} es quien más tarda en callar.
+ca {me} deixa d'explicar i espera en silenci fins que la classe calla. {you} és qui més triga a callar.
 way
 en {me} lowers {me:his|her} voice instead of raising it, and {you} has to be quiet to hear.
 es {me} baja la voz en vez de subirla, y {you} tiene que callarse para oír.
 ca {me} abaixa la veu en lloc d'apujar-la, i {you} ha de callar per sentir-hi.
 way
-en {me} goes on explaining and puts a hand on {you}'s desk as {me:he|she} goes by. That is all.
-es {me} sigue explicando y, al pasar, apoya la mano en la mesa de {you}. Nada más.
-ca {me} continua explicant i, en passar, recolza la mà a la taula de {you}. Res més.
+en {me} goes on explaining and puts a hand on {you}'s desk as {me:he|she} goes by, so that {you:he|she} stops talking.
+es {me} sigue explicando y, al pasar, apoya la mano en la mesa de {you} para que se calle.
+ca {me} continua explicant i, en passar, posa la mà a la taula de {you} perquè calli.
 way
-en {me} asks {you} to hand out the sheets just when {you:he|she} was about to get up.
-es {me} le pide a {you} que reparta las hojas justo cuando iba a levantarse.
-ca {me} demana a {you} que reparteixi els fulls just quan s'anava a aixecar.
+en {me} sees that {you} was about to get up, and asks {you:him|her} to hand out the sheets, so that {you:he|she} can move without disturbing.
+es {me} ve que {you} iba a levantarse, y le pide que reparta las fichas, para que se mueva sin molestar.
+ca {me} veu que {you} s'anava a aixecar, i li demana que reparteixi les fitxes, perquè es mogui sense molestar.
 way
 en {me} gives {you} two options, and both of them are to work.
 es {me} le da a {you} dos opciones, y las dos son trabajar.
@@ -259,9 +259,9 @@ apart 5d
 if you.provisional
 want 8+0.25*(50-me.selfcontrol)+0.15*(me.sociability-50)-0.12*rel.known : fun
 do you.stress+5 sit.noise+12 sit.order-4 me.mood+4
-en {me} answers to somebody else's name when {you} takes the register, and somebody else answers to {me}'s.
-es {me} contesta por otra persona cuando {you} pasa lista, y otra persona contesta por {me}.
-ca {me} contesta per una altra persona quan {you} passa llista, i una altra persona contesta per {me}.
+en With a substitute in class, {me} and somebody else swap names when {you} takes the register, to make fun of {you:him|her}.
+es Con una sustitución en clase, {me} se cambia el nombre con otra persona cuando {you} pasa lista, para tomarle el pelo.
+ca Amb una substitució a classe, {me} es canvia el nom amb una altra persona quan {you} passa llista, per prendre-li el pèl.
 act su_not_ours
 tags backchat tries_it_on
 w 2
@@ -302,9 +302,9 @@ rest 4d
 if me.provisional&back.trust>42
 want 9+0.2*(me.warmth-45)+0.12*(50-you.belonging) : warm
 do you.mood+6 you.confidence+0.8 back.trust+6 back.closeness+4
-en {me} doesn't know what is said of {you} in the staff room, and asks {you:him|her} to read aloud. {you} reads.
-es {me} no sabe lo que se dice de {you} en la sala de profesores, y le pide que lea en voz alta. {you} lee.
-ca {me} no sap què es diu de {you} a la sala de professors, i li demana que llegeixi en veu alta. {you} llegeix.
+en {me} doesn't know that the other teachers complain about {you}, and asks {you:him|her} to read aloud. {you} does it well.
+es {me} no sabe que el resto del profesorado se queja de {you}, y le pide que lea en voz alta. {you} lo hace bien.
+ca {me} no sap que la resta del professorat es queixa de {you}, i li demana que llegeixi en veu alta. {you} ho fa bé.
 act su_free_hour
 tags provoke
 w 1
@@ -315,9 +315,9 @@ apart 4d
 if sit.covered&!you.provisional
 want 7+0.2*(50-me.selfcontrol)+0.1*(me.sociability-50) : fun
 do sit.noise+9 sit.order-3
-en {me} tells {you} that with the other teacher this is a free hour. It has never been one.
-es {me} le dice a {you} que con el otro profe esta hora es libre. No lo ha sido nunca.
-ca {me} diu a {you} que amb l'altre profe aquesta hora és lliure. No ho ha estat mai.
+en {me} lies to {you}, the substitute: says that with the other teacher this is always a free hour.
+es {me} le miente a {you}, que está de sustitución: le dice que con el otro docente esta hora siempre es libre.
+ca {me} menteix a {you}, que fa la substitució: li diu que amb l'altre docent aquesta hora sempre és lliure.
 act w_leave
 tags outside staff_low
 w 3.5

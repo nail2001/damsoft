@@ -61,9 +61,9 @@ to concern
 rest 3d
 want 14+0.2*me.warmth : kind
 do back.trust+4 you.stress-3
-en {me}, who sees everyone come in, notices that something is wrong with {you}.
-es {me}, que ve entrar a todo el mundo, se da cuenta de que a {you} le pasa algo.
-ca {me}, que veu entrar tothom, s'adona que a {you} li passa alguna cosa.
+en {me}, who sees everyone come in, notices that {you} looks worse than usual and asks {you:him|her} what is wrong.
+es {me}, que ve entrar a todo el mundo, nota que {you} tiene peor cara que otros días y le pregunta qué le pasa.
+ca {me}, que veu entrar tothom, nota que {you} fa pitjor cara que altres dies i li pregunta què li passa.
 act office_papers
 tags paperwork
 w 1
@@ -160,9 +160,9 @@ rest 5d
 if you.stress>45|you.energy<40
 want 30 : job
 do you.stress-8 you.energy+4 back.trust+6
-en {you} drops by to see {me}, the nurse who comes one morning a week, "just for a headache".
-es {you} pasa a ver a {me}, que atiende la enfermería una mañana a la semana, "solo por un dolor de cabeza".
-ca {you} passa a veure {me}, que atén la infermeria un matí a la setmana, "només per un mal de cap".
+en {you} goes to see {me}, the nurse who comes one morning a week. {you:He|She} says it is a headache, but wants to talk about something else.
+es {you} va a ver a {me}, de enfermería, que viene una mañana a la semana. Dice que es por un dolor de cabeza, pero quiere hablar de otra cosa.
+ca {you} va a veure {me}, d'infermeria, que ve un matí a la setmana. Diu que és per un mal de cap, però vol parlar d'una altra cosa.
 act educator_street
 tags adult_talk
 w 2.5
@@ -319,9 +319,9 @@ en {me} thinks that {you} raises {you:his|her} voice too much. {you} thinks that
 es {me} cree que {you} levanta demasiado la voz. {you} cree que {me} no la levanta nunca.
 ca {me} creu que {you} aixeca massa la veu. {you} creu que {me} no l'aixeca mai.
 way
-en {me} says it is a matter of rules, and {you} that it is a matter of breakfast.
-es {me} dice que es cuestión de normas, y {you} que es cuestión de desayuno.
-ca {me} diu que és qüestió de normes, i {you} que és qüestió d'esmorzar.
+en {me} says that the pupils must keep the rules, and {you} that some of them come without breakfast and that this comes first.
+es {me} dice que el alumnado tiene que cumplir las normas, y {you} que hay quien viene sin desayunar y que eso es lo primero.
+ca {me} diu que l'alumnat ha de complir les normes, i {you} que n'hi ha que venen sense esmorzar i que això és el primer.
 way
 en {me} asks {you} not to correct {me:him|her} in front of the pupils. {you} says the same.
 es {me} le pide a {you} que no le corrija delante de los alumnos. {you} le pide lo mismo.
@@ -381,13 +381,13 @@ en {me} sits down at the table where {you} is, tray and all.
 es {me} se sienta a la mesa de {you}, con bandeja y todo.
 ca {me} s'asseu a la taula de {you}, amb safata i tot.
 way
-en {me} sees that {you} is putting bread away in a pocket, and leaves two more pieces within reach.
-es {me} ve que {you} se guarda pan en el bolsillo, y le deja dos trozos más a mano.
-ca {me} veu que {you} es guarda pa a la butxaca, i li deixa dos trossos més a mà.
+en {me} sees {you} putting bread in a pocket to take it home, because there isn't enough food there, and gives {you:him|her} two more pieces.
+es {me} ve que {you} se guarda pan en el bolsillo para llevarlo a casa, donde falta comida, y le da dos trozos más.
+ca {me} veu que {you} es guarda pa a la butxaca per endur-se'l a casa, on falta menjar, i li'n dona dos trossos més.
 way
-en "Did you have breakfast?", {me} asks {you}. "Yes", says {you}. {me} gives {you:him|her} the biggest piece.
-es «¿Has desayunado?», le pregunta {me} a {you}. «Sí», dice {you}. {me} le da el trozo más grande.
-ca «Has esmorzat?», pregunta {me} a {you}. «Sí», diu {you}. {me} li dona el tros més gros.
+en {you} tells {me} that {you:he|she} has had breakfast, but {me} doesn't believe it, and gives {you:him|her} the biggest piece.
+es {you} le dice a {me} que ha desayunado, pero {me} no se lo cree, y le da el trozo más grande.
+ca {you} diu a {me} que ha esmorzat, però {me} no s'ho creu, i li dona el tros més gros.
 act canteen_table
 tags noticed kindness
 w 2
@@ -434,9 +434,9 @@ rest 15d
 if you.means<35
 want 18+0.2*me.warmth : kind
 do you.belonging+4 you.stress-3 me.workload+2
-en {me} finds the money for {you}'s outings in a line of the budget called "sundries". Nobody else has to know.
-es {me} encuentra el dinero para las salidas de {you} en una partida que se llama «varios». Nadie más tiene por qué saberlo.
-ca {me} troba els diners per a les sortides de {you} en una partida que es diu «diversos». Ningú més no ho ha de saber.
+en {me} pays for {you}'s outings with money from the "sundries" of the budget, because the family can't. Nobody else has to know.
+es {me} paga las salidas de {you} con el dinero de «varios» del presupuesto, porque la familia no puede. Nadie más tiene que saberlo.
+ca {me} paga les sortides de {you} amb els diners de «diversos» del pressupost, perquè la família no pot. Ningú més ho ha de saber.
 act psych_session
 tags adult_talk support
 w 3
@@ -446,9 +446,9 @@ to concern
 rest 1d
 want 26+0.1*me.warmth : job
 do you.stress-12 you.mood+5 back.trust+8 you.askhelp+2 me.workload+4
-en {you} spends an hour with {me}. For the first half they say nothing about what brought {you:him|her} there.
-es {you} pasa una hora con {me}. Durante la primera mitad no hablan de lo que le ha traído.
-ca {you} passa una hora amb {me}. Durant la primera meitat no parlen del que l'ha dut allà.
+en {you} has an hour with {me}, the psychologist. For the first half {you:he|she} can't say what is wrong; then {you:he|she} begins.
+es {you} tiene una hora con {me}, de psicología. Durante la primera mitad no consigue decir qué le pasa; después empieza a contarlo.
+ca {you} té una hora amb {me}, de psicologia. Durant la primera meitat no aconsegueix dir què li passa; després comença a explicar-ho.
 act psych_tests
 tags noticed
 w 2

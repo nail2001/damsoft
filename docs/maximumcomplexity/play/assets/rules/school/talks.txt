@@ -16,17 +16,17 @@ apart 20d
 if sit.talk&sit.police
 want 17+0.15*(me.stress-35) : afraid_of
 do me.stress+5 me.selfcontrol+0.4
-en "And if you only forwarded it?", asks {me}. The answer is no, that isn't nothing. {me} deletes something under the desk.
-es «¿Y si solo lo has reenviado?», pregunta {me}. La respuesta es que eso no es nada poco. {me} borra algo bajo la mesa.
-ca «I si només ho has reenviat?», pregunta {me}. La resposta és que això no és poca cosa. {me} esborra alguna cosa sota la taula.
+en "And if you only forwarded it?", asks {me}. The answer is that forwarding a private photo is also a crime. {me} deletes one under the desk.
+es «¿Y si solo lo reenviaste?», pregunta {me}. Le contestan que reenviar una foto íntima también es delito. {me} borra una por debajo de la mesa.
+ca «I si només ho vas reenviar?», pregunta {me}. Li contesten que reenviar una foto íntima també és delicte. {me} n'esborra una per sota la taula.
 way
 en {me} asks to try on the cap. They let {me:him|her}. The photo doesn't leave the classroom.
 es {me} pide probarse la gorra. Le dejan. La foto no sale del aula.
 ca {me} demana d'emprovar-se la gorra. L'hi deixen. La foto no surt de l'aula.
 way
-en {me} doesn't look up during the whole talk. The last time {me:he|she} saw a uniform this close was at home.
-es {me} no levanta la vista en toda la charla. La última vez que vio un uniforme tan cerca fue en su casa.
-ca {me} no aixeca els ulls en tota la xerrada. L'última vegada que va veure un uniforme tan a prop va ser a casa seva.
+en {me} doesn't look up during the whole talk. The last time {me:he|she} saw a police officer this close, they had come to {me:his|her} home.
+es {me} no levanta la vista en toda la charla. La última vez que vio a la policía tan de cerca fue cuando vinieron a su casa.
+ca {me} no aixeca la vista en tota la xerrada. L'última vegada que va veure la policia tan de prop va ser quan van venir a casa seva.
 act ta_health
 w 2
 in lesson groupwork
@@ -44,9 +44,9 @@ en {me} says that at home everybody smokes and nobody has died. Then {me:he|she}
 es {me} dice que en su casa fuman todos y no se ha muerto nadie. Luego se acuerda de su abuelo.
 ca {me} diu que a casa seva fuma tothom i no s'ha mort ningú. Després es recorda del seu avi.
 way
-en {me} stays behind to ask something "for a friend". Whoever gives the talk answers as if there really were a friend.
-es {me} se queda al final a preguntar algo «para un amigo». Quien da el taller contesta como si el amigo existiera.
-ca {me} es queda al final a preguntar una cosa «per a un amic». Qui fa el taller respon com si l'amic existís.
+en {me} stays behind to ask something "for a friend". Whoever gives the talk sees that it is about {me:himself|herself}, and answers without saying so.
+es {me} se queda al final para preguntar algo «para un amigo». Quien da la charla ve que es sobre {me:él|ella}, y contesta sin decírselo.
+ca {me} es queda al final per preguntar una cosa «per a un amic». Qui fa la xerrada veu que és sobre {me:ell|ella}, i contesta sense dir-l'hi.
 act ta_body
 tags laugh
 w 1.5
@@ -94,9 +94,9 @@ en "Hands up who has cried this year." Nobody. Then {me}. Then nineteen more.
 es «Que levante la mano quien haya llorado este año.» Nadie. Luego {me}. Luego diecinueve más.
 ca «Que aixequi la mà qui hagi plorat aquest any.» Ningú. Després {me}. Després dinou més.
 way
-en {me} says that all this is nonsense, and is the only one who copies down the phone number on the last slide.
-es {me} dice que todo esto son tonterías, y es la única persona que copia el teléfono de la última diapositiva.
-ca {me} diu que tot això són bestieses, i és l'única persona que copia el telèfon de l'última diapositiva.
+en {me} says that all this about feelings is nonsense, but copies down the helpline number from the last slide.
+es {me} dice que todo esto de las emociones es una tontería, pero apunta el teléfono de ayuda de la última diapositiva.
+ca {me} diu que tot això de les emocions és una ximpleria, però apunta el telèfon d'ajuda de l'última diapositiva.
 act ta_feelings_you
 tags kindness
 w 2.5
@@ -118,17 +118,19 @@ apart 20d
 if sit.talk&sit.respect
 want 15+0.2*(me.empathy-45) : curious
 do me.empathy+0.6 me.k_values+0.6
-en "That happened to me", says {me}, before having decided to say it.
-es «Eso me pasó a mí», dice {me}, antes de haber decidido decirlo.
-ca «Això em va passar a mi», diu {me}, abans d'haver decidit dir-ho.
+words discrimination
+en In the talk about discrimination {me} says aloud that it has happened to {me:him|her} too. {me:He|She} hadn't planned to tell it.
+es En la charla sobre discriminación, {me} dice en voz alta que también le ha pasado. No tenía pensado contarlo.
+ca A la xerrada sobre discriminació, {me} diu en veu alta que també li ha passat. No tenia pensat explicar-ho.
 way
-en {me} says that checking somebody's phone is a way of caring. There is so much noise that the bell isn't heard.
-es {me} dice que mirarle el móvil a alguien es una forma de cuidarlo. Hay tanto ruido que no se oye el timbre.
-ca {me} diu que mirar el mòbil a algú és una manera de cuidar-lo. Hi ha tant soroll que no se sent el timbre.
+en {me} says that checking your partner's phone is a way of caring. Half the class answers that it is a way of controlling.
+es {me} dice que mirarle el móvil a tu pareja es una forma de cuidarla. Media clase le contesta que es una forma de controlarla.
+ca {me} diu que mirar el mòbil de la parella és una manera de cuidar-la. Mitja classe li contesta que és una manera de controlar-la.
 way
-en The actors stop the scene and ask what could be done. {me} gets up and does it.
-es Se detiene la escena y preguntan qué se podría hacer. {me} se levanta y lo hace.
-ca S'atura l'escena i pregunten què s'hi podria fer. {me} s'aixeca i ho fa.
+words home
+en The actors stop a scene of abuse between a couple and ask what could be done. {me} gets up and shows it.
+es Paran la obra en una escena de maltrato en una pareja y preguntan qué se podría hacer. {me} se levanta y lo enseña.
+ca Aturen l'obra en una escena de maltractament en una parella i pregunten què es podria fer. {me} s'aixeca i ho ensenya.
 act ta_ability
 w 2
 in lesson groupwork
@@ -236,9 +238,9 @@ apart 20d
 if sit.talk&sit.screens
 want 14+0.2*(me.phone-45) : habit
 do me.phone-1.5 me.stress+2
-en They look up how many hours a day they spend on the phone. {me} looks at {me:his|her} number and turns the phone face down.
-es Miran cuántas horas al día pasan con el móvil. {me} ve su número y pone el móvil boca abajo.
-ca Miren quantes hores al dia passen amb el mòbil. {me} veu el seu número i posa el mòbil cap per avall.
+en They look up how many hours a day they spend on the phone. {me} is ashamed of {me:his|her} number and turns the phone face down.
+es Miran cuántas horas al día pasan con el móvil. A {me} le da vergüenza su número y pone el móvil boca abajo.
+ca Miren quantes hores al dia passen amb el mòbil. A {me} li fa vergonya el seu número i posa el mòbil de cap per avall.
 act ta_road
 w 2
 in lesson groupwork
@@ -266,9 +268,9 @@ en {me} asks what they missed most. "The noise of my street", and nobody says an
 es {me} pregunta qué fue lo que más echó de menos. «El ruido de mi calle», y nadie dice nada en un rato.
 ca {me} pregunta què va ser el que més va trobar a faltar. «El soroll del meu carrer», i ningú no diu res una estona.
 way !me.always_here
-en At the end {me} goes up to the visitor and they talk for a while in another language. {me} comes back with a different face.
-es Al final {me} se acerca a quien ha venido y hablan un rato en otra lengua. Vuelve con otra cara.
-ca Al final {me} s'acosta a qui ha vingut i parlen una estona en una altra llengua. Torna amb una altra cara.
+en {me} finds out that the visitor speaks {me:his|her} language from before coming here. They talk for a while, and {me} is happier than for days.
+es {me} descubre que la visita habla el idioma de su país. Charlan un rato, y {me} está más content{me:o|a} que en muchos días.
+ca {me} descobreix que la visita parla l'idioma del seu país. Xerren una estona, i {me} està més content{me:|a} que en molts dies.
 act ta_solidarity
 tags kindness
 w 2

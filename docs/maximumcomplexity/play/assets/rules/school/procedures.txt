@@ -20,7 +20,7 @@ matter bullying
 en Possible bullying
 es Posible acoso
 ca Possible assetjament
-opens me.hurt>13
+opens me.hurt>20
 urgent 40
 again 35
 other hurtby
@@ -29,19 +29,29 @@ step c_hurt_watch 1d
 step c_hurt_other 2d
 step c_hurt_families 2d
 step c_hurt_review 14d
+
+
+
+
 procedure conduct
-en Disciplinary file
-es Expediente disciplinario
-ca Expedient disciplinari
+en Serious misconduct
+es Falta grave de conducta
+ca Falta greu de conducta
 opens me.conduct>1
 urgent 30
 again 30
 other family
-step c_cond_agree 1d if x.faith>42&me.conduct<1.35
+step c_cond_mediates_hateful 1d if me.mediable>1.8&me.hateful
+step c_cond_mediates 1d if me.mediable>1.8&!me.hateful
+step c_cond_refuses 1d if me.mediable>0&me.mediable<1.2
+step c_cond_other_refuses 1d if me.mediable>1.2&me.mediable<2
+step c_cond_agree 1d if !me.agreed&!me.unwilling&!me.hateful&x.faith>42&me.conduct<1.35
+step c_cond_repairs 1d if !me.agreed&!me.unwilling&me.hateful&x.faith>50&me.empathy>27
 step c_cond_opens 1d if !me.agreed
 step c_cond_hears 3d if me.file_open
 step c_cond_suspends 2d if me.file_open&me.conduct>0.6
 step c_cond_task 3d if !me.sent_home&me.file_open
+step c_cond_holds 12d if me.agreed_well
 step c_sus_agrees 1d if me.sent_home&x.faith>48&x.workload<66
 step c_sus_alone 1d if me.sent_home&!(x.faith>48&x.workload<66)
 step c_cond_back 6d if me.file_open
@@ -197,9 +207,9 @@ in case
 at talkroom
 by integration guidance psychologist tutor
 do you.stress-12 back.trust+11 you.mood+4 you.askhelp+2
-en {me} closes the door, and {you} tells it from the beginning.
-es {me} cierra la puerta, y {you} lo cuenta desde el principio.
-ca {me} tanca la porta, i {you} ho explica des del principi.
+en {me} closes the door, and {you} tells from the beginning who is bullying {you:him|her} and how.
+es {me} cierra la puerta, y {you} cuenta desde el principio quién le acosa y cómo.
+ca {me} tanca la porta, i {you} explica des del principi qui l'assetja i com.
 act c_hurt_watch
 tags protected case
 w 3
@@ -208,9 +218,9 @@ at headroom
 by coordinator guidance
 flag you protected 21d
 do me.workload+5
-en {me} opens the protocol for {you}: who watches, where and when.
-es {me} abre el protocolo por {you}: quién vigila, dónde y cuándo.
-ca {me} obre el protocol per {you}: qui vigila, on i quan.
+en {me} opens the bullying protocol to protect {you}: which adults will be watching, where and when.
+es {me} abre el protocolo de acoso para proteger a {you}: qué adultos vigilarán, dónde y cuándo.
+ca {me} obre el protocol d'assetjament per protegir {you}: quins adults vigilaran, on i quan.
 act c_hurt_other
 tags told_off case
 w 4
@@ -219,9 +229,9 @@ at headroom
 by head
 do x.stress+14 x.mood-8 x.empathy+0.8 yx.tension-10 me.workload+4
 hook talked_to
-en {me} speaks with {x} about what {x:he|she} has been doing to {you}, and about how to put it right.
-es {me} habla con {x} de lo que le ha estado haciendo a {you}, y de cómo repararlo.
-ca {me} parla amb {x} del que ha estat fent a {you}, i de com reparar-ho.
+en {me} tells {x} clearly that what {x:he|she} has been doing to {you} is bullying, and that it has to stop. They speak of how to put it right.
+es {me} le dice claramente a {x} que lo que le ha estado haciendo a {you} es acoso, y que tiene que parar. Hablan de cómo repararlo.
+ca {me} diu clarament a {x} que el que ha estat fent a {you} és assetjament, i que ha de parar. Parlen de com reparar-ho.
 act c_hurt_families
 tags family_call case
 w 3
@@ -230,9 +240,9 @@ at office
 by tutor head
 do you.stress-3 me.stress+6 me.workload+5
 hook talked_to
-en {me} calls the two families, {you}'s and {x}'s, one after the other. The second call is the long one.
-es {me} llama a las dos familias, la de {you} y la de {x}, una detrás de otra. La segunda llamada es la larga.
-ca {me} truca a les dues famílies, la de {you} i la de {x}, l'una darrere l'altra. La segona trucada és la llarga.
+en {me} calls {you}'s family and {x}'s to tell them about the bullying. {x}'s takes longer to accept it.
+es {me} llama a la familia de {you} y a la de {x} para contarles el acoso. A la de {x} le cuesta más aceptarlo.
+ca {me} truca a la família de {you} i a la de {x} per explicar-los l'assetjament. A la de {x} li costa més acceptar-ho.
 act c_hurt_review
 tags with_pupil adult_talk case
 w 3
@@ -240,9 +250,93 @@ in case
 at talkroom
 by integration tutor guidance
 do you.belonging+5 you.mood+6 you.confidence+1.2 back.trust+5
-en {me} asks {you} again, two weeks later, how the breaks are now.
-es {me} vuelve a preguntarle a {you}, dos semanas después, cómo son ahora los recreos.
-ca {me} torna a preguntar a {you}, dues setmanes després, com són ara els esbarjos.
+en Two weeks later, {me} asks {you} whether they are still bullying {you:him|her} at the breaks.
+es Dos semanas después, {me} le pregunta a {you} si le siguen acosando en los recreos.
+ca Dues setmanes després, {me} pregunta a {you} si encara l'assetgen als esbarjos.
+act c_cond_mediates
+tags with_pupil mediation case
+w 4
+in case
+at talkroom
+by integration educator guidance tutor coordinator
+do yx.tension-24 yx.trust+6 yx.closeness+3 you.stress-6 x.stress-6 you.empathy+0.5 back.trust+4 me.workload+4
+hook reconciled
+flag you agreed 20d
+flag x agreed 20d
+flag you agreed_well 40d
+en Mediation: {me} sits {you} and {x} down together. Each one says what happened and what they need, and they sign an agreement. No file is opened.
+es Mediación: {me} reúne a {you} y a {x}. Cada cual cuenta qué pasó y qué necesita, y firman un acuerdo. No se abre expediente.
+ca Mediació: {me} reuneix {you} i {x}. Cadascú explica què va passar i què necessita, i signen un acord. No s'obre expedient.
+way
+en {you} and {x} agree to mediation with {me}: they say sorry to each other and write down how they will treat each other from now on. There is no file.
+es {you} y {x} aceptan una mediación con {me}: se piden perdón y escriben cómo se tratarán a partir de ahora. No hay expediente.
+ca {you} i {x} accepten una mediació amb {me}: es demanen perdó i escriuen com es tractaran a partir d'ara. No hi ha expedient.
+act c_cond_mediates_hateful
+matter discrimination
+tags with_pupil mediation case
+w 5
+in case
+at talkroom
+by integration educator guidance tutor coordinator
+do yx.tension-14 yx.trust+2 you.stress+6 you.mood-4 x.stress-8 x.mood+4 x.belonging+3 you.empathy+2 me.workload+7
+hook reconciled
+flag you agreed 20d
+flag x agreed 20d
+flag you agreed_well 40d
+flag you warned 40d
+en Mediation led by {me}: {x} tells {you} how much the discriminatory insult hurt. {you} apologises and signs that it won't happen again. {me} will check it every week.
+es Mediación dirigida por {me}: {x} le cuenta a {you} cuánto le dolió el insulto discriminatorio. {you} pide perdón y firma que no se repetirá. {me} lo comprobará cada semana.
+ca Mediació dirigida per {me}: {x} explica a {you} com li va doldre l'insult discriminatori. {you} demana perdó i signa que no es repetirà. {me} ho comprovarà cada setmana.
+way
+en {x} and {you} accept mediation with {me} present all the time. {you} has to listen without interrupting to what the discriminatory insult did to {x}, and says sorry.
+es {x} y {you} aceptan una mediación con {me} siempre delante. {you} tiene que escuchar sin interrumpir lo que el insulto discriminatorio le hizo a {x}, y pide perdón.
+ca {x} i {you} accepten una mediació amb {me} sempre al davant. {you} ha d'escoltar sense interrompre què va fer sentir a {x} l'insult discriminatori, i demana perdó.
+act c_cond_refuses
+tags with_pupil case
+w 3
+in case
+at talkroom
+by integration educator guidance tutor coordinator
+do you.stress+4 x.stress+3 me.workload+2
+flag you unwilling 25d
+en {me} offers {you} mediation with {x}. It is voluntary, and {you} refuses. {you:He|She} is told that then it will mean a disciplinary file.
+es {me} le ofrece a {you} una mediación con {x}. Es voluntaria, y {you} la rechaza. Le avisan de que entonces habrá expediente disciplinario.
+ca {me} ofereix a {you} una mediació amb {x}. És voluntària, i {you} la rebutja. L'avisen que llavors hi haurà expedient disciplinari.
+act c_cond_other_refuses
+tags with_pupil case
+w 3
+in case
+at talkroom
+by integration educator guidance tutor coordinator
+do you.stress+4 x.stress+3 me.workload+2
+flag x unwilling 25d
+en {me} offers mediation. {you} accepts, but {x} refuses, and without both of them it can't be done. It will have to be settled with the families.
+es {me} ofrece una mediación. {you} la acepta, pero {x} la rechaza, y sin las dos partes no se puede hacer. Habrá que resolverlo con las familias.
+ca {me} ofereix una mediació. {you} l'accepta, però {x} la rebutja, i sense les dues parts no es pot fer. S'haurà de resoldre amb les famílies.
+act c_cond_repairs
+matter discrimination
+tags family_in repair_harm case
+w 5
+in case
+at headroom
+by head director
+do you.stress+14 you.mood-8 you.empathy+3 x.stress+12 x.faith-1 me.workload+7
+mark you empathy+5
+flag you agreed 20d
+flag you agreed_well 40d
+en {you} admits the discriminatory insult before {me} and {x}. So that no file is opened, {you:he|she} must apologise, stay three afternoons at school and prepare a piece of work on discrimination.
+es {you} reconoce el insulto discriminatorio ante {me} y {x}. Para que no se abra expediente tendrá que pedir perdón, quedarse tres tardes en el centro y preparar un trabajo sobre la discriminación.
+ca {you} reconeix l'insult discriminatori davant de {me} i {x}. Perquè no s'obri expedient haurà de demanar perdó, quedar-se tres tardes al centre i preparar un treball sobre la discriminació.
+act c_cond_holds
+tags with_pupil adult_talk case
+w 3
+in case
+at corridor
+by tutor integration educator
+do you.confidence+1 you.mood+4 back.trust+4
+en Two weeks later, {me} checks with {you} that what was agreed is being kept: there has been no more trouble over it.
+es Dos semanas después, {me} comprueba con {you} que se cumple lo acordado: no ha habido más problemas por aquello.
+ca Dues setmanes després, {me} comprova amb {you} que es compleix el que es va acordar: no hi ha hagut més problemes per allò.
 act c_cond_agree
 tags family_in case
 w 3
@@ -250,10 +344,11 @@ in case
 at headroom
 by head tutor
 do you.stress+6 x.stress+6 x.faith+2 me.workload+4
-flag you agreed 15d
-en {you} admits it in front of {me} and {x}, and all three sign what is going to be done about it. There is no need for a file.
-es {you} lo reconoce delante de {me} y de {x}, y firman entre los tres lo que se va a hacer. No hace falta expediente.
-ca {you} ho reconeix davant de {me} i de {x}, i signen entre tots tres el que es farà. No cal expedient.
+flag you agreed 20d
+flag you agreed_well 40d
+en {you} admits before {me} and {x} what {you:he|she} did, and all three sign how {you:he|she} will put it right. No file is opened.
+es {you} reconoce ante {me} y {x} lo que hizo, y firman entre los tres cómo lo va a reparar. No se abre expediente.
+ca {you} reconeix davant de {me} i {x} el que va fer, i signen entre tots tres com ho repararà. No s'obre expedient.
 act c_cond_opens
 tags file case
 w 4
@@ -262,9 +357,9 @@ at headroom
 by head
 do you.stress+10 x.stress+8 me.workload+6
 flag you file_open 40d
-en {me} opens a file on {you} and names a teacher to look into it.
-es {me} abre un expediente a {you} y nombra a un docente para instruirlo.
-ca {me} obre un expedient a {you} i nomena un docent per instruir-lo.
+en {me} opens a disciplinary file on {you} for serious misconduct, and names a teacher to look into it.
+es {me} abre un expediente disciplinario a {you} por una falta grave, y nombra a un docente para investigarlo.
+ca {me} obre un expedient disciplinari a {you} per una falta greu, i nomena un docent per investigar-la.
 act c_cond_hears
 tags with_pupil adult_talk case
 w 3
@@ -294,9 +389,9 @@ by director
 do you.belonging-8 you.mood-8 x.faith-9 x.stress+10 you.attends-3
 hook suspended
 flag you sent_home 20d
-en {me} signs it: {you} can't come to school for three days.
-es {me} lo firma: {you} no puede venir al instituto en tres días.
-ca {me} ho signa: {you} no pot venir a l'institut en tres dies.
+en {me} signs the punishment: {you} is suspended, and can't come to school for three days.
+es {me} firma la sanción: expulsan a {you}, que no puede venir al instituto en tres días.
+ca {me} signa la sanció: expulsen {you}, que no pot venir a l'institut en tres dies.
 act c_cond_back
 tags with_pupil adult_talk case welcome_back
 w 3
@@ -407,9 +502,9 @@ in case
 at canteen
 by educator tutor integration
 do back.trust+4
-en {me} notices that {you} never brings anything for the break.
-es {me} se da cuenta de que {you} nunca trae nada para el recreo.
-ca {me} s'adona que {you} mai no porta res per a l'esbarjo.
+en {me} notices that {you} never has breakfast at the break, and thinks that at home there may be no money for it.
+es {me} se da cuenta de que {you} nunca desayuna en el recreo, y piensa que quizá en su casa no hay dinero.
+ca {me} s'adona que {you} no esmorza mai a l'esbarjo, i pensa que potser a casa seva no hi ha diners.
 act c_grant_form
 tags family_in paperwork case
 w 2
@@ -427,9 +522,9 @@ in case
 at office
 by office
 do x.stress+7 me.workload+3
-en The application comes back: a paper is missing. {me} calls {x} again.
-es La solicitud vuelve: falta un papel. {me} llama otra vez a {x}.
-ca La sol·licitud torna: falta un paper. {me} torna a trucar a {x}.
+en The grant application is returned because a document is missing. {me} asks {x} for it.
+es Devuelven la solicitud de la beca porque falta un documento. {me} se lo pide a {x}.
+ca Tornen la sol·licitud de la beca perquè falta un document. {me} el demana a {x}.
 act c_grant_yes
 tags granted case
 w 4
@@ -456,9 +551,9 @@ in case
 at talkroom
 by psychologist guidance nurse integration
 do you.stress-11 you.mood+4 back.trust+9 you.askhelp+2
-en {me} doesn't ask {you} to explain anything. After a while, {you} does.
-es {me} no le pide a {you} que explique nada. Al cabo de un rato, {you} lo explica.
-ca {me} no demana a {you} que expliqui res. Al cap d'una estona, {you} ho explica.
+en {me} sees that {you} is in a bad way and stays with {you:him|her} without pressing. After a while, {you} explains what the matter is.
+es {me} ve que {you} está mal y le acompaña sin presionar. Al cabo de un rato, {you} le cuenta qué le pasa.
+ca {me} veu que {you} està malament i l'acompanya sense pressionar. Al cap d'una estona, {you} li explica què li passa.
 act c_dis_family
 tags family_in case
 w 3
@@ -466,9 +561,9 @@ in case
 at talkroom
 by psychologist guidance tutor
 do x.stress+6 x.faith+5 you.stress-5
-en {me} talks with {x}, who had noticed too and didn't know whom to ask.
-es {me} habla con {x}, que también lo había notado y no sabía a quién preguntar.
-ca {me} parla amb {x}, que també ho havia notat i no sabia a qui preguntar.
+en {me} tells {x} that {you} is in a bad way. {x} had noticed too, and didn't know whom to ask for help.
+es {me} le dice a {x} que {you} lo está pasando mal. {x} también lo había notado, y no sabía a quién pedir ayuda.
+ca {me} diu a {x} que {you} ho està passant malament. {x} també ho havia notat, i no sabia a qui demanar ajuda.
 act c_dis_referral
 tags referral case
 w 3
@@ -510,13 +605,13 @@ by tutor integration educator
 do x.stress+5 you.mood+3 you.energy+8 me.workload+3
 flag you suspended_badly 40d
 mark you attends-4 answerback+12 selfcontrol-5 homework-5
-en {me} calls on the second day. {you} is alone at home with the console: somebody has to work.
-es {me} llama el segundo día. {you} está en casa a solas con la consola: alguien tiene que trabajar.
-ca {me} truca el segon dia. {you} és a casa a soles amb la consola: algú ha de treballar.
+en {me} calls on the second day of the suspension. {you} is alone at home playing on the console, because the adults are at work.
+es {me} llama el segundo día de la expulsión. {you} está en casa a solas jugando a la consola, porque los adultos trabajan.
+ca {me} truca el segon dia de l'expulsió. {you} és a casa a soles jugant a la consola, perquè els adults treballen.
 way x.faith<40
-en {me} calls on the second day. {x} says that if the school doesn't want {you}, the school will know why.
-es {me} llama el segundo día. {x} dice que si el centro no quiere a {you}, el centro sabrá por qué.
-ca {me} truca el segon dia. {x} diu que si el centre no vol {you}, el centre sabrà per què.
+en {me} calls on the second day of the suspension. {x} is angry with the school: thinks that they want to get rid of {you}.
+es {me} llama el segundo día de la expulsión. {x} está en contra del centro: cree que se quieren quitar de encima a {you}.
+ca {me} truca el segon dia de l'expulsió. {x} està en contra del centre: creu que es volen treure {you} de sobre.
 act c_sus_changes
 tags family_in case adult_talk with_pupil
 w 3

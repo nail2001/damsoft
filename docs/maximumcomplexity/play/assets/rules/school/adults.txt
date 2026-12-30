@@ -43,9 +43,9 @@ en {me} tells {you} that a month ago {you:he|she} couldn't have done it.
 es {me} le dice a {you} que hace un mes no lo habría sabido hacer.
 ca {me} diu a {you} que fa un mes no ho hauria sabut fer.
 way
-en "That was good", {me} says to {you}. {you} looks behind to see who it was for.
-es «Eso ha estado bien», le dice {me} a {you}. {you} mira detrás, a ver a quién se lo dice.
-ca «Això ha estat bé», diu {me} a {you}. {you} mira darrere, a veure a qui l'hi diu.
+en {me} tells {you} that it was good. {you} isn't used to it, and thinks it is for somebody else.
+es {me} le dice a {you} que lo ha hecho bien. {you} no tiene costumbre, y cree que se lo dice a otra persona.
+ca {me} diu a {you} que ho ha fet bé. {you} no hi té costum, i es pensa que ho diu a algú altre.
 act warns_pupil
 quiet
 tags warned
@@ -58,9 +58,9 @@ if you.attention<50
 want 0.3*(me.strictness-10)+0.3*(50-you.attention) : strict
 want 0.3*sit.noise-4 : noise_up
 do sit.noise-12 you.attention+6 you.stress+3 back.tension+2
-en {me} calls {you} to attention.
-es {me} le llama la atención a {you}.
-ca {me} crida l'atenció a {you}.
+en {me} tells {you} off and asks {you:him|her} to behave.
+es {me} le llama la atención a {you} y le pide que se comporte.
+ca {me} crida l'atenció a {you} i li demana que es comporti.
 act moves_seat
 quiet
 tags moved
@@ -99,9 +99,9 @@ en {me} explains it to {you} with gestures, a drawing and three words.
 es {me} se lo explica a {you} con gestos, un dibujo y tres palabras.
 ca {me} ho explica a {you} amb gestos, un dibuix i tres paraules.
 way
-en {me} crouches down beside {you} and asks where it got difficult.
-es {me} se agacha al lado de {you} y pregunta dónde se ha puesto difícil.
-ca {me} s'ajup al costat de {you} i pregunta on s'ha fet difícil.
+en {me} crouches down beside {you} and asks which part of the exercise {you:he|she} doesn't understand.
+es {me} se agacha al lado de {you} y le pregunta qué parte del ejercicio no entiende.
+ca {me} s'ajup al costat de {you} i li pregunta quina part de l'exercici no entén.
 way
 en {me} does the first one with {you}. {you} does the second one alone.
 es {me} hace el primero con {you}. El segundo lo hace {you} sin ayuda.
@@ -126,9 +126,9 @@ en {me} asks a question that nobody can answer, and they are still arguing about
 es {me} hace una pregunta que nadie sabe responder, y en el recreo siguen discutiéndola.
 ca {me} fa una pregunta que ningú no sap respondre, i a l'esbarjo encara la discuteixen.
 way
-en The bell goes in {me}'s lesson, and it takes them a moment to get up.
-es Suena el timbre en la clase de {me}, y tardan un momento en levantarse.
-ca Sona el timbre a la classe de {me}, i triguen un moment a aixecar-se.
+en {me}'s lesson is so good that when the bell goes nobody is in a hurry to leave.
+es La clase de {me} gusta tanto que cuando suena el timbre nadie tiene prisa por salir.
+ca La classe de {me} agrada tant que quan sona el timbre ningú té pressa per sortir.
 way me.warmth>60
 en {me} tells them how {me:he|she} failed that same subject at their age.
 es {me} les cuenta cómo suspendió esa misma asignatura a su edad.
@@ -179,13 +179,13 @@ en {me} loses patience and shouts at the whole class.
 es {me} pierde la paciencia y le grita a toda la clase.
 ca {me} perd la paciència i crida a tota la classe.
 way
-en {me} bangs the book on the table. There is silence, but not of the good kind.
-es {me} da un golpe en la mesa con el libro. Se hace el silencio, pero no del bueno.
-ca {me} pica a la taula amb el llibre. Es fa silenci, però no del bo.
+en {me} loses patience and bangs the book on the table. The class goes quiet, because they are frightened.
+es {me} pierde la paciencia y da un golpe en la mesa con el libro. La clase se calla, del susto.
+ca {me} perd la paciència i dona un cop a la taula amb el llibre. La classe calla, de l'ensurt.
 way
-en {me} asks for silence for the ninth time, and the ninth is a shout.
-es {me} pide silencio por novena vez, y la novena es un grito.
-ca {me} demana silenci per novena vegada, i la novena és un crit.
+en {me} has asked for silence eight times. The ninth time {me:he|she} loses patience and shouts.
+es {me} ha pedido silencio ocho veces. A la novena pierde la paciencia y grita.
+ca {me} ha demanat silenci vuit vegades. A la novena perd la paciència i crida.
 way
 en "That's enough!", shouts {me}. It can be heard in the classroom next door.
 es «¡Basta ya!», grita {me}. Se oye en el aula de al lado.
@@ -225,17 +225,17 @@ en {me} sends {you} out of the class.
 es {me} expulsa de clase a {you}.
 ca {me} expulsa de classe {you}.
 way
-en "Out", says {me}, and holds the door until {you} has gone through it.
-es «Fuera», dice {me}, y sujeta la puerta hasta que {you} sale.
-ca «Fora», diu {me}, i aguanta la porta fins que {you} surt.
+en {me} sends {you} out of the class, and holds the door until {you:he|she} has gone.
+es {me} expulsa a {you} de clase, y sujeta la puerta hasta que sale.
+ca {me} expulsa {you} de classe, i aguanta la porta fins que surt.
 way
-en {me} fills in the slip without raising {me:his|her} voice. {you} picks up the rucksack and goes out.
-es {me} rellena el parte sin levantar la voz. {you} recoge la mochila y sale.
-ca {me} omple el full sense aixecar la veu. {you} recull la motxilla i surt.
+en {me} sends {you} out of the class and writes it down on a slip, without raising {me:his|her} voice.
+es {me} expulsa a {you} de clase y rellena el parte, sin levantar la voz.
+ca {me} expulsa {you} de classe i omple el full d'incidència, sense aixecar la veu.
 way
-en At the third warning {me} points at the door. {you} takes as long as possible to get there.
-es Al tercer aviso {me} señala la puerta. {you} tarda todo lo que puede en llegar.
-ca Al tercer avís {me} assenyala la porta. {you} triga tant com pot a arribar-hi.
+en After three warnings {me} sends {you} out of the class. {you} takes as long as possible to leave.
+es Después de tres avisos, {me} expulsa a {you} de clase. {you} tarda todo lo que puede en salir.
+ca Després de tres avisos, {me} expulsa {you} de classe. {you} triga tant com pot a sortir.
 act talks_later
 tags second_chance
 w 3
@@ -250,9 +250,10 @@ ca {me} abaixa la veu i diu a {you} que després en parlen.
 act stops_it
 tags stopped
 w 3
-seeing actor insult confront shove shout
+seeing actor insult confront shove shout fight
 by adult
 to pupil
+if me.steps_in
 want 30 : job
 do sit.tension-40 you.stress+4 me.stress+5 me.workload+3
 end
@@ -272,17 +273,17 @@ en {me} sees {you} copying and takes the exam away.
 es {me} ve que {you} está copiando y le retira el examen.
 ca {me} veu que {you} està copiant i li retira l'examen.
 way
-en {me} stops beside {you}, holds out a hand, and waits for the slip of paper.
-es {me} se para al lado de {you}, tiende la mano y espera a que le dé la chuleta.
-ca {me} s'atura al costat de {you}, allarga la mà i espera que li doni la xuleta.
+en {me} sees that {you} is copying from a slip of paper, and asks {you:him|her} to hand it over.
+es {me} ve que {you} copia de una chuleta, y le pide que se la dé.
+ca {me} veu que {you} copia d'una xuleta, i li demana que l'hi doni.
 way
-en The same mistake in two exams, word for word. {me} calls {you} to the desk.
-es El mismo error en dos exámenes, palabra por palabra. {me} llama a {you} a su mesa.
-ca El mateix error en dos exàmens, paraula per paraula. {me} crida {you} a la seva taula.
+en {me} finds the same mistake, word for word, in {you}'s exam and in another one, and knows that {you:he|she} has copied.
+es {me} encuentra el mismo error, palabra por palabra, en el examen de {you} y en otro, y sabe que ha copiado.
+ca {me} troba el mateix error, paraula per paraula, a l'examen de {you} i en un altre, i sap que ha copiat.
 way
-en {me} moves {you} to the front row in the middle of the exam, and doesn't say why. Everybody knows.
-es {me} cambia a {you} a la primera fila en mitad del examen, y no dice por qué. Todo el mundo lo sabe.
-ca {me} canvia {you} a la primera fila a mig examen, i no diu per què. Tothom ho sap.
+en {me} has seen {you} copying, and moves {you:him|her} to the front row in the middle of the exam.
+es {me} ha visto a {you} copiando, y {you:lo|la} cambia a la primera fila en mitad del examen.
+ca {me} ha vist {you} copiant, i {you:el|la} canvia a la primera fila a mig examen.
 act misses_it
 w 0
 seeing actor cheat insult shout backchat refusal
@@ -376,9 +377,9 @@ en {me} and {you} talk over a coffee about {group}.
 es {me} y {you} hablan tomando un café: {group}.
 ca {me} i {you} parlen prenent un cafè: {group}.
 way me.stress>45
-en {me} says to {you}, by the photocopier, that this week has been too much.
-es {me} le dice a {you}, junto a la fotocopiadora, que esta semana ha sido demasiado.
-ca {me} diu a {you}, al costat de la fotocopiadora, que aquesta setmana ha estat massa.
+en {me} admits to {you}, by the photocopier, that {me:he|she} can't cope with the work this week.
+es {me} le reconoce a {you}, junto a la fotocopiadora, que esta semana no puede con todo el trabajo.
+ca {me} reconeix a {you}, al costat de la fotocopiadora, que aquesta setmana no pot amb tota la feina.
 way
 en {me} asks {you} what works with the group on Monday mornings.
 es {me} le pregunta a {you} qué funciona con el grupo los lunes a primera hora.
@@ -396,9 +397,9 @@ en {me} makes {you} laugh in the four minutes between two lessons.
 es {me} hace reír a {you} en los cuatro minutos entre dos clases.
 ca {me} fa riure {you} en els quatre minuts entre dues classes.
 way
-en {you} asks {me} how {me:he|she} manages with {group}. "I don't", says {me}.
-es {you} le pregunta a {me} cómo lo hace con {group}. «No lo hago», dice {me}.
-ca {you} pregunta a {me} com s'ho fa amb {group}. «No m'ho faig», diu {me}.
+en {you} asks {me} how {me:he|she} manages to keep {group} in order. {me} admits that {me:he|she} can't.
+es {you} le pregunta a {me} cómo consigue que {group} se porte bien. {me} reconoce que no lo consigue.
+ca {you} pregunta a {me} com aconsegueix que {group} es porti bé. {me} reconeix que no ho aconsegueix.
 way
 en {me} and {you} share one biscuit and two theories about {group}.
 es {me} y {you} comparten una galleta y dos teorías sobre {group}.

@@ -262,10 +262,10 @@ part_defender = stands up for the victim | defiende a quien lo sufre | defensa q
 
 own_aunt = {you:his|her} {me:uncle|aunt} | su {me:tío|tía} | {me:el seu oncle|la seva tia}
 own_sibling = {you:his|her} grown-up {me:brother|sister} | su {me:hermano|hermana} mayor | {me:el seu germà gran|la seva germana gran}
-own_centre = {you:his|her} {me:educator|educator} | su {me:educador|educadora} | {me:el seu educador|la seva educadora}
+own_centre = {you:his|her} educator | su {me:educador|educadora} | {me:el seu educador|la seva educadora}
 kin_aunt = {child}'s {me:uncle|aunt} | {me:el tío|la tía} de {child} | {me:l'oncle|la tia} de {child}
 kin_sibling = {child}'s grown-up {me:brother|sister} | {me:el hermano|la hermana} mayor de {child} | {me:el germà gran|la germana gran} de {child}
-kin_centre = {child}'s {me:educator|educator} at the children's home | {me:el educador|la educadora} de {child} en el centro de acogida | {me:l'educador|l'educadora} de {child} al centre d'acollida
+kin_centre = {child}'s educator at the children's home | {me:el educador|la educadora} de {child} en el centro de acogida | {me:l'educador|l'educadora} de {child} al centre d'acollida
 
 
 root_here = family from here | familia de aquí | família d'aquí

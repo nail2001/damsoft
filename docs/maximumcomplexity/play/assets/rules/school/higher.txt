@@ -185,9 +185,9 @@ w 3
 in milestone
 at home
 do me.mood-10
-en {me} doesn't go to the graduation: with exams left for June, {me:he|she} says, there is nothing to celebrate. At eleven three classmates ring the bell.
-es {me} no va a la graduación: con junio por delante, dice, no hay nada que celebrar. A las once llaman al timbre tres de su clase.
-ca {me} no va a la graduació: amb el juny al davant, diu, no hi ha res per celebrar. A les onze truquen al timbre tres de la seva classe.
+en {me} doesn't go to the graduation, because {me:he|she} has exams left for June and is ashamed. At eleven three classmates go to fetch {me:him|her}.
+es {me} no va a la graduación, porque le quedan exámenes para junio y le da vergüenza. A las once, tres personas de clase van a buscarle a casa.
+ca {me} no va a la graduació, perquè li queden exàmens per al juny i li fa vergonya. A les onze, tres persones de la classe {me:el|la} van a buscar a casa.
 
 
 act pa_first
@@ -271,9 +271,9 @@ w 2.5
 in milestone
 at home
 do me.mood-6
-en {me} doesn't go on the trip: {me:he|she} said that there was work. There is, but it could have waited.
-es {me} no va al viaje: dijo que tenía trabajo. Lo tiene, pero podía esperar.
-ca {me} no va al viatge: va dir que tenia feina. En té, però podia esperar.
+en {me} doesn't go on the trip, because {me:he|she} can't pay for it. {me:He|She} says it is because of work.
+es {me} no va al viaje porque no puede pagarlo. Dice que es por el trabajo.
+ca {me} no va al viatge perquè no se'l pot pagar. Diu que és per la feina.
 way
 en {me} says no to the trip on account of the money, just like that, and the others make sums again. It still doesn't work out.
 es {me} dice que no va al viaje por dinero, tal cual, y los demás vuelven a hacer cuentas. Siguen sin salir.
@@ -396,9 +396,9 @@ w 4
 in milestone
 to adult
 do me.mood-12 me.stress+4 me.confidence-3
-en The panel asks {me} about a page of the project that {me:he|she} seems to be reading for the first time. {n}: it will have to be done again.
-es El tribunal le pregunta a {me} por una página del trabajo que parece leer por primera vez. Un {n}: habrá que rehacerlo.
-ca El tribunal pregunta a {me} per una pàgina del treball que sembla que llegeixi per primer cop. Un {n}: caldrà refer-lo.
+en The panel asks {me} about a page of the project and {me:he|she} doesn't know what it says: it seems that somebody else has written it. {n}: it will have to be done again.
+es El tribunal le pregunta a {me} por una página del trabajo y no sabe qué pone: parece que lo ha escrito otra persona. {n}: tendrá que repetirlo.
+ca El tribunal pregunta a {me} per una pàgina del treball i no sap què hi diu: sembla que l'ha escrit una altra persona. {n}: l'haurà de repetir.
 
 
 act fr_first

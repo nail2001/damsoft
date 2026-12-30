@@ -56,9 +56,9 @@ in night
 rest 1d
 want 0.25*(me.sensitivity-45)+0.2*(55-me.belonging) : lonely
 do me.mood-4 me.stress+5
-en {me} has never slept away from home, and looks at the ceiling.
-es {me} no ha dormido nunca fuera de casa, y mira al techo.
-ca {me} no ha dormit mai fora de casa, i mira el sostre.
+en {me} has never slept away from home, misses it and can't fall asleep.
+es {me} no ha dormido nunca fuera de casa, la echa de menos y no puede dormirse.
+ca {me} no ha dormit mai fora de casa, la troba a faltar i no es pot adormir.
 act night_torch
 tags support kindness
 w 3
@@ -68,9 +68,9 @@ rest 1d
 if you.mood<50
 want 0.3*(me.empathy-42) : kind
 do you.mood+8 you.stress-8 back.closeness+10 back.trust+8 rel.closeness+6 rel.known+10
-en {me} lends {you} a torch, "in case you need to go out". {you} sleeps with it on.
-es {me} le deja a {you} una linterna, «por si tienes que salir». {you} duerme con ella encendida.
-ca {me} deixa a {you} una llanterna, «per si has de sortir». {you} dorm amb la llanterna encesa.
+en {me} realises that {you} is afraid of the dark, and lends {you:him|her} a torch without saying so in front of the others.
+es {me} se da cuenta de que a {you} le da miedo la oscuridad, y le deja una linterna sin decirlo delante del resto.
+ca {me} s'adona que a {you} li fa por la foscor, i li deixa una llanterna sense dir-ho davant de la resta.
 act night_story
 tags laugh
 w 2
@@ -149,9 +149,9 @@ rest 1d
 apart 1d
 want 8+0.2*(me.sensitivity-45)+0.1*(me.duties-50) : worry
 do me.stress-5 me.mood+2
-en {me} rings home from the stairs, "just to see if you're all right".
-es {me} llama a casa desde la escalera, «solo por si estáis bien».
-ca {me} truca a casa des de l'escala, «només per si esteu bé».
+en {me} misses {me:his|her} family and rings home from the stairs. {me:He|She} says it is just to know how they are.
+es {me} echa de menos a su familia y llama a casa desde la escalera. Dice que solo es para saber cómo están.
+ca {me} enyora la família i truca a casa des de l'escala. Diu que només és per saber com estan.
 act night_couple
 w 2
 in night

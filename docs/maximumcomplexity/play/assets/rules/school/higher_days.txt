@@ -72,9 +72,9 @@ rest 12d
 if me.year>4&me.empathy<48&you.missed>8
 want 0.2*(52-me.empathy)+0.1*(me.expect-50) : aims_high
 do back.closeness-4 back.tension+4 you.mood-3
-en {you} asks for the notes, and {me} answers that {me:he|she} doesn't come to class for two.
-es {you} pide los apuntes, y {me} contesta que no viene a clase por dos personas.
-ca {you} demana els apunts, i {me} contesta que no ve a classe per dues persones.
+en {you} missed the lesson and asks for the notes. {me} refuses: says that {me:he|she} doesn't come to class to do the work of two.
+es {you} faltó a clase y le pide los apuntes. {me} se niega: dice que no viene a clase para hacer el trabajo de dos.
+ca {you} va faltar a classe i li demana els apunts. {me} s'hi nega: diu que no ve a classe per fer la feina de dos.
 act hd_yawns_work
 tags distress it_shows
 w 1.5
@@ -83,9 +83,9 @@ rest 6d
 if me.year>4&me.works&me.energy<55
 want 6+0.2*(55-me.energy) : tired
 do me.attention-10 me.energy+2
-en {me} closed the till at eleven last night. First hour goes by in front of {me:him|her}, and little of it stays.
-es {me} cerró la caja anoche a las once. La clase le pasa por delante, y se le queda poco.
-ca {me} va tancar la caixa ahir a les onze. La classe li passa pel davant, i se n'hi queda poc.
+en {me} worked in a shop until eleven last night, and is too tired to follow the first lesson.
+es {me} trabajó anoche hasta las once, y tiene demasiado sueño para seguir la clase de primera hora.
+ca {me} va treballar ahir fins a les onze de la nit, i té massa son per seguir la classe de primera hora.
 way
 en {me} has the work shirt on under the jumper: there is no time to change at three.
 es {me} lleva la camisa del trabajo debajo del jersey: a las tres no da tiempo a cambiarse.
@@ -134,9 +134,9 @@ rest 20d
 if me.year>4&me.age>17&sit.interest<46
 want 0.2*(52-me.homework)+0.12*(me.independence-50) : bored
 do me.mood+2 me.homework-1
-en {me} gets up in the middle of the lesson and says that {me:he|she} is of age. It is true, and it will count as an absence all the same.
-es {me} se levanta a media clase y dice que es mayor de edad. Es verdad, y le contará como falta igualmente.
-ca {me} s'aixeca a mitja classe i diu que és major d'edat. És veritat, i li comptarà com a falta igualment.
+en {me} leaves in the middle of the lesson: says that {me:he|she} is of age and nobody can stop {me:him|her}. It is true, but it will count as an absence.
+es {me} se va en plena clase: dice que es mayor de edad y que nadie puede impedírselo. Es verdad, pero contará como falta.
+ca {me} se'n va en plena classe: diu que és major d'edat i que ningú li ho pot impedir. És veritat, però comptarà com a falta.
 act hd_practice_exam
 by teacher
 in opening
@@ -294,9 +294,9 @@ rest 9d
 if me.year>4&me.means<34
 want 8 : hungry
 do me.mood-2 me.hunger+2
-en Everybody orders something. {me} says that {me:he|she} has already had breakfast.
-es Todos piden algo. {me} dice que ya ha desayunado.
-ca Tothom demana alguna cosa. {me} diu que ja ha esmorzat.
+en Everybody orders something at the bar. {me} has no money, and says that {me:he|she} has already had breakfast.
+es Todo el mundo pide algo en el bar. {me} no tiene dinero, y dice que ya ha desayunado.
+ca Tothom demana alguna cosa al bar. {me} no té diners, i diu que ja ha esmorzat.
 act hd_treats
 tags kindness
 w 1.5
@@ -307,9 +307,9 @@ rest 8d
 if me.year>4&rel.closeness>25&you.means<40
 want 5+0.15*(me.empathy-45) : kind
 do back.closeness+4 back.trust+3 you.hunger-20 you.mood+3
-en {me} asks for two and gives one to {you}: "They made me one too many".
-es {me} pide dos y le da uno a {you}: «Me han puesto uno de más».
-ca {me} en demana dos i en dona un a {you}: «Me n'han posat un de més».
+en {me} realises that {you} has no money for breakfast, and gives {you:him|her} a sandwich saying that they made one too many.
+es {me} se da cuenta de que {you} no tiene dinero para desayunar, y le da un bocadillo diciendo que le han hecho uno de más.
+ca {me} s'adona que {you} no té diners per esmorzar, i li dona un entrepà dient que n'hi han fet un de més.
 act hd_kerb_talk
 talk 50
 tags chat
@@ -563,9 +563,9 @@ rest 40d
 if me.year>4&me.means<38&me.why_university+me.why_first+me.why_calling>0
 want 8 : worry
 do me.stress+5 me.worrying+0.5
-en {me} looks up what enrolment costs, and then what it costs with a grant. {me:He|She} closes the page and says nothing at dinner.
-es {me} mira cuánto cuesta la matrícula, y luego cuánto con beca. Cierra la página y no dice nada en la cena.
-ca {me} mira quant costa la matrícula, i després quant amb beca. Tanca la pàgina i no diu res a l'hora de sopar.
+en {me} looks up what enrolment costs, even with a grant, and thinks the family can't pay it. {me:He|She} says nothing about it at dinner.
+es {me} mira cuánto cuesta la matrícula, incluso con beca, y cree que la familia no podrá pagarla. En la cena no dice nada.
+ca {me} mira quant costa la matrícula, fins i tot amb beca, i creu que la família no la podrà pagar. Al sopar no diu res.
 act hd_project_night
 in home
 rest 6d
@@ -637,9 +637,9 @@ if me.year>4&me.attends<58
 want 0.25*(58-me.attends)+0.1*(50-me.energy) : tired
 do me.homework-0.5 me.stress+1
 flag me absent 140m
-en {me} looks at the time, looks at what there is in the first hour, and turns over.
-es {me} mira la hora, mira qué toca a primera, y se da la vuelta.
-ca {me} mira l'hora, mira què toca a primera, i es gira de costat.
+en {me} sees what the first lesson is, doesn't feel like going, and goes back to sleep.
+es {me} ve qué clase hay a primera hora, no le apetece ir, y se vuelve a dormir.
+ca {me} veu quina classe hi ha a primera hora, no li ve de gust anar-hi, i es torna a adormir.
 
 
 act hd_family_asks
@@ -685,9 +685,9 @@ rest 60d
 if you.year>4&me.means<36&you.works<1&day.course
 want 22 : worry
 do you.stress+4 back.closeness-1
-en {me} says that at the warehouse they are looking for people. {you} says "After June", and {me} nods without looking up.
-es {me} comenta que en el almacén buscan gente. {you} dice «Después de junio», y {me} asiente sin levantar la vista.
-ca {me} comenta que al magatzem busquen gent. {you} diu «Després del juny», i {me} fa que sí sense aixecar la vista.
+en {me} would like {you} to leave school and work in the warehouse, where they need people. {you} says that not before June, and {me} accepts it unwillingly.
+es {me} querría que {you} dejara los estudios y trabajara en el almacén, donde buscan gente. {you} dice que no antes de junio, y {me} lo acepta de mala gana.
+ca {me} voldria que {you} deixés els estudis i treballés al magatzem, on busquen gent. {you} diu que no abans del juny, i {me} ho accepta de mala gana.
 act hd_staff_marks
 by teacher
 in staff

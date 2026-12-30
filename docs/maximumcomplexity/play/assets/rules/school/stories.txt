@@ -34,11 +34,11 @@ story long_grudge 7
 step insult a b either
 step confront a b either
 not makeup a b either
-step shove a b either
+step fight a b either
 within 25
-en What there was between {a} and {b} ended in blows.
-es Lo que había entre {a} y {b} acabó a empujones.
-ca El que hi havia entre {a} i {b} va acabar a empentes.
+en The argument between {a} and {b} ended in a fight.
+es La discusión entre {a} y {b} acabó en una pelea a golpes.
+ca La discussió entre {a} i {b} va acabar en una baralla a cops.
 story made_up 4
 step confront a b either
 step makeup a b either
@@ -109,9 +109,9 @@ step rumour a b
 step rumour b c same
 step warned_friend c d linked
 within 6
-en Something went from {a} to {b} and from {b} to {c}, until {d} found out.
-es Algo pasó de {a} a {b} y de {b} a {c}, hasta que {d} se enteró.
-ca Una cosa va passar de {a} a {b} i de {b} a {c}, fins que {d} se'n va assabentar.
+en {a} spread a rumour that {b} passed on to {c}, until {d} found out.
+es {a} hizo correr un rumor que {b} le contó a {c}, hasta que {d} se enteró.
+ca {a} va fer córrer un rumor que {b} va explicar a {c}, fins que {d} se'n va assabentar.
 story online 8
 step online a b
 step standup c b linked
@@ -355,14 +355,14 @@ en {a} was hiding in the library. {b} sat down at the same table.
 es {a} se escondía en la biblioteca. {b} se sentó en la misma mesa.
 ca {a} s'amagava a la biblioteca. {b} va seure a la mateixa taula.
 story blows_and_peace 9
-step shove a b either
+step fight a b either
 step makeup a b either
 within 20
 en {a} and {b} came to blows, and days later made up.
 es {a} y {b} llegaron a las manos, y días después hicieron las paces.
 ca {a} i {b} van arribar a les mans, i dies després van fer les paus.
 story in_between 9
-step insult|shout|shove|confront a b either
+step insult|shout|shove|fight|confront a b either
 step broke_up c a linked
 step makeup a b either
 within 12
@@ -613,9 +613,9 @@ step refuses b a
 step talks_later a b
 step helped|praise a b
 within 6
-en {b} shut the book, {a} left it for later, and later came.
-es {b} cerró el libro, {a} lo dejó para luego, y ese luego llegó.
-ca {b} va tancar el llibre, {a} ho va deixar per més tard, i aquest més tard va arribar.
+en {b} refused to work, {a} preferred to talk later, and did so.
+es {b} se negó a trabajar, {a} prefirió hablarlo más tarde, y lo hizo.
+ca {b} es va negar a treballar, {a} va preferir parlar-ne més tard, i ho va fer.
 story backchat_to_good 9
 step answer_back b a
 step calls_family_well|praises a b

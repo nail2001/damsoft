@@ -73,21 +73,21 @@ rest 6d
 if me.language<45
 want 22 : lost_words
 do me.stress+4 me.attention-5
-en {me} nods when everyone nods.
-es {me} asiente cuando asiente todo el mundo.
-ca {me} fa que sí quan ho fa tothom.
+en {me} doesn't understand what they are saying, because the language is new to {me:him|her}, and nods when everyone nods.
+es {me} no entiende lo que dicen, porque aún está aprendiendo el idioma, y dice que sí con la cabeza cuando lo hace el resto.
+ca {me} no entén el que diuen, perquè encara està aprenent l'idioma, i fa que sí amb el cap quan ho fa la resta.
 way
-en {me} copies the board like somebody drawing a landscape.
-es {me} copia la pizarra como quien dibuja un paisaje.
-ca {me} copia la pissarra com qui dibuixa un paisatge.
+en {me} copies what is on the board without understanding it: {me:he|she} doesn't know enough of the language yet.
+es {me} copia lo que hay en la pizarra sin entenderlo: aún no sabe bastante el idioma.
+ca {me} copia el que hi ha a la pissarra sense entendre-ho: encara no sap prou l'idioma.
 way
 en The teacher speaks fast, and {me} is still on the second word.
 es En clase hablan deprisa, y {me} sigue en la segunda palabra.
 ca A classe parlen de pressa, i {me} encara és a la segona paraula.
 way
-en {me} understands the numbers. For a while, that is enough.
-es {me} entiende los números. Durante un rato, con eso basta.
-ca {me} entén els números. Durant una estona, amb això n'hi ha prou.
+en {me} doesn't understand the explanation, because of the language, but does understand the numbers.
+es {me} no entiende la explicación, por el idioma, pero los números sí.
+ca {me} no entén l'explicació, per l'idioma, però els números sí.
 act laughs_late
 w 1.5
 in break lunch change
@@ -95,13 +95,13 @@ rest 8d
 if me.language<50&me.spanish<50
 want 20 : lost_words
 do me.belonging-2 me.stress+3
-en {me} laughs a second after the others, just in case.
-es {me} se ríe un segundo después que los demás, por si acaso.
-ca {me} riu un segon després que els altres, per si de cas.
+en {me} hasn't understood the joke, because of the language, and laughs a second after the others so that it doesn't show.
+es {me} no ha entendido el chiste, por el idioma, y se ríe un segundo después que el resto para que no se note.
+ca {me} no ha entès l'acudit, per l'idioma, i riu un segon després que la resta perquè no es noti.
 way
-en {me} says yes. It takes {me:him|her} a while to realise it wasn't a question.
-es {me} dice que sí. Tarda un rato en darse cuenta de que no era una pregunta.
-ca {me} diu que sí. Triga una estona a adonar-se que no era una pregunta.
+en {me} says yes without having understood, and it turns out that it wasn't a question.
+es {me} dice que sí sin haber entendido nada, y resulta que no era una pregunta.
+ca {me} diu que sí sense haver entès res, i resulta que no era una pregunta.
 act far_call
 w 2
 in home
@@ -117,13 +117,13 @@ en {me} looks up {me:his|her} old street on the map, and walks along it with one
 es {me} busca su antigua calle en el mapa, y la recorre con un dedo.
 ca {me} busca el seu carrer d'abans al mapa, i el recorre amb un dit.
 way
-en Somebody from before sends {me} a photograph: the same yard, without {me:him|her}.
-es Alguien de antes le manda una foto a {me}: el mismo patio, sin {me:él|ella}.
-ca Algú d'abans envia una foto a {me}: el mateix pati, sense {me:ell|ella}.
+en A friend from {me:his|her} country sends {me} a photo of the yard where they used to play. {me} misses it.
+es Una amistad de su país le envía a {me} una foto del patio donde jugaban. {me} lo echa de menos.
+ca Una amistat del seu país envia a {me} una foto del pati on jugaven. {me} ho troba a faltar.
 way
-en {me} tells them on the phone that everything is going very well here.
-es {me} les dice por teléfono que aquí todo va muy bien.
-ca {me} els diu per telèfon que aquí tot va molt bé.
+en {me} lies to them on the phone so as not to worry them: says that everything is going very well here.
+es {me} les miente por teléfono para no preocuparles: dice que aquí todo va muy bien.
+ca {me} els menteix per telèfon per no preocupar-los: diu que aquí tot va molt bé.
 way
 en The friends from before take a day to answer {me} now. It used to be a minute.
 es Las amistades de antes tardan un día en contestar a {me}. Antes era un minuto.

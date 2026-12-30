@@ -33,9 +33,9 @@ want 0.35*(50-me.attention) : bored
 want 0.25*(40-me.language)+2 : lost_words
 want 0.4*self.worry : worry
 do me.attention-6 me.energy+1
-en {me} stares out of the window.
-es {me} mira por la ventana, con la cabeza en otra parte.
-ca {me} mira per la finestra, amb el cap en un altre lloc.
+en {me} isn't following the lesson: {me:he|she} is staring out of the window.
+es {me} no está atendiendo: mira por la ventana.
+ca {me} no està atenent: mira per la finestra.
 act asleep
 quiet
 tags trouble
@@ -199,9 +199,9 @@ en "What do you know about it?", says {me} to {you}, louder than {me:he|she} mea
 es «¿Y tú qué sabrás?», le suelta {me} a {you}, más alto de lo que quería.
 ca «I tu què en saps?», etziba {me} a {you}, més fort del que volia.
 way
-en {you} asks {me} to open the book. {me} says that {you:he|she} can open it {you:himself|herself}.
-es {you} le pide a {me} que abra el libro. {me} responde que lo abra {you:él|ella}.
-ca {you} demana a {me} que obri el llibre. {me} respon que l'obri {you:ell|ella}.
+en {you} asks {me} to open the book, and {me} refuses rudely: "Open it yourself".
+es {you} le pide a {me} que abra el libro, y {me} se niega con malos modos: «Ábrelo tú».
+ca {you} demana a {me} que obri el llibre, i {me} s'hi nega de males maneres: «Obre'l tu».
 act accepts
 w 0.5
 after warned
@@ -224,13 +224,13 @@ en {me} laughs out loud at {you}, who didn't know the answer.
 es {me} se ríe en voz alta de {you}, que no sabía la respuesta.
 ca {me} riu en veu alta de {you}, que no sabia la resposta.
 way
-en {me} whispers something about {you}, and those around laugh.
-es {me} susurra algo sobre {you}, y se ríen los de alrededor.
-ca {me} xiuxiueja alguna cosa sobre {you}, i riuen els del voltant.
+en {me} makes a joke about {you} in a low voice, because {you:he|she} didn't know the answer, and those around laugh.
+es {me} se burla de {you} en voz baja porque no sabía la respuesta, y se ríen quienes están cerca.
+ca {me} es burla de {you} en veu baixa perquè no sabia la resposta, i riuen els que són a prop.
 way
-en {me} claps slowly, looking at {you}.
-es {me} aplaude despacio, mirando a {you}.
-ca {me} aplaudeix a poc a poc, mirant {you}.
+en {me} makes fun of {you}, who didn't know the answer, by clapping slowly.
+es {me} se burla de {you}, que no sabía la respuesta, aplaudiendo despacio.
+ca {me} es burla de {you}, que no sabia la resposta, aplaudint a poc a poc.
 act whispers_answer
 tags kindness
 w 1.5
@@ -261,17 +261,17 @@ en {me} goes blank in the middle of the exam.
 es {me} se queda en blanco en mitad del examen.
 ca {me} es queda en blanc a mig examen.
 way
-en {me} reads the first question four times. The words are there, but they don't mean anything.
-es {me} lee la primera pregunta cuatro veces. Las palabras están, pero no quieren decir nada.
-ca {me} llegeix la primera pregunta quatre vegades. Les paraules hi són, però no volen dir res.
+en {me} goes blank in the exam from nerves: {me:he|she} reads the first question four times and doesn't understand it.
+es {me} se queda en blanco en el examen por los nervios: lee cuatro veces la primera pregunta y no la entiende.
+ca {me} es queda en blanc a l'examen pels nervis: llegeix quatre vegades la primera pregunta i no l'entén.
 way
-en {me} writes the date, the name and the group. After that, nothing.
-es {me} escribe la fecha, el nombre y el grupo. Después, nada.
-ca {me} escriu la data, el nom i el grup. Després, res.
+en {me} goes blank in the exam, and only writes the date, the name and the group.
+es {me} se queda en blanco en el examen, y solo escribe la fecha, el nombre y el grupo.
+ca {me} es queda en blanc a l'examen, i només escriu la data, el nom i el grup.
 way
-en Yesterday {me} knew it. {me:He|She} could even say on which page it was.
-es Ayer {me} se lo sabía. Podría decir hasta en qué página estaba.
-ca Ahir {me} s'ho sabia. Podria dir fins i tot a quina pàgina era.
+en {me} goes blank in the exam. Yesterday {me:he|she} knew it all.
+es {me} se queda en blanco en el examen. Ayer se lo sabía todo.
+ca {me} es queda en blanc a l'examen. Ahir s'ho sabia tot.
 act exam_copies
 tags cheat
 w 3
@@ -287,21 +287,21 @@ en {me} copies two answers from {you}.
 es {me} le copia dos respuestas a {you}.
 ca {me} copia dues respostes de {you}.
 way
-en {me} drops a pencil next to {you}, and takes a long time to pick it up.
-es A {me} se le cae el lápiz al lado de {you}, y tarda mucho en recogerlo.
-ca A {me} li cau el llapis al costat de {you}, i triga molt a recollir-lo.
+en {me} drops a pencil next to {you} on purpose, to copy from {you:his|her} exam while picking it up.
+es {me} deja caer un lápiz al lado de {you} a propósito, para copiarle el examen mientras lo recoge.
+ca {me} deixa caure un llapis al costat de {you} expressament, per copiar-li l'examen mentre el recull.
 way
-en {me} drops the rubber on {you}'s side and takes a long time to find it.
-es {me} deja caer la goma del lado de {you} y tarda mucho en encontrarla.
-ca {me} deixa caure la goma del costat de {you} i triga molt a trobar-la.
+en {me} drops the rubber on {you}'s side on purpose, and copies two answers while looking for it.
+es {me} deja caer la goma junto a {you} a propósito, y le copia dos respuestas mientras la busca.
+ca {me} deixa caure la goma al costat de {you} expressament, i li copia dues respostes mentre la busca.
 way
-en {me} copies from {you} even the mistake.
-es {me} le copia a {you} hasta el error.
-ca {me} copia de {you} fins i tot l'error.
+en {me} copies an answer from {you} in the exam, with the mistake included.
+es {me} le copia a {you} una respuesta en el examen, con el error incluido.
+ca {me} copia a {you} una resposta a l'examen, amb l'error inclòs.
 way
-en {you} moves {you:his|her} arm. {me} doesn't know if it is on purpose, but now everything can be seen.
-es {you} aparta el brazo. {me} no sabe si es aposta, pero ahora se ve todo.
-ca {you} aparta el braç. {me} no sap si és expressament, però ara es veu tot.
+en {you} moves {you:his|her} arm and {me} can see {you:his|her} exam. {me} copies two answers.
+es {you} aparta el brazo y {me} puede verle el examen. {me} le copia dos respuestas.
+ca {you} aparta el braç i {me} li pot veure l'examen. {me} li copia dues respostes.
 act exam_early
 w 1
 in exam
@@ -317,9 +317,9 @@ w 1
 after goodmark
 want 34 : sure
 do me.mood+8 me.confidence+0.6
-en {me} folds the exam carefully to take it home.
-es {me} dobla el examen con cuidado para llevárselo a casa.
-ca {me} plega l'examen amb cura per endur-se'l a casa.
+en {me} is happy with the mark, and folds the exam carefully to show it at home.
+es {me} está content{me:o|a} con la nota, y dobla el examen con cuidado para enseñarlo en casa.
+ca {me} està content{me:|a} amb la nota, i plega l'examen amb cura per ensenyar-lo a casa.
 act hides_mark
 tags hidden_mark
 w 2
@@ -332,21 +332,21 @@ en {me} turns the exam over so that nobody sees the mark.
 es {me} le da la vuelta al examen para que nadie vea la nota.
 ca {me} gira l'examen perquè ningú vegi la nota.
 way
-en {me} folds the exam in four and puts it in a pocket.
-es {me} dobla el examen en cuatro y se lo mete en el bolsillo.
-ca {me} doblega l'examen en quatre i se'l fica a la butxaca.
+en {me} is ashamed of the mark, and folds the exam so that nobody sees it.
+es A {me} le da vergüenza la nota, y dobla el examen para que no la vea nadie.
+ca A {me} li fa vergonya la nota, i plega l'examen perquè no la vegi ningú.
 way
-en Everyone says their mark aloud. {me} says that it hasn't been given back.
-es Todos dicen su nota en voz alta. {me} dice que no se lo han devuelto.
-ca Tots diuen la nota en veu alta. {me} diu que no l'hi han tornat.
+en {me} is ashamed of the mark, and lies when asked: says that the exam hasn't been given back.
+es A {me} le da vergüenza la nota, y miente cuando le preguntan: dice que no le han devuelto el examen.
+ca A {me} li fa vergonya la nota, i menteix quan li pregunten: diu que no li han tornat l'examen.
 act shrugs_mark
 w 1
 after badmark
 want 20+0.2*(50-me.perseverance) : give_up
 do me.homework-1
-en {me} looks at the mark and shrugs.
-es {me} mira la nota y se encoge de hombros.
-ca {me} mira la nota i arronsa les espatlles.
+en {me} has got a bad mark and pretends not to care.
+es {me} ha sacado mala nota y hace como si no le importara.
+ca {me} ha tret mala nota i fa com si no li importés.
 act tries_again
 w 1.5
 after badmark
@@ -468,9 +468,9 @@ rest 12d
 if day.hour>13 & day.split<1 & me.hunger>55
 want 14+0.25*(me.hunger-60)+0.1*(50-me.energy) : hungry
 do me.attention-6 sit.interest-0.5
-en It is the sixth hour, and {me}'s stomach is heard two rows away.
-es Es la sexta hora, y a {me} se le oyen las tripas desde dos filas más allá.
-ca És la sisena hora, i a {me} se li senten els budells des de dues files més enllà.
+en It is the sixth hour, and {me} is so hungry that {me:his|her} stomach can be heard two rows away.
+es Es la sexta hora, y {me} tiene tanta hambre que se le oyen las tripas a dos filas.
+ca És la sisena hora, i {me} té tanta gana que se li senten els budells a dues files.
 way me.energy<45
 en {me} holds {me:his|her} head up with one hand, and then with both. It is the last hour.
 es {me} se aguanta la cabeza con una mano, y luego con las dos. Es la última hora.
@@ -500,9 +500,9 @@ rest 9d
 if sit.reading&me.attention>55
 want 8+0.2*(me.curiosity-45)+8*me.likes_reading : curious
 do me.stress-4 me.mood+3 me.curiosity+0.1
-en The half hour is over, and {me} doesn't lift {me:his|her} eyes until the end of the paragraph.
-es Se acaba la media hora, y {me} no levanta la vista hasta el final del párrafo.
-ca S'acaba la mitja hora, i {me} no aixeca els ulls fins al final del paràgraf.
+en {me} is enjoying the book so much that {me:he|she} goes on reading after the half hour is over.
+es A {me} le está gustando tanto el libro que sigue leyendo cuando ya ha terminado la media hora.
+ca A {me} li està agradant tant el llibre que continua llegint quan ja s'ha acabat la mitja hora.
 way
 en {me} laughs alone with the book in {me:his|her} hands, and covers {me:his|her} mouth.
 es {me} se ríe a solas con el libro en las manos, y se tapa la boca.
@@ -532,9 +532,9 @@ en {me} has read the same line four times, and couldn't say what it is about.
 es {me} ha leído la misma línea cuatro veces, y no sabría decir de qué trata.
 ca {me} ha llegit la mateixa línia quatre vegades, i no sabria dir de què va.
 way
-en {me} hasn't turned a page in twenty minutes.
-es {me} lleva veinte minutos sin pasar página.
-ca {me} fa vint minuts que no passa pàgina.
+en {me} isn't reading: {me:he|she} hasn't turned a page in twenty minutes.
+es {me} no está leyendo: no ha pasado página en veinte minutos.
+ca {me} no està llegint: no ha passat pàgina en vint minuts.
 act rd_hard_book
 quiet
 w 1
@@ -543,9 +543,9 @@ rest 12d
 if sit.reading&me.language<55
 want 9+0.2*(55-me.language) : lost_words
 do me.language+0.3 me.stress+2
-en {me} reads with a finger under each word, and hides it when somebody looks.
-es {me} lee con el dedo debajo de cada palabra, y lo esconde cuando alguien mira.
-ca {me} llegeix amb el dit sota cada paraula, i l'amaga quan algú mira.
+en Reading is hard for {me}: {me:he|she} follows each word with a finger, and hides it when somebody looks because {me:he|she} is ashamed.
+es A {me} le cuesta leer: sigue cada palabra con el dedo, y lo esconde cuando alguien mira porque le da vergüenza.
+ca A {me} li costa llegir: segueix cada paraula amb el dit, i l'amaga quan algú mira perquè li fa vergonya.
 act rd_teacher_too
 quiet
 w 0.8
