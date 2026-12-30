@@ -232,4 +232,4 @@ happens checks_clock raises_hand reads_hidden writes_own gets_lost packs_up blan
 happens change_finishes change_wanders alone_break phone_break looks_ants toilet_stays copies_homework yawns_door phone_door says_goodbye out_phone out_whispers
 happens out_window out_looks lunch_queue lunch_picks argues argument_stands trip_behind trip_coach_sleeps night_talks night_games night_listens night_unpacks
 happens meeting_drifts receives_family at_meeting reads_same_page reads_window reads_yard_noise reads_whispers reads_head_down fs_waits_turn pau_away pn_whispers sleeps
-happens stays_in_bed listens takes_out
+happens stays_in_bed listens takes_out goes_to_see on_round desk_round

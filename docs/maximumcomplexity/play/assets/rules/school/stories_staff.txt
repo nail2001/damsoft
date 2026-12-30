@@ -1056,15 +1056,14 @@ en {x}'s grandmother rents {me} a room that has been empty since her son left. I
 es La abuela de {x} le alquila a {me} una habitación que estaba vacía desde que se fue su hijo. Es la mitad de lo que pedían en otras partes, y hay contrato.
 ca L'àvia de {x} lloga a {me} una habitació que era buida des que va marxar el seu fill. És la meitat del que demanaven en altres llocs, i hi ha contracte.
 act s_van_rain
-tags plot bad_end goodbye_staff
+tags plot bad_end goes_in_june
 w 3.5
 in milestone
 at staffroom
 do me.mood-12 me.stress+8 x.mood-8 all.mood-3
-hook long_leave
-en After three nights of rain {me} gives up the post and goes back to {me:his|her} town, eight hundred kilometres away. {x} finds out from the timetable.
-es Tras tres noches de lluvia {me} renuncia a la plaza y vuelve a su pueblo, a ochocientos kilómetros. {x} se entera por el horario.
-ca Després de tres nits de pluja {me} renuncia a la plaça i torna al seu poble, a vuit-cents quilòmetres. {x} se n'assabenta per l'horari.
+en After three nights of rain in the van where {me:he|she} lives, {me} decides it: {me:he|she} will finish the year and go back to {me:his|her} town, eight hundred kilometres away. {x} is the first one to hear of it in class.
+es Tras tres noches de lluvia en la furgoneta donde vive, {me} lo decide: acabará el curso y volverá a su pueblo, a ochocientos kilómetros. {x} es la primera persona de la clase en saberlo.
+ca Després de tres nits de pluja a la furgoneta on viu, {me} ho decideix: acabarà el curs i tornarà al seu poble, a vuit-cents quilòmetres. {x} és la primera persona de la classe a saber-ho.
 plot nobody_wrote
 weight 1.2
 en Written by nobody

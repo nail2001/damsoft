@@ -305,3 +305,357 @@ do all.stress+2 all.attention-3
 en Lessons again after the closure. The exams that couldn't be held have a new date, and the staff squeeze what was left undone into the days there are.
 es Vuelven las clases tras el cierre. Los exámenes que no se pudieron hacer tienen otra fecha, y el profesorado encaja lo que quedó por hacer en los días que hay.
 ca Tornen les classes després del tancament. Els exàmens que no es van poder fer tenen una altra data, i el professorat encaixa el que va quedar per fer en els dies que hi ha.
+
+act ye_goes_stress
+tags next_year staff_row
+w 5
+in case
+at headroom
+en {me} tells {you} that {me:he|she} won't be here in September: {me:he|she} ends the year with no strength left, and doesn't want another one like it.
+es {me} le dice a {you} que en septiembre no seguirá en el centro: acaba el curso sin fuerzas, y no quiere otro igual.
+ca {me} diu a {you} que al setembre no continuarà al centre: acaba el curs sense forces, i no en vol un altre d'igual.
+act ye_goes_faith
+tags next_year staff_row
+w 5
+in case
+at headroom
+en {me} tells {you} that {me:he|she} won't be here in September: this year {me:he|she} has stopped trusting how things are done in this school.
+es {me} le dice a {you} que en septiembre no seguirá en el centro: este año ha dejado de confiar en cómo se hacen aquí las cosas.
+ca {me} diu a {you} que al setembre no continuarà al centre: aquest any ha deixat de confiar en com s'hi fan les coses.
+act ye_goes_motivation
+tags next_year staff_row
+w 5
+in case
+at headroom
+en {me} tells {you} that {me:he|she} won't be here in September: {me:he|she} used to come to work looking forward to it, and this year that has gone.
+es {me} le dice a {you} que en septiembre no seguirá en el centro: antes venía a trabajar con ganas, y este año las ha perdido.
+ca {me} diu a {you} que al setembre no continuarà al centre: abans venia a treballar amb ganes, i aquest any les ha perdudes.
+act ye_goes_said
+tags next_year
+w 5
+in case
+at headroom
+en {me} signs the papers with {you}: as {me:he|she} had already said during the year, {me:he|she} won't be here in September.
+es {me} firma los papeles con {you}: como ya había dicho durante el curso, en septiembre no seguirá en el centro.
+ca {me} signa els papers amb {you}: com ja havia dit durant el curs, al setembre no continuarà al centre.
+act ye_doubts
+tags next_year
+w 3
+in case
+at headroom
+en {you} asks {me} whether {me:he|she} will be here in September. {me} asks for some days to think about it: it has been a hard year.
+es {you} le pregunta a {me} si seguirá en septiembre. {me} pide unos días para pensarlo: el curso ha sido duro.
+ca {you} pregunta a {me} si continuarà al setembre. {me} demana uns dies per rumiar-s'ho: el curs ha estat dur.
+
+act nw_quiet
+w 1
+in case
+at corridor
+en {me} goes round the corridors and the toilets of every floor. Everybody is where they should be.
+es {me} recorre los pasillos y los lavabos de todas las plantas. Todo el mundo está donde debe.
+ca {me} recorre els passadissos i els lavabos de totes les plantes. Tothom és on ha de ser.
+act nw_solved
+w 1.5
+in case
+at corridor
+en {me} goes to see to {class}, but when {me:he|she} gets there it is no longer needed.
+es {me} va a atender a {class}, pero al llegar ya no hace falta.
+ca {me} va a atendre {class}, però quan hi arriba ja no cal.
+act nw_solved_out
+w 1.5
+in case
+at corridor
+en {me} goes to look for {you}, who was out of class in the middle of the lesson. When {me:he|she} gets there, {you} is no longer alone out there.
+es {me} va a buscar a {you}, que estaba fuera de clase en plena hora. Cuando llega, ya se ha resuelto.
+ca {me} va a buscar {you}, que era fora de classe en plena hora. Quan hi arriba, ja s'ha resolt.
+act nw_back
+tags warned
+w 2.5
+in case
+do you.stress+2 rel.known+4
+en {me} finds {you} out of class in the middle of the lesson, asks what has happened and walks {you:him|her} back. {you} goes in without arguing.
+es {me} encuentra a {you} fuera de clase en plena hora, le pregunta qué ha pasado y vuelve con {you:él|ella} hasta el aula. {you} entra sin discutir.
+ca {me} troba {you} fora de classe en plena hora, li pregunta què ha passat i torna amb {you:ell|ella} fins a l'aula. {you} entra sense discutir.
+way
+en "You should be in class", says {me} to {you}, who was out in the middle of the lesson. {you} shrugs, and goes back in.
+es «Ahora tienes clase», le dice {me} a {you}, que estaba fuera en plena hora. {you} se encoge de hombros y vuelve a entrar.
+ca «Ara tens classe», diu {me} a {you}, que era fora en plena hora. {you} arronsa les espatlles i torna a entrar.
+act nw_calms
+tags adult_talk support
+w 3
+in case
+do you.stress-12 you.mood+6 back.trust+7 me.workload+2
+en {me} finds {you} out of class and very upset. Instead of asking for explanations, {me:he|she} stays there with {you:him|her}. Ten minutes later they go back to the classroom together.
+es {me} encuentra a {you} fuera de clase, pasándolo mal. En vez de pedirle explicaciones, se queda a su lado. A los diez minutos vuelven al aula.
+ca {me} troba {you} fora de classe, passant-ho malament. En comptes de demanar-li explicacions, es queda al seu costat. Al cap de deu minuts tornen a l'aula.
+act nw_refuses
+tags trouble
+w 3
+in case
+do me.stress+4 you.stress+4 back.tension+4
+en {you} has found {me} out of class in the middle of the lesson and tells {me:him|her} to go back. {me} says no.
+es {you} ha encontrado a {me} fuera de clase en plena hora y le pide que vuelva. {me} dice que no.
+ca {you} ha trobat {me} fora de classe en plena hora i li demana que hi torni. {me} diu que no.
+act nw_persuades
+tags warned
+w 3
+in case
+do you.stress+3 back.trust+2
+en {me} doesn't raise {me:his|her} voice: either {you} goes back to class now, or the two of them go to the management to explain it. {you} thinks about it, and goes back.
+es {me} no levanta la voz: o {you} vuelve a clase ahora, o van a explicarlo a dirección. {you} se lo piensa, y vuelve.
+ca {me} no aixeca la veu: o {you} torna a classe ara, o van a explicar-ho a direcció. {you} s'ho rumia, i hi torna.
+act nw_stays_with
+w 2.5
+in case
+do me.stress+4 me.workload+2
+en {you} won't go back to class, and there is nobody of the management to take {you:him|her} to. {me} stays with {you:him|her} until {you:he|she} gives in.
+es {you} no quiere volver a clase, y no hay nadie de dirección con quien {you:llevarlo|llevarla}. {me} se queda a su lado hasta que cede.
+ca {you} no vol tornar a classe, i no hi ha ningú de direcció amb qui portar-l{you:o|a}. {me} es queda al seu costat fins que cedeix.
+act nw_to_office
+tags sent_out warned
+w 4
+in case
+do you.stress+7 back.trust-4 back.tension+5 me.workload+2
+en {you} still refuses to go back to class, so {me} takes {you:him|her} to {x}'s office: the management will have to see to it.
+es {you} sigue sin querer volver a clase, así que {me} {you:lo|la} lleva al despacho de {x}: tendrá que ocuparse dirección.
+ca {you} continua sense voler tornar a classe, així que {me} {you:el|la} porta al despatx de {x}: se n'haurà d'ocupar direcció.
+act nw_office
+tags warned file
+w 4
+in case
+at headroom
+do you.stress+6 you.answerback-1 me.workload+3
+en {me} hears both sides: {x} explains that {you} was out of class and refused to go back in, and {you} gives {you:his|her} reasons. It goes down in writing as misconduct, and {you:his|her} family will know today.
+es {me} escucha las dos versiones: {x} explica que {you} estaba fuera de clase y no quiso volver, y {you} da sus razones. Queda por escrito como una falta, y hoy mismo lo sabrá su familia.
+ca {me} escolta les dues versions: {x} explica que {you} era fora de classe i no hi va voler tornar, i {you} dona les seves raons. Queda per escrit com una falta, i avui mateix ho sabrà la seva família.
+act nw_calls
+tags family_call
+w 3
+in case
+at office
+do x.stress+5 me.workload+2
+en {me} calls {x}: {you} left the lesson, wouldn't go back in and is now in the office until the bell. {x} says that they will talk about it at home tonight.
+es {me} llama a {x}: {you} salió de clase, no quiso volver y estará en el despacho hasta que suene el timbre. {x} dice que esta noche lo hablarán en casa.
+ca {me} truca a {x}: {you} va sortir de classe, no hi va voler tornar i serà al despatx fins que soni el timbre. {x} diu que aquesta nit en parlaran a casa.
+way x.faith<42
+en {me} calls {x}: {you} left the lesson, wouldn't go back in and is now in the office until the bell. {x} answers that at home there is no such trouble, and that the school should ask itself why.
+es {me} llama a {x}: {you} salió de clase, no quiso volver y estará en el despacho hasta que suene el timbre. {x} contesta que en casa no pasa nada de eso, y que el centro debería preguntarse por qué.
+ca {me} truca a {x}: {you} va sortir de classe, no hi va voler tornar i serà al despatx fins que soni el timbre. {x} contesta que a casa no passa res d'això, i que el centre s'hauria de preguntar per què.
+act nw_wont_move
+tags trouble sent_out
+w 5
+in case
+do me.stress+10 you.stress+9 back.trust-5
+en {you} has asked {me} twice to go back to class, and now to come to the management. {me} sits down on the floor and says that {me:he|she} isn't going anywhere.
+es {you} le ha pedido dos veces a {me} que vuelva a clase, y ahora que vaya a dirección. {me} se sienta en el suelo y dice que no va a ninguna parte.
+ca {you} ha demanat dues vegades a {me} que torni a classe, i ara que vagi a direcció. {me} seu a terra i diu que no va enlloc.
+act nw_calls_come
+tags family_call file
+w 4
+in case
+do x.stress+12 me.workload+4
+en {me} calls {x} and asks {x:him|her} to come: {you} won't go back to class nor come to the office, and can't be left out there. It goes down in writing as serious misconduct.
+es {me} llama a {x} para que venga: {you} no quiere volver a clase ni ir al despacho, y no puede quedarse ahí fuera. Constará por escrito como falta grave.
+ca {me} truca a {x} perquè vingui: {you} no vol tornar a classe ni anar al despatx, i no es pot quedar allà fora. Constarà per escrit com a falta greu.
+act nw_fetched
+tags family_in
+w 4
+in case
+at entrance
+do you.stress-3 you.mood-6 me.stress+6
+en {me} comes to fetch {you}, who has refused to go back to class. {x} walks them to the gate. Tomorrow they will have to talk about how {you} comes back.
+es {me} viene a recoger a {you}, que se ha negado a volver a clase. {x} les acompaña hasta la puerta. Mañana habrá que hablar de cómo vuelve {you}.
+ca {me} ve a recollir {you}, que s'ha negat a tornar a classe. {x} hi va amb tots dos fins a la porta. Demà caldrà parlar de com torna {you}.
+act nw_minds
+tags helped
+w 2.5
+in case
+do me.workload+2 all.stress-1
+en {class} had been without a teacher for some minutes. {me} goes in, takes the register and gives them something to do until the bell.
+es {class} llevaba unos minutos sin docente. {me} entra, pasa lista y les da algo que hacer hasta que suene el timbre.
+ca {class} feia uns minuts que era sense docent. {me} entra, passa llista i els dona alguna cosa per fer fins que soni el timbre.
+act nw_helps
+tags staff_help
+w 2.5
+in case
+do you.stress-8 rel.closeness+3 back.closeness+4 me.workload+2 all.attention+6
+en {you} couldn't go on with the lesson for the noise. {me} comes in to help and stays until the bell: with two adults, the class calms down.
+es {you} no podía seguir la clase por el ruido. {me} entra a echar una mano y se queda hasta que suene el timbre: con dos adultos, el grupo se calma.
+ca {you} no podia continuar la classe pel soroll. {me} entra a donar un cop de mà i es queda fins que soni el timbre: amb dos adults, el grup es calma.
+act nw_separates
+tags mediation
+w 3
+in case
+do yx.tension-8 you.stress+2 x.stress+2 me.stress+3
+en {you} and {x} were arguing with no adult near. {me} gets between the two, and takes each of them to one side until they calm down.
+es {you} y {x} discutían sin que hubiera ningún adulto cerca. {me} se pone en medio y separa a cada cual por su lado hasta que se calman.
+ca {you} i {x} discutien sense cap adult a prop. {me} es posa al mig i els separa, cadascú per la seva banda, fins que es calmen.
+act nw_hears_both
+tags mediation with_pupil
+w 3
+in case
+do yx.tension-12 you.stress-5 x.stress-5 back.trust+3
+en Once {you} and {x} are calmer, {me} listens to one and then to the other, and has them agree on how they will get through today. Their tutor will know about the argument.
+es Cuando {you} y {x} se han calmado, {me} escucha las dos versiones, y acuerdan cómo pasar el día. Se avisará de la discusión a su tutoría.
+ca Quan {you} i {x} s'han calmat, {me} escolta les dues versions, i acorden com passar el dia. S'avisarà de la discussió a la seva tutoria.
+act nw_late
+w 2
+in case
+do rel.known+3
+en {me} goes to see what is happening between {you} and {x}. By the time {me:he|she} gets there it is over, so {me:he|she} asks each of them about it, separately.
+es {me} va a ver qué pasa entre {you} y {x}. Al llegar ya ha acabado, así que pregunta a cada cual por separado.
+ca {me} va a veure què passa entre {you} i {x}. Quan hi arriba ja s'ha acabat, així que ho pregunta a cadascú per separat.
+act nw_stops
+tags warned
+w 3.5
+in case
+flag x protected 6d
+do you.stress+7 x.stress-6 x.mood+4 x.askhelp+0.6 yx.closeness-1
+en {me} has been told that {you} is giving {x} a hard time, and goes there. {me:He|She} stops it, speaks with {you} apart, and in the next few days there will be an eye on {x}.
+es Han avisado a {me} de que {you} se está metiendo con {x}, y va hasta allí. Lo corta, habla con {you} aparte, y los próximos días habrá alguien pendiente de {x}.
+ca Han avisat {me} que {you} es fica amb {x}, i hi va. Ho atura, parla amb {you} a part, i els propers dies hi haurà algú pendent de {x}.
+act door_sends
+w 3
+in case
+do me.stress+4 you.belonging+1
+en {x} has walked out of class without permission. {me} can't leave the other pupils alone, and sends {you} to look for a teacher who is free.
+es {x} se ha ido de clase sin permiso. {me} no puede dejar solo al resto del grupo, y manda a {you} a buscar a algún docente que esté libre.
+ca {x} se n'ha anat de classe sense permís. {me} no pot deixar sola la resta del grup, i envia {you} a buscar algun docent que estigui lliure.
+act door_alone
+tags unmet
+w 3
+in case
+do me.stress+6
+en {you} comes back alone: {me} had asked for a free teacher, and there was none. The lesson goes on, and {x}, who walked out, is still out there.
+es {you} vuelve sin nadie: {me} necesitaba a algún docente libre, y no había ninguno. La clase sigue, y {x}, que se fue sin permiso, continúa ahí fuera.
+ca {you} torna sense ningú: {me} necessitava algun docent lliure, i no n'hi havia cap. La classe continua, i {x}, que se n'havia anat sense permís, encara és allà fora.
+act nw_to_own
+tags sent_out warned
+w 4
+in case
+do you.stress+7 back.trust-4 back.tension+5 me.workload+2
+en {you} still refuses to go back to class, so {me}, who is on the management team, takes {you:him|her} to the office.
+es {you} sigue sin querer volver a clase, así que {me}, que es del equipo directivo, {you:lo|la} lleva al despacho.
+ca {you} continua sense voler tornar a classe, així que {me}, que és de l'equip directiu, {you:el|la} porta al despatx.
+act nw_office_own
+tags warned file
+w 4
+in case
+at headroom
+do you.stress+6 you.answerback-1 me.workload+3
+en In the office, {me} asks {you} why {you:he|she} was out of class and refused to go back in, and {you} gives {you:his|her} reasons. It goes down in writing as misconduct, and {you:his|her} family will know today.
+es En el despacho, {me} le pregunta a {you} por qué estaba fuera de clase y no quiso volver, y {you} da sus razones. Queda por escrito como una falta, y hoy mismo lo sabrá su familia.
+ca Al despatx, {me} pregunta a {you} per què era fora de classe i no hi va voler tornar, i {you} dona les seves raons. Queda per escrit com una falta, i avui mateix ho sabrà la seva família.
+
+act nt_alone
+tags neglect
+w 4
+in case
+do you.stress+1
+en {me} has spent several days with almost nobody to be with. {you} has noticed, but nobody has been asked to do anything about it yet, and it is getting harder.
+es {me} lleva varios días casi sin nadie con quien estar. {you} lo ha notado, pero a nadie se le ha pedido aún que haga algo, y cada vez cuesta más.
+ca {me} fa uns quants dies que gairebé no té ningú amb qui estar. {you} ho ha notat, però encara no s'ha demanat a ningú que hi faci res, i cada cop costa més.
+act nt_work
+tags neglect
+w 4
+in case
+do you.stress+1
+en {me} is falling further behind with the schoolwork. {you} mentioned it days ago, nobody has done anything yet, and {me} has begun to say that it isn't worth trying.
+es {me} va cada vez más atrás con el trabajo de clase. {you} lo avisó hace días, nadie ha hecho nada aún, y {me} empieza a decir que no vale la pena intentarlo.
+ca {me} va cada cop més endarrere amb la feina de classe. {you} ho va avisar fa dies, ningú no hi ha fet res encara, i {me} comença a dir que no val la pena intentar-ho.
+act nt_mood
+tags neglect
+w 4
+in case
+do you.stress+1
+en {me} isn't well: it was seen days ago and nobody has sat down with {me:him|her} yet. {you} sees {me:him|her} more and more withdrawn in class.
+es {me} no está bien: se vio hace días y nadie se ha sentado aún a hablarlo. {you} ve en clase que {me} se encierra cada vez más.
+ca {me} no està bé: es va veure fa dies i encara ningú no s'ha assegut a parlar-ne. {you} veu a classe que {me} es tanca cada cop més.
+act nt_story
+tags neglect
+w 4
+in case
+do you.stress+1
+en What happened to {me} some days ago is still there, and no adult has stepped in. {you} sees that {me:he|she} can't think of anything else in class.
+es Lo que le pasó a {me} hace unos días sigue ahí, y ningún adulto ha intervenido. {you} ve que en clase no puede pensar en otra cosa.
+ca El que li va passar a {me} fa uns dies continua allà, i cap adult no hi ha intervingut. {you} veu que a classe no pot pensar en res més.
+act nt_case
+tags neglect
+w 4
+in case
+do you.stress+1
+en {me}'s case is still where it was: the next step hasn't been taken. {you} has asked again, and in the meantime {me} is getting worse.
+es El caso de {me} sigue donde estaba: no se ha dado el paso siguiente. {you} ha vuelto a preguntar, y mientras tanto {me} va a peor.
+ca El cas de {me} continua on era: no s'ha fet el pas següent. {you} ho ha tornat a preguntar, i mentrestant {me} va a pitjor.
+act nt_staff
+tags neglect
+w 4
+in case
+do you.stress+1
+en {me} has been overwhelmed for days and nobody in the management has said anything to {me:him|her}. {me:He|She} tells {you} that at this school each one has to manage alone.
+es {me} lleva días sin dar abasto y nadie de dirección le ha dicho nada. Le dice a {you} que en este centro cada cual se las tiene que arreglar por su cuenta.
+ca {me} fa dies que no dona l'abast i ningú de direcció no li ha dit res. Diu a {you} que en aquest centre cadascú s'ho ha de fer tot sol.
+act ht_alone
+tags helped
+w 4
+in case
+do rel.trust+4
+en Some days after somebody saw to it, {me} no longer spends the breaks alone. {you} sees it from the door, and says nothing so as not to spoil it.
+es Unos días después de que alguien se ocupara, {me} ya no pasa los recreos a solas. {you} lo ve desde la puerta y no dice nada, para no estropearlo.
+ca Uns dies després que algú se n'ocupés, {me} ja no passa els esbarjos a soles. {you} ho veu des de la porta i no diu res, per no espatllar-ho.
+act ht_work
+tags helped
+w 4
+in case
+do rel.trust+4
+en What was done about {me}'s schoolwork is beginning to show: {me:he|she} has handed in everything this week. {you} tells {me:him|her} so.
+es Se empieza a notar lo que se hizo con el trabajo de clase de {me}: esta semana lo ha entregado todo. {you} se lo dice.
+ca Es comença a notar el que es va fer amb la feina de classe de {me}: aquesta setmana ho ha lliurat tot. {you} li ho diu.
+act ht_mood
+tags helped
+w 4
+in case
+do rel.trust+4
+en {me} has been better since somebody asked {me:him|her} how {me:he|she} was. Today {me:he|she} has stayed to talk with {you} without being asked.
+es {me} está mejor desde que alguien le preguntó cómo estaba. Hoy se ha quedado a hablar con {you} sin que nadie se lo pidiera.
+ca {me} està millor des que algú li va preguntar com estava. Avui s'ha quedat a parlar amb {you} sense que ningú li ho demanés.
+act ht_story
+tags helped
+w 4
+in case
+do rel.trust+4
+en {me} is calmer about what happened: an adult stepped in, and it has made a difference. {me:He|She} says so to {you} in passing.
+es {me} está más en calma con lo que pasó: un adulto intervino, y se ha notado. Se lo dice a {you} de pasada.
+ca {me} està més en calma amb el que va passar: un adult hi va intervenir, i s'ha notat. Ho diu a {you} de passada.
+act ht_case
+tags helped
+w 4
+in case
+do rel.trust+4
+en The step taken in {me}'s case has helped. {you} notes it down: {me} knows what to expect, and is better.
+es El paso que se dio en el caso de {me} ha servido. {you} lo anota: {me} sabe a qué atenerse, y está mejor.
+ca El pas que es va fer en el cas de {me} ha servit. {you} ho anota: {me} sap a què atenir-se, i està millor.
+act ht_staff
+tags helped
+w 4
+in case
+do rel.closeness+4
+en {me} is coping better since the management saw to it. {me:He|She} tells {you} that it was enough that somebody noticed.
+es {me} lo lleva mejor desde que la dirección se ocupó. Le dice a {you} que bastaba con que alguien se diera cuenta.
+ca {me} ho porta millor des que la direcció se'n va ocupar. Diu a {you} que n'hi havia prou que algú se n'adonés.
+act hn_pupil
+tags not_enough
+w 4
+in case
+do you.stress+1
+en What was done for {me} hasn't been enough: some days later {me:he|she} is much the same. {you} says that something else has to be tried.
+es Lo que se hizo por {me} no ha bastado: unos días después sigue más o menos igual. {you} dice que hay que probar otra cosa.
+ca El que es va fer per {me} no ha estat prou: uns dies després continua més o menys igual. {you} diu que cal provar una altra cosa.
+act hn_staff
+tags not_enough
+w 4
+in case
+do you.stress+1
+en What was done for {me} hasn't been enough: {me:he|she} still can't cope. {you} thinks that something else has to be tried.
+es Lo que se hizo por {me} no ha bastado: sigue sin dar abasto. {you} cree que hay que probar otra cosa.
+ca El que es va fer per {me} no ha estat prou: continua sense donar l'abast. {you} creu que cal provar una altra cosa.

@@ -296,7 +296,7 @@ en {me} asks for a transfer closer to home. {me:He|She} hasn't told the group.
 es {me} pide el traslado cerca de casa. No se lo ha dicho al grupo.
 ca {me} demana el trasllat a prop de casa. No ho ha dit al grup.
 act p_fa_given
-tags plot goodbye_staff mixed_end
+tags plot goes_in_june mixed_end
 w 3
 in milestone
 at classroom
