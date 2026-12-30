@@ -164,9 +164,9 @@ rest 5d
 if day.phones_banned
 want 0.3*(me.phone-42) : habit
 do me.phone+0.3 me.mood+2
-en {me} went out for something else, but looks at the phone first.
-es {me} ha salido a otra cosa, pero primero mira el móvil.
-ca {me} ha sortit a una altra cosa, però primer mira el mòbil.
+en {me} asked to leave the lesson saying it was for the toilet, but it was to look at the phone.
+es {me} ha pedido salir de clase diciendo que iba al baño, pero era para mirar el móvil.
+ca {me} ha demanat sortir de classe dient que anava al lavabo, però era per mirar el mòbil.
 act out_lingers
 tags trouble
 w 1.5
@@ -177,9 +177,9 @@ if me.attention<40
 want 0.2*(50-me.selfcontrol)+0.1*(me.stress-45) : bored_out
 do me.stress-3
 hook lingers
-en {me} should have been back for some time, and goes all the way along the corridor again.
-es {me} ya tendría que haber vuelto, y vuelve a recorrer todo el pasillo.
-ca {me} ja hauria d'haver tornat, i torna a recórrer tot el passadís.
+en {me} was only allowed out for a moment, but walks round the corridors so as not to go back to the lesson.
+es A {me} solo le han dejado salir un momento, pero da vueltas por los pasillos para no volver a clase.
+ca A {me} només l'han deixat sortir un moment, però volta pels passadissos per no tornar a classe.
 act out_meets
 tags chat
 w 1.5
@@ -214,9 +214,9 @@ rest 6d
 if you.stress>60
 want 0.3*(me.empathy-45)+0.1*rel.closeness : kind
 do you.stress-9 you.mood+6 back.closeness+7 back.trust+6 rel.closeness+4 rel.known+6 back.known+6
-en {me} finds {you} by the taps and stays there, saying nothing, until {you} washes {you:his|her} face.
-es {me} encuentra a {you} junto a los grifos y se queda, sin decir nada, hasta que {you} se lava la cara.
-ca {me} troba {you} al costat de les aixetes i es queda, sense dir res, fins que {you} es renta la cara.
+en {you} has been crying. {me} finds {you:him|her} by the taps and keeps {you:him|her} company until {you:he|she} washes {you:his|her} face.
+es {you} ha estado llorando. {me} {you:lo|la} encuentra junto a los grifos y le hace compañía hasta que se lava la cara.
+ca {you} ha estat plorant. {me} {you:el|la} troba al costat de les aixetes i li fa companyia fins que es renta la cara.
 act out_vapes
 matter drugs
 tags trouble vaped
@@ -228,9 +228,9 @@ rest 4d
 if me.vaping
 want 24+0.1*(me.stress-40) : vape_habit
 do me.stress-2 me.energy-3 me.attention-4
-en There is a sweet smell in the toilets, and {me} waves a hand to make it go away.
-es En los lavabos huele a dulce, y {me} mueve la mano para que se vaya.
-ca Als lavabos fa olor de dolç, i {me} mou la mà perquè se'n vagi.
+en {me} is vaping in the toilets, and waves a hand so that the smell doesn't give {me:him|her} away.
+es {me} está vapeando en el baño, y mueve la mano para que el olor no {me:lo|la} delate.
+ca {me} està vapejant al lavabo, i mou la mà perquè l'olor no {me:el|la} delati.
 act vape_found
 matter drugs
 tags caught
@@ -241,9 +241,9 @@ to pupil
 want 30 : job
 do you.stress+14 you.mood-8 back.trust-3 me.workload+4
 thread open worry theirs 30
-en {me} holds out a hand, and {you} puts the vaper in it. That same day the family is called.
-es {me} extiende la mano, y {you} le da el vapeador. Ese mismo día se llama a la familia.
-ca {me} para la mà, i {you} li dona el vapejador. Aquell mateix dia es truca a la família.
+en {me} catches {you} vaping and takes the vaper away. That same day the school calls the family.
+es {me} pilla a {you} vapeando y le quita el vapeador. Ese mismo día el centro llama a la familia.
+ca {me} enxampa {you} vapejant i li pren el vapejador. Aquell mateix dia el centre truca a la família.
 act out_sent_back
 tags warned
 w 2
@@ -258,17 +258,17 @@ en {me}, who has the corridors at this hour, sends {you} back to class.
 es {me}, que está de guardia de pasillo, manda a {you} de vuelta a clase.
 ca {me}, que té guàrdia de passadís, fa tornar {you} a classe.
 way
-en "Where should you be now?", {me} asks {you} in the corridor.
-es «¿Dónde te toca estar ahora?», le pregunta {me} a {you} en el pasillo.
-ca «On et toca ser, ara?», pregunta {me} a {you} al passadís.
+en {me} finds {you} in the corridor in the middle of a lesson, and asks {you:him|her} which class {you:he|she} should be in.
+es {me} encuentra a {you} en el pasillo en plena clase, y le pregunta en qué aula debería estar.
+ca {me} troba {you} al passadís en plena classe, i li pregunta a quina aula hauria de ser.
 way
 en {me} walks {you} to the classroom door, and waits until it closes.
 es {me} acompaña a {you} hasta la puerta del aula, y espera a que se cierre.
 ca {me} acompanya {you} fins a la porta de l'aula, i espera que es tanqui.
 way
-en {you} tells {me} that {you:he|she} was going to the toilet. The toilets are in the other direction.
-es {you} le dice a {me} que iba al baño. El baño está en la otra dirección.
-ca {you} diu a {me} que anava al lavabo. El lavabo és en l'altra direcció.
+en {you} lies to {me}: says {you:he|she} was going to the toilet, but the toilets are in the other direction.
+es {you} le miente a {me}: dice que iba al baño, pero el baño está en la otra dirección.
+ca {you} menteix a {me}: diu que anava al lavabo, però el lavabo és en l'altra direcció.
 act out_walk
 tags adult_talk support
 w 4

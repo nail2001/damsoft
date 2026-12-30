@@ -127,9 +127,9 @@ want 14 : chance
 do me.stress+18 me.mood-12 me.energy-8
 flag me home_bad 30d
 thread open worry self 45
-en Something has happened at {me}'s home, and {me:he|she} comes to school with {me:his|her} mind elsewhere.
-es Ha pasado algo en casa de {me}, y viene al instituto con la cabeza en otro sitio.
-ca Ha passat alguna cosa a casa de {me}, i ve a l'institut amb el cap en un altre lloc.
+en There is a serious problem at {me}'s home, and {me:he|she} can't concentrate at school.
+es Hay un problema grave en casa de {me}, y no puede concentrarse en el instituto.
+ca Hi ha un problema greu a casa de {me}, i no es pot concentrar a l'institut.
 act w_good_news
 tags outside
 w 3
@@ -170,18 +170,18 @@ to pupil
 do me.stress+14 me.mood-10 all.stress+3 rel.tension+16 rel.trust-12
 thread open grudge mine 26
 hook found_later
-en Money has gone missing from {me}'s bag, and {me:he|she} looks at {you}.
-es A {me} le falta dinero de la mochila, y mira a {you}.
-ca A {me} li falten diners de la motxilla, i mira {you}.
+en Money has gone missing from {me}'s bag, and {me:he|she} suspects that {you} has stolen it.
+es A {me} le ha desaparecido dinero de la mochila, y sospecha que se lo ha robado {you}.
+ca A {me} li han desaparegut diners de la motxilla, i sospita que els hi ha robat {you}.
 act w_found_money
 tags cleared
 w 4
 in milestone
 do rel.tension-16 rel.closeness+2 back.tension+6
 thread close grudge mine
-en {me} finds the money at the bottom of the bag: {you} had nothing to do with it.
-es {me} encuentra el dinero en el fondo de la mochila: {you} no tenía nada que ver.
-ca {me} troba els diners al fons de la motxilla: {you} no hi tenia res a veure.
+en {me} finds the money at the bottom of the bag: {you} hadn't stolen anything.
+es {me} encuentra el dinero en el fondo de la mochila: {you} no había robado nada.
+ca {me} troba els diners al fons de la motxilla: {you} no havia robat res.
 
 act m_friends
 tags friends
@@ -216,28 +216,28 @@ en {me} and {you} are no longer friends.
 es {me} y {you} ya no son amig{both:os|as}.
 ca {me} i {you} ja no són ami{both:cs|gues}.
 way
-en {me} and {you} no longer sit together, and neither of them has said why.
-es {me} y {you} ya no se sientan en la misma mesa, y nadie ha dicho por qué.
-ca {me} i {you} ja no seuen a la mateixa taula, i ningú no ha dit per què.
+en {me} and {you} are no longer friends: they don't sit together, and neither of them has said why.
+es {me} y {you} ya no tienen amistad: no se sientan en la misma mesa, y nadie ha dicho por qué.
+ca {me} i {you} ja no tenen amistat: no seuen a la mateixa taula, i ningú ha dit per què.
 way
-en When they meet, {me} and {you} say hello, and that is all that is left.
-es Cuando se cruzan, {me} y {you} se saludan, y es todo lo que queda.
-ca Quan es creuen, {me} i {you} se saluden, i és tot el que en queda.
+en {me} and {you} are no longer friends. When they meet they only say hello.
+es {me} y {you} ya no tienen amistad. Cuando se cruzan solo se saludan.
+ca {me} i {you} ja no tenen amistat. Quan es troben només se saluden.
 act m_forgotten
 tags forgotten
 w 1.5
 in milestone
-en {me} no longer thinks about what happened with {you}.
-es A {me} se le ha pasado lo de {you}.
-ca A {me} ja li ha passat el que va tenir amb {you}.
+en {me} is no longer angry about what happened with {you}.
+es A {me} ya se le ha pasado el enfado con {you}.
+ca A {me} ja li ha passat l'enfadada amb {you}.
 way
-en {me} catches {me:himself|herself} laughing at something that {you} has said.
-es {me} se sorprende riéndose de algo que ha dicho {you}.
-ca {me} se sorprèn rient d'una cosa que ha dit {you}.
+en {me} is no longer angry with {you}: today {me:he|she} has laughed at something {you:he|she} said.
+es A {me} se le ha pasado el enfado con {you}: hoy se ha reído con algo que ha dicho.
+ca A {me} li ha passat l'enfadada amb {you}: avui ha rigut amb una cosa que ha dit.
 way
-en It has been days since {me} last thought about what happened with {you}.
-es Hace días que {me} no piensa en lo que pasó con {you}.
-ca Fa dies que {me} no pensa en el que va passar amb {you}.
+en {me} hasn't thought about the quarrel with {you} for days. {me:He|She} is no longer angry.
+es {me} lleva días sin pensar en la pelea con {you}. Ya se le ha pasado el enfado.
+ca {me} fa dies que no pensa en la baralla amb {you}. Ja li ha passat l'enfadada.
 act m_relief
 tags relieved
 w 1
@@ -286,9 +286,9 @@ en {me} had studied for {subject}, and it is {mark} all the same.
 es {me} había estudiado para {subject}, y aun así: {mark}.
 ca {me} havia estudiat per a {subject}, i tot i així: {mark}.
 way
-en {me} folds the {subject} exam until the {mark} can't be seen.
-es {me} dobla el examen de {subject} hasta que no se ve el {mark}.
-ca {me} plega l'examen de {subject} fins que no es veu el {mark}.
+en {me} fails {subject} with {mark}, and folds the exam so that nobody sees it.
+es {me} suspende {subject} con un {mark}, y dobla el examen para que nadie lo vea.
+ca {me} suspèn {subject} amb un {mark}, i plega l'examen perquè ningú el vegi.
 way
 en {me} adds up the marks of {subject} again, in case there is a mistake. It is {mark}.
 es {me} vuelve a sumar los puntos de {subject}, por si hay un error. Es un {mark}.
@@ -302,21 +302,21 @@ tags absent truancy
 w 1.5
 in milestone
 do me.attends-0.6 me.homework-0.3
-en {me} goes home for lunch, and doesn't come back in the afternoon.
-es {me} se va a comer a casa y por la tarde no vuelve.
-ca {me} se'n va a dinar a casa i a la tarda no torna.
+en {me} misses the afternoon lessons: goes home for lunch and doesn't come back.
+es {me} falta a las clases de la tarde: se va a comer a casa y no vuelve.
+ca {me} falta a les classes de la tarda: se'n va a dinar a casa i no torna.
 way day.friday>0
 en Friday afternoon: {me} doesn't come back after lunch.
 es Viernes por la tarde: {me} no vuelve después de comer.
 ca Divendres a la tarda: {me} no torna després de dinar.
 way me.truants>0
-en After lunch {me} meets a friend who isn't coming back either.
-es Después de comer, {me} se encuentra con alguien que tampoco piensa volver.
-ca Havent dinat, {me} es troba algú que tampoc no pensa tornar.
+en After lunch {me} meets a friend, and the two of them skip the afternoon lessons.
+es Después de comer, {me} se encuentra con alguien de clase, y se saltan las clases de la tarde.
+ca Havent dinat, {me} es troba amb algú de la classe, i se salten les classes de la tarda.
 way me.younger>0
-en At home there is somebody small to look after. {me} doesn't come back in the afternoon.
-es En casa hay alguien pequeño a quien cuidar. {me} no vuelve por la tarde.
-ca A casa hi ha algú petit de qui tenir cura. {me} no torna a la tarda.
+en {me} misses the afternoon lessons because {me:he|she} has to look after somebody small at home.
+es {me} falta a las clases de la tarde porque en casa tiene que cuidar de alguien pequeño.
+ca {me} falta a les classes de la tarda perquè a casa ha de cuidar algú petit.
 act m_new_pupil
 tags arrival
 w 5
@@ -470,9 +470,9 @@ by family
 pick 1
 do me.stress+22 me.mood-14 me.means-8
 flag me jobless 250d
-en {me} has been told at work not to come back on Monday.
-es A {me} le han dicho en el trabajo que no vuelva el lunes.
-ca A {me} li han dit a la feina que no torni dilluns.
+en {me} has lost {me:his|her} job: {me:he|she} has been told not to come back on Monday.
+es {me} se ha quedado sin trabajo: le han dicho que el lunes no vuelva.
+ca {me} s'ha quedat sense feina: li han dit que dilluns no hi torni.
 act w_job_found
 tags outside 
 w 3
@@ -485,9 +485,9 @@ by family
 pick 1
 do me.stress-16 me.mood+14 me.workload+8
 flag me jobless 1m
-en {me} has found a job, at last. The timetable is another matter.
-es {me} ha encontrado trabajo, por fin. El horario es otra cosa.
-ca {me} ha trobat feina, per fi. L'horari és una altra cosa.
+en {me} has found a job, at last, but the hours are bad for the family.
+es {me} ha encontrado trabajo, por fin, pero el horario es malo para la familia.
+ca {me} ha trobat feina, per fi, però l'horari és dolent per a la família.
 act w_baby
 tags outside born
 w 3
@@ -652,6 +652,6 @@ en {me} turns {n} today. They sing to {me:him|her} at the entrance, very badly.
 es {me} cumple {n} años hoy. Le cantan en la entrada, fatal.
 ca {me} fa {n} anys avui. Li canten a l'entrada, molt malament.
 way me.friends<1
-en {me} turns {n} today. {me:He|She} says so to nobody, and at the last hour the tutor remembers.
-es {me} cumple {n} años hoy. No se lo dice a nadie, y a última hora se acuerda quien lleva la tutoría.
-ca {me} fa {n} anys avui. No ho diu a ningú, i a última hora se'n recorda qui porta la tutoria.
+en {me} turns {n} today and has no friends to celebrate it with. At the last hour the tutor remembers.
+es {me} cumple {n} hoy y no tiene con quién celebrarlo. A última hora, alguien del profesorado se acuerda.
+ca {me} fa {n} anys avui i no té amb qui celebrar-ho. A última hora, algú del professorat se'n recorda.

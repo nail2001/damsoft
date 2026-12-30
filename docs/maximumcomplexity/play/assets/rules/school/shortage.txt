@@ -41,9 +41,9 @@ w 2.5
 in milestone
 at classroom
 do me.stress+4 you.belonging-5 you.stress+4
-en {you} has been in the class for a week and still has no timetable of {you:his|her} own. {me} makes one by hand, with drawings, at the end of the morning.
-es {you} lleva una semana en clase y aún no tiene horario propio. {me} se lo hace a mano, con dibujos, al acabar la mañana.
-ca {you} fa una setmana que és a classe i encara no té horari propi. {me} l'hi fa a mà, amb dibuixos, en acabar el matí.
+en {you} has been in the class for a week, and the school hasn't had time to prepare {you:his|her} timetable. {me} makes one by hand, with drawings.
+es {you} lleva una semana en la clase, y el centro no ha tenido tiempo de prepararle un horario. {me} le hace uno a mano, con dibujos.
+ca {you} fa una setmana que és a la classe, i el centre no ha tingut temps de preparar-li un horari. {me} n'hi fa un a mà, amb dibuixos.
 act late_support
 tags unmet
 w 2.5
@@ -81,9 +81,9 @@ en Going over the list, {me} finds {you}'s name with a date from weeks ago and n
 es Repasando la lista, {me} encuentra el nombre de {you} con una fecha de hace semanas y nada escrito al lado. No lo ha hecho nadie, y nadie ha decidido no hacerlo.
 ca Repassant la llista, {me} troba el nom de {you} amb una data de fa setmanes i res escrit al costat. No ho ha fet ningú, i ningú no ha decidit no fer-ho.
 way
-en {me} closes {you}'s file because the term it belonged to is over. Under "result" {me:he|she} leaves a line.
-es {me} cierra la ficha de {you} porque el plazo ya ha pasado. En «resultado» pone una raya.
-ca {me} tanca la fitxa de {you} perquè el termini ja ha passat. A «resultat» hi posa una ratlla.
+en The term is over and nobody has done anything about {you}'s case, for lack of time. {me} closes the file without a result.
+es Se ha acabado el trimestre y nadie ha hecho nada por el caso de {you}, por falta de tiempo. {me} cierra el expediente sin resultado.
+ca S'ha acabat el trimestre i ningú ha fet res pel cas de {you}, per falta de temps. {me} tanca l'expedient sense resultat.
 
 act sh_hand_up
 tags unmet
@@ -135,9 +135,9 @@ if you.mood<46&you.sociability<50 & day.number>10
 want 7+0.15*(me.warmth-45) : worry
 do me.stress+4 rel.known+6 you.mood+3
 rest 9d
-en Taking the register, {me} realises that {me:he|she} hasn't exchanged a word with {you} for two weeks. {you:He|She} never causes trouble. That is why.
-es Al pasar lista, {me} se da cuenta de que lleva dos semanas sin cruzar una palabra con {you}. Nunca da problemas. Por eso.
-ca En passar llista, {me} s'adona que fa dues setmanes que no creua cap paraula amb {you}. No dona mai problemes. Per això.
+en {me} realises that {me:he|she} hasn't spoken to {you} for two weeks: {you} never causes trouble, and all {me:his|her} time goes to those who do.
+es {me} se da cuenta de que lleva dos semanas sin hablar con {you}: nunca da problemas, y todo el tiempo se le va con quien los da.
+ca {me} s'adona que fa dues setmanes que no parla amb {you}: mai no dona problemes, i tot el temps se li'n va amb qui en dona.
 act sh_marks_late
 w 1
 in lesson
@@ -227,9 +227,9 @@ en "Can I talk to you?" {you} looks at the clock, says "tomorrow, without fail",
 es «¿Puedo hablar contigo?» {you} mira el reloj, dice «mañana, sin falta», y lo dice de verdad.
 ca «Puc parlar amb tu?» {you} mira el rellotge, diu «demà, sense falta», i ho diu de debò.
 way
-en {me} waits for {you} at the staff room door. {you} comes out with three folders and a phone at {you:his|her} ear. {me} says it was nothing.
-es {me} espera a {you} en la puerta de la sala de profesores. Sale con tres carpetas y el teléfono en la oreja. {me} dice que no era nada.
-ca {me} espera {you} a la porta de la sala de professors. En surt amb tres carpetes i el telèfon a l'orella. {me} diu que no era res.
+en {you} comes out of the staff room in such a hurry that {me} doesn't dare to ask for help, and says it was nothing.
+es {you} sale de la sala de profesores con tanta prisa que {me} no se atreve a pedirle ayuda, y dice que no era nada.
+ca {you} surt de la sala de professors amb tanta pressa que {me} no gosa demanar-li ajuda, i diu que no era res.
 act sh_makes_time
 tags support
 w 2.5

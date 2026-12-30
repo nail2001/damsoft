@@ -559,6 +559,10 @@ yard_gate = The gate of the yard, for the pupils | La puerta del patio, para el 
 department_of = Department: {0} | Departamento: {0} | Departament: {0}
 classroom_of = Classroom of {0} | Aula de {0} | Aula de {0}
 tutor_of = tutor of {0} | tutor de {0} | tutor de {0}
+pupil_of = pupil of {0} | alumno de {0} | alumne de {0}
+pupil_of_her = pupil of {0} | alumna de {0} | alumna de {0}
+teacher_of = teacher of {0} | docente de {0} | docent de {0}
+not_here_now = no longer at the school | ya no está en el centro | ja no és al centre
 tutor_of_her = tutor of {0} | tutora de {0} | tutora de {0}
 tutoring = Tutoring | Tutoría | Tutoria
 

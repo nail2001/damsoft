@@ -157,21 +157,21 @@ en At the team meeting they go through {you}'s week, each with a different piece
 es En la reunión del equipo repasan la semana de {you}, cada cual con un trozo distinto.
 ca A la reunió de l'equip repassen la setmana de {you}, cadascú amb un tros diferent.
 way
-en "With me {you:he|she} doesn't say a word", says {me} about {you}. "With me {you:he|she} doesn't stop", says somebody else.
-es «Conmigo no dice ni una palabra», dice {me} de {you}. «Conmigo no calla», dice otra persona.
-ca «Amb mi no diu ni una paraula», diu {me} de {you}. «Amb mi no calla», diu algú altre.
+en {me} says at the meeting that {you} never talks in {me:his|her} lessons. Another teacher answers that in theirs {you:he|she} never stops talking.
+es {me} dice en la reunión que {you} no habla nunca en sus clases. Otro docente contesta que en las suyas no para de hablar.
+ca {me} diu a la reunió que {you} no parla mai a les seves classes. Un altre docent contesta que a les seves no para de parlar.
 way you.missed>14
-en {me} puts {you}'s absences on the table: always the same day, always the first hour.
-es {me} pone sobre la mesa las faltas de {you}: siempre el mismo día, siempre a primera hora.
-ca {me} posa sobre la taula les faltes de {you}: sempre el mateix dia, sempre a primera hora.
+en {me} warns the team that {you} always misses the first hour of the same day of the week, and that they should find out why.
+es {me} avisa al equipo de que {you} siempre falta a primera hora el mismo día de la semana, y de que hay que averiguar por qué.
+ca {me} avisa l'equip que {you} sempre falta a primera hora el mateix dia de la setmana, i que cal esbrinar per què.
 way you.fails>3
 en {me} asks how many subjects {you} is failing. Nobody had added them up.
 es {me} pregunta cuántas materias lleva suspendidas {you}. Nadie las había sumado.
 ca {me} pregunta quantes matèries porta suspeses {you}. Ningú no les havia sumat.
 way you.mood<40
-en {me} says that {you} no longer laughs. Three others had noticed too, each on their own.
-es {me} dice que {you} ya no se ríe. Tres personas más lo habían notado, cada una por su cuenta.
-ca {me} diu que {you} ja no riu. Tres persones més ho havien notat, cadascuna pel seu compte.
+en {me} says that {you} has been sad for weeks. Three other teachers had noticed it too, and hadn't told anybody.
+es {me} dice que {you} lleva semanas triste. Tres docentes más también lo habían notado, y no lo habían dicho.
+ca {me} diu que {you} fa setmanes que està trist{you:|a}. Tres docents més també ho havien notat, i no ho havien dit.
 act team_contact
 tags support team measure
 w 3
@@ -263,13 +263,13 @@ rest 30d
 if me.strictness>you.warmth
 want 0.25*(me.strictness-you.warmth)+0.2*(me.stress-40) : strict
 do rel.tension+10 back.tension+10 me.stress+4 you.stress+4
-en "And the other twenty-four?", asks {me}. {you} takes a while to answer.
-es «¿Y los otros veinticuatro?», pregunta {me}. {you} tarda en contestar.
-ca «I els altres vint-i-quatre?», pregunta {me}. {you} triga a contestar.
+en {me} complains that the meeting is only about one pupil and that there are twenty-four more. {you} doesn't know what to answer.
+es {me} se queja de que en la reunión solo se habla de una persona, y que hay veinticuatro más en clase. {you} no sabe qué contestar.
+ca {me} es queixa que a la reunió només es parla d'una persona, i que n'hi ha vint-i-quatre més a classe. {you} no sap què contestar.
 way
-en {me} says that {you} always finds an excuse for them. {you} says that somebody has to.
-es {me} dice que {you} siempre encuentra una excusa para ellos. {you} dice que alguien tiene que hacerlo.
-ca {me} diu que {you} sempre els troba una excusa. {you} diu que algú ho ha de fer.
+en {me} tells {you} that {you:he|she} always finds excuses for the pupils who misbehave. {you} answers that somebody has to try to understand them.
+es {me} le dice a {you} que siempre busca excusas a quien se porta mal. {you} contesta que alguien tiene que intentar entenderles.
+ca {me} diu a {you} que sempre busca excuses per a qui es porta malament. {you} contesta que algú ha d'intentar entendre'ls.
 act team_good
 tags team good_call
 w 2
@@ -280,9 +280,9 @@ rest 15d
 if you.confidence>1
 want 6+0.2*(me.warmth-35) : warm
 do me.mood+4 rel.closeness+5 back.closeness+2
-en {me} asks for two minutes at the meeting for something good: {you}. They aren't used to it.
-es {me} pide dos minutos en la reunión para algo bueno: {you}. No hay costumbre.
-ca {me} demana dos minuts a la reunió per a una cosa bona: {you}. No hi ha costum.
+en {me} asks for two minutes at the meeting to say something good about {you}, and they are surprised: at these meetings they only talk about problems.
+es {me} pide dos minutos en la reunión para decir algo bueno de {you}, y se sorprenden: en estas reuniones solo se habla de problemas.
+ca {me} demana dos minuts a la reunió per dir una cosa bona de {you}, i se sorprenen: en aquestes reunions només es parla de problemes.
 act team_no_time
 tags team
 w 2
@@ -322,9 +322,9 @@ want 26 : job
 do you.stress-3 me.workload+3
 hook team_knows
 flag you extra 45d
-en The inclusion team puts {you} first on the list. Before that, somebody has to come off it.
-es El equipo de inclusión pone a {you} en lo alto de la lista. Para eso, alguien tiene que bajar.
-ca L'equip d'inclusió posa {you} al capdamunt de la llista. Per fer-ho, algú ha de baixar.
+en The inclusion team decides that {you} needs help more than anybody. As there aren't places for all, another pupil will lose theirs.
+es El equipo de inclusión decide que {you} es quien más ayuda necesita. Como no hay plazas para todo el mundo, otra persona perderá la suya.
+ca L'equip d'inclusió decideix que {you} és qui més ajuda necessita. Com que no hi ha places per a tothom, una altra persona perdrà la seva.
 act inc_psychologist
 tags noticed
 w 2.5
@@ -393,9 +393,9 @@ en {you} is one tenth short in {me}'s subject. {me} looks at the list again and 
 es A {you} le falta una décima en la materia de {me}. {me} vuelve a mirar la lista y dice: «Aprueba».
 ca A {you} li falta una dècima a la matèria de {me}. {me} torna a mirar la llista i diu: «Aprova».
 way
-en "If {you:he|she} isn't {you:himself|herself} this term, it is for a reason", says {me} about {you}, and the mark goes up.
-es «Si este trimestre no parece {you:el mismo|la misma}, es por algo», dice {me} de {you}, y la nota sube.
-ca «Si aquest trimestre no sembla {you:el mateix|la mateixa}, és per alguna cosa», diu {me} de {you}, i la nota puja.
+en {me} says that {you} is having a hard time this term and that this explains {you:his|her} marks. The team agrees to raise one.
+es {me} dice que {you} lo está pasando mal este trimestre y que eso explica sus notas. El equipo acepta subirle una.
+ca {me} diu que {you} ho està passant malament aquest trimestre i que això n'explica les notes. L'equip accepta apujar-n'hi una.
 act board_firm
 tags board
 w 2.5
@@ -430,9 +430,9 @@ rest 30d
 want 21 : job
 do you.stress-3
 hook team_knows
-en Seen all together on the board, {you}'s marks tell something that nobody saw in their own subject.
-es Vistas todas juntas en la pantalla, las notas de {you} cuentan algo que nadie veía en su materia.
-ca Vistes totes juntes a la pantalla, les notes de {you} expliquen una cosa que ningú no veia a la seva matèria.
+en When they see all of {you}'s marks together, they realise that they have gone down in every subject at once, and that something must have happened to {you:him|her}.
+es Al ver todas las notas de {you} juntas, se dan cuenta de que han bajado en todas las materias a la vez, y de que algo le ha tenido que pasar.
+ca En veure totes les notes de {you} juntes, s'adonen que han baixat en totes les matèries alhora, i que alguna cosa li deu haver passat.
 
 
 act all_first
@@ -520,9 +520,9 @@ if theirs.exclusion|you.belonging<32
 want 20+0.15*me.warmth : warm
 do you.belonging+7 you.stress-4 all.empathy+0.4
 thread close exclusion theirs
-en {me} talks to the group about being left out, without saying any name. {you} doesn't look up. Two others do.
-es {me} habla al grupo de quedarse fuera, sin decir ningún nombre. {you} no levanta la vista. Hay quien sí.
-ca {me} parla al grup de quedar-se fora, sense dir cap nom. {you} no aixeca la vista. N'hi ha que sí.
+en {me} talks to the group about not leaving anybody out, without saying any name. {you} looks at the floor, because it is about {you:him|her}.
+es {me} habla al grupo de no dejar a nadie de lado, sin decir nombres. {you} mira al suelo, porque se trata de su caso.
+ca {me} parla al grup de no deixar ningú de banda, sense dir noms. {you} mira a terra, perquè es tracta del seu cas.
 act assembly_silence
 tags assembly
 w 1.5
@@ -531,9 +531,9 @@ by tutor
 rest 25d
 want 17 : job
 do me.stress+3
-en {me} asks what is going on in the group. Silence. After the bell, three of them wait by the door.
-es {me} pregunta qué está pasando en el grupo. Silencio. Al tocar el timbre, tres esperan junto a la puerta.
-ca {me} pregunta què està passant al grup. Silenci. Quan toca el timbre, tres s'esperen al costat de la porta.
+en {me} asks what is going wrong in the group, and nobody dares to answer in front of the others. After the bell, three pupils wait by the door to tell it.
+es {me} pregunta qué va mal en el grupo, y nadie se atreve a contestar delante del resto. Después del timbre, tres personas le esperan en la puerta para contárselo.
+ca {me} pregunta què va malament al grup, i ningú gosa contestar davant de la resta. Després del timbre, tres persones l'esperen a la porta per explicar-l'hi.
 act assembly_asks
 tags assembly
 w 2.5
@@ -598,8 +598,8 @@ norm corridors
 en having somebody in each corridor between lessons
 es que haya alguien en cada pasillo entre clase y clase
 ca que hi hagi algú a cada passadís entre classe i classe
-against insult confront shove 42
-bias insult-4 confront-7 shove-7 hides_case-6
+against insult confront shove fight 42
+bias insult-4 confront-7 shove-7 fight-7 hides_case-6
 upkeep 5
 norm calm_room
 en opening a room to calm down in, instead of sending them to the corridor
@@ -832,6 +832,6 @@ rest 14d
 if you.conduct>0.7 & day.course>0
 want 28 : job
 do me.workload+3
-en {me} brings the reports on {you}: five in two weeks, and all of them from the last hour. Punishing isn't going to be the first thing.
-es {me} trae los partes de {you}: cinco en dos semanas, y todos de última hora. Castigar no va a ser lo primero.
-ca {me} porta els informes de {you}: cinc en dues setmanes, i tots de l'última hora. Castigar no serà el primer.
+en {me} brings the reports on {you}: five in two weeks, all of them at the last hour. Before punishing {you:him|her}, they will find out what happens at that hour.
+es {me} trae los partes de {you}: cinco en dos semanas, todos a última hora. Antes de castigarle, averiguarán qué pasa a esa hora.
+ca {me} porta els fulls d'incidència de {you}: cinc en dues setmanes, tots a última hora. Abans de castigar-l{you:o|a}, esbrinaran què passa a aquella hora.

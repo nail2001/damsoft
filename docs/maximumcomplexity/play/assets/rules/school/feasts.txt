@@ -154,9 +154,9 @@ w 4
 in milestone
 at school
 do all.mood+6
-en Those of the fourth year say goodbye tonight, in the yard, with borrowed lights. {me} reads the names, and at the third one has to stop.
-es Los de cuarto se despiden esta tarde, en el patio, con luces prestadas. {me} lee los nombres, y al tercero tiene que parar.
-ca Els de quart s'acomiaden aquest vespre, al pati, amb llums deixats. {me} llegeix els noms, i al tercer ha de parar.
+en The fourth year graduates tonight, in the yard. {me} reads out the names, and has to stop at the third one because {me:he|she} is moved.
+es El alumnado de cuarto se gradúa esta noche, en el patio. {me} lee los nombres, y en el tercero tiene que parar de la emoción.
+ca L'alumnat de quart es gradua aquesta nit, al pati. {me} llegeix els noms, i al tercer ha de parar de l'emoció.
 act fe_music
 tags outside
 w 2.5
@@ -404,9 +404,9 @@ en {me} looks at it all from beside the wall, with the jacket on.
 es {me} lo mira todo al lado de la pared, con la chaqueta puesta.
 ca {me} s'ho mira tot al costat de la paret, amb la jaqueta posada.
 way
-en {me} asks whether taking part is compulsory. It isn't. {me:He|She} stays, but doesn't take part.
-es {me} pregunta si es obligatorio participar. No lo es. Se queda, pero no participa.
-ca {me} pregunta si és obligatori participar. No ho és. S'hi queda, però no participa.
+en {me} asks whether taking part is compulsory. It isn't, and {me:he|she} stays watching without joining in.
+es {me} pregunta si es obligatorio participar. No lo es, y se queda mirando sin participar.
+ca {me} pregunta si és obligatori participar. No ho és, i es queda mirant sense participar-hi.
 act fp_brings_in
 tags kindness invited
 w 2
@@ -491,9 +491,9 @@ if day.against_violence
 want 16+0.2*(me.empathy-45) : kind
 do me.empathy+0.6 me.mood-2
 words home
-en {me} reads the name that falls to {me:him|her}. It is the same as {me:his|her} aunt's.
-es {me} lee el nombre que le toca. Es el mismo que el de su tía.
-ca {me} llegeix el nom que li toca. És el mateix que el de la seva tieta.
+en {me} reads aloud the name of one of the women murdered. It is the same as {me:his|her} aunt's, and {me:he|she} is shaken.
+es {me} lee en voz alta el nombre de una de las mujeres asesinadas. Es el mismo que el de su tía, y le impresiona.
+ca {me} llegeix en veu alta el nom d'una de les dones assassinades. És el mateix que el de la seva tia, i l'impressiona.
 way instead
 en {me} reads {me:his|her} line of the manifesto. {me:He|She} had practised it at home, and even so {me:he|she} has to stop halfway.
 es {me} lee su frase del manifiesto. La había ensayado en casa, y aun así tiene que parar a la mitad.
@@ -545,9 +545,9 @@ apart 40d
 if day.winter_party
 want 9+0.25*(45-me.quiet) : home_trouble
 do me.mood-6 me.stress+5
-en Everybody wishes {me} happy holidays. {me} asks whether the library will be open.
-es Todo el mundo le desea a {me} felices fiestas. {me} pregunta si abrirá la biblioteca.
-ca Tothom desitja a {me} bones festes. {me} pregunta si obrirà la biblioteca.
+en Everybody wishes {me} happy holidays, but {me:he|she} doesn't want to spend them at home, and asks whether the library will be open.
+es Todo el mundo le desea felices fiestas a {me}, pero no quiere pasarlas en casa, y pregunta si la biblioteca estará abierta.
+ca Tothom desitja bones festes a {me}, però no les vol passar a casa, i pregunta si la biblioteca serà oberta.
 act fd_costume
 tags laugh
 w 2
@@ -584,9 +584,9 @@ apart 40d
 if day.womens_day
 want 16+0.15*(me.empathy-45) : sure
 do me.confidence+0.8 me.empathy+0.3
-en {me} explains that at home only the women lay the table. Three of {me:his|her} classmates look at the floor.
-es {me} cuenta que en su casa solo ponen la mesa las mujeres. Tres compañeros miran al suelo.
-ca {me} explica que a casa seva només paren taula les dones. Tres companys miren a terra.
+en {me} says aloud that at home only the women lay the table, and that it isn't fair. Three classmates realise that it is the same in theirs.
+es {me} dice en voz alta que en su casa solo ponen la mesa las mujeres, y que no es justo. Tres personas de clase se dan cuenta de que en la suya también.
+ca {me} diu en veu alta que a casa seva només paren la taula les dones, i que no és just. Tres persones de la classe s'adonen que a la seva també.
 way
 en {me} writes on the mural the name of the woman who cleans the classroom. Nobody had asked what she was called.
 es {me} escribe en el mural el nombre de la mujer que limpia el aula. Nadie había preguntado cómo se llamaba.

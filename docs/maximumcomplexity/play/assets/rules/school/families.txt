@@ -13,9 +13,9 @@ to pupil
 rest 3d
 want 14+0.15*me.warmth-0.08*me.workload : warm
 do you.mood+3 back.closeness+3 you.stress-3
-en {me} asks {you} how the day went, and today gets more than a "fine".
-es {me} le pregunta a {you} cómo le ha ido, y hoy recibe algo más que un "bien".
-ca {me} pregunta a {you} com li ha anat, i avui rep alguna cosa més que un "bé".
+en {me} asks {you} how the day went, and today {you} really tells {me:him|her}.
+es {me} le pregunta a {you} cómo le ha ido el día, y hoy {you} se lo cuenta de verdad.
+ca {me} pregunta a {you} com li ha anat el dia, i avui {you} l'hi explica de debò.
 act family_homework
 tags helped family_talk
 w 2
@@ -42,9 +42,9 @@ en {me} doesn't understand the exercise either. {you} explains it to {me:him|her
 es {me} tampoco entiende el ejercicio. {you} se lo explica, y así es como se lo aprende.
 ca {me} tampoc no entén l'exercici. {you} l'hi explica, i així és com se l'aprèn.
 way
-en {me} falls asleep over {you}'s fractions.
-es {me} se duerme encima de las fracciones de {you}.
-ca {me} s'adorm damunt les fraccions de {you}.
+en {me} is so tired that {me:he|she} falls asleep while helping {you} with the fractions.
+es {me} está tan cansad{me:o|a} que se duerme mientras ayuda a {you} con las fracciones.
+ca {me} està tan cansa{me:t|da} que s'adorm mentre ajuda {you} amb les fraccions.
 act family_shift
 tags duty
 w 1.5
@@ -85,13 +85,13 @@ en {me} comes home from a double shift, finds the washing not done, and shouts a
 es {me} vuelve de doblar turno, encuentra la lavadora sin poner, y le grita a {you}.
 ca {me} torna de doblar torn, troba la rentadora sense posar, i crida a {you}.
 way
-en {me} says "because I say so", and hears {me:his|her} own mother. {you} slams the door.
-es {me} dice «porque lo digo yo», y oye a su propia madre. {you} da un portazo.
-ca {me} diu «perquè ho dic jo», i sent la seva pròpia mare. {you} fa un cop de porta.
+en {me} and {you} argue. {me} doesn't give reasons, only "because I say so", and {you} slams the door.
+es {me} y {you} discuten. {me} no da razones, solo «porque lo digo yo», y {you} da un portazo.
+ca {me} i {you} discuteixen. {me} no dona raons, només «perquè ho dic jo», i {you} fa un cop de porta.
 way
-en The row between {me} and {you} begins with a plate and ends with last year.
-es La discusión de {me} y {you} empieza por un plato y acaba por el año pasado.
-ca La discussió de {me} i {you} comença per un plat i acaba per l'any passat.
+en {me} and {you} argue: it begins with a dirty plate and ends with everything they have blamed each other for since last year.
+es {me} y {you} discuten: empieza por un plato sucio y acaba con todo lo que se reprochan desde el año pasado.
+ca {me} i {you} discuteixen: comença per un plat brut i acaba amb tot el que es retreuen des de l'any passat.
 way
 en {me} and {you} argue. It began with this: {rowabout}.
 es {me} y {you} discuten. Empezó por esto: {rowabout}.
@@ -111,25 +111,25 @@ en {me} knocks at {you}'s door with a glass of milk, and they make up.
 es {me} llama a la puerta de {you} con un vaso de leche, y hacen las paces.
 ca {me} truca a la porta de {you} amb un got de llet, i fan les paus.
 way
-en {me} saves the last piece of cake for {you}, and nobody mentions yesterday.
-es {me} le guarda a {you} el último trozo de bizcocho, y nadie menciona lo de ayer.
-ca {me} guarda a {you} l'últim tros de pa de pessic, i ningú no parla d'ahir.
+en {me} saves the last piece of cake for {you}, and with that they make up after yesterday's row.
+es {me} le guarda a {you} el último trozo de bizcocho, y así hacen las paces después de la discusión de ayer.
+ca {me} guarda l'últim tros de pa de pessic per a {you}, i així fan les paus després de la discussió d'ahir.
 way
 en {me} says sorry to {you} first.
 es {me} le pide perdón primero a {you}.
 ca {me} és qui demana perdó primer a {you}.
 way
-en {me} and {you} fold the washing together, without talking about it. By the sheets, they are talking.
-es {me} y {you} doblan la ropa sin hablar del tema. Al llegar a las sábanas, ya hablan.
-ca {me} i {you} pleguen la roba sense parlar-ne. En arribar als llençols, ja en parlen.
+en {me} and {you} fold the washing together without mentioning the row. Before they finish they are talking normally again.
+es {me} y {you} doblan la ropa sin hablar de la discusión. Antes de acabar ya vuelven a hablarse con normalidad.
+ca {me} i {you} pleguen la roba sense parlar de la discussió. Abans d'acabar ja es tornen a parlar amb normalitat.
 way
-en {you} leaves the plate washed. {me} understands it.
-es {you} deja el plato fregado. {me} lo entiende.
-ca {you} deixa el plat rentat. {me} ho entén.
+en {you} washes the plates to say sorry for the row. {me} understands it, and they make up.
+es {you} lava los platos para pedir perdón por la discusión. {me} lo entiende, y hacen las paces.
+ca {you} renta els plats per demanar perdó per la discussió. {me} ho entén, i fan les paus.
 way
-en {me} says sorry to {you} first. {you} didn't know that parents could.
-es {me} le pide perdón a {you} antes que nadie. {you} no sabía que en casa se pudiera.
-ca {me} demana perdó a {you} abans que ningú. {you} no sabia que a casa es pogués.
+en {me} is the first to say sorry to {you} for the row. {you} didn't expect it.
+es {me} es quien le pide perdón primero a {you} por la discusión. {you} no se lo esperaba.
+ca {me} és qui demana perdó primer a {you} per la discussió. {you} no s'ho esperava.
 act family_wakes
 tags family_talk
 w 2
@@ -140,17 +140,17 @@ rest 5d
 if you.missed>8 & day.course>0
 want 0.35*you.missed+0.15*(me.faith-40) : worry
 do you.attends+1.2 you.punctual+2 you.stress+3
-en {me} tells {you} that from tomorrow they will leave home together.
-es {me} le dice a {you} que desde mañana saldrán {both:juntos|juntas} de casa.
-ca {me} diu a {you} que des de demà sortiran {both:junts|juntes} de casa.
+en {me} tells {you} that from tomorrow they will leave home together, so that {you:he|she} isn't late for school.
+es {me} le dice a {you} que desde mañana saldrán de casa a la vez, para que no llegue tarde al centro.
+ca {me} diu a {you} que a partir de demà sortiran de casa alhora, perquè no arribi tard al centre.
 way
-en {me} rings {you} from work at half past seven: "Are you up?"
-es {me} llama a {you} desde el trabajo a las siete y media: «¿Ya estás en pie?».
-ca {me} truca a {you} des de la feina a dos quarts de vuit: «Ja t'has llevat?».
+en {me} rings {you} from work at half past seven to make sure that {you:he|she} is up and goes to school.
+es {me} llama a {you} desde el trabajo a las siete y media para asegurarse de que se levanta y va a clase.
+ca {me} truca a {you} des de la feina a dos quarts de vuit per assegurar-se que es lleva i va a classe.
 way
-en {me} rings {you} from work at ten past seven, and again at twenty past.
-es {me} llama a {you} desde el trabajo a las siete y diez, y otra vez a las siete y veinte.
-ca {me} truca a {you} des de la feina a les set i deu, i un altre cop a les set i vint.
+en {me} rings {you} from work at ten past seven, and again at twenty past, so that {you:he|she} gets up and goes to school.
+es {me} llama a {you} desde el trabajo a las siete y diez, y otra vez a y veinte, para que se levante y vaya a clase.
+ca {me} truca a {you} des de la feina a les set i deu, i un altre cop a i vint, perquè es llevi i vagi a classe.
 way
 en {me} leaves {you}'s breakfast made, with a plate on top, before going to clean offices.
 es {me} le deja a {you} el desayuno hecho, con un plato encima, antes de irse a limpiar oficinas.
@@ -165,9 +165,9 @@ rest 8d
 if you.missed>12 & day.course>0
 want 0.3*(50-me.faith)+6 : distrusts
 do you.attends-1 me.faith-1
-en {me} writes a note that says {you} was ill. {you:He|She} wasn't.
-es {me} escribe una nota que dice que {you} estaba enferm{you:o|a}. No lo estaba.
-ca {me} escriu una nota que diu que {you} estava malal{you:t|ta}. No ho estava.
+en {me} writes to the school that {you} was ill. It is a lie, to excuse the absence.
+es {me} escribe al centro que {you} estaba enferm{you:o|a}. Es mentira, para justificar la falta.
+ca {me} escriu al centre que {you} estava malal{you:t|ta}. És mentida, per justificar la falta.
 act family_writes
 tags family_message
 w 1.5
@@ -178,9 +178,9 @@ to tutor
 rest 8d
 want 0.2*(me.faith-30)+0.15*me.stress : worry
 do you.workload+3 back.trust+4 me.stress-4
-en {me} sends {you} a long message at ten at night.
-es {me} le manda a {you} un mensaje larguísimo a las diez de la noche.
-ca {me} envia a {you} un missatge llarguíssim a les deu del vespre.
+en {me} is worried about how things are going at school, and sends {you} a long message at ten at night.
+es A {me} le preocupa cómo van las cosas en el centro, y le manda a {you} un mensaje largo a las diez de la noche.
+ca A {me} li preocupa com van les coses al centre, i envia a {you} un missatge llarg a les deu de la nit.
 act family_complains
 tags family_complaint
 w 3
@@ -267,9 +267,9 @@ en {me} asks {you} to read it aloud, and then once more, for the phone.
 es {me} le pide a {you} que lo lea en voz alta, y luego otra vez, para el móvil.
 ca {me} demana a {you} que ho llegeixi en veu alta, i després un altre cop, per al mòbil.
 way
-en {me} says nothing, but {you} hears it told on the phone from the bedroom.
-es {me} no dice nada, pero {you} oye desde la habitación cómo lo cuenta por teléfono.
-ca {me} no diu res, però {you} sent des de l'habitació com ho explica per telèfon.
+en {me} is proud of {you}'s work but doesn't say so. {you} hears {me:him|her} telling somebody about it on the phone.
+es {me} está orgullos{me:o|a} del trabajo de {you} pero no se lo dice. {you} oye cómo se lo cuenta a alguien por teléfono.
+ca {me} està orgull{me:ós|osa} de la feina de {you} però no l'hi diu. {you} sent com ho explica a algú per telèfon.
 act family_phone_away
 tags family_talk
 w 2
@@ -309,9 +309,9 @@ rest 9d
 if me.language<45 & day.course>0
 want 20 : lost_words
 do you.stress+4 you.confidence+0.4 you.duties+0.4 back.closeness+3
-en {you} reads the school's letter to {me}, and leaves out the part about {you:himself|herself}.
-es {you} le lee a {me} la carta del instituto, y se salta la parte que habla de {you:él|ella}.
-ca {you} llegeix a {me} la carta de l'institut, i se salta la part que parla d'{you:ell|ella}.
+en {you} reads the school's letter aloud for {me}, who doesn't understand the language well, and leaves out the part where they complain about {you:him|her}.
+es {you} le lee la carta del centro a {me}, que no entiende bien el idioma, y se salta la parte en la que se quejan de {you:él|ella}.
+ca {you} llegeix la carta del centre a {me}, que no entén bé la llengua, i se salta la part en què es queixen d'{you:ell|ella}.
 way
 en {you} translates for {me} at the counter, and says "we" all the time.
 es {you} le traduce a {me} en la ventanilla, y todo el rato dice «nosotros».
@@ -325,9 +325,9 @@ en {you} fills in {me}'s form, and signs where {me} says.
 es {you} le rellena el formulario a {me}, y firma donde {me} le dice.
 ca {you} omple el formulari a {me}, i signa on {me} li diu.
 way
-en {me} asks {you} what the doctor's message says. {you} reads it twice before answering.
-es {me} le pregunta a {you} qué dice el mensaje del médico. {you} lo lee dos veces antes de contestar.
-ca {me} pregunta a {you} què diu el missatge del metge. {you} el llegeix dues vegades abans de respondre.
+en {me} doesn't understand the doctor's message and asks {you} to translate it. {you} reads it twice, worried, before answering.
+es {me} no entiende el mensaje del médico y le pide a {you} que se lo traduzca. {you} lo lee dos veces, con preocupación, antes de contestar.
+ca {me} no entén el missatge del metge i demana a {you} que l'hi tradueixi. {you} el llegeix dues vegades, amb preocupació, abans de contestar.
 way
 en {you} translates for {me} {paper}.
 es {you} le traduce a {me} {paper}.

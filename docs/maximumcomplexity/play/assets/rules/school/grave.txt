@@ -4,9 +4,9 @@
 plot vanished
 matter deaths
 rare 0.45
-en The empty desk
-es El pupitre vacío
-ca El pupitre buit
+en A missing pupil
+es Una desaparición
+ca Una desaparició
 cast a pupil
 cast b friend
 cast c tutor
@@ -45,9 +45,9 @@ w 5
 in milestone
 at talkroom
 do you.stress+14 you.mood-10 all.stress+5
-en Two officers ask {you} about the last afternoon with {me}. {you} answers everything. There was one thing {me} had asked {you:him|her} not to tell, and {you} tells it.
-es Dos agentes le preguntan a {you} por la última tarde con {me}. {you} lo contesta todo. Había una cosa que {me} le pidió que no contara, y la cuenta.
-ca Dos agents pregunten a {you} per l'última tarda amb {me}. {you} ho contesta tot. Hi havia una cosa que {me} li va demanar que no digués, i la diu.
+en Two police officers ask {you} about the last afternoon with {me}. {you} answers everything, and also tells a secret that {me} had asked {you:him|her} to keep, because it may help to find {me:him|her}.
+es La policía le pregunta a {you} por la última tarde con {me}. {you} contesta a todo, y cuenta también un secreto que {me} le había pedido que guardara, porque puede ayudar a encontrarle.
+ca La policia pregunta a {you} per l'última tarda amb {me}. {you} ho contesta tot, i explica també un secret que {me} li havia demanat que guardés, perquè pot ajudar a trobar-l{me:o|a}.
 act g_va_posters
 tags plot grave support
 w 4
@@ -64,9 +64,9 @@ in milestone
 at lodge
 do all.stress+6 x.mood-8 you.mood-8
 raise loss 20d
-en Somebody thinks they saw {me} at a station two hundred kilometres away. For one morning, everybody believes it. It wasn't {me:him|her}.
-es Alguien cree haber visto a {me} en una estación a doscientos kilómetros. Durante una mañana, todo el mundo lo cree. No era {me}.
-ca Algú creu haver vist {me} en una estació a dos-cents quilòmetres. Durant un matí, tothom s'ho creu. No era {me}.
+en Somebody thinks they have seen {me} at a station two hundred kilometres away. For one morning everybody hopes that {me:he|she} has been found, but it was another person.
+es Alguien cree haber visto a {me} en una estación a doscientos kilómetros. Durante una mañana todo el mundo espera que le hayan encontrado, pero era otra persona.
+ca Algú creu haver vist {me} en una estació a dos-cents quilòmetres. Durant un matí tothom espera que {me:l'hagin trobat|l'hagin trobada}, però era una altra persona.
 act g_va_found
 tags plot grave
 w 5
@@ -95,9 +95,9 @@ in milestone
 at classroom
 do all.mood-6 x.stress+8
 hook gone
-en A desk is needed, and nobody dares to move {me}'s. {x} leaves it where it is, with the jacket still on the back of the chair.
-es Hace falta un pupitre, y nadie se atreve a mover el de {me}. {x} lo deja donde está, con la chaqueta aún en el respaldo.
-ca Fa falta un pupitre, i ningú no gosa moure el de {me}. {x} el deixa on és, amb la jaqueta encara al respatller.
+en {me} is still missing, and the class needs a desk. Nobody dares to move {me}'s, and {x} leaves it where it is, with the jacket on the chair.
+es {me} sigue sin aparecer, y en clase falta una mesa. Nadie se atreve a mover la de {me}, y {x} la deja donde está, con la chaqueta en la silla.
+ca {me} continua sense aparèixer, i a classe falta una taula. Ningú gosa moure la de {me}, i {x} la deixa on és, amb la jaqueta a la cadira.
 act g_va_file
 tags plot grave bad_end goodbye
 w 5
@@ -111,9 +111,9 @@ ca La policia no tanca el cas, però ja ningú no hi treballa cada dia. No s'ha 
 plot the_road
 matter deaths
 rare 0.6
-en The road back
-es La carretera de vuelta
-ca La carretera de tornada
+en The parents' car accident
+es El accidente de coche de sus padres
+ca L'accident de cotxe dels seus pares
 cast a pupil : 60*me.with_parents
 cast b tutor
 cast c psychologist
@@ -131,9 +131,9 @@ in milestone
 at lodge headroom
 do you.stress+20 all.stress+4
 hook away_300
-en The phone rings in the headteacher's office and the door closes. A quarter of an hour later {you} goes to look for {me} in class. "Bring your bag."
-es Suena el teléfono en dirección y se cierra la puerta. Un cuarto de hora después, {you} va a buscar a {me} a clase. «Coge la mochila.»
-ca Sona el telèfon a direcció i es tanca la porta. Un quart d'hora després, {you} va a buscar {me} a classe. «Agafa la motxilla.»
+en The headteacher is told by phone that {me}'s parents have died in an accident. {you} goes to look for {me} in class, without telling {me:him|her} yet: "Bring your bag."
+es Avisan por teléfono a la dirección de que los padres de {me} han muerto en un accidente. {you} va a buscarle a clase, sin decírselo todavía: «Coge la mochila».
+ca Avisen per telèfon la direcció que els pares de {me} han mort en un accident. {you} {me:el|la} va a buscar a classe, sense dir-l'hi encara: «Agafa la motxilla».
 act g_ro_told
 tags plot grave loss
 w 5
@@ -172,9 +172,9 @@ w 4
 in milestone
 at corridor
 do me.stress+6 me.mood-6 back.trust+3
-en Somebody says "ask your mother" without thinking. {me} breaks the glass of a door, and stands there looking at it. {you} doesn't write a report.
-es Alguien dice «pregúntaselo a tu madre» sin pensar. {me} rompe el cristal de una puerta y se queda mirándolo. {you} no escribe ningún parte.
-ca Algú diu «pregunta-ho a la teva mare» sense pensar. {me} trenca el vidre d'una porta i es queda mirant-lo. {you} no escriu cap informe.
+en Somebody tells {me} "ask your mother", without remembering that she has died. {me} breaks the glass of a door. {you} doesn't write a report: understands that it is grief.
+es Alguien le dice a {me} «pregúntaselo a tu madre», sin acordarse de que ha muerto. {me} rompe el cristal de una puerta. {you} no le pone un parte: entiende que es por el duelo.
+ca Algú diu a {me} «pregunta-ho a la teva mare», sense recordar que ha mort. {me} trenca el vidre d'una porta. {you} no li posa cap full d'incidència: entén que és pel dol.
 act g_ro_carries
 tags plot grave mixed_end
 w 5
@@ -182,9 +182,9 @@ in milestone
 at classroom
 do me.stress-14 me.mood+12 me.belonging+8 rel.trust+15
 mark me empathy+8
-en One day {me} laughs at something, and stops short, and then goes on laughing. {x} still sees {me:him|her} every Thursday. They will go on next year.
-es Un día {me} se ríe de algo, se corta de golpe, y luego sigue riéndose. {x} {me:lo|la} sigue viendo cada jueves. El curso que viene continuarán.
-ca Un dia {me} riu d'alguna cosa, s'atura de cop, i després continua rient. {x} {me:el|la} continua veient cada dijous. El curs vinent continuaran.
+en One day {me} laughs again, and for a moment feels guilty for laughing without {me:his|her} parents. {x} still sees {me:him|her} every Thursday, and will next year too.
+es Un día {me} vuelve a reírse, y por un momento se siente culpable de reír sin sus padres. {x} le sigue viendo cada jueves, y lo hará también el curso que viene.
+ca Un dia {me} torna a riure, i per un moment se sent culpable de riure sense els seus pares. {x} {me:el|la} continua veient cada dijous, i ho farà també el curs vinent.
 act g_ro_sinks
 tags plot grave bad_end
 w 5
@@ -199,9 +199,9 @@ plot the_river
 matter deaths
 rare 0.45
 when day.three_days>0&day.number>15
-en Nobody counted
-es Nadie contó
-ca Ningú no va comptar
+en The outing to the river
+es La salida al río
+ca La sortida al riu
 cast a pupil
 cast b friend
 cast c tutor
@@ -231,9 +231,9 @@ w 5
 in milestone
 at trip
 do all.stress+25 all.mood-20 x.stress+35 you.stress+30
-en It has rained in the mountains and the river is high. The two instructors go ahead with it. When they pull the boats out, there is one life jacket too few on the bank, and {me} isn't there.
-es Ha llovido en la montaña y el río baja crecido. Los dos monitores siguen adelante. Al sacar las barcas falta un chaleco en la orilla, y {me} no está.
-ca Ha plogut a la muntanya i el riu baixa crescut. Els dos monitors tiren endavant. En treure les barques falta una armilla a la vora, i {me} no hi és.
+en The river is high because of the rain, and the two instructors go ahead with the kayaks all the same. When they come out, {me} is missing: the river has carried {me:him|her} away.
+es El río baja crecido por la lluvia, y aun así los dos monitores siguen adelante con los kayaks. Al salir falta {me}: se {me:lo|la} ha llevado el río.
+ca El riu baixa crescut per la pluja, i tot i així els dos monitors tiren endavant amb els caiacs. En sortir falta {me}: el riu se {me:l'ha endut|l'ha enduta}.
 act g_ri_dead
 tags plot grave loss goodbye
 w 5
@@ -319,9 +319,9 @@ ca {me} torna en cadira de rodes, i ningú no sap per quant de temps. La rampa l
 plot long_illness
 matter deaths
 rare 0.5
-en The bed by the window
-es La cama de la ventana
-ca El llit de la finestra
+en A serious illness
+es Una enfermedad grave
+ca Una malaltia greu
 cast a pupil
 cast b friend
 cast c tutor
@@ -389,9 +389,9 @@ do all.mood-26 all.stress+14 x.mood-28 x.stress+18 you.mood-20
 raise loss 45d
 hook gone
 hook mourned
-en {x} waits until they are all sitting down. {me} died last night, with {me:his|her} family. The tablet is still on the desk.
-es {x} espera a que todo el mundo se siente. {me} murió anoche, con su familia. La tableta sigue en el pupitre.
-ca {x} espera que tothom segui. {me} va morir ahir a la nit, amb la seva família. La tauleta encara és al pupitre.
+en {x} waits until they are all sitting down and tells them: {me} died of leukaemia last night, with {me:his|her} family beside {me:him|her}.
+es {x} espera a que todo el mundo se siente y lo dice: {me} murió anoche de leucemia, con su familia al lado.
+ca {x} espera que tothom segui i ho diu: {me} va morir ahir a la nit de leucèmia, amb la família al costat.
 act g_il_songs
 tags plot grave bad_end
 w 5
@@ -404,9 +404,9 @@ ca No volen discursos. Posen la llista de cançons que {me} havia fet a l'hospit
 plot second_hour
 matter deaths
 rare 0.5
-en The second hour
-es La segunda hora
-ca La segona hora
+en A teacher falls ill in class
+es Docente con un problema grave de salud
+ca Docent amb un problema greu de salut
 cast a colleague
 cast b pupil
 cast c director
@@ -457,9 +457,9 @@ ca Tornen els últims exàmens que {me} havia corregit. Al de {you} hi ha una no
 plot crossing
 matter deaths
 rare 0.5
-en The crossing
-es El paso de peatones
-ca El pas de vianants
+en A dangerous street in front of the school
+es Una calle peligrosa delante del centro
+ca Un carrer perillós davant del centre
 cast a pupil
 cast b friend
 cast c concierge
@@ -511,9 +511,9 @@ ca {me} torna amb crosses. Ara hi ha un semàfor. {me} deixa passar tres verds a
 plot the_fire
 matter deaths
 rare 0.5
-en What was in the flat
-es Lo que había en el piso
-ca El que hi havia al pis
+en A fire at home
+es Un incendio en casa
+ca Un incendi a casa
 cast a pupil
 cast b friend
 cast c tutor
@@ -530,9 +530,9 @@ in milestone
 at home
 do me.stress+30 me.mood-25 you.stress+15
 hook away_4
-en A short circuit, at four in the morning. {me} comes down six floors in the dark carrying the child from next door. {me:His|Her} grandmother comes down in the arms of a firefighter, and doesn't open her eyes.
-es Un cortocircuito, a las cuatro de la madrugada. {me} baja seis pisos a oscuras con la criatura de al lado en brazos. A su abuela la baja un bombero, y no abre los ojos.
-ca Un curtcircuit, a les quatre de la matinada. {me} baixa sis pisos a les fosques amb la criatura del costat a coll. La seva àvia la baixa un bomber, i no obre els ulls.
+en A short circuit sets fire to {me}'s building at four in the morning. {me} gets out carrying the child from next door. A firefighter brings {me:his|her} grandmother out unconscious.
+es Un cortocircuito incendia el edificio de {me} a las cuatro de la madrugada. {me} sale con la criatura de al lado en brazos. Un bombero saca a su abuela inconsciente.
+ca Un curtcircuit incendia l'edifici de {me} a les quatre de la matinada. {me} surt amb la criatura del costat a coll. Un bomber treu la seva àvia inconscient.
 act g_fi_gym
 tags plot grave support
 w 4
@@ -584,9 +584,9 @@ ca Els han donat un pis, a dos autobusos d'aquí. {me} ensenya a {you} les claus
 plot the_door
 matter home
 rare 0.6
-en Two bags
-es Dos bolsas
-ca Dues bosses
+en Violence at home
+es Violencia en casa
+ca Violència a casa
 cast a pupil : 50*me.with_parents
 cast b friend
 cast c integration
@@ -604,45 +604,45 @@ in milestone
 at home
 do me.stress+30 me.mood-25
 hook away_300
-en The neighbours have called the police, and it wasn't the first time. That same night {me}, {me:his|her} mother and two bags leave in a car. Nobody may say where to.
-es El vecindario ha llamado a la policía, y no era la primera vez. Esa misma noche {me}, su madre y dos bolsas se van en un coche. Nadie puede decir adónde.
-ca El veïnat ha trucat a la policia, i no era la primera vegada. Aquella mateixa nit {me}, la seva mare i dues bosses marxen en un cotxe. Ningú no pot dir on.
+en {me}'s father has beaten {me:his|her} mother again, and the neighbours have called the police. That same night {me} and {me:his|her} mother leave in a car for a safe house. Nobody may say where it is.
+es El padre de {me} ha vuelto a pegar a su madre, y el vecindario ha llamado a la policía. Esa misma noche {me} y su madre se van en un coche a una casa de acogida. Nadie puede decir dónde está.
+ca El pare de {me} ha tornat a pegar a la mare, i el veïnat ha trucat a la policia. Aquella mateixa nit {me} i la mare se'n van en un cotxe a una casa d'acollida. Ningú pot dir on és.
 act g_do_seat
 tags plot grave
 w 4
 in milestone
 at classroom
 do you.stress+14 you.mood-12 all.stress+4 x.workload+12
-en {me} isn't in class. {x} knows why, and is not allowed to tell anybody. To {you} {x:he|she} only says: "{me:He|She} is safe". {you} hadn't thought that {me:he|she} might not be.
-es {me} no está en clase. {x} sabe por qué, y no puede decírselo a nadie. A {you} solo le dice: «Está a salvo». {you} no había pensado que pudiera no estarlo.
-ca {me} no és a classe. {x} sap per què, i no ho pot dir a ningú. A {you} només li diu: «Està fora de perill». {you} no havia pensat que pogués no estar-ho.
+en {me} isn't in class. {x} knows that {me:he|she} is hidden from {me:his|her} father, and isn't allowed to say it. {x:He|She} only tells {you} that {me} is safe, and {you} is frightened: hadn't known there was any danger.
+es {me} no está en clase. {x} sabe que se esconde de su padre, y no puede contarlo. A {you} solo le dice que {me} está a salvo, y {you} se asusta: no sabía que hubiera peligro.
+ca {me} no és a classe. {x} sap que s'amaga del seu pare, i no ho pot explicar. A {you} només li diu que {me} està fora de perill, i {you} s'espanta: no sabia que n'hi hagués.
 act g_do_gate
 tags plot grave
 w 4
 in milestone
 at entrance
 do x.stress+20 all.stress+6
-en A man asks for {me} at the gate, very politely. {x} says that they can't give any information, and stands in the doorway until he goes. Afterwards {x:his|her} hands shake.
-es Un hombre pregunta por {me} en la puerta, con mucha educación. {x} le dice que no pueden dar información, y no se aparta de la entrada hasta que se va. Después le tiemblan las manos.
-ca Un home pregunta per {me} a la porta, amb molta educació. {x} li diu que no poden donar informació, i no s'aparta de l'entrada fins que se'n va. Després li tremolen les mans.
+en {me}'s father comes to the gate and asks for {me:him|her}, very politely. {x} says that they can't give any information, and stands in the doorway until he goes. Afterwards {x:his|her} hands shake with fear.
+es El padre de {me} viene a la puerta y pregunta por {me:él|ella}, con mucha educación. {x} le dice que no pueden dar información, y se queda en la entrada hasta que se va. Después le tiemblan las manos de miedo.
+ca El pare de {me} ve a la porta i pregunta per {me:ell|ella}, amb molta educació. {x} li diu que no poden donar informació, i es queda a l'entrada fins que se'n va. Després li tremolen les mans de por.
 act g_do_asks
 tags plot grave asked_for_help
 w 4
 in milestone
 at talkroom
 do you.stress-6 you.askhelp+3 you.mood-4
-en {you} tells {x} what {you:he|she} had seen and hadn't told: the summer scarf in winter, the phone that always had to be answered. "I should have said something." "You're saying it now."
-es {you} le cuenta a {x} lo que había visto y no había dicho: que {me} nunca invitaba a nadie, el móvil que siempre había que contestar. «Tenía que haberlo dicho.» «Lo estás diciendo ahora.»
-ca {you} explica a {x} el que havia vist i no havia dit: que {me} no convidava mai ningú, el mòbil que sempre s'havia de contestar. «Ho havia d'haver dit.» «Ho estàs dient ara.»
+en {you} tells {x} the signs of abuse that {you:he|she} had seen at {me}'s home and hadn't told: {me}'s mother covered her neck in summer, and always had to answer the phone at once. "I should have said something." "You're saying it now."
+es {you} le cuenta a {x} las señales de maltrato que había visto en casa de {me} y no había contado: su madre se tapaba el cuello en verano, y siempre tenía que contestar al teléfono al momento. «Tendría que haber dicho algo.» «Lo estás diciendo ahora.»
+ca {you} explica a {x} els senyals de maltractament que havia vist a casa de {me} i no havia explicat: la mare es tapava el coll a l'estiu, i sempre havia de contestar el telèfon de seguida. «Hauria d'haver dit alguna cosa.» «Ho estàs dient ara.»
 act g_do_letter
 tags plot grave
 w 4
 in milestone
 at lodge
 do you.mood+12 rel.closeness+6
-en A letter arrives for {you}, without a return address: "I have my own room. The door shuts. Don't look for me, but don't forget me either".
-es Llega una carta para {you}, sin remite: «Tengo una habitación para mí. La puerta cierra. No me busques, pero tampoco me olvides».
-ca Arriba una carta per a {you}, sense remitent: «Tinc una habitació per a mi. La porta tanca. No em busquis, però tampoc no m'oblidis».
+en {you} gets a letter from {me}, without an address: "I have my own room, and the door shuts. Don't look for me, but don't forget me either".
+es {you} recibe una carta de {me}, sin dirección: «Tengo una habitación para mí, y la puerta cierra. No me busques, pero tampoco me olvides».
+ca {you} rep una carta de {me}, sense adreça: «Tinc una habitació per a mi, i la porta tanca. No em busquis, però tampoc no m'oblidis».
 act g_do_back
 tags plot grave mixed_end
 w 5
@@ -651,9 +651,9 @@ at entrance
 do me.mood+16 me.stress-10 you.mood+16 me.belonging+10
 mark me sensitivity+8 confidence+4
 hook returns
-en There is a court order and {me} can come back. {me:He|She} goes in by the side door the first week. The second one, by the front.
-es Hay una orden judicial y {me} puede volver. La primera semana entra por la puerta lateral. La segunda, por la principal.
-ca Hi ha una ordre judicial i {me} pot tornar. La primera setmana entra per la porta lateral. La segona, per la principal.
+en A judge has forbidden the father to come near, and {me} can come back to school. The first week {me:he|she} still goes in by the side door, out of fear.
+es Un juez ha prohibido al padre acercarse, y {me} puede volver al instituto. La primera semana aún entra por la puerta lateral, por miedo.
+ca Un jutge ha prohibit al pare acostar-s'hi, i {me} pot tornar a l'institut. La primera setmana encara entra per la porta lateral, per por.
 act g_do_away
 tags plot grave bad_end goodbye
 w 5
@@ -661,14 +661,14 @@ in milestone
 at classroom
 do you.mood-10 all.mood-4
 hook gone
-en The file arrives asking for {me}'s marks from another school. They blot out the name of the town before it goes through anybody's hands. {me} isn't coming back.
-es Llega la petición del expediente de {me} desde otro instituto. Tachan el nombre de la ciudad antes de que pase por más manos. {me} no volverá.
-ca Arriba la petició de l'expedient de {me} des d'un altre institut. Ratllen el nom de la ciutat abans que passi per més mans. {me} no tornarà.
+en {me} isn't coming back: {me:he|she} is already studying at another school. When it asks for {me:his|her} marks, they cross out the name of the town, so that the father can't find it out.
+es {me} no va a volver: ya estudia en otro centro. Cuando piden sus notas, tachan el nombre del pueblo para que el padre no pueda averiguarlo.
+ca {me} no tornarà: ja estudia en un altre centre. Quan demanen les seves notes, ratllen el nom del poble perquè el pare no el pugui esbrinar.
 plot the_arrest
 rare 0.45
-en Saturdays
-es Los sábados
-ca Els dissabtes
+en The police investigate the father
+es La policía investiga al padre
+ca La policia investiga el pare
 cast a pupil : 50*me.with_parents
 cast b friend
 cast c tutor
@@ -693,36 +693,36 @@ w 4
 in milestone
 at corridor
 do me.stress+12 me.belonging-14 all.stress+3
-en It is in the paper: initials, age and the name of the street. In this neighbourhood that is the same as the whole name. When {me} goes into the classroom, they stop talking.
-es Sale en el periódico: las iniciales, la edad y el nombre de la calle. En este barrio es como poner el nombre entero. Cuando {me} entra en clase, se callan.
-ca Surt al diari: les inicials, l'edat i el nom del carrer. En aquest barri és com posar-hi el nom sencer. Quan {me} entra a classe, callen.
+en The arrest of {me}'s father is in the paper, with his initials and the name of the street, and everybody in the neighbourhood knows who he is. When {me} goes into the classroom, they stop talking.
+es La detención del padre de {me} sale en el periódico, con sus iniciales y el nombre de la calle, y en el barrio todo el mundo sabe quién es. Cuando {me} entra en clase, dejan de hablar.
+ca La detenció del pare de {me} surt al diari, amb les inicials i el nom del carrer, i al barri tothom sap qui és. Quan {me} entra a classe, deixen de parlar.
 act g_ar_pushed
 tags plot grave
 w 4
 in milestone
 at court
 do me.stress+12 me.mood-10 x.stress+8
-en Somebody asks {me} aloud how the hotel is. {me} throws a chair. {x} finds out about the chair before finding out about the question.
-es Alguien le pregunta a {me} en voz alta qué tal el hotel. {me} lanza una silla. {x} se entera de la silla antes que de la pregunta.
-ca Algú pregunta a {me} en veu alta què tal l'hotel. {me} llança una cadira. {x} s'assabenta de la cadira abans que de la pregunta.
+en Somebody makes fun of {me} because {me:his|her} father is in prison, and {me} throws a chair. {x} hears about the chair first, and only later about the mockery.
+es Alguien se burla de {me} porque su padre está en la cárcel, y {me} tira una silla. {x} se entera primero de la silla, y solo más tarde de la burla.
+ca Algú es burla de {me} perquè el seu pare és a la presó, i {me} llança una cadira. {x} s'assabenta primer de la cadira, i només més tard de la burla.
 act g_ar_held
 tags plot grave support
 w 4
 in milestone
 at benches
 do me.stress-10 rel.closeness+12 back.closeness+8 me.belonging+8
-en {you} sits next to {me} as on any other day. "It's not you", {you:he|she} says. It is the only thing that is said about it.
-es {you} se sienta al lado de {me} como cualquier otro día. «Tú no eres él», le dice. Es lo único que se habla del tema.
-ca {you} seu al costat de {me} com qualsevol altre dia. «Tu no ets ell», li diu. No se'n parla més.
+en {you} still sits next to {me} as always, and tells {me:him|her} that what {me:his|her} father has done isn't {me:his|her} fault.
+es {you} se sigue sentando al lado de {me} como siempre, y le dice que no tiene la culpa de lo que ha hecho su padre.
+ca {you} continua seient al costat de {me} com sempre, i li diu que no té la culpa del que ha fet el seu pare.
 act g_ar_visit
 tags plot grave
 w 4
 in milestone
 at home
 do me.stress+8 me.mood-4 me.energy-8
-en Saturday, two buses and a queue. Forty minutes with a glass in between. {me} tells {me:his|her} father that {me:he|she} is passing everything. It isn't true, and he knows it.
-es Sábado, dos autobuses y una cola. Cuarenta minutos con un cristal en medio. {me} le dice a su padre que lo aprueba todo. No es verdad, y él lo sabe.
-ca Dissabte, dos autobusos i una cua. Quaranta minuts amb un vidre al mig. {me} diu al seu pare que ho aprova tot. No és veritat, i ell ho sap.
+en {me} visits {me:his|her} father in prison: two buses, a queue and forty minutes with a glass in between. {me:He|She} lies and says {me:he|she} is passing everything. The father knows it isn't true.
+es {me} visita a su padre en la cárcel: dos autobuses, una cola y cuarenta minutos con un cristal en medio. Le miente y le dice que lo aprueba todo. El padre sabe que no es verdad.
+ca {me} visita el seu pare a la presó: dos autobusos, una cua i quaranta minuts amb un vidre al mig. Li menteix i li diu que ho aprova tot. El pare sap que no és veritat.
 act g_ar_verdict
 tags plot grave mixed_end
 w 5
@@ -730,14 +730,14 @@ in milestone
 at talkroom
 do me.stress-4 me.mood-6
 mark me confidence-5 empathy+5 sensitivity+6
-en Four years. {me} does the sum aloud in front of {x}: "I'll be older than the ones in the last year". {x} writes down the Saturdays in the diary, so as not to put exams on the Mondays.
-es Cuatro años. {me} echa la cuenta en voz alta delante de {x}: «Ya no estaré ni aquí». {x} apunta los sábados en la agenda, para no poner exámenes los lunes.
-ca Quatre anys. {me} fa el compte en veu alta davant de {x}: «Ja no hi seré ni jo, aquí». {x} apunta els dissabtes a l'agenda, per no posar exàmens els dilluns.
+en {me}'s father has been sentenced to four years in prison. {x} writes down the visits, on Saturdays, so as not to give {me} exams on Mondays.
+es Han condenado al padre de {me} a cuatro años de cárcel. {x} apunta las visitas, que son los sábados, para no ponerle exámenes los lunes.
+ca Han condemnat el pare de {me} a quatre anys de presó. {x} apunta les visites, que són els dissabtes, per no posar-li exàmens els dilluns.
 plot the_flight
 rare 0.4
-en The weekend
-es El fin de semana
-ca El cap de setmana
+en Two parents in court over a child
+es Un juicio por la custodia
+ca Un judici per la custòdia
 cast a pupil : 40*me.with_parents
 cast b friend
 cast c director
@@ -753,18 +753,18 @@ in milestone
 at lodge
 do you.stress+12 all.stress+4 x.workload+8
 hook away_300
-en {me} was spending the weekend with {me:his|her} father, and had to be back on Sunday at eight. On Monday it is {me:his|her} mother who comes to the school, to see if by any chance {me:he|she} is there.
-es {me} pasaba el fin de semana con su padre, y tenía que volver el domingo a las ocho. El lunes quien viene al instituto es su madre, por si acaso está allí.
-ca {me} passava el cap de setmana amb el seu pare, i havia de tornar diumenge a les vuit. Dilluns qui ve a l'institut és la seva mare, per si de cas és allà.
+en {me}'s father had to bring {me:him|her} back on Sunday, after the weekend with him, and hasn't done it. On Monday {me:his|her} mother comes to the school to look for {me:him|her}.
+es El padre de {me} tenía que traerle de vuelta el domingo, después del fin de semana con él, y no lo ha hecho. El lunes su madre viene al instituto a buscarle.
+ca El pare de {me} l'havia de tornar diumenge, després del cap de setmana amb ell, i no ho ha fet. Dilluns la mare {me:el|la} ve a buscar a l'institut.
 act g_fl_abroad
 tags plot grave
 w 4
 in milestone
 at headroom
 do x.stress+10 you.mood-12
-en They crossed the border on Saturday night. There are photocopies for the police, for the court and for a ministry. {x} looks for the least ugly photo of {me} there is in the files.
-es Cruzaron la frontera el sábado por la noche. Hay fotocopias para la policía, para el juzgado y para un ministerio. {x} busca en el archivo la foto menos fea que hay de {me}.
-ca Van creuar la frontera dissabte a la nit. Hi ha fotocòpies per a la policia, per al jutjat i per a un ministeri. {x} busca a l'arxiu la foto menys lletja que hi ha de {me}.
+en {me}'s father has taken {me:him|her} to another country without the mother's permission. The police and the court are looking for them, and {x} finds a photo of {me} in the files.
+es El padre de {me} se {me:lo|la} ha llevado a otro país sin permiso de la madre. La policía y el juzgado les buscan, y {x} encuentra una foto de {me} en los archivos.
+ca El pare de {me} se {me:l'ha endut|l'ha enduta} a un altre país sense permís de la mare. La policia i el jutjat els busquen, i {x} troba una foto de {me} als arxius.
 act g_fl_call
 tags plot grave
 w 4
@@ -782,9 +782,9 @@ at entrance
 do me.mood+10 me.stress+8 you.mood+16 all.mood+5
 mark me sensitivity+10 confidence-5
 hook returns
-en A judge has decided. {me} is back, with other shoes and longer hair, and two countries where somebody is crying because of {me:him|her}. That is how {me:he|she} says it.
-es Lo ha decidido un juez. {me} ha vuelto, con otros zapatos y el pelo más largo, y con dos países donde alguien llora por su culpa. Lo dice así.
-ca Ho ha decidit un jutge. {me} ha tornat, amb unes altres sabates i els cabells més llargs, i amb dos països on algú plora per culpa seva. Ho diu així.
+en A judge has decided that {me} must come back with {me:his|her} mother. {me} says that in both countries there is now somebody crying because of {me:him|her}.
+es Un juez ha decidido que {me} vuelva con su madre. {me} dice que ahora en los dos países hay alguien que llora por su causa.
+ca Un jutge ha decidit que {me} torni amb la seva mare. {me} diu que ara als dos països hi ha algú que plora per causa seva.
 act g_fl_stays
 tags plot grave bad_end goodbye
 w 5
@@ -792,16 +792,16 @@ in milestone
 at classroom
 do you.mood-12 all.mood-5
 hook gone
-en The other country's court says that {me} stays until there is a trial, and the trial has no date. {me:His|Her} mother asks for {me:his|her} exercise books. She wants to read the handwriting.
-es El juzgado del otro país dice que {me} se queda hasta que haya juicio, y el juicio no tiene fecha. Su madre pide las libretas. Quiere leer su letra.
-ca El jutjat de l'altre país diu que {me} s'hi queda fins que hi hagi judici, i el judici no té data. La seva mare demana les llibretes. Vol llegir-ne la lletra.
+en A court of the other country has decided that {me} stays there until the trial, which has no date. {me:His|Her} mother asks the school for {me:his|her} exercise books, because she misses {me:him|her}.
+es Un tribunal del otro país ha decidido que {me} se quede allí hasta el juicio, que no tiene fecha. Su madre pide al centro sus libretas, porque le echa de menos.
+ca Un tribunal de l'altre país ha decidit que {me} es quedi allà fins al judici, que no té data. La mare demana al centre les seves llibretes, perquè {me:el|la} troba a faltar.
 plot the_sea
 matter deaths
 rare 0.4
 when area.coast & (day.number>135|day.number<20)
-en The green flag
-es La bandera verde
-ca La bandera verda
+en Danger at the beach
+es Peligro en la playa
+ca Perill a la platja
 cast a pupil
 cast b friend
 cast c tutor
@@ -818,9 +818,9 @@ do you.stress+35 you.mood-35
 raise loss 60d
 hook gone
 hook mourned
-en Sunday, five of them at the beach. The sea was calm. {me} went in once more while the rest picked up the towels. {you} counted heads out loud, laughing, and it didn't come out right.
-es Domingo, cinco en la playa. El mar estaba tranquilo. {me} se metió una vez más mientras los demás recogían las toallas. {you} contó cabezas en voz alta, riéndose, y no le salía la cuenta.
-ca Diumenge, cinc a la platja. El mar estava tranquil. {me} s'hi va ficar un cop més mentre els altres recollien les tovalloles. {you} va comptar caps en veu alta, rient, i no li sortia el compte.
+en Five of them were at the beach. {me} went in for one more swim and hasn't come out. {you} counts heads again and again, and one is missing.
+es Eran cinco en la playa. {me} se metió otra vez en el agua y no ha salido. {you} cuenta una y otra vez, y falta alguien.
+ca Eren cinc a la platja. {me} es va tornar a ficar a l'aigua i no n'ha sortit. {you} compta una vegada i una altra, i falta algú.
 act g_sea_monday
 tags plot grave
 w 5
@@ -852,9 +852,9 @@ ca Una carta del grup a l'ajuntament: la meitat no sap nedar. Demanen deu classe
 plot the_party
 matter drugs deaths
 rare 0.55
-en Forty minutes
-es Cuarenta minutos
-ca Quaranta minuts
+en Alcohol at a party
+es Alcohol en una fiesta
+ca Alcohol en una festa
 cast a pupil
 cast b friend
 cast c nurse
@@ -870,18 +870,18 @@ in milestone
 at home
 do me.stress+15 you.stress+32 you.mood-20
 hook away_12
-en Saturday, in a park. {me} has drunk more than {me:his|her} body can take and doesn't answer. They argue about whether to call: their parents would find out. {you} calls, forty minutes later.
-es Sábado, en un parque. {me} ha bebido más de lo que su cuerpo aguanta y no responde. Discuten si llamar: se enterarían en casa. {you} llama, cuarenta minutos después.
-ca Dissabte, en un parc. {me} ha begut més del que el seu cos aguanta i no respon. Discuteixen si trucar: a casa se n'assabentarien. {you} truca, quaranta minuts després.
+en Saturday, in a park. {me} has drunk so much alcohol that {me:he|she} doesn't wake up. The others are afraid their parents will find out, and it takes {you} forty minutes to call the ambulance.
+es Sábado, en un parque. {me} ha bebido tanto alcohol que no se despierta. El resto tiene miedo de que se enteren en casa, y {you} tarda cuarenta minutos en llamar a la ambulancia.
+ca Dissabte, en un parc. {me} ha begut tant alcohol que no es desperta. La resta té por que se n'assabentin a casa, i {you} triga quaranta minuts a trucar a l'ambulància.
 act g_pa_monday
 tags plot grave
 w 4
 in milestone
 at corridor
 do all.stress+7 you.stress+12 x.workload+6
-en {me} is in intensive care. In the corridor there are already nine versions. {you} doesn't tell any of them, and doesn't eat either.
-es {me} está en cuidados intensivos. En el pasillo ya hay nueve versiones. {you} no cuenta ninguna, y tampoco come.
-ca {me} és a cures intensives. Al passadís ja hi ha nou versions. {you} no n'explica cap, i tampoc no menja.
+en {me} is in intensive care because of the alcohol. In the corridor there are already nine versions. {you}, who was there, says nothing and doesn't eat, out of guilt.
+es {me} está en la UCI por el alcohol. En el pasillo ya hay nueve versiones. {you}, que estaba allí, no dice nada ni come, porque se siente culpable.
+ca {me} és a l'UCI per l'alcohol. Al passadís ja hi ha nou versions. {you}, que hi era, no diu res ni menja, perquè se sent culpable.
 act g_pa_wakes
 tags plot grave
 w 5
@@ -898,9 +898,9 @@ in milestone
 at court
 do me.mood+4 rel.closeness+12 me.belonging+5
 hook returns
-en {me} comes back thinner, and goes straight to {you}. "They told me it was you who called." {you} says: "Late". {me} says: "But you called".
-es {me} vuelve con menos peso, y va directo a {you}. «Me han dicho que llamaste tú.» {you} dice: «Tarde». {me} dice: «Pero llamaste».
-ca {me} torna amb menys pes, i va de dret cap a {you}. «M'han dit que vas trucar tu.» {you} diu: «Tard». {me} diu: «Però vas trucar».
+en {me} comes back and thanks {you} for having called the ambulance. {you} says that {you:he|she} called late. {me} answers: "But you called".
+es {me} vuelve y le da las gracias a {you} por haber llamado a la ambulancia. {you} dice que llamó tarde. {me} contesta: «Pero llamaste».
+ca {me} torna i dona les gràcies a {you} per haver trucat a l'ambulància. {you} diu que va trucar tard. {me} contesta: «Però vas trucar».
 act g_pa_talk
 tags plot grave mixed_end
 w 5
@@ -916,9 +916,9 @@ plot the_storm
 matter deaths
 rare 0.45
 when day.number<60|day.number>100
-en The mark on the wall
-es La marca en la pared
-ca La marca a la paret
+en The flood
+es La inundación
+ca La inundació
 cast a pupil
 cast b friend
 cast c concierge
@@ -935,18 +935,18 @@ at home
 do me.stress+30 me.mood-18 all.stress+20 all.energy-10
 raise loss 20d
 hook away_5
-en In two hours it rains as much as in a year. The dry riverbed comes down the avenue. {me} spends the night on top of the wardrobe, holding the documents in a bag. The alert reached the phones when the water was at the door handle.
-es En dos horas llueve lo de un año. La riera baja por la avenida. {me} pasa la noche encima del armario, con los papeles en una bolsa. La alerta llegó a los móviles con el agua en el pomo de la puerta.
-ca En dues hores plou el d'un any. La riera baixa per l'avinguda. {me} passa la nit damunt de l'armari, amb els papers en una bossa. L'alerta va arribar als mòbils amb l'aigua al pom de la porta.
+en The heavy rain has flooded {me}'s home. {me} spends the night on top of the wardrobe, with the water rising. The alert reached the phones too late.
+es La lluvia ha inundado la casa de {me}. {me} pasa la noche encima del armario, con el agua subiendo. La alerta llegó a los móviles demasiado tarde.
+ca La pluja ha inundat la casa de {me}. {me} passa la nit damunt de l'armari, amb l'aigua pujant. L'alerta va arribar als mòbils massa tard.
 act g_st_open
 tags plot grave support
 w 5
 in milestone
 at gym entrance
 do all.belonging+8 all.energy-12 all.stress-4 x.workload+20 x.energy-15
-en There are no lessons. {x} opened the school at three in the morning without asking anybody, and there are ninety people in the gym. {you} hands out blankets with a list of names that aren't found.
-es No hay clase. {x} abrió el instituto a las tres de la madrugada sin preguntar a nadie, y en el gimnasio hay noventa personas. {you} reparte mantas con una lista de nombres que no aparecen.
-ca No hi ha classe. {x} va obrir l'institut a les tres de la matinada sense preguntar a ningú, i al gimnàs hi ha noranta persones. {you} reparteix mantes amb una llista de noms que no apareixen.
+en There are no lessons because of the flood. {x} has opened the gym to ninety people who have lost their homes. {you} hands out blankets and reads the names of those who are still missing.
+es No hay clase por la inundación. {x} ha abierto el gimnasio a noventa personas que se han quedado sin casa. {you} reparte mantas y lee los nombres de quienes siguen sin aparecer.
+ca No hi ha classe per la inundació. {x} ha obert el gimnàs a noranta persones que s'han quedat sense casa. {you} reparteix mantes i llegeix els noms de qui encara no ha aparegut.
 act g_st_mud
 tags plot grave support
 w 4
@@ -980,9 +980,9 @@ ca {x} no pinta damunt de la línia que va deixar l'aigua a la paret. Hi escriu 
 plot the_attack
 matter gangs deaths
 rare 0.5
-en The short way home
-es El camino corto
-ca El camí curt
+en Attacked on the way home
+es Una agresión volviendo a casa
+ca Una agressió tornant a casa
 cast a pupil
 cast b friend
 cast c educator
@@ -999,18 +999,18 @@ in milestone
 at home
 do me.stress+30 me.mood-24 you.stress+14
 hook away_14
-en {me} was coming back from training by the short way. There were four of them, and {me:he|she} had never seen them before. They wanted the phone, or not even that. A woman shouted from a window until they left.
-es {me} volvía de entrenar por el camino corto. Eran cuatro, y no los había visto nunca. Querían el móvil, o ni siquiera eso. Una mujer gritó desde una ventana hasta que se fueron.
-ca {me} tornava d'entrenar pel camí curt. Eren quatre, i no els havia vist mai. Volien el mòbil, o ni això. Una dona va cridar des d'una finestra fins que van marxar.
+en Four strangers have attacked {me} on the way back from training, to steal the phone or just to hit {me:him|her}. They ran away when a woman shouted from a window.
+es Cuatro desconocidos han atacado a {me} cuando volvía de entrenar, para robarle el móvil o solo para pegarle. Se fueron cuando una mujer gritó desde una ventana.
+ca Quatre desconeguts han atacat {me} quan tornava d'entrenar, per robar-li el mòbil o només per pegar-li. Van marxar quan una dona va cridar des d'una finestra.
 act g_at_ward
 tags plot grave
 w 4
 in milestone
 at school
 do you.mood-8 rel.closeness+8 all.stress+6
-en {you} goes to the hospital. {me} jokes that at least {me:he|she} is missing the maths exam. Then {me:he|she} asks {you:him|her} to close the door, and to check that it is closed.
-es {you} va al hospital. {me} bromea con que al menos se libra del examen de mates. Luego le pide que cierre la puerta, y que mire si está bien cerrada.
-ca {you} va a l'hospital. {me} fa broma que almenys s'estalvia l'examen de mates. Després li demana que tanqui la porta, i que miri si està ben tancada.
+en {you} visits {me} in hospital after the attack. {me} jokes about missing the maths exam, but is still afraid: asks {you:him|her} to close the door and to check it.
+es {you} visita a {me} en el hospital después de la agresión. {me} bromea con que se pierde el examen de mates, pero sigue teniendo miedo: le pide que cierre la puerta y que lo compruebe.
+ca {you} visita {me} a l'hospital després de l'agressió. {me} fa broma amb l'examen de mates que es perd, però encara té por: li demana que tanqui la porta i que ho comprovi.
 act g_at_routes
 tags plot grave support
 w 4
@@ -1027,9 +1027,9 @@ w 4
 in milestone
 at talkroom
 do me.stress+14 me.mood-6
-en The police bring photos. {me} recognises one: he is fifteen, and goes to a school three stops away. {me} asks {x} what will happen to {me:him|her} if {me:he|she} says so.
-es La policía trae fotos. {me} reconoce a uno: tiene quince años, y va a un instituto a tres paradas de aquí. {me} le pregunta a {x} qué le pasará si lo dice.
-ca La policia porta fotos. {me} en reconeix un: té quinze anys, i va a un institut a tres parades d'aquí. {me} pregunta a {x} què li passarà si ho diu.
+en The police show {me} some photos, and {me:he|she} recognises one of the attackers: a boy of fifteen from another school. {me} is afraid of what he will do if {me:he|she} says so.
+es La policía le enseña fotos a {me}, y reconoce a uno de los agresores: un chico de quince años de otro instituto. {me} tiene miedo de lo que le haga si lo dice.
+ca La policia ensenya fotos a {me}, i reconeix un dels agressors: un noi de quinze anys d'un altre institut. {me} té por del que li faci si ho diu.
 act g_at_court
 tags plot grave good_end
 w 5
@@ -1037,9 +1037,9 @@ in milestone
 at talkroom
 do me.stress-14 me.confidence+3 me.mood+8
 mark me confidence+6 sensitivity+6
-en {me} says it before a judge, with {x} sitting behind. Going out, {me:he|she} realises that {me:he|she} is walking home. {me:He|She} doesn't stop.
-es {me} lo dice ante un juez, con {x} detrás. Al salir se da cuenta de que está volviendo a casa a pie. No se para.
-ca {me} ho diu davant d'un jutge, amb {x} al darrere. En sortir s'adona que està tornant a casa a peu. No s'atura.
+en {me} tells the judge who attacked {me:him|her}, with {x} sitting behind. Afterwards {me:he|she} walks home, for the first time since the attack.
+es {me} le dice al juez quién le atacó, con {x} detrás. Después vuelve a casa a pie, por primera vez desde la agresión.
+ca {me} diu al jutge qui {me:el|la} va atacar, amb {x} al darrere. Després torna a casa a peu, per primera vegada des de l'agressió.
 act g_at_silent
 tags plot grave bad_end
 w 5
@@ -1047,15 +1047,15 @@ in milestone
 at talkroom
 do me.stress+4 me.mood-8 me.belonging-4
 mark me confidence-8 sensitivity+10 attends-8
-en {me} says that {me:he|she} isn't sure any more, and signs that {me:he|she} isn't sure. {me:He|She} has given up training. At four in the afternoon {me:he|she} is already at home.
-es {me} dice que ya no tiene la certeza, y firma que no la tiene. Ha dejado de entrenar. A las cuatro de la tarde ya está en casa.
-ca {me} diu que ja no en té la certesa, i signa que no la té. Ha deixat d'entrenar. A les quatre de la tarda ja és a casa.
+en Out of fear, {me} tells the police {me:he|she} isn't sure who attacked {me:him|her}. {me:He|She} has given up training, and doesn't go out in the afternoons.
+es Por miedo, {me} le dice a la policía que no está segur{me:o|a} de quién le atacó. Ha dejado los entrenamientos, y por las tardes no sale de casa.
+ca Per por, {me} diu a la policia que no està segur{me:|a} de qui {me:el|la} va atacar. Ha deixat els entrenaments, i a les tardes no surt de casa.
 plot the_knife
 matter gangs
 rare 0.45
-en Just in case
-es Por si acaso
-ca Per si de cas
+en A knife at school
+es Una navaja en el centro
+ca Una navalla al centre
 cast a pupil
 cast b friend
 cast c director
@@ -1071,18 +1071,18 @@ w 5
 in milestone
 at classroom
 do you.stress+28 me.stress+12
-en Looking for a rubber in {me}'s bag, {you} sees the handle of a knife. {me} closes the zip. "It's just in case", {me:he|she} says. "In case what?"
-es Buscando una goma en la mochila de {me}, {you} ve el mango de un cuchillo. {me} cierra la cremallera. «Es por si acaso», dice. «¿Por si acaso qué?»
-ca Buscant una goma a la motxilla de {me}, {you} veu el mànec d'un ganivet. {me} tanca la cremallera. «És per si de cas», diu. «Per si de cas què?»
+en {you} sees a knife in {me}'s bag. {me} closes the zip and says that it is only to defend {me:himself|herself}, but doesn't say from whom.
+es {you} ve una navaja en la mochila de {me}. {me} cierra la cremallera y dice que solo es para defenderse, pero no dice de quién.
+ca {you} veu una navalla a la motxilla de {me}. {me} tanca la cremallera i diu que només és per defensar-se, però no diu de qui.
 act g_kn_tells
 tags plot grave asked_for_help
 w 5
 in milestone
 at headroom
 do you.stress+10 back.tension+8 x.stress+25
-en {you} spends an hour deciding whether to be a good friend or a good friend. In the end {you:he|she} knocks on {x}'s door and can't get the first word out.
-es {you} pasa una hora decidiendo qué es ser buen amigo. Al final llama a la puerta de {x} y no le sale la primera palabra.
-ca {you} passa una hora decidint què vol dir ser bon amic. Al final truca a la porta de {x} i no li surt la primera paraula.
+en {you} doubts whether telling about the knife is betraying {me} or helping {me:him|her}. In the end {you:he|she} knocks on {x}'s door to tell it.
+es {you} duda si contar lo de la navaja es traicionar a {me} o ayudarle. Al final llama a la puerta de {x} para contarlo.
+ca {you} dubta si explicar això de la navalla és trair {me} o ajudar-l{me:o|a}. Al final truca a la porta de {x} per explicar-ho.
 act g_kn_doors
 tags plot grave
 w 5
@@ -1090,18 +1090,18 @@ in milestone
 at school
 do all.stress+16 all.mood-8 x.stress+10
 hook away_9
-en Everybody in the classrooms, doors closed, blinds down. "It's a drill." It isn't. {x} goes in alone, sits down in front of {me}, and asks {me:him|her} for the bag as one asks for a pen. {me} gives it.
-es Todos en las aulas, puertas cerradas, persianas bajadas. «Es un simulacro.» No lo es. {x} entra sin nadie más, se sienta delante de {me} y le pide la mochila como quien pide un bolígrafo. {me} se la da.
-ca Tothom a les aules, portes tancades, persianes abaixades. «És un simulacre.» No ho és. {x} entra sense ningú més, seu davant de {me} i li demana la motxilla com qui demana un bolígraf. {me} l'hi dona.
+en They close the classrooms and say it is a drill, but it is because of {me}'s knife. {x} goes in alone, sits down in front of {me} and asks for the bag calmly. {me} gives it.
+es Cierran las aulas y dicen que es un simulacro, pero es por la navaja de {me}. {x} entra a solas, se sienta delante de {me} y le pide la mochila con calma. {me} se la da.
+ca Tanquen les aules i diuen que és un simulacre, però és per la navalla de {me}. {x} entra a soles, s'asseu davant de {me} i li demana la motxilla amb calma. {me} l'hi dona.
 act g_kn_why
 tags plot grave
 w 4
 in milestone
 at headroom
 do x.mood-6 you.stress-8
-en It comes out later: some older boys have been waiting for {me} at the bus stop for a month. {me} had told it once, weeks ago, in a corridor, to somebody who was in a hurry.
-es Se sabe después: hace un mes que unos chicos mayores esperan a {me} en la parada. Lo había contado una vez, hacía semanas, en un pasillo, a alguien que tenía prisa.
-ca Se sap després: fa un mes que uns nois grans esperen {me} a la parada. Ho havia dit una vegada, feia setmanes, en un passadís, a algú que tenia pressa.
+en It comes out why {me} had the knife: some older boys have been threatening {me:him|her} at the bus stop for a month. {me} had told an adult, who was in a hurry and did nothing.
+es Se sabe por qué {me} llevaba la navaja: unos chicos mayores le amenazan en la parada del autobús desde hace un mes. {me} se lo había contado a un adulto que tenía prisa, y no hizo nada.
+ca Se sap per què {me} portava la navalla: uns nois més grans l'amenacen a la parada de l'autobús des de fa un mes. {me} ho havia explicat a un adult que tenia pressa, i no va fer res.
 act g_kn_other
 tags plot grave mixed_end
 w 5
@@ -1120,15 +1120,15 @@ in milestone
 at headroom
 do you.mood-12 all.stress-3 x.mood-8
 hook gone
-en The families have asked for it in writing, and {me} is sent to another school, for {me:his|her} safety and everybody's. It is the second stop on the same line. {x} asks aloud if anybody has thought about who gets on at the first one.
-es Las familias lo han pedido por escrito, y a {me} le asignan otro instituto, por su seguridad y la de todos. Es la segunda parada de la misma línea. {x} pregunta en voz alta si alguien ha pensado en quién sube en la primera.
-ca Les famílies ho han demanat per escrit, i a {me} li assignen un altre institut, per la seva seguretat i la de tothom. És la segona parada de la mateixa línia. {x} pregunta en veu alta si algú ha pensat en qui puja a la primera.
+en {me} is sent to another school, two stops away, for everybody's safety. {x} asks if anybody has thought that the boys who threatened {me:him|her} take that same bus.
+es Mandan a {me} a otro instituto, a dos paradas, por la seguridad de todo el mundo. {x} pregunta si alguien ha pensado que quienes le amenazaban cogen ese mismo autobús.
+ca Envien {me} a un altre institut, a dues parades, per la seguretat de tothom. {x} pregunta si algú ha pensat que els qui l'amenaçaven agafen aquell mateix autobús.
 plot the_ceiling
 matter deaths
 rare 0.35
-en Ten to eight
-es Las ocho menos diez
-ca Deu minuts abans
+en A ceiling in bad condition
+es Un techo en mal estado
+ca Un sostre en mal estat
 cast a teacher
 cast b pupil
 cast c director
@@ -1189,9 +1189,9 @@ ca El tribunal mèdic decideix que {me} no pot tornar a fer classe. Una tarda ve
 plot the_fever
 matter deaths
 rare 0.45
-en Monday, a headache
-es El lunes, dolor de cabeza
-ca Dilluns, mal de cap
+en A dangerous infection
+es Una infección peligrosa
+ca Una infecció perillosa
 cast a pupil
 cast b friend
 cast c nurse
@@ -1217,9 +1217,9 @@ in milestone
 at headroom
 do all.stress+18 you.stress+22 x.stress+22 x.workload+20
 hook away_300
-en The hospital calls the school at nine: meningitis. {x} has two hours to find everyone who has been near {me}. {you} thinks about the bottle and says nothing, and then says it.
-es El hospital llama al instituto a las nueve: meningitis. {x} tiene dos horas para localizar a quienes han estado cerca de {me}. {you} piensa en la botella y no dice nada, y luego lo dice.
-ca L'hospital truca a l'institut a les nou: meningitis. {x} té dues hores per localitzar qui ha estat a prop de {me}. {you} pensa en l'ampolla i no diu res, i després ho diu.
+en The hospital rings: {me} has meningitis, which is contagious and very serious. {x} has to find everyone who was near. {you} is afraid, and admits having shared a bottle with {me}.
+es Llaman del hospital: {me} tiene meningitis, que es contagiosa y muy grave. {x} tiene que localizar a quienes estuvieron cerca. {you} tiene miedo, y dice que bebieron de la misma botella.
+ca Truquen de l'hospital: {me} té meningitis, que és contagiosa i molt greu. {x} ha de localitzar qui hi va estar a prop. {you} té por, i diu que van beure de la mateixa ampolla.
 act g_fe_queue
 tags plot grave
 w 4
@@ -1265,9 +1265,9 @@ ca {you} encara guarda l'ampolla. {x} li explica, amb el fullet al davant, que v
 plot the_scaffold
 matter deaths
 rare 0.5
-en His boots
-es Sus botas
-ca Les seves botes
+en The father's accident at work
+es El accidente laboral del padre
+ca L'accident laboral del pare
 cast a pupil : 50*me.with_parents
 cast b friend
 cast c guidance
@@ -1284,9 +1284,9 @@ in milestone
 at headroom
 do me.stress+35 me.mood-35 all.stress+4
 hook away_9
-en They ask for {me} at the door of the classroom, with the bag. {me:His|Her} father has fallen from a scaffold. In the car nobody tells {me:him|her} how he is, and that is how {me:he|she} knows.
-es Llaman a {me} a la puerta de la clase, con la mochila. Su padre se ha caído de un andamio. En el coche nadie le dice cómo está, y así es como lo sabe.
-ca Criden {me} a la porta de la classe, amb la motxilla. El seu pare ha caigut d'una bastida. Al cotxe ningú no li diu com està, i així és com ho sap.
+en {me}'s father has had an accident at work: he has fallen from a scaffold. They take {me} to the hospital, and nobody in the car dares to say that he has died.
+es El padre de {me} ha tenido un accidente en el trabajo: se ha caído de un andamio. Llevan a {me} al hospital, y en el coche nadie se atreve a decirle que ha muerto.
+ca El pare de {me} ha tingut un accident a la feina: ha caigut d'una bastida. Porten {me} a l'hospital, i al cotxe ningú gosa dir-li que ha mort.
 act g_sc_told
 tags plot grave
 w 4
@@ -1338,9 +1338,9 @@ ca {me} se'n va a viure amb un oncle que té feina per a {me:ell|ella} «a les t
 plot the_whistle
 matter deaths
 rare 0.45
-en The green box in the gym
-es La caja verde del gimnasio
-ca La capsa verda del gimnàs
+en A heart problem nobody knew about
+es Un problema de corazón sin detectar
+ca Un problema de cor sense detectar
 cast a pupil
 cast b friend
 cast c teacher : 30*me.tutor
@@ -1407,9 +1407,9 @@ ca {you} demana el curs que ensenya a fer servir la capsa verda. Al darrere s'hi
 plot the_attempt
 matter selfharm
 rare 0.5
-en What was said and what wasn't
-es Lo que se dijo y lo que no
-ca El que es va dir i el que no
+en A suicide attempt
+es Un intento de suicidio
+ca Un intent de suïcidi
 cast a pupil
 cast b friend
 cast c psychologist
@@ -1473,15 +1473,15 @@ in milestone
 at talkroom
 do me.mood+14 me.stress-14 me.belonging+8 me.askhelp+4
 mark me askhelp+14 sensitivity+4
-en There are still bad days. Today was one, and {me} knocked on {x}'s door before it got worse. They write it down as what it is: the best news of the month.
-es Aún hay días malos. Hoy ha sido uno, y {me} ha llamado a la puerta de {x} antes de que fuera a peor. Lo apuntan como lo que es: la mejor noticia del mes.
-ca Encara hi ha dies dolents. Avui n'ha estat un, i {me} ha trucat a la porta de {x} abans que anés a pitjor. Ho apunten com el que és: la millor notícia del mes.
+en {me} had a very bad day today, and asked {x} for help before it got worse. That is what the plan was for, and they both know that it is good news.
+es {me} ha tenido hoy un día muy malo, y ha pedido ayuda a {x} antes de que fuera a peor. Para eso era el plan, y las dos partes saben que es una buena noticia.
+ca {me} ha tingut avui un dia molt dolent, i ha demanat ajuda a {x} abans que anés a pitjor. Per a això era el pla, i totes dues parts saben que és una bona notícia.
 plot the_absence
 matter deaths selfharm
 rare 0.25
-en Those who are left
-es Quienes se quedan
-ca Els qui es queden
+en A suicide
+es Un suicidio
+ca Un suïcidi
 cast a pupil
 cast b friend
 cast c tutor
@@ -1548,9 +1548,9 @@ in milestone
 at talkroom
 do you.stress-14 you.mood+6
 mark you askhelp+10 sensitivity+8
-en {you} says aloud what {you:he|she} hadn't told anybody: that at night {you:he|she} thinks about it too. This time everybody runs. That same afternoon {you:he|she} has an appointment, and somebody who goes with {you:him|her}.
-es {you} dice en voz alta lo que no le había contado a nadie: que por las noches también lo piensa. Esta vez corre todo el mundo. Esa misma tarde tiene cita, y alguien que {you:lo|la} acompaña.
-ca {you} diu en veu alta el que no havia explicat a ningú: que a les nits també hi pensa. Aquesta vegada corre tothom. Aquella mateixa tarda té visita, i algú que l'acompanya.
+en {you} says aloud that at night {you:he|she} thinks of suicide too. This time everybody acts at once: that same afternoon {you:he|she} has an appointment, and somebody goes with {you:him|her}.
+es {you} dice en voz alta que por las noches también piensa en el suicidio. Esta vez todo el mundo actúa enseguida: esa misma tarde tiene cita, y alguien {you:lo|la} acompaña.
+ca {you} diu en veu alta que a les nits també pensa en el suïcidi. Aquesta vegada tothom actua de seguida: aquella mateixa tarda té visita, i algú l'acompanya.
 act g_ab_follow
 tags plot grave support
 w 4

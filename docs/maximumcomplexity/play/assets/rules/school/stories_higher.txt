@@ -3,9 +3,9 @@
 
 plot h_night_shift
 weight 4.8
-en The night shift
-es El turno de noche
-ca El torn de nit
+en Studying and working at night
+es Estudiar y trabajar de noche
+ca Estudiar i treballar de nit
 when me.year>4 & day.week>3
 cast a pupil : 60-me.means+30*me.works
 cast b teacher : 0.3*me.warmth
@@ -31,9 +31,9 @@ w 2.5
 in milestone
 at classroom
 do me.energy-14 me.homework-2 me.attention-8
-en On Fridays {me} is in class with {me:his|her} eyes open and nobody behind them. The last two pieces of work are missing.
-es Los viernes {me} está en clase con los ojos abiertos y nadie detrás. Faltan los dos últimos trabajos.
-ca Els divendres {me} és a classe amb els ulls oberts i ningú al darrere. Falten els dos últims treballs.
+en {me} works until one at night and falls asleep in class on Fridays. The last two pieces of work are missing.
+es {me} trabaja hasta la una de la noche y los viernes se duerme en clase. No ha entregado los dos últimos trabajos.
+ca {me} treballa fins a la una de la nit i els divendres s'adorm a classe. No ha lliurat els dos últims treballs.
 act h_night_notices
 tags plot adult_talk
 w 3
@@ -68,15 +68,15 @@ in milestone
 at school
 do me.homework-5 me.energy-6 me.confidence-3
 mark me homework-6 attends-6
-en "I slept badly", {me} answers each time. By spring {me:he|she} is made shift manager, and has four subjects failed.
-es «He dormido mal», contesta {me} cada vez. En primavera ya lleva el turno, y cuatro suspensos.
-ca «He dormit malament», contesta {me} cada cop. A la primavera ja porta el torn, i quatre suspensos.
+en {me} never tells the teachers that {me:he|she} works at night: says "I slept badly". By spring {me:he|she} is shift manager, and has failed four subjects.
+es {me} no le dice nunca al profesorado que trabaja de noche: dice «he dormido mal». En primavera lleva el turno, y ha suspendido cuatro.
+ca {me} no diu mai al professorat que treballa de nit: diu «he dormit malament». A la primavera porta el torn, i n'ha suspès quatre.
 
 plot h_first_one
 weight 4.4
-en The first one
-es Abrir camino
-ca Obrir camí
+en The first in the family to study
+es Estudiar por primera vez en la familia
+ca Estudiar per primera vegada a la família
 when me.year>4 & day.week>4
 cast a pupil : 40*me.why_first+0.3*me.expect
 cast b family : 0.3*me.expect
@@ -94,27 +94,27 @@ w 2.5
 in milestone
 at home
 do me.mood+6 me.stress+4 you.mood+8
-en {you} has put a photograph of {me} in the dining room, on the wall where nobody had been put yet. Underneath, "batxillerat".
-es {you} ha colgado una foto de {me} en el comedor, en la pared donde aún no había nadie. Debajo pone «bachillerato».
-ca {you} ha penjat una foto de {me} al menjador, a la paret on encara no hi havia ningú. A sota hi posa «batxillerat».
+en {you} is proud that {me} is the first of the family to study batxillerat, and has hung a photograph of {me:him|her} in the dining room.
+es {you} siente orgullo de que {me} sea quien primero estudia bachillerato en la familia, y ha colgado una foto suya en el comedor.
+ca {you} té orgull que {me} sigui qui primer estudia batxillerat a la família, i ha penjat una foto seva al menjador.
 act h_first_weight
 tags plot
 w 2.5
 in milestone
 at home
 do me.stress+8 me.worrying+1
-en At a family lunch they ask {me} to explain what {me:he|she} studies. {me:He|She} hears {me:himself|herself} using words that nobody at the table uses.
-es En una comida familiar le piden a {me} que explique qué estudia. Se oye usar palabras que en esa mesa no usa nadie.
-ca En un dinar de família demanen a {me} que expliqui què estudia. Se sent fer servir paraules que en aquella taula no fa servir ningú.
+en At a family lunch {me} explains what {me:he|she} studies, and nobody understands it. {me:He|She} feels far from them.
+es En una comida familiar, {me} explica lo que estudia, y nadie lo entiende. Siente que se está alejando de su familia.
+ca En un dinar familiar, {me} explica el que estudia, i ningú ho entén. Sent que s'està allunyant de la família.
 act h_first_fails
 tags plot distress
 w 2.5
 in milestone
 at school
 do me.stress+10 me.mood-8
-en {me} has failed something, and what weighs is not the mark but the wall of the dining room.
-es {me} ha suspendido, y lo que le pesa no es la nota sino la pared del comedor.
-ca {me} ha suspès, i el que li pesa no és la nota sinó la paret del menjador.
+en {me} has failed an exam. What worries {me:him|her} most is disappointing the family, who are so proud.
+es {me} ha suspendido un examen. Lo que más le preocupa es decepcionar a la familia, que está tan orgullosa.
+ca {me} ha suspès un examen. El que més {me:el|la} preocupa és decebre la família, que n'està tan orgullosa.
 act h_first_tells
 tags plot good_end
 w 3
@@ -130,9 +130,9 @@ w 3
 in milestone
 at home
 do me.stress+10 me.confidence-3
-en "Everything passed", says {me} at home. {you} rings two aunts to tell them. From that day {me:he|she} has to remember the lie as well as the syllabus.
-es «Todo aprobado», dice {me} en casa. {you} llama a dos tías para contarlo. Desde ese día, además del temario, hay que acordarse de la mentira.
-ca «Tot aprovat», diu {me} a casa. {you} truca a dues tietes per explicar-ho. Des d'aquell dia, a més del temari, cal recordar la mentida.
+en {me} lies at home: says that {me:he|she} has passed everything. {you} rings two aunts to tell them, and now {me} has to keep up the lie.
+es {me} miente en casa: dice que ha aprobado todo. {you} llama a dos tías para contarlo, y ahora {me} tiene que mantener la mentira.
+ca {me} menteix a casa: diu que ho ha aprovat tot. {you} truca a dues ties per explicar-ho, i ara {me} ha de mantenir la mentida.
 act h_first_says
 tags plot adult_talk
 w 2.5
@@ -154,9 +154,9 @@ ca {you} demana a {me} un dels llibres de classe i en llegeix deu pàgines a la 
 
 plot h_other_degree
 weight 4
-en What is wanted at home
-es Lo que quieren en casa
-ca El que volen a casa
+en The family wants another degree
+es La familia quiere otra carrera
+ca La família vol una altra carrera
 when me.year>4 & day.week>8
 cast a pupil : 30*me.why_home+0.2*me.expect
 cast b family : 0.4*me.expect
@@ -192,9 +192,9 @@ w 3
 in milestone
 at home
 do me.stress+10 you.stress+8 rel.tension+10 back.tension+10
-en {you} finds on the computer the page of a course that isn't the one underlined. Dinner is short.
-es {you} encuentra en el ordenador la página de unos estudios que no son los subrayados. La cena es corta.
-ca {you} troba a l'ordinador la pàgina d'uns estudis que no són els subratllats. El sopar és curt.
+en {you} finds out that {me} is looking at a degree that isn't the one the family wants. They argue at dinner.
+es {you} descubre que {me} mira una carrera que no es la que quiere la familia. Discuten en la cena.
+ca {you} descobreix que {me} mira una carrera que no és la que vol la família. Discuteixen al sopar.
 act h_other_meeting
 tags plot family_in
 w 3
@@ -228,15 +228,15 @@ w 3
 in milestone
 at home
 do me.mood-12 me.stress+8 rel.closeness-8 back.closeness-6 me.homework-3
-en "While I pay, I decide", says {you}. {me} goes on coming to class, and stops talking about September.
-es «Mientras pague yo, decido yo», dice {you}. {me} sigue yendo a clase, y deja de hablar de septiembre.
-ca «Mentre pagui jo, decideixo jo», diu {you}. {me} continua anant a classe, i deixa de parlar del setembre.
+en {you} won't pay for any degree but the one {you:he|she} has chosen. {me} goes on coming to class, but no longer wants to talk about university.
+es {you} solo pagará la carrera que ha elegido. {me} sigue viniendo a clase, pero ya no quiere hablar de la universidad.
+ca {you} només pagarà la carrera que ha triat. {me} continua venint a classe, però ja no vol parlar de la universitat.
 
 plot h_blank_page
 weight 4.8
-en Going blank
-es En blanco
-ca En blanc
+en Going blank in exams
+es Quedarse en blanco en los exámenes
+ca Quedar-se en blanc als exàmens
 when me.year>4 & day.week>5
 cast a pupil : 0.4*me.stress+0.3*me.worrying
 cast b teacher : 0.4*me.warmth
@@ -256,18 +256,18 @@ w 2.5
 in milestone
 at classroom
 do me.stress+10 me.confidence-2
-en {me} knew it yesterday. Now, with the exam in front, there is only the noise of the others writing.
-es {me} ayer se lo sabía. Ahora, con el examen delante, solo oye escribir a los demás.
-ca {me} ahir s'ho sabia. Ara, amb l'examen al davant, només sent escriure els altres.
+en {me} had studied, but in front of the exam {me:he|she} goes blank out of nerves and can't write anything.
+es {me} había estudiado, pero ante el examen se queda en blanco por los nervios y no puede escribir nada.
+ca {me} havia estudiat, però davant de l'examen es queda en blanc pels nervis i no pot escriure res.
 act h_blank_again
 tags plot distress
 w 2.5
 in milestone
 at classroom
 do me.stress+10 me.confidence-2 me.mood-6
-en It happens again, in another subject. {me} hands in the exam after ten minutes and says that {me:he|she} hadn't studied. It isn't true.
-es Le vuelve a pasar, en otra asignatura. {me} entrega a los diez minutos y dice que no había estudiado. No es verdad.
-ca Li torna a passar, en una altra assignatura. {me} lliura l'examen al cap de deu minuts i diu que no havia estudiat. No és veritat.
+en {me} goes blank again, in another subject. {me:He|She} hands in the exam after ten minutes and lies: says that {me:he|she} hadn't studied.
+es {me} vuelve a quedarse en blanco, en otra materia. Entrega el examen a los diez minutos y miente: dice que no había estudiado.
+ca {me} torna a quedar-se en blanc, en una altra matèria. Lliura l'examen al cap de deu minuts i menteix: diu que no havia estudiat.
 act h_blank_talks
 tags plot adult_talk
 w 3
@@ -293,27 +293,27 @@ in milestone
 at classroom
 do me.mood+14 me.stress-14 me.confidence+5
 mark me confidence+5
-en The noise comes back in the middle of the exam, and {me} lets it go by like a lorry. {me:He|She} writes until the bell.
-es El ruido vuelve a mitad del examen, y {me} lo deja pasar como quien deja pasar un camión. Escribe hasta el timbre.
-ca El soroll torna a mig examen, i {me} el deixa passar com qui deixa passar un camió. Escriu fins al timbre.
+en In the middle of the exam {me} gets nervous again, but this time {me:he|she} manages to calm down, and writes until the bell.
+es En mitad del examen, a {me} le vuelven los nervios, pero esta vez consigue calmarse, y escribe hasta el timbre.
+ca Enmig de l'examen, a {me} li tornen els nervis, però aquesta vegada aconsegueix calmar-se, i escriu fins al timbre.
 act h_blank_slow
 tags plot mixed_end
 w 3
 in milestone
 at talkroom
 do me.stress-6 me.confidence+1
-en It hasn't gone away, but {me} has a psychologist at the health centre every three weeks, and fifteen minutes more in each exam.
-es No se le ha pasado, pero {me} tiene cita con una psicóloga del centro de salud cada tres semanas, y quince minutos más en cada examen.
-ca No li ha passat, però {me} té hora amb una psicòloga del centre de salut cada tres setmanes, i quinze minuts més en cada examen.
+en {me} still goes blank from anxiety. {me:He|She} sees a psychologist every three weeks, and has fifteen minutes more in each exam.
+es {me} aún se queda en blanco por la ansiedad. Va a una psicóloga cada tres semanas, y tiene quince minutos más en cada examen.
+ca {me} encara es queda en blanc per l'ansietat. Va a una psicòloga cada tres setmanes, i té quinze minuts més a cada examen.
 act h_blank_avoids
 tags plot truancy
 w 2.5
 in milestone
 at home
 do me.stress+4 me.homework-1
-en On exam days {me} has a stomach ache. It is true that it hurts.
-es Los días de examen a {me} le duele la barriga. Es verdad que le duele.
-ca Els dies d'examen a {me} li fa mal la panxa. És veritat que li fa mal.
+en {me} is so afraid of exams that {me:his|her} stomach aches, and {me:he|she} stays at home when there is one.
+es {me} tiene tanto miedo a los exámenes que le duele el estómago, y los días que hay uno se queda en casa.
+ca {me} té tanta por als exàmens que li fa mal l'estómac, i els dies que n'hi ha un es queda a casa.
 act h_blank_rescued
 tags plot good_end kindness
 w 3
@@ -330,15 +330,15 @@ in milestone
 at school
 do me.confidence-5 me.mood-8 me.homework-4
 mark me confidence-5
-en With three exams not sat, the term is lost. {me} says in the corridor that batxillerat isn't so important.
-es Con tres exámenes sin presentar, el trimestre está perdido. {me} va diciendo que el bachillerato tampoco es para tanto.
-ca Amb tres exàmens sense presentar, el trimestre està perdut. {me} va dient que el batxillerat tampoc no n'hi ha per a tant.
+en {me} has missed three exams out of fear, and has lost the term. {me:He|She} says that batxillerat isn't so important.
+es {me} ha faltado a tres exámenes por miedo, y ha perdido el trimestre. Dice que el bachillerato no es tan importante.
+ca {me} ha faltat a tres exàmens per por, i ha perdut el trimestre. Diu que el batxillerat no és tan important.
 
 plot h_grant
 weight 4.4
-en Eleven papers
-es Once papeles
-ca Onze papers
+en Asking for a grant
+es Pedir una beca
+ca Demanar una beca
 when me.year>4 & day.week>2 & day.week<24
 cast a pupil : 70-me.means
 cast b office
@@ -365,9 +365,9 @@ w 2.5
 in milestone
 at home
 do me.stress+6 x.stress+6
-en One of the eleven papers has to be signed by somebody who hasn't lived at home for years. {me} and {x} look at it for a while.
-es Uno de los once papeles lo tiene que firmar alguien que hace años que no vive en casa. {me} y {x} se lo quedan mirando un rato.
-ca Un dels onze papers l'ha de signar algú que fa anys que no viu a casa. {me} i {x} se'l miren una estona.
+en One of the papers for the grant has to be signed by {me}'s father, who left home years ago. {me} and {x} don't know how to get it.
+es Uno de los papeles de la beca lo tiene que firmar el padre de {me}, que se fue de casa hace años. {me} y {x} no saben cómo conseguirlo.
+ca Un dels papers de la beca l'ha de signar el pare de {me}, que se'n va anar de casa fa anys. {me} i {x} no saben com aconseguir-ho.
 act h_grant_queue
 tags plot
 w 2
@@ -416,9 +416,9 @@ ca {you} ha fet onze recursos com aquest i n'ha guanyat sis. {me} signa el dotz�
 
 plot h_no_place_here
 weight 4
-en Is this for me?
-es ¿Es para mí?
-ca És per a mi?
+en Doubts about batxillerat
+es Dudas sobre el batxillerat
+ca Dubtes sobre el batxillerat
 when me.year=5 & day.week>3 & day.week<26
 cast a pupil : 30*me.why_undecided+25*me.why_no_place+0.2*me.stress-0.2*me.homework
 cast b guidance
@@ -435,9 +435,9 @@ w 2.5
 in milestone
 at talkroom
 do me.stress+2 rel.trust+5
-en "How do you know if this is for you?", {me} asks {you}. {you} says that most people find out by trying, and that trying isn't losing a year.
-es «¿Cómo se sabe si esto es para ti?», le pregunta {me} a {you}. {you} dice que casi todo el mundo lo descubre probando, y que probar no es perder un año.
-ca «Com se sap si això és per a tu?», pregunta {me} a {you}. {you} diu que gairebé tothom ho descobreix provant, i que provar no és perdre un any.
+en {me} doubts whether batxillerat is for {me:him|her}, and asks {you}, who says that trying and changing isn't losing a year.
+es {me} duda de si el bachillerato es para {me:él|ella}, y se lo pregunta a {you}, que dice que probar y cambiar no es perder un año.
+ca {me} dubta de si el batxillerat és per a {me:ell|ella}, i ho pregunta a {you}, que diu que provar i canviar no és perdre un any.
 act h_place_visits
 tags plot
 w 2.5
@@ -472,22 +472,22 @@ in milestone
 at school
 do me.mood+12 me.confidence+5 me.stress-8
 mark me homework+5 confidence+4
-en {me} goes by guidance only to say that the question no longer makes sense. "Which question?", asks {you}, who remembers it perfectly.
-es {me} pasa por orientación solo para decir que la pregunta ya no hace falta. «¿Qué pregunta?», dice {you}, que se acuerda perfectamente.
-ca {me} passa per orientació només per dir que la pregunta ja no cal. «Quina pregunta?», diu {you}, que se'n recorda perfectament.
+en {me} tells {you} in guidance that {me:he|she} no longer doubts: batxillerat is for {me:him|her}.
+es {me} le dice a {you} en orientación que ya no duda: el bachillerato sí es para {me:él|ella}.
+ca {me} diu a {you} a orientació que ja no dubta: el batxillerat sí que és per a {me:ell|ella}.
 act h_place_drags
 tags plot bad_end
 w 3
 in milestone
 at school
 do me.mood-8 me.homework-3 me.confidence-2
-en {me} neither leaves nor is altogether here. The date to ask for a vocational course has gone by, and {me:he|she} finds out from {x}.
-es {me} ni se va ni está del todo. El plazo para pedir un ciclo ya ha pasado, y se entera por {x}.
-ca {me} ni marxa ni hi és del tot. El termini per demanar un cicle ja ha passat, i se n'assabenta per {x}.
+en {me} has lost interest in batxillerat, but doesn't leave it. The deadline for asking for a vocational course has gone by without {me:his|her} noticing.
+es {me} ha perdido el interés por el bachillerato, pero no lo deja. Se le ha pasado el plazo para pedir un ciclo.
+ca {me} ha perdut l'interès pel batxillerat, però no el deixa. Se li ha passat el termini per demanar un cicle.
 
 plot h_research_guide
 weight 12
-en The project
+en The research project
 es El trabajo de investigación
 ca El treball de recerca
 when me.year=6 & day.week<9
@@ -542,33 +542,33 @@ w 3
 in milestone
 at home
 do me.stress+4 me.homework-1
-en {me} asks a machine for chapter three. It comes in eleven seconds, with a source that doesn't exist.
-es {me} le pide el capítulo tres a una máquina. Llega en once segundos, con una fuente que no existe.
-ca {me} demana el capítol tres a una màquina. Arriba en onze segons, amb una font que no existeix.
+en {me} has an AI program write chapter three of the project. It takes eleven seconds, and quotes a book that doesn't exist.
+es {me} hace que un programa de IA le escriba el capítulo tres del trabajo. Tarda once segundos, y cita un libro que no existe.
+ca {me} fa que un programa d'IA li escrigui el capítol tres del treball. Triga onze segons, i cita un llibre que no existeix.
 act h_guide_owns
 tags plot good_end
 w 3
 in milestone
 at classroom
 do me.stress-8 rel.trust+8 back.trust+6 me.confidence+2
-en Before {you} opens chapter three, {me} says: "Not that one. I didn't write it". They cross it out together, and there are two weeks left.
-es Antes de que {you} abra el capítulo tres, {me} dice: «Ese no. No lo he escrito yo». Lo tachan entre los dos, y quedan dos semanas.
-ca Abans que {you} obri el capítol tres, {me} diu: «Aquest no. No l'he escrit jo». El ratllen entre tots dos, i queden dues setmanes.
+en Before {you} reads chapter three, {me} admits that an AI program wrote it. They cross it out, and there are two weeks left to write it.
+es Antes de que {you} lea el capítulo tres, {me} reconoce que lo escribió un programa de IA. Lo tachan, y quedan dos semanas para escribirlo.
+ca Abans que {you} llegeixi el capítol tres, {me} reconeix que el va escriure un programa d'IA. El ratllen, i queden dues setmanes per escriure'l.
 act h_guide_caught
 tags plot bad_end
 w 3
 in milestone
 at classroom
 do me.stress+10 me.mood-10 back.trust-10 rel.trust-4 me.confidence-3
-en "I've looked for this book in four libraries", says {you}. {me} goes red. The chapter counts as not handed in, and it goes on the report.
-es «He buscado este libro en cuatro bibliotecas», dice {you}. A {me} se le suben los colores. El capítulo cuenta como no entregado, y consta en el informe.
-ca «He buscat aquest llibre en quatre biblioteques», diu {you}. A {me} li pugen els colors. El capítol compta com a no lliurat, i consta a l'informe.
+en {you} discovers that the book quoted in chapter three doesn't exist, and that {me} hasn't written the chapter. It counts as not handed in.
+es {you} descubre que el libro que cita el capítulo tres no existe, y que {me} no ha escrito el capítulo. Cuenta como no entregado.
+ca {you} descobreix que el llibre que cita el capítol tres no existeix, i que {me} no ha escrit el capítol. Compta com a no lliurat.
 
 plot h_far_away
 weight 12
-en Four hours by train
-es A cuatro horas en tren
-ca A quatre hores en tren
+en Studying far from home
+es Estudiar lejos de casa
+ca Estudiar lluny de casa
 when me.year=6 & day.week>9
 cast a pupil : 0.3*me.independence+15*me.why_calling
 cast b friend
@@ -596,18 +596,18 @@ w 2.5
 in milestone
 at benches
 do rel.tension+4 back.tension+6 you.mood-6
-en {you} hears it from others: that {me} is leaving. "I haven't decided anything", says {me}. "You could have not decided it with me", says {you}.
-es {you} se entera por otra gente de que {me} se va. «No he decidido nada», dice {me}. «Podías no haberlo decidido conmigo», dice {you}.
-ca {you} se n'assabenta per altra gent: que {me} se'n va. «No he decidit res», diu {me}. «Podies no haver-ho decidit amb mi», diu {you}.
+en {you} has heard from others that {me} wants to go and study far away. {you} is hurt that {me} hadn't told {you:him|her}.
+es {you} se ha enterado por otra gente de que {me} quiere irse a estudiar lejos. Le duele que no se lo hubiera dicho.
+ca {you} ha sabut per altra gent que {me} vol anar a estudiar lluny. Li dol que no l'hi hagués dit.
 act h_far_cools
 tags plot
 w 2.5
 in milestone
 at school
 do rel.closeness-8 back.closeness-10 me.mood-6
-en {you} begins to go to the bakery with others. It is, {you:he|she} says, to get used to it.
-es {you} empieza a ir a la panadería con otra gente. Es, dice, para irse acostumbrando.
-ca {you} comença a anar al forn amb altra gent. És, diu, per anar-s'hi acostumant.
+en {you} spends less time with {me} and more with others. {you:He|She} says it is to get used to {me}'s leaving.
+es {you} pasa menos tiempo con {me} y más con otra gente. Dice que es para acostumbrarse a que se vaya.
+ca {you} passa menys temps amb {me} i més amb altra gent. Diu que és per acostumar-se que se'n vagi.
 act h_far_mends
 tags plot good_end
 w 3
@@ -623,9 +623,9 @@ w 3
 in milestone
 at school
 do rel.closeness-8 back.closeness-8 me.loneliness+8
-en {me} hasn't left yet, and {you} already talks about {me:him|her} in the past tense.
-es {me} todavía no se ha ido, y {you} ya habla de su amistad en pasado.
-ca {me} encara no ha marxat, i {you} ja parla de la seva amistat en passat.
+en {me} hasn't left yet, but {me:he|she} and {you} hardly see each other any more: the friendship is cooling.
+es {me} aún no se ha ido, pero {you} y {me} ya casi no se ven: la amistad se enfría.
+ca {me} encara no se n'ha anat, però {you} i {me} ja gairebé no es veuen: l'amistat es refreda.
 act h_far_counts
 tags plot
 w 2.5
@@ -656,9 +656,9 @@ ca No surten els comptes. {me} demanarà alguna cosa semblant a prop, i a segon 
 
 plot h_split_class
 weight 4
-en Two halves of a class
-es Media clase cada uno
-ca Mitja classe cadascú
+en Those from here and the new ones
+es Los de siempre y los de fuera
+ca Els de sempre i els de fora
 when me.year=5 & day.week<20
 cast a pupil : 0.3*me.sociability
 cast b pupil : 0.3*me.expect
@@ -674,9 +674,9 @@ w 2.5
 in milestone
 at classroom
 do rel.tension+5 back.tension+5
-en In the group there are those who came from this school and those who came from others. {me} makes a joke about it, and {you} doesn't laugh.
-es En el grupo están quienes ya eran de aquí y quienes vienen de otros centros. {me} hace una broma sobre eso, y a {you} no le hace gracia.
-ca Al grup hi ha qui ja era d'aquí i qui ve d'altres centres. {me} en fa una broma, i a {you} no li fa gràcia.
+en In the class there are two groups that don't mix: those of this school and those who came from others. {me} makes a joke about those from outside, and {you}, who is one of them, is hurt.
+es En clase hay dos grupos que no se mezclan: quienes ya estaban en este instituto y quienes vienen de otros. {me} se burla de la gente de fuera, y a {you} le duele.
+ca A classe hi ha dos grups que no es barregen: qui ja era en aquest institut i qui ve d'altres. {me} es burla de la gent de fora, i a {you} li dol.
 act h_split_notes
 tags plot left_out
 w 2.5
@@ -716,9 +716,9 @@ ca Per al treball en grup els equips es fan sols, i són els de sempre. {x} els 
 
 plot h_carer
 weight 4
-en The one who can
-es Quien puede
-ca Qui pot
+en Looking after the grandmother
+es Cuidar de la abuela
+ca Cuidar l'àvia
 when me.year>4 & day.week>5
 cast a pupil : 0.4*me.duties+0.2*me.empathy
 cast b family : 0.3*me.workload
@@ -736,27 +736,27 @@ w 2.5
 in milestone
 at home
 do me.stress+8 you.stress+8 me.duties+4
-en The grandmother has fallen and can't be alone in the mornings. {you} can't miss work again. Everybody looks at {me}, and nobody says it.
-es La abuela se ha caído y no puede quedarse sola por las mañanas. {you} no puede volver a faltar al trabajo. Miran a {me}, y nadie lo dice.
-ca L'àvia ha caigut i no es pot quedar sola als matins. {you} no pot tornar a faltar a la feina. Miren {me}, i ningú no ho diu.
+en The grandmother has fallen and can't be alone in the mornings. {you} can't miss work again, and expects {me} to miss class to look after her.
+es La abuela se ha caído y no puede estar sola por las mañanas. {you} no puede faltar otra vez al trabajo, y espera que {me} falte a clase para cuidarla.
+ca L'àvia ha caigut i no pot estar sola als matins. {you} no pot faltar una altra vegada a la feina, i espera que {me} falti a classe per cuidar-la.
 act h_carer_misses
 tags plot absent
 w 2.5
 in milestone
 at home
 do me.stress+6 me.energy-8 me.homework-1
-en This week {me} has missed three mornings. In the reason box {me:he|she} writes "doctor", which is half true.
-es Esta semana {me} ha faltado tres mañanas. En el motivo pone «médico», que es verdad a medias.
-ca Aquesta setmana {me} ha faltat tres matins. Al motiu hi posa «metge», que és mitja veritat.
+en {me} has missed three mornings this week to look after {me:his|her} grandmother. On the note {me:he|she} writes only "doctor", so as not to have to explain it.
+es {me} ha faltado tres mañanas esta semana para cuidar a su abuela. En el justificante solo pone «médico», para no tener que explicarlo.
+ca {me} ha faltat tres matins aquesta setmana per cuidar l'àvia. Al justificant només hi posa «metge», per no haver d'explicar-ho.
 act h_carer_known
 tags plot adult_talk
 w 3
 in milestone
 at talkroom
 do me.stress-6 mx.trust+8 x.workload+3
-en {x} has added up the "doctors" and asks who the patient is. {me} tells it in order, as if giving a report.
-es {x} ha sumado los «médicos» y pregunta de quién son. {me} lo cuenta por orden, como quien da un parte.
-ca {x} ha sumat els «metges» i pregunta de qui són. {me} ho explica per ordre, com qui dona un informe.
+en {x} asks {me} why {me:he|she} misses so many mornings. {me} explains that {me:he|she} is looking after {me:his|her} grandmother.
+es {x} le pregunta a {me} por qué falta tantas mañanas. {me} le explica que cuida de su abuela.
+ca {x} pregunta a {me} per què falta tants matins. {me} li explica que cuida la seva àvia.
 act h_carer_aid
 tags plot support
 w 2.5
@@ -772,9 +772,9 @@ w 3
 in milestone
 at home
 do me.mood+10 me.stress-14 me.energy+10 you.stress-10
-en From Monday to Friday, somebody comes at eight. The grandmother gives orders to the newcomer from the armchair, and {me} arrives at first hour for the first time in two months.
-es De lunes a viernes, a las ocho, viene alguien. La abuela le da órdenes desde el sillón, y {me} llega a primera hora por primera vez en dos meses.
-ca De dilluns a divendres, a les vuit, ve algú. L'àvia li dona ordres des de la butaca, i {me} arriba a primera hora per primer cop en dos mesos.
+en Somebody now comes from Monday to Friday to look after the grandmother, and {me} arrives at first hour for the first time in two months.
+es Ahora viene alguien de lunes a viernes a cuidar a la abuela, y {me} llega a primera hora por primera vez en dos meses.
+ca Ara ve algú de dilluns a divendres a cuidar l'àvia, i {me} arriba a primera hora per primera vegada en dos mesos.
 act h_carer_waits
 tags plot mixed_end
 w 3
@@ -790,15 +790,15 @@ w 3
 in milestone
 at classroom
 do me.homework-4 me.stress+6 me.mood-6
-en At the meeting they say that {me} "has switched off". It stays written like that, because nobody there knew anything else.
-es En la reunión dicen que {me} «ha desconectado». Así queda escrito, porque allí nadie sabía otra cosa.
-ca A la reunió diuen que {me} «ha desconnectat». Així queda escrit, perquè allà ningú no en sabia res més.
+en At the meeting they say that {me} has lost interest in studying. Nobody knows that {me:he|she} is looking after {me:his|her} grandmother every morning.
+es En la reunión dicen que {me} ha perdido el interés por estudiar. Nadie sabe que cuida de su abuela cada mañana.
+ca A la reunió diuen que {me} ha perdut l'interès per estudiar. Ningú sap que cuida la seva àvia cada matí.
 
 plot h_eighteen
 weight 4
-en Of age
-es Mayor de edad
-ca Major d'edat
+en Eighteen years old
+es Dieciocho años
+ca Divuit anys
 when me.year>4 & day.week>6
 cast a pupil : 40*(me.age>17)+0.2*me.independence-0.2*me.attends
 cast b tutor
@@ -824,9 +824,9 @@ w 2.5
 in milestone
 at school
 do me.homework-2 you.workload+2
-en There are fourteen notes signed by {me}. {you} spreads them on the table in order of date, and they look like a calendar.
-es Hay catorce justificantes firmados por {me}. {you} los pone en la mesa por orden de fecha, y parecen un calendario.
-ca Hi ha catorze justificants signats per {me}. {you} els posa a la taula per ordre de data, i semblen un calendari.
+en There are fourteen absences of {me}'s with a note signed by {me:himself|herself}. {you} sees that {me:he|she} is missing more and more.
+es {me} lleva catorce faltas justificadas con su propia firma. {you} ve que cada vez falta más.
+ca {me} porta catorze faltes justificades amb la seva pròpia signatura. {you} veu que cada vegada falta més.
 act h_eighteen_letter
 tags plot adult_talk
 w 3
@@ -853,15 +853,15 @@ in milestone
 at school
 do me.homework-4 me.mood-4 you.mood-4
 mark me attends-10
-en {me} loses continuous assessment in five subjects. "It's my decision", {me:he|she} says. {you} answers yes, it is, and that the door of the tutor's room is still the same one.
-es {me} pierde la evaluación continua en cinco materias. «Es mi decisión», dice. {you} contesta que sí, que lo es, y que ya sabe dónde está la tutoría.
-ca {me} perd l'avaluació contínua en cinc matèries. «És decisió meva», diu. {you} contesta que sí, que ho és, i que ja sap on és la tutoria.
+en {me} loses continuous assessment in five subjects for missing so much class. {me:He|She} says that it is {me:his|her} decision. {you} answers that {me:he|she} can still come and ask for help.
+es {me} pierde la evaluación continua en cinco materias por faltar tanto. Dice que es decisión suya. {you} le contesta que aún puede pedir ayuda.
+ca {me} perd l'avaluació contínua en cinc matèries per faltar tant. Diu que és decisió seva. {you} li contesta que encara pot demanar ajuda.
 
 plot h_top_mark
 weight 4
-en Two tenths
-es Dos décimas
-ca Dues dècimes
+en A very high admission mark
+es Una nota de corte muy alta
+ca Una nota de tall molt alta
 when me.year>4 & day.week>12
 cast a pupil : 0.4*me.expect+0.2*me.homework
 cast b teacher : 0.4*me.demand
@@ -887,18 +887,18 @@ w 2.5
 in milestone
 at home
 do me.stress+7 me.sleep-2
-en {me} has a spreadsheet with every mark and what each tenth is worth. {x} asks {me:him|her} out on Saturday; Saturday isn't on the sheet.
-es {me} tiene una hoja de cálculo con cada nota y lo que vale cada décima. {x} le propone salir el sábado; el sábado no está en la hoja.
-ca {me} té un full de càlcul amb cada nota i el que val cada dècima. {x} li proposa sortir dissabte; dissabte no és al full.
+en {me} is obsessed with marks, and has a spreadsheet with what each tenth is worth. {x} asks {me:him|her} out on Saturday, and {me:he|she} says no, to study.
+es {me} tiene una obsesión con las notas, y una hoja de cálculo con lo que vale cada décima. {x} le propone salir el sábado, y dice que no, para estudiar.
+ca {me} té una obsessió amb les notes, i un full de càlcul amb el que val cada dècima. {x} li proposa sortir dissabte, i diu que no, per estudiar.
 act h_top_collapses
 tags plot crying distress
 w 3
 in milestone
 at corridor
 do me.stress+10 me.mood-12 me.energy-10
-en A 7.5. {me} cries in the corridor, and what hurts most is somebody saying "I wish I had that".
-es Un 7,5. {me} llora en el pasillo, y lo que más le duele es que alguien diga «ojalá yo».
-ca Un 7,5. {me} plora al passadís, i el que li fa més mal és que algú digui «tant de bo jo».
+en {me} gets a 7.5 and cries in the corridor. Somebody tells {me:him|her} "I wish I had that", and it makes {me:him|her} feel worse.
+es {me} saca un 7,5 y llora en el pasillo. Alguien le dice «ya lo quisiera yo», y se siente peor.
+ca {me} treu un 7,5 i plora al passadís. Algú li diu «ja el voldria jo», i se sent pitjor.
 act h_top_rests
 tags plot good_end
 w 3
@@ -915,9 +915,9 @@ in milestone
 at home
 do me.stress+8 me.energy-10 me.belonging-4
 mark me sleep-5
-en {me} gets the 9 back, and sleeps five hours a night. When {x} asks how {me:he|she} is, {me:he|she} answers with the average.
-es {me} recupera el 9, y duerme cinco horas. Cuando {x} le pregunta cómo está, contesta con la media.
-ca {me} recupera el 9, i dorm cinc hores. Quan {x} li pregunta com està, respon amb la mitjana.
+en {me} gets the 9 back, sleeping only five hours a night. When {x} asks how {me:he|she} is, {me:he|she} only talks about the average.
+es {me} recupera el 9, durmiendo solo cinco horas. Cuando {x} le pregunta cómo está, solo habla de la nota media.
+ca {me} recupera el 9, dormint només cinc hores. Quan {x} li pregunta com està, només parla de la nota mitjana.
 act h_top_stops
 tags plot mixed_end
 w 3
@@ -930,9 +930,9 @@ ca «Per a què vols el deu?», pregunta {you}, i ho pregunta de debò. {me} no 
 
 plot h_language_exam
 weight 4
-en Exam in two languages
-es Examen en dos lenguas
-ca Examen en dues llengües
+en Exams in a new language
+es Exámenes en una lengua nueva
+ca Exàmens en una llengua nova
 when me.year>4 & day.week>4
 cast a pupil : 65-me.language+20*me.arrived_late
 cast b teacher : 0.3*me.warmth
@@ -985,15 +985,15 @@ w 3
 in milestone
 at classroom
 do me.confidence-4 me.mood-8 me.stress+4
-en "It is fine in content, but the expression pulls it down", {me} reads on the exam. It is the third with the same sentence, and nobody has told {me:him|her} how it is lifted.
-es «El contenido está bien, pero la expresión baja la nota», lee {me} en el examen. Es el tercero con la misma frase, y nadie le ha dicho cómo se sube.
-ca «El contingut està bé, però l'expressió abaixa la nota», llegeix {me} a l'examen. És el tercer amb la mateixa frase, i ningú no li ha dit com s'apuja.
+en {me} loses marks in every exam for {me:his|her} way of writing, not for what {me:he|she} knows. Nobody explains how to improve it.
+es A {me} le bajan la nota en cada examen por cómo se expresa, no por lo que sabe. Nadie le explica cómo mejorarlo.
+ca A {me} li abaixen la nota a cada examen per com s'expressa, no pel que sap. Ningú li explica com millorar-ho.
 
 plot h_changing_branch
 weight 12
-en The other branch
-es La otra modalidad
-ca L'altra modalitat
+en Changing branch of batxillerat
+es Cambiar de modalidad de batxillerat
+ca Canviar de modalitat de batxillerat
 when me.year=5 & day.week>2 & day.week<9
 cast a pupil : 20*me.why_undecided+0.2*me.worrying
 cast b tutor
@@ -1008,9 +1008,9 @@ w 2.5
 in milestone
 at classroom
 do me.stress+6 me.mood-4
-en While {me} does exercises, {me:he|she} hears the other half of the class through the wall talking about something that {me:he|she} would like to be talking about.
-es Mientras {me} hace ejercicios, oye por la pared a la otra mitad de la clase hablar de algo de lo que le gustaría estar hablando.
-ca Mentre {me} fa exercicis, sent per la paret l'altra meitat de la classe parlar d'una cosa de la qual li agradaria estar parlant.
+en {me} thinks {me:he|she} has chosen the wrong branch: would rather be in the class next door, with the other half of the group.
+es {me} cree que se ha equivocado de modalidad: preferiría estar en la clase de al lado, con la otra mitad del grupo.
+ca {me} creu que s'ha equivocat de modalitat: preferiria ser a la classe del costat, amb l'altra meitat del grup.
 act h_branch_asks
 tags plot
 w 2.5
@@ -1041,9 +1041,9 @@ ca Enguany ja no queda lloc a l'altra modalitat. {me} continuarà en aquesta, i 
 
 plot h_pair_studies
 weight 4
-en Tuesdays and Thursdays
-es Martes y jueves
-ca Dimarts i dijous
+en Helping younger pupils with homework
+es Ayudar con los deberes a los pequeños
+ca Ajudar els petits amb els deures
 when me.year>4 & day.week>4
 cast a pupil : 0.3*me.homework+0.2*me.empathy
 cast b younger : 0.3*(60-me.homework)
@@ -1068,9 +1068,9 @@ w 2
 in milestone
 at library
 do me.stress+3 rel.tension+3
-en {you} hasn't brought the book, nor the notebook, nor any wish to be there. {me} understands, all at once, several of {me:his|her} teachers.
-es {you} no ha traído ni el libro, ni la libreta, ni ganas. {me} entiende de golpe a varios de sus profesores.
-ca {you} no ha portat ni el llibre, ni la llibreta, ni ganes. {me} entén de cop uns quants dels seus professors.
+en {you} doesn't want {me}'s help: hasn't brought the book or the notebook. {me} understands now how some teachers feel.
+es {you} no quiere la ayuda de {me}: no ha traído ni el libro ni la libreta. {me} entiende ahora cómo se siente el profesorado a veces.
+ca {you} no vol l'ajuda de {me}: no ha portat ni el llibre ni la llibreta. {me} entén ara com se sent el professorat de vegades.
 act h_pair_clicks
 tags plot support
 w 2.5
@@ -1101,9 +1101,9 @@ ca Amb els seus propis exàmens a sobre, {me} ha de deixar els dijous. {x} busca
 
 plot h_contract
 weight 4
-en The contract
-es El contrato
-ca El contracte
+en Studying and working in a shop
+es Estudiar y trabajar en una tienda
+ca Estudiar i treballar en una botiga
 when me.year>4 & day.week>4
 cast a pupil : 40*me.works+0.2*(60-me.means)
 cast b friend : 30*you.works
@@ -1120,9 +1120,9 @@ w 2.5
 in milestone
 at home
 do me.stress+6 me.mood-4
-en {me} has worked twenty-six hours and has been paid for sixteen. The rest, says the manager, were training.
-es {me} ha trabajado veintiséis horas y le han pagado dieciséis. El resto, dice el encargado, eran formación.
-ca {me} ha treballat vint-i-sis hores i n'hi han pagat setze. La resta, diu l'encarregat, eren formació.
+en {me} has worked twenty-six hours and has been paid for only sixteen. The manager says that the rest were training, and it is a deception.
+es {me} ha trabajado veintiséis horas y solo le han pagado dieciséis. Su responsable dice que el resto era formación, y es un engaño.
+ca {me} ha treballat vint-i-sis hores i només n'hi han pagat setze. El responsable diu que la resta era formació, i és un engany.
 act h_contract_reads
 tags plot adult_talk
 w 2.5
@@ -1156,24 +1156,24 @@ w 3
 in milestone
 at home
 do me.mood-6 me.stress+4 me.confidence+2 me.energy+6
-en The following week {me} isn't on the rota. {me:He|She} has lost the job and has the afternoons back. A union lawyer, free on Tuesdays, looks at the papers.
-es A la semana siguiente {me} no sale en el cuadrante. Se ha quedado sin trabajo, y con las tardes libres. Una abogada del sindicato, gratis los martes, mira los papeles.
-ca La setmana següent {me} no surt al quadrant. S'ha quedat sense feina, i amb les tardes lliures. Una advocada del sindicat, gratis els dimarts, mira els papers.
+en {me} claimed the hours they owed {me:him|her}, and has been fired for it. A free union lawyer is looking at the case.
+es {me} reclamó las horas que le debían, y por eso le han despedido. Una abogada del sindicato mira el caso gratis.
+ca {me} va reclamar les hores que li devien, i per això {me:l'han acomiadat|l'han acomiadada}. Una advocada del sindicat mira el cas gratis.
 act h_contract_swallows
 tags plot bad_end
 w 3
 in milestone
 at home
 do me.mood-6 me.confidence-3
-en "If you say anything they won't call you again", they tell {me} at work. {me:He|She} says nothing, and they call {me:him|her} for Sunday, also as training.
-es «Si dices algo, no te vuelven a llamar», le avisan a {me} en el trabajo. No dice nada, y le llaman para el domingo, también como formación.
-ca «Si dius res, no et tornaran a trucar», avisen {me} a la feina. No diu res, i li truquen per diumenge, també com a formació.
+en {me} doesn't claim the unpaid hours, for fear of losing the job. They call {me:him|her} for Sunday, and won't pay for it either.
+es {me} no reclama las horas que no le han pagado, por miedo a perder el trabajo. Le llaman para el domingo, y tampoco se lo pagarán.
+ca {me} no reclama les hores que no li han pagat, per por de perdre la feina. {me:El|La} criden per diumenge, i tampoc l'hi pagaran.
 
 plot h_farewell_letter
 weight 4
-en Things before leaving
-es Cosas antes de irse
-ca Coses abans de marxar
+en Saying goodbye to the school
+es Despedirse del centro
+ca Acomiadar-se del centre
 when me.year=6 & day.week>20
 cast a pupil : 0.3*me.sensitivity+0.2*me.belonging
 cast b teacher : 0.3*me.warmth
@@ -1206,9 +1206,9 @@ w 3
 in milestone
 at corridor
 do me.mood+12 you.mood+14 you.motivation+4 rel.closeness+6
-en {me} tells {you} which day it was, and what sentence. {you} didn't remember saying it, and has to pretend to look for the keys.
-es {me} le cuenta a {you} qué día fue, y qué frase. {you} no se acordaba de haberla dicho, y hace como que busca las llaves.
-ca {me} explica a {you} quin dia va ser, i quina frase. {you} no recordava haver-la dit, i fa veure que busca les claus.
+en {me} thanks {you} for a sentence that {you:he|she} said one day and that helped {me:him|her} a lot. {you} didn't remember it, and is moved.
+es {me} le da las gracias a {you} por una frase que le dijo un día y que le ayudó mucho. {you} no la recordaba, y se emociona.
+ca {me} dona les gràcies a {you} per una frase que li va dir un dia i que {me:el|la} va ajudar molt. {you} no la recordava, i s'emociona.
 act h_letter_runs
 tags plot mixed_end
 w 3
@@ -1222,9 +1222,9 @@ ca Entre exàmens i impresos, la llista es queda en la segona. {x} la guarda al 
 plot h_group_chat
 matter bullying
 weight 4
-en What is said in the group
-es Lo que se dice en el grupo
-ca El que es diu al grup
+en Insults in the class chat
+es Insultos en el chat de la clase
+ca Insults al xat de la classe
 when me.year>4 & day.week>7
 cast a pupil : 0.3*me.sociability
 cast b rival
@@ -1241,27 +1241,27 @@ w 2.5
 in milestone
 at home
 do back.tension+6 rel.tension+6 you.mood-6
-en In a chat without {you}, somebody makes fun of how {you:he|she} presented {you:his|her} work. {me} answers with a laughing face, without thinking.
-es En un grupo sin {you}, alguien se ríe de su última exposición. {me} contesta con una carita de risa, sin pensarlo.
-ca En un grup sense {you}, algú es riu de la seva última exposició. {me} contesta amb una cara de riure, sense pensar-hi.
+en In a chat without {you}, they make fun of how {you:he|she} presented {you:his|her} work. {me} answers with a laughing face, and so joins in the mockery.
+es En un chat sin {you}, se burlan de cómo expuso su trabajo. {me} contesta con una carita de risa, y así participa en la burla.
+ca En un xat sense {you}, es burlen de com va exposar el seu treball. {me} contesta amb una careta de riure, i així participa en la burla.
 act h_chat_screen
 tags plot
 w 3
 in milestone
 at school
 do you.mood-10 you.belonging-6 back.tension+12 me.stress+8
-en A screenshot reaches {you}. Of the whole chat, {you:he|she} only looks at one thing: {me}'s little face.
-es A {you} le llega una captura. De toda la conversación solo mira una cosa: la carita de {me}.
-ca A {you} li arriba una captura. De tota la conversa només mira una cosa: la cara de riure de {me}.
+en Somebody sends {you} a screenshot of the chat where they make fun of {you:him|her}. What hurts most is that {me} laughed.
+es Alguien le manda a {you} una captura del chat donde se burlan. Lo que más le duele es que {me} se riera.
+ca Algú envia a {you} una captura del xat on se'n burlen. El que més li dol és que {me} rigués.
 act h_chat_faces
 tags plot
 w 3
 in milestone
 at corridor
 do me.stress+4 rel.tension-4 back.tension-5
-en {me} goes up to {you} before the first hour: "It was me. It wasn't funny, and I laughed". {you} takes a while to answer.
-es {me} se acerca a {you} antes de la primera hora: «Fui yo. No tenía gracia, y me reí». {you} tarda en contestar.
-ca {me} s'acosta a {you} abans de la primera hora: «Vaig ser jo. No tenia gràcia, i vaig riure». {you} triga a contestar.
+en {me} admits to {you} having laughed at {you:him|her} in the chat, and says sorry. {you} takes a while to answer.
+es {me} le reconoce a {you} que se rio de {you:él|ella} en el chat, y le pide perdón. {you} tarda en contestar.
+ca {me} reconeix a {you} que se'n va riure al xat, i li demana perdó. {you} triga a contestar.
 act h_chat_rules
 tags plot good_end
 w 3
@@ -1286,15 +1286,15 @@ w 3
 in milestone
 at school
 do you.belonging-6 you.loneliness+8 back.closeness-8
-en Nobody says anything to {you}, and each believes that somebody else has. {you} changes seats, and then hours at the library.
-es Nadie le dice nada a {you}, y cada cual cree que ya lo ha hecho alguien. {you} se cambia de sitio, y luego de hora en la biblioteca.
-ca Ningú no diu res a {you}, i cadascú es pensa que ja ho ha fet algú altre. {you} es canvia de lloc, i després d'hora a la biblioteca.
+en Everybody knows that they have made fun of {you} in the chat, and nobody apologises. {you} sits away from the rest, and then goes to the library alone.
+es Todo el mundo sabe que en el chat se han burlado de {you}, y nadie le pide perdón. {you} se sienta lejos, y luego se va a solas a la biblioteca.
+ca Tothom sap que al xat s'han burlat de {you}, i ningú li demana perdó. {you} seu lluny, i després se'n va a soles a la biblioteca.
 
 plot h_late_bloomer
 weight 4
-en Second try
-es A la segunda
-ca A la segona
+en Repeating batxillerat
+es Repetir batxillerat
+ca Repetir batxillerat
 when me.year>4 & day.week>2
 cast a pupil : 60*me.repeater+0.2*me.perseverance
 cast b teacher : 0.3*me.demand
@@ -1311,18 +1311,18 @@ w 2.5
 in milestone
 at classroom
 do me.mood-4 me.confidence-1
-en {me} is the only one in the class who already has the book, underlined. {me:His|Her} own handwriting of a year ago gives {me:him|her} advice in the margins.
-es {me} es la única persona de la clase que ya tiene el libro, y subrayado. Su propia letra de hace un año le da consejos en los márgenes.
-ca {me} és l'única persona de la classe que ja té el llibre, i subratllat. La seva pròpia lletra de fa un any li dona consells als marges.
+en {me} is repeating the year, and is the only one in the class who already has the book underlined, from last year.
+es {me} repite curso, y nadie más en clase tiene ya el libro subrayado, del año pasado.
+ca {me} repeteix curs, i ningú més a classe té ja el llibre subratllat, de l'any passat.
 act h_second_boring
 tags plot
 w 2
 in milestone
 at classroom
 do me.attention-6
-en {me} knows the example that comes next, and the joke after the example. The danger isn't that it is hard: it is that it looks easy.
-es {me} se sabe el ejemplo que viene ahora, y el chiste de después del ejemplo. El peligro no es que sea difícil: es que parece fácil.
-ca {me} se sap l'exemple que ve ara, i l'acudit de després de l'exemple. El perill no és que sigui difícil: és que sembla fàcil.
+en {me}, who is repeating, already knows every example and gets bored. The risk is thinking that it is easy and not studying.
+es {me}, que repite, ya conoce todos los ejemplos y se aburre. El riesgo es creer que es fácil y no estudiar.
+ca {me}, que repeteix, ja coneix tots els exemples i s'avorreix. El risc és creure que és fàcil i no estudiar.
 act h_second_helps
 tags plot helped
 w 2.5
@@ -1353,9 +1353,9 @@ ca {me} va anar a l'examen sense obrir el llibre, {me:convençut|convençuda} qu
 
 plot h_tutor_of_second
 weight 4
-en Thirty futures
-es Treinta futuros
-ca Trenta futurs
+en What to study next year
+es Qué estudiar el curso que viene
+ca Què estudiar el curs que ve
 when me.year=6 & day.week>11
 cast a tutor
 cast b pupil : 20*me.why_undecided+0.2*me.worrying
@@ -1407,6 +1407,6 @@ w 3
 in milestone
 at staffroom
 do me.stress+10 me.mood-10 me.motivation-5
-en {me} has done all thirty, some in the corridor and some in five minutes. In the staffroom {me:he|she} says that next year {me:he|she} doesn't want to be a tutor.
-es {me} ha hecho las treinta, algunas en el pasillo y algunas en cinco minutos. En la sala de profesores dice que el año que viene no quiere tutoría.
-ca {me} ha fet les trenta, algunes al passadís i algunes en cinc minuts. A la sala de professors diu que l'any vinent no vol tutoria.
+en {me} is exhausted: has done all thirty interviews, some in the corridor and some in five minutes. Next year {me:he|she} doesn't want to be a tutor.
+es {me} no puede más: ha hecho las treinta entrevistas, algunas en el pasillo y otras en cinco minutos. El año que viene no quiere ser tutor{me:|a}.
+ca {me} no pot més: ha fet les trenta entrevistes, algunes al passadís i altres en cinc minuts. L'any que ve no vol ser tutor{me:|a}.

@@ -2,9 +2,9 @@
 plot first_list
 weight 4
 when day.week<3
-en Not on any list
-es Fuera de las listas
-ca Fora de les llistes
+en New at the school
+es Primer día en un centro nuevo
+ca Primer dia en un centre nou
 cast a pupil : 60-me.means
 cast b office
 cast c tutor
@@ -62,9 +62,9 @@ plot summer_changed
 matter bullying
 weight 4
 when day.week<4
-en Fourteen centimetres
-es Catorce centímetros
-ca Catorze centímetres
+en A body that has changed
+es Un cuerpo que ha cambiado
+ca Un cos que ha canviat
 cast a pupil : 0.3*me.sensitivity
 cast b friend
 cast c pupil
@@ -79,27 +79,27 @@ w 3
 in milestone
 at classroom
 do me.stress+8
-en {me} has come back from the summer with another voice and another body. The chair is the same as last year, and no longer fits.
-es {me} ha vuelto del verano con otra voz y otro cuerpo. La silla es la del curso pasado, y ya no le sirve.
-ca {me} ha tornat de l'estiu amb una altra veu i un altre cos. La cadira és la del curs passat, i ja no li va bé.
+en {me} has grown a lot over the summer, and feels strange in {me:his|her} own body. The chair is too small.
+es {me} ha crecido mucho en verano, y siente raro su propio cuerpo. La silla se le ha quedado pequeña.
+ca {me} ha crescut molt a l'estiu, i sent estrany el seu propi cos. La cadira li ha quedat petita.
 act s_summer_changed_teased
 tags plot
 w 2.5
 in milestone
 at corridor
 do me.mood-8 me.stress+8
-en "What did they give you to eat?", says {x}. It is the ninth time in three days that somebody has said something about it to {me}.
-es «¿Qué te han dado de comer?», dice {x}. Es la novena vez en tres días que alguien le comenta algo a {me}.
-ca «Què t'han donat per menjar?», diu {x}. És la novena vegada en tres dies que algú fa un comentari a {me}.
+en {x} makes fun of how much {me} has grown. It is the ninth remark about {me:his|her} body in three days, and it hurts {me:him|her}.
+es {x} se burla de lo que ha crecido {me}. Es el noveno comentario sobre su cuerpo en tres días, y le duele.
+ca {x} es burla del que ha crescut {me}. És el novè comentari sobre el seu cos en tres dies, i li dol.
 act s_summer_changed_hides
 tags plot
 w 2.5
 in milestone
 at gym
 do me.stress+6 me.mood-4
-en {me} does gym in a jersey two sizes too big, and changes in the toilet with the bolt drawn.
-es {me} hace gimnasia con una camiseta dos tallas más grande, y se cambia en el lavabo con el pestillo echado.
-ca {me} fa gimnàstica amb una samarreta dues talles més gran, i es canvia al lavabo amb el forrellat passat.
+en {me} is ashamed of {me:his|her} body because of the remarks. {me:He|She} hides it under a big jersey, and changes in the toilet.
+es A {me} le da vergüenza su cuerpo por los comentarios. Lo esconde bajo un jersey grande, y se cambia en el baño.
+ca A {me} li fa vergonya el seu cos pels comentaris. L'amaga sota un jersei gros, i es canvia al lavabo.
 act s_summer_changed_friend
 tags plot
 w 2.5
@@ -121,9 +121,9 @@ ca Ha arribat una cadira nova, amb el nom de {me} en una etiqueta. A la classe h
 plot split_up
 weight 4
 when day.week<3
-en New lists
-es Listas nuevas
-ca Llistes noves
+en Separated into different classes
+es Separación en clases distintas
+ca Separació en classes diferents
 cast a pupil : 0.4*me.approval
 cast b elsewhere
 cast c tutor
@@ -156,9 +156,9 @@ w 2.5
 in milestone
 at classroom
 do me.belonging-3 me.mood-4
-en {me} has nobody to turn round to. {me:He|She} spends the first lesson learning the back of twenty-five heads.
-es {me} no tiene a quién girarse. Pasa la primera clase aprendiéndose veinticinco nucas.
-ca {me} no té ningú a qui girar-se. Passa la primera classe aprenent-se vint-i-cinc clatells.
+en {me} has no friends in the new group, and spends the first lesson without speaking to anybody.
+es {me} no tiene ninguna amistad en el grupo nuevo, y pasa la primera clase sin hablar con nadie.
+ca {me} no té cap amistat al grup nou, i passa la primera classe sense parlar amb ningú.
 act s_split_up_yard
 tags plot good_end
 w 3
@@ -174,15 +174,15 @@ w 3
 in milestone
 at court
 do me.mood-8 rel.closeness-10 back.closeness-8
-en {you} has other people now, and says hello from there. {me} realises on Thursday that {me:he|she} hasn't looked for {you:him|her} all week.
-es {you} tiene ya otra gente, y saluda desde allí. Un día {me} se da cuenta de que lleva toda la semana sin buscar a {you}.
-ca {you} ja té una altra gent, i saluda des d'allà. Un dia {me} s'adona que fa tota la setmana que no busca {you}.
+en {you} has other friends in the new group. {me} realises that {me:he|she} has stopped looking for {you:him|her} too.
+es {you} tiene otras amistades en el grupo nuevo. {me} se da cuenta de que también ha dejado de buscarle.
+ca {you} té altres amistats al grup nou. {me} s'adona que també ha deixat de buscar-{you:lo|la}.
 plot second_hand
 weight 3
 when day.week<5
-en Someone else's name
-es El nombre de otra persona
-ca El nom d'algú altre
+en Second-hand textbooks
+es Libros de texto de segunda mano
+ca Llibres de text de segona mà
 cast a pupil : 60-me.means
 cast b pupil : 30*me.shares+0.2*me.empathy
 cast c teacher
@@ -206,9 +206,9 @@ w 2.5
 in milestone
 at classroom
 do me.mood-6 me.stress+6
-en The edition isn't the same: page 40 of the others is {me}'s page 37. Someone says that {me} always comes on another page.
-es La edición no es la misma: la página 40 de la clase es la 37 de {me}. Alguien dice que siempre va en otra página.
-ca L'edició no és la mateixa: la pàgina 40 de la classe és la 37 de {me}. Algú diu que sempre va a una altra pàgina.
+en {me}'s book is second-hand, an old edition, and the pages don't match. Somebody makes fun of it.
+es El libro de {me} es de segunda mano, de una edición vieja, y las páginas no coinciden. Alguien se burla.
+ca El llibre de {me} és de segona mà, d'una edició vella, i les pàgines no coincideixen. Algú se'n burla.
 act s_second_hand_note
 tags plot
 w 2.5
@@ -239,9 +239,9 @@ ca {x} reconeix la lletra: és d'algú que té mala fama al centre. {me} va a pr
 plot secret_gift
 weight 4
 when day.week>9 & day.week<13
-en The slip with the name
-es El papelito
-ca El paperet
+en A present for someone you can't stand
+es Un regalo para alguien que cae mal
+ca Un regal per a algú que cau malament
 cast a pupil
 cast b rival
 cast c tutor
@@ -256,18 +256,18 @@ w 3
 in milestone
 at classroom
 do me.stress+6
-en The class is doing a secret gift, three euros at most. {me} unfolds the slip of paper: {you}. It had to be {you}.
-es La clase hace el amigo invisible, tres euros como máximo. {me} desdobla el papelito: {you}. Tenía que ser {you}.
-ca La classe fa l'amic invisible, tres euros com a màxim. {me} desplega el paperet: {you}. Havia de ser {you}.
+en In the draw for the secret gift {me} gets {you}, whom {me:he|she} can't stand.
+es En el sorteo del regalo secreto, a {me} le toca {you}, con quien se lleva mal.
+ca Al sorteig del regal secret, a {me} li toca {you}, amb qui s'avé malament.
 act s_secret_gift_swaps
 tags plot
 w 2.5
 in milestone
 at corridor
 do me.stress+4
-en {me} offers {me:his|her} slip to four people. Nobody wants it, and that makes {me:him|her} think.
-es {me} ofrece su papelito a cuatro personas. Nadie lo quiere, y eso le da que pensar.
-ca {me} ofereix el seu paperet a quatre persones. Ningú no el vol, i això li fa pensar.
+en {me} wants to swap {me:his|her} slip so as not to give {you} a present. Nobody wants {you}'s name, and {me} realises how alone {you:he|she} is.
+es {me} quiere cambiar su papel para no regalarle nada a {you}. Nadie quiere ese nombre, y {me} se da cuenta de lo mal que tratan a {you}.
+ca {me} vol canviar el seu paper per no regalar res a {you}. Ningú vol aquell nom, i {me} s'adona de com tracten de malament {you}.
 act s_secret_gift_thinks
 tags plot
 w 2.5
@@ -283,25 +283,25 @@ w 3
 in milestone
 at classroom
 do you.mood-10 rel.tension+8 back.tension+14 all.stress+2
-en The parcel has a deodorant in it. A few people laugh. {you} closes the paper again very carefully, and {x} asks who it was, without raising {x:his|her} voice.
-es El paquete lleva un desodorante. Se ríen unos cuantos. {you} vuelve a cerrar el papel con mucho cuidado, y {x} pregunta quién ha sido, sin levantar la voz.
-ca El paquet porta un desodorant. Riuen uns quants. {you} torna a tancar el paper amb molta cura, i {x} pregunta qui ha estat, sense alçar la veu.
+en {me} gives {you} a deodorant as a secret gift, to say that {you:he|she} smells. Some laugh, and {you} is humiliated. {x} asks who did it.
+es {me} le regala a {you} un desodorante, para decirle que huele mal. Hay quien se ríe, y {you} se siente fatal. {x} pregunta quién ha sido.
+ca {me} regala a {you} un desodorant, per dir-li que fa mala olor. Hi ha qui riu, i {you} se sent fatal. {x} pregunta qui ha estat.
 act s_secret_gift_opens
 tags plot good_end
 w 3
 in milestone
 at classroom
 do you.mood+14 rel.tension-20 back.tension-22 me.mood+8
-en {you} looks round the class for the person who could have known that {you:he|she} collects keyrings. {you:His|Her} eyes pass over {me} without stopping. {me} doesn't say anything.
-es {you} busca con la mirada quién podía saber que colecciona llaveros. Pasa por {me} sin detenerse. {me} no dice nada.
-ca {you} busca amb la mirada qui podia saber que col·lecciona clauers. Passa per {me} sense aturar-se. {me} no diu res.
+en {you} loves the present: it is a keyring, and {you:he|she} collects them. {you:He|She} doesn't guess that it is from {me}, who says nothing.
+es A {you} le encanta el regalo: es un llavero, y los colecciona. No adivina que es de {me}, que no dice nada.
+ca A {you} li encanta el regal: és un clauer, i en col·lecciona. No endevina que és de {me}, que no diu res.
 plot first_christmas
 matter deaths
 weight 4
 when day.week>9 & day.week<13
-en One plate too many
-es Un plato de más
-ca Un plat de més
+en First Christmas without the grandfather
+es Primera Navidad sin el abuelo
+ca Primer Nadal sense l'avi
 cast a pupil : 60-me.mood
 cast b family
 cast c friend
@@ -316,36 +316,36 @@ w 3
 in milestone
 at classroom
 do me.mood-10 me.stress+6
-en The class is putting up paper stars. {me} cuts {me:his|hers} out and leaves it in the desk. They will be the first holidays without {me:his|her} grandfather.
-es La clase cuelga estrellas de papel. {me} recorta la suya y la deja en el cajón. Serán las primeras fiestas sin su abuelo.
-ca La classe penja estrelles de paper. {me} retalla la seva i la deixa al calaix. Seran les primeres festes sense l'avi.
+en It will be {me}'s first Christmas since {me:his|her} grandfather died. {me:He|She} doesn't feel like putting up decorations.
+es Será la primera Navidad de {me} desde que murió su abuelo. No tiene ganas de poner adornos.
+ca Serà el primer Nadal de {me} des que va morir el seu avi. No té ganes de posar guarniments.
 act s_first_christmas_snaps
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.stress+8
-en "What are you so happy about?", {me} says to {x}. {x} stops with the sticky tape in {x:his|her} teeth.
-es «¿Y a ti qué te hace tanta gracia?», le suelta {me} a {x}, que se queda con el celo entre los dientes.
-ca «I a tu què et fa tanta gràcia?», etziba {me} a {x}, que es queda amb la cinta adhesiva entre les dents.
+en {me} misses {me:his|her} dead grandfather and takes it out on {x}: can't bear seeing {x:him|her} so happy about Christmas.
+es {me} echa de menos a su abuelo muerto y lo paga con {x}: no soporta verle tan feliz por la Navidad.
+ca {me} troba a faltar l'avi mort i ho paga amb {x}: no suporta {x:veure'l|veure-la} tan feliç pel Nadal.
 act s_first_christmas_asks
 tags plot home_talk
 w 2.5
 in milestone
 at home
 do me.stress-4 you.stress-4
-en {me} asks what they are going to do this year. {you} had been waiting for a fortnight for somebody to ask.
-es {me} pregunta qué van a hacer este año. {you} llevaba quince días esperando que alguien lo preguntara.
-ca {me} pregunta què faran aquest any. {you} feia quinze dies que esperava que algú ho preguntés.
+en {me} asks how they will spend Christmas now that the grandfather has died. {you} didn't dare to bring it up either.
+es {me} pregunta cómo pasarán la Navidad ahora que ha muerto el abuelo. {you} tampoco se atrevía a hablar de ello.
+ca {me} pregunta com passaran el Nadal ara que ha mort l'avi. {you} tampoc no gosava parlar-ne.
 act s_first_christmas_plate
 tags plot good_end
 w 3
 in milestone
 at home
 do me.mood+10 you.mood+10 rel.closeness+6
-en They lay his place and tell stories about him, the bad ones too: the one about the burnt turkey, the one about the car. Nobody had laughed at that table for months.
-es Ponen su plato, y cuentan historias suyas, también las malas: la del pavo quemado, la del coche. En esa mesa no se reía nadie desde hacía meses.
-ca Paren el seu plat, i expliquen històries seves, també les dolentes: la del gall dindi cremat, la del cotxe. En aquella taula feia mesos que no reia ningú.
+en At Christmas they lay a place for the dead grandfather and tell stories about him. They laugh together for the first time in months.
+es En Navidad ponen un plato para el abuelo muerto y cuentan anécdotas suyas. Se ríen por primera vez en meses.
+ca Per Nadal posen un plat per a l'avi mort i expliquen anècdotes seves. Riuen per primera vegada en mesos.
 act s_first_christmas_away
 tags plot mixed_end
 w 3
@@ -359,9 +359,9 @@ plot holidays_worst
 matter lunch
 weight 4
 when day.week>10 & day.week<14
-en Sixteen days without school
-es Dieciséis días sin clase
-ca Setze dies sense classe
+en Holidays without heating or food
+es Vacaciones sin calefacción ni comida
+ca Vacances sense calefacció ni menjar
 cast a pupil : 60-me.means+0.4*me.stress
 cast b educator
 cast c monitor
@@ -376,18 +376,18 @@ w 3
 in milestone
 at classroom
 do me.stress+12 me.mood-8
-en Everybody counts the days left until the holidays. {me} counts the ones the holidays last: sixteen, without canteen and without heating.
-es La clase cuenta los días que faltan para las vacaciones. {me} cuenta los que duran: dieciséis, sin comedor y sin calefacción.
-ca La classe compta els dies que falten per a les vacances. {me} compta els que duren: setze, sense menjador i sense calefacció.
+en {me} doesn't want the holidays to come: for sixteen days there will be no school lunch, and at home there is hardly any food or heating.
+es {me} no quiere que lleguen las vacaciones: durante dieciséis días no habrá comedor, y en casa casi no hay comida ni calefacción.
+ca {me} no vol que arribin les vacances: durant setze dies no hi haurà menjador, i a casa gairebé no hi ha menjar ni calefacció.
 act s_holidays_worst_hidden
 tags plot
 w 2.5
 in milestone
 at canteen
 do me.stress+4
-en {x} sees {me} put bread and three yoghurts in {me:his|her} rucksack. {x} brings another four, and says that they expire tomorrow. They expire in a month.
-es {x} ve que {me} se guarda pan y tres yogures en la mochila. Le trae cuatro más, y dice que caducan mañana. Caducan dentro de un mes.
-ca {x} veu que {me} es desa pa i tres iogurts a la motxilla. N'hi porta quatre més, i diu que caduquen demà. Caduquen d'aquí a un mes.
+en {x} sees that {me} hides food from the canteen to have some in the holidays. {x:He|She} gives {me:him|her} more, saying that it is about to expire.
+es {x} ve que {me} esconde comida del comedor para tenerla en vacaciones. Le da más, diciendo que está a punto de caducar.
+ca {x} veu que {me} amaga menjar del menjador per tenir-ne a les vacances. Li'n dona més, dient que està a punt de caducar.
 act s_holidays_worst_boxes
 tags plot
 w 2.5
@@ -412,15 +412,15 @@ w 3
 in milestone
 at talkroom
 do me.mood-6
-en There was no place left. {me} takes away a box, a telephone number and the opening hours of the library, which nobody had thought of until {me} asked.
-es No quedaban plazas. {me} se lleva una caja, un número de teléfono y el horario de la biblioteca del barrio, en la que nadie había caído hasta que preguntó.
-ca No quedaven places. {me} s'enduu una caixa, un número de telèfon i l'horari de la biblioteca del barri, en què ningú no havia pensat fins que ho va preguntar.
+en There is no free place for {me} at the holiday club. {you} gives {me:him|her} a box of food, a phone number and the library's opening hours.
+es No queda plaza para {me} en el casal de vacaciones. {you} le da una caja de comida, un teléfono y el horario de la biblioteca.
+ca No queda plaça per a {me} al casal de vacances. {you} li dona una capsa de menjar, un telèfon i l'horari de la biblioteca.
 plot winter_play
 weight 4
 when day.week>8 & day.week<12
-en The tree with one line
-es El árbol que tenía una frase
-ca L'arbre que tenia una frase
+en Not wanting to act
+es No querer actuar en la obra
+ca No voler actuar a l'obra
 cast a pupil : 60-me.confidence
 cast b teacher
 cast c pupil : 0.3*me.sociability
@@ -477,9 +477,9 @@ ca {me} va dir la seva frase, bé i fort. La va dir en una altra escena. {you} l
 plot january_shoes
 weight 3
 when day.week>13 & day.week<18
-en What did you get?
-es ¿Qué te han traído?
-ca Què t'han portat?
+en No presents this Christmas
+es Una Navidad sin regalos
+ca Un Nadal sense regals
 cast a pupil : 60-me.means
 cast b pupil : me.means-35
 cast c tutor
@@ -495,60 +495,60 @@ w 3
 in milestone
 at classroom
 do me.stress+8 me.mood-4
-en First days after the holidays, and the question goes round the class: "What did you get?" It is coming up {me}'s row.
-es Primeros días después de las fiestas, y la pregunta va dando la vuelta a la clase: «¿Qué te han traído?». Ya sube por la fila de {me}.
-ca Primers dies després de les festes, i la pregunta va fent la volta a la classe: «Què t'han portat?». Ja puja per la fila de {me}.
+en Everybody tells what presents they got. {me} got hardly anything, and is afraid that they will ask.
+es Todo el mundo cuenta qué regalos ha tenido. {me} casi no ha tenido, y teme que le pregunten.
+ca Tothom explica quins regals ha tingut. {me} gairebé no n'ha tingut, i tem que li ho preguntin.
 act s_january_shoes_invents
 tags plot secret_kept
 w 2.5
 in milestone
 at classroom
 do me.stress+8
-en "A console", says {me}. "Which one?", asks {you}. {me} says the name of one, and {you} knows a great deal about consoles.
-es «Una consola», dice {me}. «¿Cuál?», pregunta {you}. {me} dice un nombre, y {you} sabe mucho de consolas.
-ca «Una consola», diu {me}. «Quina?», pregunta {you}. {me} diu un nom, i {you} en sap molt, de consoles.
+en {me} lies: says that {me:he|she} got a console, so as not to say that at home there was no money for presents.
+es {me} miente: dice que le han regalado una consola, para no decir que en casa no había dinero para regalos.
+ca {me} menteix: diu que li han regalat una consola, per no dir que a casa no hi havia diners per a regals.
 act s_january_shoes_says
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.confidence+3
-en "Socks", says {me}. "And a cousin". The cousin was born on the 2nd. The class wants to see the photo.
-es «Calcetines», dice {me}. «Y una prima.» La prima nació hace una semana. La clase quiere ver la foto.
-ca «Mitjons», diu {me}. «I una cosina.» La cosina va néixer fa una setmana. La classe vol veure'n la foto.
+en {me} says without shame that {me:he|she} only got socks, and that a cousin has been born. The class wants to see the photo of the baby.
+es {me} dice sin vergüenza que solo le han regalado calcetines, y que ha tenido una prima. La clase quiere ver la foto del bebé.
+ca {me} diu sense vergonya que només li han regalat mitjons, i que ha tingut una cosina. La classe vol veure la foto del nadó.
 act s_january_shoes_caught
 tags plot
 w 2.5
 in milestone
 at corridor
 do me.mood-10 me.stress+8
-en "That one isn't out yet", says {you} in front of everybody. {me} says that it's from another country.
-es «Esa todavía no ha salido», dice {you} delante de todo el mundo. {me} dice que es de otro país.
-ca «Aquesta encara no ha sortit», diu {you} davant de tothom. {me} diu que és d'un altre país.
+en {you} says in front of everybody that the console isn't on sale yet, and so they discover that {me} was lying.
+es {you} dice delante de todo el mundo que esa consola aún no se vende, y así descubren que {me} mentía.
+ca {you} diu davant de tothom que aquella consola encara no es ven, i així descobreixen que {me} mentia.
 act s_january_shoes_kind
 tags plot good_end
 w 3
 in milestone
 at corridor
 do me.mood+8 rel.closeness+6 back.closeness+4
-en {you} doesn't ask anything else. In the corridor {you:he|she} says that {you:he|she} has two controllers at home and nobody to play with, which is true.
-es {you} no pregunta nada más. En el pasillo le dice que en casa tiene dos mandos y nadie con quien jugar, y es verdad.
-ca {you} no pregunta res més. Al passadís li diu que a casa té dos comandaments i ningú amb qui jugar, i és veritat.
+en {you} realises that {me} was lying about the console and doesn't give {me:him|her} away. In private, {you:he|she} invites {me:him|her} to come and play.
+es {you} se da cuenta de que {me} mentía sobre la consola y no le delata. En privado, le invita a jugar en su casa.
+ca {you} s'adona que {me} mentia sobre la consola i no {me:el|la} delata. En privat, {me:el|la} convida a jugar a casa seva.
 act s_january_shoes_tutor
 tags plot mixed_end assembly
 w 3
 in milestone
 at classroom
 do all.empathy+1 me.stress-4
-en {x} has crossed out the usual composition, "My presents", and written "The best thing that I ate". The question goes round again, and this time all of them have something.
-es {x} ha tachado la redacción de siempre, «Mis regalos», y ha escrito «Lo mejor que comí». La pregunta vuelve a dar la vuelta, y ahora todo el mundo tiene algo.
-ca {x} ha ratllat la redacció de sempre, «Els meus regals», i ha escrit «El millor que vaig menjar». La pregunta torna a fer la volta, i ara tothom té alguna cosa.
+en {x} changes the essay about presents for another about food, so that those who got none don't have to say so.
+es {x} cambia la redacción sobre los regalos por otra sobre comida, para que quien no ha tenido no tenga que decirlo.
+ca {x} canvia la redacció sobre els regals per una altra sobre menjar, perquè qui no n'ha tingut no ho hagi de dir.
 plot fog_sale
 weight 3
 when day.week>15 & day.week<25
-en Chocolate at eight in the morning
-es Chocolate a las ocho de la mañana
-ca Xocolata a les vuit del matí
+en Money missing from the trip
+es Falta dinero del viaje
+ca Falten diners del viatge
 cast a pupil : 0.3*me.sociability+0.2*me.empathy
 cast b tutor
 cast c family
@@ -573,9 +573,9 @@ w 2.5
 in milestone
 at home
 do me.stress+18
-en The envelope isn't in the rucksack. Seventy-three euros. {me} takes everything out onto the bed, and then looks under the bed.
-es El sobre no está en la mochila. Setenta y tres euros. {me} lo saca todo encima de la cama, y luego mira debajo de la cama.
-ca El sobre no és a la motxilla. Setanta-tres euros. {me} ho treu tot damunt del llit, i després mira sota el llit.
+en {me} can't find the envelope with the seventy-three euros of the group's trip. {me:He|She} looks for it everywhere at home.
+es {me} no encuentra el sobre con los setenta y tres euros del viaje del grupo. Lo busca por toda la casa.
+ca {me} no troba el sobre amb els setanta-tres euros del viatge del grup. El busca per tota la casa.
 act s_fog_sale_sells
 tags plot
 w 2.5
@@ -591,9 +591,9 @@ w 2.5
 in milestone
 at classroom
 do me.stress-6 back.trust+6
-en {me} tells {you} and the group. Somebody says "how convenient", and somebody else tells that somebody to shut up.
-es {me} se lo dice a {you} y al grupo. Alguien suelta «qué casualidad», y otra persona le manda callar.
-ca {me} ho diu a {you} i al grup. Algú deixa anar «quina casualitat», i una altra persona li diu que calli.
+en {me} tells the group that {me:he|she} has lost the envelope with the money. Somebody insinuates that {me:he|she} has kept it, and another defends {me:him|her}.
+es {me} le dice al grupo que ha perdido el sobre del dinero. Alguien insinúa que se lo ha quedado, y otra persona le defiende.
+ca {me} diu al grup que ha perdut el sobre dels diners. Algú insinua que se l'ha quedat, i una altra persona {me:el|la} defensa.
 act s_fog_sale_counted
 tags plot good_end
 w 3
@@ -609,15 +609,15 @@ w 3
 in milestone
 at classroom
 do me.mood-4
-en They never found out where it went. The group votes for one day less of travel and to keep {me} as treasurer. It was twelve to eleven.
-es No se supo nunca qué fue del dinero. El grupo vota un día menos de viaje, y que {me} siga llevando las cuentas. Ha ido por un voto.
-ca No es va saber mai què va passar amb els diners. El grup vota un dia menys de viatge, i que {me} continuï portant els comptes. Ha anat d'un vot.
+en The money never turned up. The group votes, by twelve to eleven, to go on trusting {me} as treasurer, and the trip will be a day shorter.
+es El dinero no apareció. El grupo vota, por doce a once, seguir confiando en {me} para la tesorería, y el viaje durará un día menos.
+ca Els diners no van aparèixer. El grup vota, per dotze a onze, continuar confiant en {me} per a la tresoreria, i el viatge durarà un dia menys.
 plot spring_shirt
 weight 3
 when day.week>25 & day.week<31
-en The first hot day
-es El primer día de calor
-ca El primer dia de calor
+en What clothes are forbidden?
+es ¿Qué ropa está prohibida?
+ca Quina roba està prohibida?
 cast a pupil : me.sensitivity-40
 cast b teacher : 0.3*me.strictness
 cast c director
@@ -632,9 +632,9 @@ w 3
 in milestone
 at reception
 do me.stress+14 me.mood-10
-en On the first hot day {you} sends {me} to reception for the T-shirt {me:he|she} is wearing. Behind {me}, in the same T-shirt, two others go into class.
-es El primer día de calor {you} manda a {me} a recepción por la camiseta que lleva. Detrás, con la misma camiseta, entran en clase otras dos personas.
-ca El primer dia de calor {you} envia {me} a recepció per la samarreta que porta. Al darrere, amb la mateixa samarreta, entren a classe dues persones més.
+en {you} doesn't let {me} into class because of the T-shirt {me:he|she} is wearing. Two others with the same T-shirt go in, and {me} finds it unfair.
+es {you} no deja entrar a {me} en clase por la camiseta que lleva. Dos personas con la misma camiseta entran, y a {me} le parece injusto.
+ca {you} no deixa entrar {me} a classe per la samarreta que porta. Dues persones amb la mateixa samarreta hi entren, i {me} ho troba injust.
 act s_spring_shirt_home
 tags plot
 w 2.5
@@ -668,15 +668,15 @@ w 3
 in milestone
 at corridor
 do me.faith-6 me.mood-4
-en The rule stays as it was, "until next year". {me} goes on wearing the jersey in the tutorial hour, on purpose, sweating, until {x} asks {me:him|her} please to stop.
-es La norma se queda como estaba, «hasta el curso que viene». {me} sigue llevando el jersey a propósito, a treinta grados, hasta que {x} le pide por favor que se lo quite.
-ca La norma es queda com estava, «fins al curs que ve». {me} continua portant el jersei expressament, a trenta graus, fins que {x} li demana si us plau que se'l tregui.
+en The clothing rule isn't changed. {me} wears the jersey in the heat as a protest, until {x} asks {me:him|her} to stop.
+es La norma sobre la ropa no se cambia. {me} se pone el jersey con el calor que hace como protesta, hasta que {x} le pide que pare.
+ca La norma sobre la roba no es canvia. {me} es posa el jersei amb la calor que fa com a protesta, fins que {x} li demana que pari.
 plot yearbook
 weight 2
 when day.week>29
-en Have a nice summer
-es Que pases buen verano
-ca Que passis un bon estiu
+en Nobody signs the yearbook
+es Nadie le firma el anuario
+ca Ningú no li signa l'anuari
 cast a pupil : 60-me.belonging
 cast b pupil : 0.4*me.empathy
 cast c tutor
@@ -691,18 +691,18 @@ w 3
 in milestone
 at classroom
 do me.stress+6
-en The class magazine goes round for signatures. In {me}'s there are nine, and seven say "have a nice summer".
-es La revista de clase pasa de mano en mano para firmarla. En la de {me} hay nueve firmas, y siete dicen «que pases buen verano».
-ca La revista de classe passa de mà en mà per signar-la. A la de {me} hi ha nou signatures, i set diuen «que passis un bon estiu».
+en Hardly anybody has signed {me}'s class magazine, and those who have write only "have a nice summer". {me} feels that {me:he|she} doesn't matter to anybody.
+es Casi nadie ha firmado la revista de {me}, y quien firma solo pone «buen verano». Siente que no le importa a nadie.
+ca Gairebé ningú ha signat la revista de {me}, i qui signa només hi posa «bon estiu». Sent que no importa a ningú.
 act s_yearbook_copy
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.mood-6 me.stress+4
-en {me} writes two more {me:himself|herself}, with {me:his|her} left hand, so that it will look full at home.
-es {me} escribe otras dos con la mano izquierda, para que en casa parezca más llena.
-ca {me} n'escriu dues més amb la mà esquerra, perquè a casa sembli més plena.
+en {me} forges two signatures in {me:his|her} own magazine, so that at home they think {me:he|she} has more friends.
+es {me} se inventa dos firmas en su propia revista, para que en casa crean que tiene más amistades.
+ca {me} s'inventa dues signatures a la seva pròpia revista, perquè a casa es pensin que té més amistats.
 act s_yearbook_draws
 tags plot
 w 2.5
@@ -727,15 +727,15 @@ w 3
 in milestone
 at classroom
 do me.mood-4
-en {x} is the last to sign, and reads the others before writing. {x:He|She} writes what {x:he|she} would have liked to tell {me} in October. It is small, and takes up the whole margin.
-es {x} firma al final, y antes lee lo que han puesto. Escribe lo que le habría gustado decirle a {me} hace meses. Es letra pequeña, y ocupa todo el margen.
-ca {x} signa al final, i abans llegeix el que hi han posat. Escriu el que li hauria agradat dir a {me} fa mesos. És lletra petita, i ocupa tot el marge.
+en {x} writes in {me}'s magazine that {x:he|she} is sorry for not having paid {me:him|her} more attention during the year.
+es {x} escribe en la revista de {me} que siente no haberle hecho más caso durante el curso.
+ca {x} escriu a la revista de {me} que li sap greu no haver-li fet més cas durant el curs.
 plot goodbye_suit
 weight 5
 when me.year=4 & day.week>28
-en The jacket for the ceremony
-es El traje de la graduación
-ca El vestit de la graduació
+en Nothing to wear for graduation
+es Sin ropa para la graduación
+ca Sense roba per a la graduació
 cast a pupil : 60-me.means
 cast b family
 cast c concierge
@@ -750,36 +750,36 @@ w 3
 in milestone
 at home
 do me.stress+8
-en The farewell ceremony for the fourth-years is coming up, "in smart dress". {me} knows what there is in the wardrobe without opening it.
-es Se acerca la despedida de cuarto, «con ropa elegante». {me} sabe lo que hay en el armario sin abrirlo.
-ca S'acosta el comiat de quart, «amb roba elegant». {me} sap què hi ha a l'armari sense obrir-lo.
+en The farewell ceremony is coming up and one has to dress up. {me} has nothing suitable, and at home there is no money to buy it.
+es Se acerca la ceremonia de despedida y hay que ir de vestir. {me} no tiene ropa adecuada, y en casa no hay dinero para comprarla.
+ca S'acosta la cerimònia de comiat i cal anar de vestir. {me} no té roba adequada, i a casa no hi ha diners per comprar-ne.
 act s_goodbye_suit_says_no
 tags plot
 w 2.5
 in milestone
 at corridor
 do me.mood-6
-en {me} says that {me:he|she} doesn't feel like going, that it is silly. {x} is sweeping nearby and has heard the same sentence every June for twenty years.
-es {me} dice que no le apetece ir, que es una tontería. {x}, que pasaba por allí, oye la misma frase cada junio desde hace veinte años.
-ca {me} diu que no li ve de gust anar-hi, que és una ximpleria. {x}, que passava per allà, sent la mateixa frase cada juny des de fa vint anys.
+en {me} says that {me:he|she} doesn't want to go to the ceremony. {x} suspects the real reason: {me:he|she} has no clothes for it.
+es {me} dice que no quiere ir a la ceremonia. {x} sospecha el motivo de verdad: no tiene ropa para ir.
+ca {me} diu que no vol anar a la cerimònia. {x} en sospita el motiu de debò: no té roba per anar-hi.
 act s_goodbye_suit_looks
 tags plot
 w 2.5
 in milestone
 at home
 do me.stress+4 you.stress+6
-en {you} takes out of a bag the clothes from {you:his|her} own wedding, and looks at {me}'s shoulders, and at the clothes, and at {me}'s shoulders.
-es {you} saca de una bolsa la ropa de su propia boda, y mira los hombros de {me}, y la ropa, y otra vez los hombros.
-ca {you} treu d'una bossa la roba del seu propi casament, i mira les espatlles de {me}, i la roba, i una altra vegada les espatlles.
+en {you} takes out the clothes from {you:his|her} own wedding, to alter them so that {me} can wear them at the ceremony.
+es {you} saca la ropa de su propia boda, para arreglarla y que {me} pueda ponérsela en la ceremonia.
+ca {you} treu la roba del seu propi casament, per arreglar-la i que {me} se la pugui posar a la cerimònia.
 act s_goodbye_suit_lodge_wardrobe
 tags plot good_end
 w 3
 in milestone
 at lodge
 do me.mood+12 me.stress-10
-en In {x}'s lodge there is a cupboard with fourteen jackets, washed and ironed. In the lining, in ink, are the names of those who wore them. {x} hands {me} the pen.
-es En la conserjería de {x} hay un armario con catorce trajes, lavados y planchados. En el forro están escritos los nombres de quienes los llevaron. {x} le tiende el bolígrafo a {me}.
-ca A la consergeria de {x} hi ha un armari amb catorze vestits, rentats i planxats. Al folre hi ha escrits els noms dels qui els van portar. {x} allarga el bolígraf a {me}.
+en {x} keeps fourteen jackets in the lodge to lend to those who can't buy one for the ceremony, and lends one to {me}.
+es {x} guarda catorce chaquetas en la conserjería para prestarlas a quien no puede comprarse una para la ceremonia, y le deja una a {me}.
+ca {x} guarda catorze jaquetes a la consergeria per deixar-les a qui no se'n pot comprar una per a la cerimònia, i n'hi deixa una a {me}.
 act s_goodbye_suit_sewn
 tags plot good_end
 w 3
@@ -792,9 +792,9 @@ ca Han estat quatre nits de costura. A la foto es veu una màniga una mica més 
 plot last_exam
 weight 4
 when day.week>27
-en Everything on one card
-es Todo a una carta
-ca Tot a una carta
+en Everything depends on the last exams
+es Todo depende de los últimos exámenes
+ca Tot depèn dels últims exàmens
 cast a pupil : 60-me.homework
 cast b tutor
 cast c friend
@@ -819,9 +819,9 @@ w 2.5
 in milestone
 at court
 do me.mood-6 me.homework-3
-en "What for, at this stage?", says {me}. {x} has the four summaries done and folded in {x:his|her} pocket, and doesn't know when to take them out.
-es «¿Para qué, a estas alturas?», dice {me}. {x} lleva los cuatro resúmenes doblados en el bolsillo, y no sabe cuándo sacarlos.
-ca «Per a què, a hores d'ara?», diu {me}. {x} porta els quatre resums doblegats a la butxaca, i no sap quan treure'ls.
+en {me} has given up on the year and won't study for the last exams. {x} has made summaries for {me:him|her}, and doesn't dare to offer them.
+es {me} da el curso por perdido y no quiere estudiar para los últimos exámenes. {x} le ha hecho resúmenes, y no se atreve a dárselos.
+ca {me} dona el curs per perdut i no vol estudiar per als últims exàmens. {x} li ha fet resums, i no gosa donar-los-hi.
 act s_last_exam_plans
 tags plot plan
 w 2.5
@@ -855,15 +855,15 @@ w 3
 in milestone
 at corridor
 do me.mood-12 me.homework-4 back.trust-3
-en {me} handed in the four with only the name on them. On the way out {me:he|she} threw {x}'s summaries away, still folded. {x} saw it.
-es {me} entregó las cuatro solo con el nombre. Al salir tiró los resúmenes de {x}, todavía doblados. {x} lo vio.
-ca {me} va lliurar totes quatre només amb el nom. En sortir va llençar els resums de {x}, encara doblegats. {x} ho va veure.
+en {me} left all four exams blank, and threw away in front of {x} the summaries that {x:he|she} had made for {me:him|her}. {x} is hurt.
+es {me} dejó en blanco los cuatro exámenes, y tiró delante de {x} los resúmenes que le había hecho. A {x} le duele.
+ca {me} va deixar en blanc els quatre exàmens, i va llençar davant de {x} els resums que li havia fet. A {x} li dol.
 plot summer_plans
 weight 4
 when day.week>28
-en What are you doing this summer?
-es ¿Y tú qué haces este verano?
-ca I tu què fas aquest estiu?
+en A summer without holidays
+es Un verano sin irse a ninguna parte
+ca Un estiu sense anar enlloc
 cast a pupil : 60-me.means
 needs me.younger>0
 cast b friend
@@ -880,27 +880,27 @@ w 3
 in milestone
 at court
 do me.mood-6
-en They are talking about beaches, villages and planes. "And you?", asks {you}. {me} will be on the third floor, looking after whoever is smaller at home.
-es Hablan de playas, pueblos y aviones. «¿Y tú?», pregunta {you}. {me} estará en un tercer piso, cuidando de quien es más pequeño en casa.
-ca Parlen de platges, pobles i avions. «I tu?», pregunta {you}. {me} serà en un tercer pis, cuidant qui és més petit a casa.
+en Everybody talks about their holidays. {me} won't go anywhere: {me:he|she} has to look after the little ones at home, and is ashamed to say so.
+es Todo el mundo habla de sus vacaciones. {me} no irá a ninguna parte: tiene que cuidar de los pequeños en casa, y le da vergüenza decirlo.
+ca Tothom parla de les vacances. {me} no anirà enlloc: ha de cuidar els petits a casa, i li fa vergonya dir-ho.
 act s_summer_plans_lies
 tags plot secret_kept
 w 2.5
 in milestone
 at court
 do me.stress+6
-en "We're going to my uncle's, it has a swimming pool", says {me}. The uncle exists. The swimming pool doesn't.
-es «Nos vamos a casa de mi tío, que tiene piscina», dice {me}. El tío existe. La piscina, no.
-ca «Anem a casa del meu oncle, que té piscina», diu {me}. L'oncle existeix. La piscina, no.
+en {me} lies: says that {me:he|she} is going to an uncle's with a swimming pool, so as not to say that {me:he|she} isn't going anywhere.
+es {me} miente: dice que va a casa de un tío con piscina, para no decir que no va a ninguna parte.
+ca {me} menteix: diu que va a casa d'un oncle amb piscina, per no dir que no va enlloc.
 act s_summer_plans_says
 tags plot confide
 w 2.5
 in milestone
 at court
 do rel.trust+6 back.trust+6
-en "Nothing", says {me}. "Me neither", says {you} after a moment. "What I said about the plane was last year".
-es «Nada», dice {me}. «Yo tampoco», dice {you} al cabo de un momento. «Lo del avión fue el año pasado.»
-ca «Res», diu {me}. «Jo tampoc», diu {you} al cap d'un moment. «Això de l'avió va ser l'any passat.»
+en {me} says that {me:he|she} isn't going anywhere in the summer. {you} admits that {you:he|she} isn't either, although {you:he|she} had said so.
+es {me} dice que en verano no va a ninguna parte. {you} le reconoce que tampoco, aunque había dicho que sí.
+ca {me} diu que a l'estiu no va enlloc. {you} li reconeix que tampoc, tot i que havia dit que sí.
 act s_summer_plans_offers
 tags plot good_end relieved
 w 3
@@ -925,15 +925,15 @@ w 3
 in milestone
 at corridor
 do me.mood-4
-en {you} asks for a photo of the pool. {me} says that {me:he|she} will send it. {me:He|She} has the whole summer to decide what to answer.
-es {you} le pide una foto de la piscina. {me} dice que se la mandará. Tiene todo el verano para pensar qué contesta.
-ca {you} li demana una foto de la piscina. {me} diu que l'hi enviarà. Té tot l'estiu per pensar què respon.
+en {you} asks {me} for a photo of the swimming pool, which doesn't exist. {me} promises to send it, and now has to keep up the lie.
+es {you} le pide a {me} una foto de la piscina, que no existe. {me} promete mandársela, y ahora tiene que mantener la mentira.
+ca {you} demana a {me} una foto de la piscina, que no existeix. {me} promet que l'hi enviarà, i ara ha de mantenir la mentida.
 plot overdue
 weight 4
 when day.week>26
-en Everything that has to be returned
-es Todo lo que hay que devolver
-ca Tot el que cal tornar
+en Returning what the school lent
+es Devolver lo que prestó el centro
+ca Tornar el que va deixar el centre
 cast a concierge
 cast b pupil : 60-me.homework
 cast c office

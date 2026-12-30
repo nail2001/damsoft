@@ -163,9 +163,9 @@ rest 9d
 apart 4d
 want 14 : habit
 do me.stress-4
-en {me} has dinner alone with the television on, and puts the plate for the one who comes back at eleven in the microwave.
-es {me} cena con la tele puesta, y deja en el microondas el plato de quien vuelve a las once.
-ca {me} sopa amb la tele engegada, i deixa al microones el plat de qui torna a les onze.
+en {me} has dinner alone, and keeps a plate for the adult at home who gets back from work at eleven.
+es {me} cena a solas, y le guarda un plato a quien vuelve de trabajar a las once.
+ca {me} sopa a soles, i guarda un plat per a qui torna de treballar a les onze.
 way
 en {me} walks the neighbour's dog for two euros and tells it the whole day.
 es {me} pasea al perro de la vecina por dos euros y le cuenta todo el día.

@@ -1,9 +1,9 @@
 
 plot too_good
 weight 1.1
-en Too good to be yours
-es Demasiado bueno para ser tuyo
-ca Massa bo per ser teu
+en Accused of copying an essay
+es Acusación de copiar una redacción
+ca Acusació de copiar una redacció
 cast a pupil : 60-me.homework+0.2*me.words
 cast b teacher : 0.3*me.strictness
 cast c tutor
@@ -29,18 +29,18 @@ w 2.5
 in milestone
 at classroom
 do me.stress+14 me.mood-12 back.trust-14 me.faith-6
-en {you} gives {me} a zero in front of everybody. "I wrote it", says {me}. "I have to be able to believe it", says {you}.
-es {you} le pone un cero a {me} delante de la clase. «Lo he escrito yo», dice {me}. «Me lo tengo que poder creer», dice {you}.
-ca {you} posa un zero a {me} davant de la classe. «Ho he escrit jo», diu {me}. «M'ho he de poder creure», diu {you}.
+en {you} accuses {me} of having copied the essay and gives {me:him|her} a zero in front of everybody. {me} had written it {me:himself|herself}, and {you} doesn't believe it.
+es {you} acusa a {me} de haber copiado la redacción y le pone un cero delante de todo el mundo. La había escrito {me}, y no le cree.
+ca {you} acusa {me} d'haver copiat la redacció i li posa un zero davant de tothom. L'havia escrita {me}, i no {me:el|la} creu.
 act s_too_good_checks
 tags plot
 w 2.5
 in milestone
 at staffroom
 do you.workload+2
-en {you} looks for the sentences on the internet for half an hour. They are nowhere. {you} rubs out the question mark, and then the question.
-es {you} busca las frases en internet media hora. No están en ninguna parte. Borra el interrogante, y luego la pregunta.
-ca {you} busca les frases a internet mitja hora. No són enlloc. Esborra l'interrogant, i després la pregunta.
+en {you} looks on the internet for the sentences of {me}'s essay, and they aren't anywhere. {you:He|She} realises that {me} hadn't copied.
+es {you} busca en internet las frases de la redacción de {me}, y no están en ninguna parte. Se da cuenta de que no había copiado.
+ca {you} busca a internet les frases de la redacció de {me}, i no són enlloc. S'adona que no havia copiat.
 act s_too_good_proves
 tags plot
 w 2.5
@@ -56,18 +56,18 @@ w 3
 in milestone
 at classroom
 do me.confidence+6 me.mood+12 back.trust+10
-en {you} apologises in the same place and in front of the same people. The zero becomes a nine. {me} keeps the sheet with the pencil note, not the one with the nine.
-es {you} pide disculpas en el mismo sitio y ante la misma gente. El cero pasa a ser un nueve. {me} guarda la hoja con la nota a lápiz, no la del nueve.
-ca {you} demana disculpes al mateix lloc i davant de la mateixa gent. El zero passa a ser un nou. {me} guarda el full amb la nota a llapis, no el del nou.
+en {you} apologises to {me} in front of the class for having accused {me:him|her} of copying. The zero becomes a nine.
+es {you} le pide perdón a {me} delante de la clase por haberle acusado de copiar. El cero pasa a ser un nueve.
+ca {you} demana perdó a {me} davant de la classe per haver-{me:lo|la} acusat de copiar. El zero passa a ser un nou.
 act s_too_good_gives_up
 tags plot bad_end
 w 3
 in milestone
 at classroom
 do me.homework-5 me.mood-6 back.trust-8
-en The next essay is seven lines long, with three spelling mistakes in each. {you} finds it more normal. {me} has another notebook, which {me:he|she} doesn't hand in.
-es La siguiente redacción tiene siete líneas, con tres faltas en cada una. A {you} le parece más normal. {me} tiene otra libreta, que no entrega.
-ca La redacció següent té set ratlles, amb tres faltes a cada una. A {you} li sembla més normal. {me} té una altra llibreta, que no lliura.
+en {me} now writes badly on purpose, so as not to be accused of copying again. {you} finds the essay normal, and suspects nothing.
+es {me} ahora escribe mal a propósito, para que no vuelvan a acusarle de copiar. {you} ve normal la redacción, y no sospecha nada.
+ca {me} ara escriu malament expressament, perquè no {me:el|la} tornin a acusar de copiar. {you} troba normal la redacció, i no sospita res.
 act s_too_good_next
 tags plot good_end pride
 w 3
@@ -78,9 +78,9 @@ en {you} asks {me} for permission to read it to the other groups as an example, 
 es {you} le pide permiso a {me} para leerla en otros grupos como ejemplo, sin nombre. {me} dice que con nombre.
 ca {you} demana permís a {me} per llegir-la en altres grups com a exemple, sense nom. {me} diu que amb nom.
 plot same_essay
-en Two names, one text
-es Dos nombres, un texto
-ca Dos noms, un text
+en Same text, different marks
+es Mismo texto, notas distintas
+ca Mateix text, notes diferents
 cast a pupil : 40*me.unfairness
 cast b friend : 0.4*me.homework
 cast c teacher
@@ -116,9 +116,9 @@ w 2.5
 in milestone
 at classroom
 do me.mood-6 me.stress+8
-en {you}'s text, with {me}'s name: a six. {me}'s, with {you}'s name: an eight and a half, "as always".
-es El texto de {you}, con el nombre de {me}: un seis. El de {me}, con el nombre de {you}: un ocho y medio, «como siempre».
-ca El text de {you}, amb el nom de {me}: un sis. El de {me}, amb el nom de {you}: un vuit i mig, «com sempre».
+en {you}'s text, signed by {me}, gets a six; {me}'s, signed by {you}, an eight and a half. {x} gives the marks by the name, not by the text.
+es El texto de {you}, firmado por {me}, saca un seis; el de {me}, firmado por {you}, un ocho y medio. {x} pone la nota por el nombre, no por el texto.
+ca El text de {you}, signat per {me}, treu un sis; el de {me}, signat per {you}, un vuit i mig. {x} posa la nota pel nom, no pel text.
 act s_same_essay_equal
 tags plot mixed_end
 w 3
@@ -134,41 +134,41 @@ w 2.5
 in milestone
 at staffroom
 do x.stress+16 me.stress+10
-en They put the two sheets on {x}'s table and explain what they have done. {x} looks at the marks, and then at the names, and takes off {x:his|her} glasses.
-es Ponen las dos hojas en la mesa de {x} y le explican lo que han hecho. {x} mira las notas, luego los nombres, y tarda en decir algo.
-ca Posen els dos fulls a la taula de {x} i li expliquen què han fet. {x} mira les notes, després els noms, i triga a dir alguna cosa.
+en {me} and {you} show {x} that they had swapped essays, and that {x:he|she} marks by who signs. {x} is ashamed.
+es {me} y {you} le demuestran a {x} que se habían cambiado las redacciones, y que puntúa según quién firma. A {x} le da vergüenza.
+ca {me} i {you} demostren a {x} que s'havien canviat les redaccions, i que puntua segons qui signa. A {x} li fa vergonya.
 act s_same_essay_keeps
 tags plot secret_kept
 w 2.5
 in milestone
 at corridor
 do me.faith-6
-en "And if they fail us both?", says {you}. They keep the sheets. {me} stops asking about {me:his|her} marks, which is what {x} had always wanted.
-es «¿Y si nos ponen un cero por cabeza?», dice {you}. Guardan las hojas, y la siguiente la entrega cada cual con lo suyo.
-ca «I si ens posen un zero per cap?», diu {you}. Guarden els fulls, i la següent la lliura cadascú amb el que és seu.
+en {me} and {you} don't dare to tell {x} that {x:he|she} marks by the name, in case both are failed. {me} stops trying.
+es {me} y {you} no se atreven a decirle a {x} que puntúa según el nombre, por si les suspende. {me} deja de esforzarse.
+ca {me} i {you} no gosen dir a {x} que puntua segons el nom, per si els suspèn. {me} deixa d'esforçar-se.
 act s_same_essay_blind
 tags plot good_end measure
 w 3
 in milestone
 at classroom
 do me.faith+8 me.mood+10 x.mood+4
-en Since then {x} has marked with the names folded back. In the first pile three marks go up and two go down. {x} takes it to the department.
-es Desde entonces {x} corrige con los nombres doblados hacia atrás. En el primer montón suben tres notas y bajan dos. Lo lleva al departamento.
-ca Des d'aleshores {x} corregeix amb els noms doblegats cap enrere. A la primera pila pugen tres notes i en baixen dues. Ho porta al departament.
+en Since then {x} marks without looking at the names, so as to be fair. In the first pile three marks go up and two go down.
+es Desde entonces {x} corrige sin mirar los nombres, para ser imparcial. En el primer montón, tres notas suben y dos bajan.
+ca Des de llavors {x} corregeix sense mirar els noms, per ser imparcial. A la primera pila, tres notes pugen i dues baixen.
 act s_same_essay_punished
 tags plot bad_end
 w 3
 in milestone
 at headroom
 do me.faith-10 me.mood-10 you.mood-8
-en Two zeros for handing in somebody else's work. The rule is quite clear. About the other matter there is no rule, so nobody says anything.
-es Dos ceros, por entregar el trabajo de otra persona. La norma es muy clara. Sobre lo otro no hay norma, así que nadie dice nada.
-ca Dos zeros, per lliurar el treball d'una altra persona. La norma és ben clara. Sobre l'altra cosa no hi ha norma, així que ningú no diu res.
+en {x} gives {me} and {you} a zero for having swapped their essays, and doesn't admit that {x:he|she} marked according to the name.
+es {x} les pone un cero a {me} y a {you} por haberse cambiado las redacciones, y no reconoce que puntuaba según el nombre.
+ca {x} posa un zero a {me} i a {you} per haver-se canviat les redaccions, i no reconeix que puntuava segons el nom.
 plot stage_fright
 weight 1.1
-en Card number one
-es La primera ficha
-ca La primera fitxa
+en Afraid of speaking in class
+es Miedo a hablar en clase
+ca Por de parlar a classe
 cast a pupil : me.sensitivity-40
 cast b teacher : 0.3*me.warmth
 cast c friend
@@ -186,18 +186,18 @@ w 3
 in milestone
 at classroom
 do me.stress+22 me.mood-8
-en {me} is standing in front of the class with six cards in {me:his|her} hand, and can't manage to read the first one.
-es {me} está delante de la clase con seis fichas en la mano, y no consigue leer la primera.
-ca {me} és davant de la classe amb sis fitxes a la mà, i no aconsegueix llegir la primera.
+en {me} has to speak in front of the class and goes blank from nerves. {me:He|She} can't read even the first card.
+es {me} tiene que hablar delante de la clase y se queda en blanco por los nervios. No puede leer ni la primera ficha.
+ca {me} ha de parlar davant de la classe i es queda en blanc pels nervis. No pot llegir ni la primera fitxa.
 act s_stage_fright_laughs
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.stress+12 me.confidence-3
-en Somebody hums the music of a game show, the one for when time is running out. {me} goes out, leaving the cards on the floor.
-es Alguien tararea la música de un concurso, la de cuando se acaba el tiempo. {me} sale, y deja las fichas en el suelo.
-ca Algú taral·leja la música d'un concurs, la de quan s'acaba el temps. {me} surt, i deixa les fitxes a terra.
+en While {me} is blank in front of the class, somebody hums a game show tune to make fun. {me} goes out, and leaves the cards on the floor.
+es Mientras {me} está en blanco delante de la clase, alguien tararea la música de un concurso para burlarse. {me} se va, y deja las fichas en el suelo.
+ca Mentre {me} està en blanc davant de la classe, algú taral·leja la música d'un concurs per burlar-se'n. {me} se'n va, i deixa les fitxes a terra.
 act s_stage_fright_waits
 tags plot
 w 2.5
@@ -213,9 +213,9 @@ w 2.5
 in milestone
 at talkroom
 do me.stress-6
-en {you} tells {me} that {you:he|she} was sick before {you:his|her} first forty lessons. {me} doesn't know whether that encourages {me:him|her}.
-es {you} le cuenta a {me} que vomitó antes de sus primeras cuarenta clases. {me} no sabe si eso anima.
-ca {you} explica a {me} que va vomitar abans de les seves primeres quaranta classes. {me} no sap si això anima.
+en {you} tells {me} that {you:he|she} was also so nervous before {you:his|her} first forty lessons that {you:he|she} was sick.
+es {you} le cuenta a {me} que antes de sus primeras cuarenta clases también se ponía tan mal de los nervios que vomitaba.
+ca {you} explica a {me} que abans de les seves primeres quaranta classes també es posava tan malament dels nervis que vomitava.
 act s_stage_fright_small
 tags plot plan
 w 2.5
@@ -253,9 +253,9 @@ en {me} has gone blank again, on card four. "Last time it was the first", {x} re
 es {me} se ha vuelto a quedar en blanco, en la cuarta ficha. «La otra vez fue en la primera», le recuerda {x}.
 ca {me} s'ha tornat a quedar en blanc, a la quarta fitxa. «L'altra vegada va ser a la primera», li recorda {x}.
 plot four_names
-en Four names on the cover
-es Cuatro nombres en la portada
-ca Quatre noms a la portada
+en Group work with someone you can't stand
+es Trabajo en grupo sin llevarse bien
+ca Treball en grup sense avenir-se
 cast a pupil : 0.4*me.homework
 cast b rival : 60-me.homework
 cast c teacher
@@ -272,9 +272,9 @@ w 3
 in milestone
 at classroom
 do me.stress+10
-en There are four names on the cover and only {me} has opened the document. {you} has contributed the choice of colours.
-es En la portada hay cuatro nombres, y el documento solo lo ha abierto {me}. {you} ha aportado la elección de los colores.
-ca A la portada hi ha quatre noms, i el document només l'ha obert {me}. {you} hi ha aportat la tria dels colors.
+en The project is for four people, and only {me} is working on it. {you} has only chosen the colours.
+es El trabajo es de cuatro personas, y solo lo está haciendo {me}. {you} solo ha elegido los colores.
+ca El treball és de quatre persones, i només l'està fent {me}. {you} només ha triat els colors.
 act s_four_names_does_all
 tags plot
 w 2.5
@@ -308,31 +308,31 @@ w 2.5
 in milestone
 at classroom
 do me.stress+8 rel.tension+15 back.tension+15
-en {me} hands it in with a single name. {you} finds out when the marks come out: an eight and three zeros.
-es {me} lo entrega con un solo nombre. {you} se entera con las notas: un ocho y tres ceros.
-ca {me} el lliura amb un sol nom. {you} se n'assabenta amb les notes: un vuit i tres zeros.
+en {me} hands in the project with only {me:his|her} name on it, because the others did nothing. {me:He|She} gets an eight, and {you} and the other two a zero.
+es {me} entrega el trabajo solo con su nombre, porque el resto no hizo nada. Saca un ocho, y {you} y otras dos personas, un cero.
+ca {me} lliura el treball només amb el seu nom, perquè la resta no va fer res. Treu un vuit, i {you} i dues persones més, un zero.
 act s_four_names_diaries
 tags plot mixed_end measure
 w 3
 in milestone
 at classroom
 do me.stress-6
-en {x} listens to all four, one by one, and changes the system: from now on every group hands in a diary of who did what. {me} wins the argument and loses three people to sit with.
-es {x} escucha a cada cual por separado, y cambia el sistema: desde ahora se entrega un diario de quién hizo qué. {me} gana la discusión, y pierde a tres personas con quien sentarse.
-ca {x} escolta cadascú per separat, i canvia el sistema: des d'ara es lliura un diari de qui ha fet què. {me} guanya la discussió, i perd tres persones amb qui seure.
+en {x} finds out that only {me} worked, and from now on each group will hand in a diary of who did what. The other three stop sitting with {me}.
+es {x} averigua que solo trabajó {me}, y desde ahora cada grupo entregará un diario de quién hace qué. Las otras tres personas dejan de sentarse con {me}.
+ca {x} esbrina que només va treballar {me}, i des d'ara cada grup lliurarà un diari de qui fa què. Les altres tres persones deixen de seure amb {me}.
 act s_four_names_kept
 tags plot bad_end
 w 3
 in milestone
 at classroom
 do me.mood-8 me.faith-3
-en A nine for all four. {x} congratulates the group on "how well they have shared out the work". {you} thanks {x} on behalf of the four.
-es Un nueve para cada nombre. {x} felicita al grupo por «lo bien que se han repartido el trabajo». {you} da las gracias en nombre de todos.
-ca Un nou per a cada nom. {x} felicita el grup per «com de bé s'han repartit la feina». {you} dona les gràcies en nom de tots.
+en All four get a nine, although only {me} worked. {you} takes the credit and thanks {x} in the name of the four.
+es Las cuatro personas sacan un nueve, aunque solo trabajó {me}. {you} se lleva el mérito y le da las gracias a {x} en nombre del grupo.
+ca Totes quatre persones treuen un nou, tot i que només va treballar {me}. {you} s'endú el mèrit i dona les gràcies a {x} en nom del grup.
 plot borrowed_book
-en A book for twelve years
-es Un libro de hace doce años
-ca Un llibre de fa dotze anys
+en A book that catches
+es Un libro que engancha
+ca Un llibre que enganxa
 cast a teacher : 0.4*me.warmth
 cast b pupil : 60-me.means+0.2*me.words
 cast c educator
@@ -376,9 +376,9 @@ w 2.5
 in milestone
 at corridor
 do you.stress+8
-en Three weeks. {you} changes corridor when {you:he|she} sees {me}. {me} thinks that {you:he|she} hasn't read it, and is wrong.
-es Tres semanas. {you} cambia de pasillo cuando ve a {me}. {me} piensa que no se lo ha leído, y se equivoca.
-ca Tres setmanes. {you} canvia de passadís quan veu {me}. {me} pensa que no se l'ha llegit, i s'equivoca.
+en {you} avoids {me} because {you:he|she} hasn't returned the book for three weeks. {me} thinks that {you:he|she} hasn't read it, but {you:he|she} has.
+es {you} evita a {me} porque hace tres semanas que no le devuelve el libro. {me} cree que no lo ha leído, pero sí que lo ha leído.
+ca {you} evita {me} perquè fa tres setmanes que no li torna el llibre. {me} creu que no l'ha llegit, però sí que l'ha llegit.
 act s_borrowed_book_more
 tags plot good_end
 w 3
@@ -394,22 +394,22 @@ w 3
 in milestone
 at talkroom
 do you.stress-10 back.trust+8
-en The book was in a bag that got left behind when {you}'s family had to change flats. {x} explains it, because {you} couldn't. {me} says that it was time that somebody lost it.
-es El libro iba en una bolsa que se quedó atrás cuando la familia de {you} tuvo que cambiar de piso. Lo explica {x}, porque {you} no podía. {me} dice que ya iba siendo hora de perderlo.
-ca El llibre anava en una bossa que es va quedar enrere quan la família de {you} va haver de canviar de pis. Ho explica {x}, perquè {you} no podia. {me} diu que ja tocava perdre'l.
+en {you} lost {me}'s book when the family had to leave their flat, and is ashamed. {x} explains it, and {me} says that it doesn't matter.
+es {you} perdió el libro de {me} cuando la familia tuvo que dejar el piso, y le da vergüenza. {x} lo explica, y {me} dice que no importa.
+ca {you} va perdre el llibre de {me} quan la família va haver de deixar el pis, i li fa vergonya. {x} ho explica, i {me} diu que no importa.
 act s_borrowed_book_dropped
 tags plot bad_end
 w 3
 in milestone
 at library
 do you.mood-3
-en The library was shut on both days, because of a cover. {you} doesn't ask again, and {me} doesn't remember that {you:he|she} once did.
-es La biblioteca estuvo cerrada los dos días, porque hubo que cubrir una baja. {you} no vuelve a preguntar, y {me} no recuerda que preguntó.
-ca La biblioteca va estar tancada tots dos dies, perquè va caldre cobrir una baixa. {you} no torna a preguntar, i {me} no recorda que va preguntar.
+en {you} went to the library on both days and it was shut. {you:He|She} doesn't ask {me} for books again, and {me} forgets about it.
+es {you} fue a la biblioteca los dos días y estaba cerrada. No vuelve a pedirle libros a {me}, y {me} se olvida.
+ca {you} va anar a la biblioteca tots dos dies i era tancada. No torna a demanar llibres a {me}, i {me} se n'oblida.
 plot teacher_wrong
-en Mistake on the board
-es Un error en la pizarra
-ca Un error a la pissarra
+en The teacher's mistake
+es El error del docente
+ca L'error del docent
 cast a pupil : 0.4*me.numbers+20*me.asks_why
 cast b teacher : 0.3*me.strictness
 cast c pupil
@@ -445,9 +445,9 @@ w 2.5
 in milestone
 at classroom
 do me.stress+6
-en {me} copies it as it is, with the mistake, and puts a tiny pencil dot beside it.
-es {me} lo copia tal cual, con el error, y le pone al lado un punto minúsculo a lápiz.
-ca {me} ho copia tal com està, amb l'error, i hi posa al costat un punt minúscul a llapis.
+en {me} sees that {you} has made a mistake on the board, but doesn't dare to say so. {me:He|She} copies it as it is.
+es {me} ve que {you} se ha equivocado en la pizarra, pero no se atreve a decirlo. Lo copia tal cual.
+ca {me} veu que {you} s'ha equivocat a la pissarra, però no gosa dir-ho. Ho copia tal com està.
 act s_teacher_wrong_thanks
 tags plot good_end
 w 3
@@ -463,9 +463,9 @@ w 2.5
 in milestone
 at corridor
 do me.mood-12 me.faith-6 back.trust-10
-en "When you give the lesson, you'll correct me", says {you}, and points to the door. The minus is still missing.
-es «Cuando des tú la clase, me corriges», dice {you}, y señala la puerta. El menos sigue sin estar.
-ca «Quan facis tu la classe, ja em corregiràs», diu {you}, i assenyala la porta. El menys continua sense ser-hi.
+en {me} was right about the mistake on the board, but {you} takes it as a lack of respect and sends {me:him|her} out of the class.
+es {me} tenía razón sobre el error de la pizarra, pero {you} se lo toma como una falta de respeto y le echa de clase.
+ca {me} tenia raó sobre l'error de la pissarra, però {you} s'ho pren com una falta de respecte i {me:el|la} fa fora de classe.
 act s_teacher_wrong_note
 tags plot mixed_end
 w 3
@@ -481,22 +481,22 @@ w 3
 in milestone
 at classroom
 do back.trust+8 me.faith+5 you.stress-4
-en "Yesterday I threw out of the class the only person who was following it", says {you} at the start. {you:He|She} hasn't slept well.
-es «Ayer eché de clase a la única persona que la estaba siguiendo», empieza {you}. No ha dormido bien.
-ca «Ahir vaig fer fora de classe l'única persona que l'estava seguint», comença {you}. No ha dormit bé.
+en {you} admits to the class that {me} was right about the mistake, and says sorry for having sent {me:him|her} out.
+es {you} reconoce ante la clase que {me} tenía razón sobre el error, y le pide perdón por haberle echado.
+ca {you} reconeix davant de la classe que {me} tenia raó sobre l'error, i li demana perdó per haver-{me:lo|la} fet fora.
 act s_teacher_wrong_exam
 tags plot bad_end
 w 3
 in milestone
 at classroom
 do me.faith-4 all.stress+2
-en In the exam half of the class makes the same mistake. It is the one on the board. {you} takes off half a point each, and {me} says nothing.
-es En el examen, media clase comete el mismo error. Es el de la pizarra. {you} resta medio punto a cada examen, y {me} no dice nada.
-ca A l'examen, mitja classe fa el mateix error. És el de la pissarra. {you} resta mig punt a cada examen, i {me} no diu res.
+en In the exam half the class repeats the mistake that {you} made on the board, and {you} takes marks off for it. {me} knows, and says nothing.
+es En el examen, media clase repite el error que {you} hizo en la pizarra, y {you} les baja la nota. {me} lo sabe, y no dice nada.
+ca A l'examen, mitja classe repeteix l'error que {you} va fer a la pissarra, i {you} els abaixa la nota. {me} ho sap, i no diu res.
 plot drawing_sells
-en On the back of the exercises
-es Al dorso de los ejercicios
-ca Al dors dels exercicis
+en Drawing during lessons
+es Dibujar en clase
+ca Dibuixar a classe
 cast a pupil : 20*me.likes_drawing+15*me.draws+0.3*me.arts
 cast b teacher : 0.3*me.strictness
 cast c pupil : 0.3*me.sociability
@@ -561,9 +561,9 @@ en Forty orders, and no time for anything else. {me} discovers that drawing for 
 es Cuarenta encargos, y ya no le da tiempo a nada más. {me} descubre que dibujar para otros con fecha es un trabajo, y sube el precio hasta que dejan de pedirle.
 ca Quaranta encàrrecs, i ja no li queda temps per a res més. {me} descobreix que dibuixar per a altres amb data és una feina, i apuja el preu fins que deixen de demanar-n'hi.
 plot machine_wrote
-en Written in four seconds
-es Escrito en cuatro segundos
-ca Escrit en quatre segons
+en Homework written by a program
+es Deberes escritos por un programa
+ca Deures escrits per un programa
 cast a pupil : 50-0.5*me.homework
 cast b teacher
 cast c pupil
@@ -580,36 +580,36 @@ w 3
 in milestone
 at home
 do me.stress+4
-en {me} asks a program for a page on the water cycle. It takes four seconds. {me} spends twenty minutes adding spelling mistakes to it.
-es {me} le pide a un programa una página sobre el ciclo del agua. Tarda cuatro segundos. {me} pasa veinte minutos poniéndole faltas.
-ca {me} demana a un programa una pàgina sobre el cicle de l'aigua. Triga quatre segons. {me} passa vint minuts posant-hi faltes.
+en {me} has an AI program write the page on the water cycle, and adds spelling mistakes so that it doesn't show.
+es {me} hace que un programa de IA le escriba la página sobre el ciclo del agua, y le añade faltas para que no se note.
+ca {me} fa que un programa d'IA li escrigui la pàgina sobre el cicle de l'aigua, i hi afegeix faltes perquè no es noti.
 act s_machine_wrote_praised
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.stress+10
-en {you} praises {me}'s page and asks {me:him|her} to explain it to the class. {me} says that {me:he|she} has a sore throat.
-es {you} elogia la página de {me} y le pide que la explique a la clase. {me} dice que le duele la garganta.
-ca {you} elogia la pàgina de {me} i li demana que l'expliqui a la classe. {me} diu que li fa mal el coll.
+en {you} praises the page and asks {me} to explain it. {me} can't, because an AI program wrote it, and says that {me:he|she} has a sore throat.
+es {you} elogia la página y le pide a {me} que la explique. {me} no sabe, porque la escribió un programa de IA, y dice que le duele la garganta.
+ca {you} elogia la pàgina i demana a {me} que l'expliqui. {me} no en sap, perquè la va escriure un programa d'IA, i diu que li fa mal el coll.
 act s_machine_wrote_caught
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.stress+12
-en {you} has received nine pages with the same three adjectives, in the same order. {me}'s is the only one that says "watter".
-es {you} ha recibido nueve páginas con los mismos tres adjetivos, en el mismo orden. La de {me} es la única que dice «hagua».
-ca {you} ha rebut nou pàgines amb els mateixos tres adjectius, en el mateix ordre. La de {me} és l'única que diu «haigua».
+en {you} has received nine pages with the same sentences and understands that an AI program wrote them. {me}'s is one of them.
+es {you} ha recibido nueve páginas con las mismas frases y entiende que las escribió un programa de IA. La de {me} es una de ellas.
+ca {you} ha rebut nou pàgines amb les mateixes frases i entén que les va escriure un programa d'IA. La de {me} n'és una.
 act s_machine_wrote_wrong_one
 tags plot
 w 2.5
 in milestone
 at classroom
 do x.mood-14 x.stress+12 me.stress+8
-en A detector says that {x}'s is also written by a machine. {x} did it by hand, with {x:his|her} grandfather. {me} listens to {x} defending {x:himself|herself}.
-es Un detector dice que la de {x} también la ha escrito una máquina. {x} la hizo con su abuelo, a mano. {me} escucha cómo se defiende.
-ca Un detector diu que la de {x} també l'ha escrita una màquina. {x} la va fer amb el seu avi, a mà. {me} escolta com es defensa.
+en {x} is accused of having used an AI program, and it isn't true: {x:he|she} wrote the page by hand. {me}, who did use it, says nothing.
+es Acusan a {x} de haber usado un programa de IA, y no es verdad: escribió la página a mano. {me}, que sí lo usó, no dice nada.
+ca Acusen {x} d'haver fet servir un programa d'IA, i no és veritat: va escriure la pàgina a mà. {me}, que sí que el va fer servir, no diu res.
 act s_machine_wrote_asked
 tags plot measure
 w 2.5
@@ -634,13 +634,13 @@ w 3
 in milestone
 at classroom
 do me.homework-2 me.mood-3
-en {me} doesn't know how to answer any of the three. {you} doesn't fail {me:him|her}: {you:he|she} gives back a blank sheet and forty minutes. What {me} writes takes up half a side, and makes sense.
-es {me} no sabe responder a ninguna. {you} no {me:lo|la} suspende: le da una hoja en blanco y cuarenta minutos. Lo que escribe {me} ocupa media cara, y se entiende.
-ca {me} no sap respondre'n cap. {you} no {me:el|la} suspèn: li dona un full en blanc i quaranta minuts. El que escriu {me} ocupa mitja cara, i s'entén.
+en {me} can't answer any question about {me:his|her} page, and it is clear that {me:he|she} didn't write it. {you} gives {me:him|her} forty minutes to write another.
+es {me} no sabe contestar a ninguna pregunta sobre su página, y queda claro que no la escribió. {you} le da cuarenta minutos para escribir otra.
+ca {me} no sap contestar cap pregunta sobre la seva pàgina, i queda clar que no la va escriure. {you} li dona quaranta minuts per escriure'n una altra.
 plot lab_flood
-en Half a centimetre of water
-es Medio centímetro de agua
-ca Mig centímetre d'aigua
+en Who flooded the laboratory?
+es ¿Quién inundó el laboratorio?
+ca Qui va inundar el laboratori?
 cast a pupil : 30*me.loses_things+0.2*(60-me.selfcontrol)
 cast b teacher
 cast c concierge
@@ -676,18 +676,18 @@ w 2.5
 in milestone
 at classroom
 do me.stress+12
-en {you} asks who was the last one. Silence. {me} is wearing shoes that are still wet.
-es {you} pregunta quién salió en último lugar. Silencio. {me} se mira los zapatos.
-ca {you} pregunta qui va sortir en últim lloc. Silenci. {me} es mira les sabates.
+en {you} asks who left the tap running. {me} knows that {me:he|she} did it, and doesn't say so.
+es {you} pregunta quién dejó el grifo abierto. {me} sabe que fue {me:él|ella}, y no lo dice.
+ca {you} pregunta qui va deixar l'aixeta oberta. {me} sap que va ser {me:ell|ella}, i no ho diu.
 act s_lab_flood_list
 tags plot rule
 w 2.5
 in milestone
 at classroom
 do all.stress+3 me.stress+8
-en There won't be any practicals until whoever it was comes forward. The class looks at the usual ones. {me} isn't one of the usual ones.
-es No habrá prácticas hasta que salga quien fue. La clase mira a los de siempre. {me} no es de los de siempre.
-ca No hi haurà pràctiques fins que surti qui va ser. La classe mira els de sempre. {me} no és dels de sempre.
+en There won't be any practicals until somebody owns up to the flood. The class suspects the ones who always get into trouble, and {me} lets them.
+es No habrá prácticas hasta que alguien reconozca lo de la inundación. La clase sospecha de la gente que siempre da problemas, y {me} se calla.
+ca No hi haurà pràctiques fins que algú reconegui això de la inundació. La classe sospita de la gent que sempre dona problemes, i {me} calla.
 act s_lab_flood_mops
 tags plot
 w 2.5
@@ -712,9 +712,9 @@ w 3
 in milestone
 at lab
 do me.mood-8 all.mood-2 me.stress+4
-en They have fitted taps that turn themselves off. There were two months without practicals, and somebody else still carries the blame.
-es Han puesto grifos que se cierran a sí mismos. Han sido dos meses sin prácticas, y la culpa se la ha quedado otra persona.
-ca Han posat aixetes que es tanquen soles. Han estat dos mesos sense pràctiques, i la culpa se l'ha quedada una altra persona.
+en There were two months without practicals because of the flood. {me} never owned up, and others still carry the blame.
+es Pasaron dos meses sin prácticas por la inundación. {me} no lo reconoció nunca, y otra gente aún carga con la culpa.
+ca Van passar dos mesos sense pràctiques per la inundació. {me} no ho va reconèixer mai, i una altra gent encara en carrega la culpa.
 act s_lab_flood_museum
 tags plot good_end
 w 3
@@ -725,9 +725,9 @@ en {you} turns the flood into a problem: so many litres an hour, so many hours. 
 es {you} convierte la inundación en un problema: tantos litros por hora, tantas horas. Salen once mil. {me} queda a cargo de los grifos el resto del curso.
 ca {you} converteix la inundació en un problema: tants litres per hora, tantes hores. En surten onze mil. {me} queda a càrrec de les aixetes la resta del curs.
 plot handwriting
-en Nobody can read it
-es No hay quien lo lea
-ca No hi ha qui ho llegeixi
+en Difficulty with handwriting
+es Dificultad para escribir a mano
+ca Dificultat per escriure a mà
 cast a pupil : 60-me.words
 cast b teacher
 cast c psychologist
@@ -782,9 +782,9 @@ en There are two laptops for the whole school, and five who need one. {x} makes 
 es Hay dos portátiles para todo el centro, y cinco que lo necesitan. {x} hace turnos. A {me} le toca un día a la semana, y cruza los dedos con las fechas de examen.
 ca Hi ha dos portàtils per a tot el centre, i cinc que el necessiten. {x} fa torns. A {me} li toca un dia a la setmana, i creua els dits amb les dates d'examen.
 plot football_language
-en Words from the pitch
-es Las palabras del campo
-ca Les paraules del camp
+en Learning the language through football
+es Aprender la lengua con el fútbol
+ca Aprendre la llengua amb el futbol
 cast a pupil : 60-me.language
 cast b pupil : 20*me.likes_football+0.2*me.sociability
 cast c welcome
@@ -808,9 +808,9 @@ w 2.5
 in milestone
 at classroom
 do me.stress+10 all.mood+3
-en {me} says "good morning" to {x} with a word that {you} has explained means "good morning". It doesn't.
-es {me} le da los buenos días a {x} con una palabra que, según {you}, significa «buenos días». No es eso lo que significa.
-ca {me} dona el bon dia a {x} amb una paraula que, segons {you}, vol dir «bon dia». No és això el que vol dir.
+en {you} has taught {me} an insult, telling {me:him|her} that it means "good morning". {me} says it to {x} in good faith.
+es {you} le ha enseñado a {me} un insulto, diciéndole que significa «buenos días». {me} se lo dice a {x} de buena fe.
+ca {you} ha ensenyat a {me} un insult, dient-li que vol dir «bon dia». {me} el diu a {x} de bona fe.
 act s_football_language_list
 tags plot
 w 2.5
@@ -839,9 +839,9 @@ en On the pitch {me} understands everything. In history {me:he|she} understands 
 es En el campo {me} lo entiende todo. En historia entiende «y», «de» y las fechas. {x} pide los textos con una semana de antelación, para prepararlos.
 ca Al camp {me} ho entén tot. A història entén «i», «de» i les dates. {x} demana els textos amb una setmana d'antelació, per preparar-los.
 plot prize_maths
-en The regional round
-es La fase regional
-ca La fase regional
+en Hiding that one is good at maths
+es Esconder que se le dan bien las mates
+ca Amagar que se li donen bé les mates
 cast a pupil : 0.6*me.numbers-10
 cast b teacher
 cast c family : 60-me.means
@@ -867,9 +867,9 @@ w 2.5
 in milestone
 at corridor
 do me.stress+8
-en {me} asks {you} not to say it aloud. In the last class where they knew that {me:he|she} was good at something, {me:he|she} had to stop being good at it.
-es {me} le pide a {you} que no lo diga en voz alta. En su antigua clase, cuando supieron que algo se le daba bien, tuvo que dejar de hacerlo bien.
-ca {me} demana a {you} que no ho digui en veu alta. A la seva antiga classe, quan van saber que alguna cosa li anava bé, va haver de deixar de fer-la bé.
+en {me} asks {you} not to say that {me:he|she} is good at maths. In {me:his|her} last class they made fun of {me:him|her} for it.
+es {me} le pide a {you} que no diga que se le dan bien las matemáticas. En su clase anterior se burlaban por eso.
+ca {me} demana a {you} que no digui que se li donen bé les matemàtiques. A la seva classe anterior se'n burlaven.
 act s_prize_maths_registers
 tags plot paperwork
 w 2.5
@@ -885,9 +885,9 @@ w 3
 in milestone
 at home
 do me.mood-12 you.mood-6
-en On Saturday {me} was working at the family's stall. Nobody told {you}, who waited on the platform until the train had left.
-es El sábado {me} estuvo trabajando en el puesto de la familia. Nadie avisó a {you}, que esperó en el andén hasta que salió el tren.
-ca Dissabte {me} va estar treballant a la parada de la família. Ningú no va avisar {you}, que va esperar a l'andana fins que va sortir el tren.
+en {me} didn't go to the maths competition, because {me:he|she} had to work at the family's stall. Nobody told {you}, who was waiting at the station.
+es {me} no fue al concurso de matemáticas, porque tenía que trabajar en el puesto de la familia. Nadie avisó a {you}, que esperaba en la estación.
+ca {me} no va anar al concurs de matemàtiques, perquè havia de treballar a la parada de la família. Ningú va avisar {you}, que s'esperava a l'estació.
 act s_prize_maths_fare
 tags plot
 w 2.5
@@ -935,9 +935,9 @@ w 3
 in milestone
 at classroom
 do me.stress+4
-en On the form it says: "What would you like to be?" {me} leaves it blank. {me:He|She} has known for years.
-es En la ficha pone: «¿Qué te gustaría ser?». {me} lo deja en blanco. Lo sabe desde hace años.
-ca A la fitxa hi diu: «Què t'agradaria ser?». {me} ho deixa en blanc. Ho sap des de fa anys.
+en {me} leaves the question "What would you like to be?" blank. {me:He|She} does know, but thinks that they won't approve of it.
+es {me} deja en blanco la pregunta «¿Qué te gustaría ser?». Sí que lo sabe, pero cree que les parecerá mal.
+ca {me} deixa en blanc la pregunta «Què t'agradaria ser?». Sí que ho sap, però creu que els semblarà malament.
 act s_future_mechanic_says
 tags plot adult_talk
 w 2.5
@@ -971,9 +971,9 @@ w 3
 in milestone
 at talkroom
 do me.mood-8 me.homework-4
-en "We have to be realistic", they tell {me} at the meeting. {me} understands perfectly what "realistic" means, and from that day {me:he|she} is.
-es «Hay que ser realistas», le dicen a {me} en la reunión. {me} entiende perfectamente qué quiere decir eso, y desde entonces no pide nada.
-ca «Hem de ser realistes», diuen a {me} a la reunió. {me} entén perfectament què vol dir això, i des d'aleshores no demana res.
+en At the meeting they tell {me} to "be realistic": they don't expect much of {me:him|her}. {me} believes it, and stops trying.
+es En la reunión le dicen a {me} que «sea realista»: no esperan mucho de {me:él|ella}. {me} se lo cree, y deja de esforzarse.
+ca A la reunió diuen a {me} que «sigui realista»: no n'esperen gaire. {me} s'ho creu, i deixa d'esforçar-se.
 act s_future_mechanic_garage
 tags plot good_end plan
 w 3
@@ -984,9 +984,9 @@ en {you} has arranged a visit to the vocational school, workshops and all. They 
 es {you} ha conseguido una visita al centro de formación profesional, con talleres y todo. Allí le dicen a {me} qué nota piden en matemáticas. Ese mismo día le pide ayuda a {x}.
 ca {you} ha aconseguit una visita al centre de formació professional, amb tallers i tot. Allà diuen a {me} quina nota demanen en matemàtiques. El mateix dia demana ajuda a {x}.
 plot debate
-en The side that fell to you
-es El lado que te tocó
-ca El costat que et va tocar
+en Learning to debate
+es Aprender a debatir
+ca Aprendre a debatre
 cast a pupil : 0.3*me.answerback+0.2*me.words
 cast b rival
 cast c teacher
@@ -1028,9 +1028,9 @@ w 3
 in milestone
 at classroom
 do rel.tension+12 back.tension+12 me.stress+10
-en By the fourth minute they aren't talking about phones, but about what {you} said in October. {x} stops the clock. The class votes that it was the best debate of the year; {x} doesn't.
-es En el minuto cuatro ya no hablan de móviles, sino de cosas viejas entre {me} y {you}. {x} para el reloj. La clase vota que ha sido el mejor debate del curso; {x}, no.
-ca Al minut quatre ja no parlen de mòbils, sinó de coses velles entre {me} i {you}. {x} atura el rellotge. La classe vota que ha estat el millor debat del curs; {x}, no.
+en The debate on phones turns into an argument: {you} and {me} reproach each other for things that happened in October. {x} stops it.
+es El debate sobre los móviles acaba en discusión: {you} y {me} se echan en cara cosas de octubre. {x} lo para.
+ca El debat sobre els mòbils acaba en discussió: {you} i {me} es retreuen coses de l'octubre. {x} l'atura.
 act s_debate_clean
 tags plot good_end
 w 3
@@ -1041,9 +1041,9 @@ en {me} wins by three votes, defending what {me:he|she} didn't believe. {you} sa
 es {me} gana por tres votos, defendiendo lo que no creía. {you} le dice «bien jugado». Por la noche {me} repasa su propia opinión, y le encuentra un agujero.
 ca {me} guanya per tres vots, defensant el que no creia. {you} li diu «ben jugat». A la nit {me} repassa la seva pròpia opinió, i hi troba un forat.
 plot three_exams
-en Three on the same day
-es Tres el mismo día
-ca Tres el mateix dia
+en Three exams on the same day
+es Tres exámenes el mismo día
+ca Tres exàmens el mateix dia
 cast a pupil : 0.4*me.approval
 cast b tutor
 cast c teacher : 0.3*me.strictness
@@ -1118,9 +1118,9 @@ en Two passed and one failed, by three tenths. By the weekend {me} no longer rem
 es Dos aprobados y un suspenso, por tres décimas. El fin de semana {me} ya no se acuerda de nada de ninguno de los tres.
 ca Dos aprovats i un suspens, per tres dècimes. El cap de setmana {me} ja no recorda res de cap dels tres.
 plot recorder_solo
-en The note that came out
-es La nota que salió
-ca La nota que va sortir
+en Hiding a talent for music
+es Esconder el talento para la música
+ca Amagar el talent per a la música
 cast a pupil : 0.3*me.arts+10
 cast b teacher
 cast c family
@@ -1153,9 +1153,9 @@ w 2.5
 in milestone
 at classroom
 do me.stress+8 me.mood-6
-en Two of the class sing at {me} in the corridor, badly, with a hand on the heart. {me} tells {you} that {me:he|she} has a cold. It is a cold that lasts three weeks.
-es Dos de clase le cantan a {me} por el pasillo, mal, con la mano en el corazón. {me} le dice a {you} que está con un resfriado, uno que dura tres semanas.
-ca Dos de la classe canten a {me} pel passadís, malament, amb la mà al cor. {me} diu a {you} que té un refredat, un refredat que dura tres setmanes.
+en Two classmates make fun of {me} for singing. {me} lies to {you}: says that {me:he|she} has a cold, so as not to sing the solo.
+es Dos personas de clase se burlan de {me} porque canta. {me} le miente a {you}: dice que tiene un resfriado, para no cantar el solo.
+ca Dues persones de la classe es burlen de {me} perquè canta. {me} menteix a {you}: diu que té un refredat, per no cantar el solo.
 act s_recorder_solo_solo
 tags plot good_end
 w 3
@@ -1171,13 +1171,13 @@ w 3
 in milestone
 at musicroom
 do me.mood-4
-en Someone else sings the solo, quite well. {me} is in the second row and does the low voice. {you} has written it for {me}, and says nothing to anybody.
-es El solo lo canta otra persona, bastante bien. {me} está en la segunda fila y hace la voz grave. {you} la ha escrito para {me}, y no se lo dice a nadie.
-ca El sol el canta una altra persona, força bé. {me} és a la segona fila i fa la veu greu. {you} l'ha escrita per a {me}, i no ho diu a ningú.
+en Someone else sings the solo. {me} sings in the second row, a part that {you} wrote for {me:him|her} so that {me:he|she} wouldn't leave the choir.
+es Canta el solo otra persona. {me} canta en la segunda fila, una parte que {you} le escribió para que no dejara el coro.
+ca Canta el solo una altra persona. {me} canta a la segona fila, una part que {you} li va escriure perquè no deixés el cor.
 plot seven_minutes
-en Seven minutes about somebody else
-es Siete minutos de otra persona
-ca Set minuts d'algú altre
+en Seven minutes for each family
+es Siete minutos por familia
+ca Set minuts per família
 cast a teacher : 0.4*me.workload+20*me.forgets_names
 cast b pupil : 60-me.sociability
 cast c family
@@ -1193,9 +1193,9 @@ w 3
 in milestone
 at talkroom
 do me.stress+6
-en Parents' evening, the twenty-third family of the day. {me} spends seven minutes telling {x} how well {you} is doing in the choir. {you} has never been in the choir.
-es Tarde de familias, la número veintitrés. {me} le cuenta a {x} durante siete minutos lo bien que va {you} en el coro. {you} no ha ido nunca al coro.
-ca Tarda de famílies, la número vint-i-tres. {me} explica a {x} durant set minuts com de bé va {you} al cor. {you} no ha anat mai al cor.
+en {me} mixes {you} up with another pupil, and spends seven minutes telling {x} how well {you:he|she} sings in the choir. {you} has never been in the choir.
+es {me} confunde a {you} con otra persona, y pasa siete minutos contándole a {x} lo bien que canta en el coro. {you} no ha ido nunca al coro.
+ca {me} confon {you} amb una altra persona, i passa set minuts explicant a {x} com canta de bé al cor. {you} no ha anat mai al cor.
 act s_seven_minutes_stops
 tags plot
 w 2.5
@@ -1220,9 +1220,9 @@ w 2.5
 in milestone
 at corridor
 do me.stress+8 you.mood-6
-en "Which one am I?", {you} asks {me} in the corridor. {me} gets the surname right and nothing else.
-es «¿Yo quién soy?», le pregunta {you} a {me} en el pasillo. {me} acierta el apellido, y nada más.
-ca «Jo qui soc?», pregunta {you} a {me} al passadís. {me} encerta el cognom, i res més.
+en {you} asks {me} whether {me:he|she} knows who {you:he|she} is. {me} only knows the surname, and nothing else.
+es {you} le pregunta a {me} si sabe quién es. {me} solo sabe el apellido, y nada más.
+ca {you} pregunta a {me} si sap qui és. {me} només en sap el cognom, i res més.
 act s_seven_minutes_learns
 tags plot good_end repair_harm
 w 3

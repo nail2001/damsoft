@@ -23,9 +23,9 @@ in case
 at talkroom
 by tutor teacher integration educator guidance psychologist coordinator head director
 do you.stress+2 back.trust-4
-en {me} talks with {you} standing up and looking at the clock. {you} says that everything is fine.
-es {me} habla con {you} de pie y mirando el reloj. {you} dice que todo va bien.
-ca {me} parla amb {you} {me:dret|dreta} i mirant el rellotge. {you} diu que tot va bé.
+en {me} is told to talk with {you} and does it in a hurry, standing up. {you} says that everything is fine, although it isn't.
+es A {me} le mandan hablar con {you} y lo hace con prisas, de pie. {you} dice que todo va bien, aunque no es verdad.
+ca A {me} li manen parlar amb {you} i ho fa de pressa, sense seure. {you} diu que tot va bé, tot i que no és veritat.
 act cm_praise
 tags with_pupil support case
 w 2.5
@@ -176,9 +176,9 @@ in case
 at staffroom
 by guidance tutor teacher coordinator
 do you.stress+1 me.workload+3
-en {me} fills in the sheet that says that {you} needs help. Nothing changes in class.
-es {me} rellena la hoja que dice que {you} necesita ayuda. En clase no cambia nada.
-ca {me} omple el full que diu que {you} necessita ajuda. A classe no canvia res.
+en {me} fills in the form that says that {you} needs help, but does nothing about it: in class {you} is asked for the same as before.
+es {me} rellena la ficha que dice que {you} necesita ayuda, pero no hace nada más: en clase le piden lo mismo que antes.
+ca {me} omple la fitxa que diu que {you} necessita ajuda, però no fa res més: a classe li demanen el mateix que abans.
 act cm_joins
 tags kindness case
 w 2.5
@@ -218,9 +218,9 @@ in case
 at library
 by pupil
 do you.confidence-0.5 back.trust-1
-en {me} lets {you} copy the exercises, and that is the end of it.
-es {me} deja que {you} copie los ejercicios, y ya está.
-ca {me} deixa que {you} copiï els exercicis, i ja està.
+en {me} has been told to help {you}, and does as little as possible: lets {you:him|her} copy the exercises without explaining anything.
+es A {me} le han mandado ayudar a {you}, y hace lo mínimo: le deja copiar los ejercicios sin explicarle nada.
+ca A {me} li han manat ajudar {you}, i fa el mínim: li deixa copiar els exercicis sense explicar-li res.
 act cm_turns
 tags asked_for_help case
 w 3
@@ -239,9 +239,9 @@ in case
 at talkroom
 by pupil
 do me.stress+3 rel.trust-4
-en {me} is sent to talk with {you}, and answers yes and no.
-es Mandan a {me} a hablar con {you}, y contesta con síes y noes.
-ca Envien {me} a parlar amb {you}, i contesta amb sís i nos.
+en {me} is made to talk with {you}, doesn't want to, and only answers yes and no.
+es Obligan a {me} a hablar con {you}, no quiere, y solo contesta sí y no.
+ca Obliguen {me} a parlar amb {you}, no vol, i només contesta sí i no.
 act cm_sorry
 tags apology case
 w 3
@@ -259,9 +259,9 @@ in case
 at headroom
 by pupil
 do back.tension+2 rel.tension+5 me.stress+4
-en "Sorry", says {me} to {you}, because there is an adult in front.
-es «Perdona», le dice {me} a {you}, porque hay un adulto delante.
-ca «Perdona», diu {me} a {you}, perquè hi ha un adult al davant.
+en {me} says sorry to {you} only because an adult has made {me:him|her} do it. {me:He|She} doesn't mean it.
+es {me} le pide perdón a {you} solo porque un adulto le obliga. No lo siente de verdad.
+ca {me} demana perdó a {you} només perquè un adult l'hi obliga. No ho sent de debò.
 act cm_relieves
 tags staff_help case
 w 2.5
@@ -280,9 +280,9 @@ in case
 at staffroom
 by teacher tutor head coordinator secretary director guidance integration educator
 do you.workload-6 you.stress+1 me.workload+7 rel.tension+6
-en {me} is given part of {you}'s work, and says in the staff room what {me:he|she} thinks of it.
-es A {me} le cargan parte del trabajo de {you}, y en la sala de profesores dice lo que piensa.
-ca A {me} li carreguen part de la feina de {you}, i a la sala de professors diu què en pensa.
+en {me} is made to do part of {you}'s work, and complains about it in the staff room.
+es Obligan a {me} a hacer parte del trabajo de {you}, y se queja en la sala de profesores.
+ca Obliguen {me} a fer part de la feina de {you}, i es queixa a la sala de professors.
 act cm_cheers
 tags staff_help case
 w 2.5
@@ -301,9 +301,9 @@ in case
 at headroom
 by director head coordinator secretary guidance psychologist
 do you.stress+2 back.trust-3
-en {me} tells {you} that everybody is tired, and that it's only until the holidays.
-es {me} le dice a {you} que todo el mundo está cansado, y que solo es hasta las vacaciones.
-ca {me} diu a {you} que tothom està cansat, i que només és fins a les vacances.
+en {you} tells {me} that {you:he|she} can't cope, and {me} doesn't listen: answers that everybody is tired and that it's only until the holidays.
+es {you} le dice a {me} que no puede más, y {me} no le escucha: contesta que todo el mundo se cansa y que solo es hasta las vacaciones.
+ca {you} diu a {me} que no pot més, i {me} no l'escolta: contesta que tothom es cansa i que només és fins a les vacances.
 act cm_rests
 tags case
 w 3
@@ -324,9 +324,9 @@ at staffroom
 by teacher tutor head coordinator secretary director guidance integration educator welcome office concierge monitor nurse psychologist
 do me.stress-5 me.workload-5 me.mood-4
 hook rests
-en {me} is sent home for the next working day, and takes it as if {me:he|she} weren't good enough.
-es Mandan a {me} a casa el próximo día de trabajo, y se lo toma como si no sirviera.
-ca Envien {me} a casa el proper dia de feina, i s'ho pren com si no servís.
+en The management sends {me} home for the next working day to rest. {me} takes it as being told that {me:he|she} isn't good enough.
+es La dirección manda a {me} a casa el próximo día laborable para que descanse. {me} lo entiende como que le dicen que no sirve.
+ca La direcció envia {me} a casa el proper dia laborable perquè descansi. {me} ho entén com si li diguessin que no serveix.
 act cm_obeys
 tags case
 w 3
@@ -335,9 +335,9 @@ at school
 by teacher tutor head coordinator secretary director guidance integration educator welcome office concierge monitor nurse psychologist cleaner
 do me.stress+8 me.mood-9 me.workload+2
 mark me motivation-2.5
-en {me} had said no, and is told that it wasn't a question.
-es {me} había dicho que no, y le responden que no era una pregunta.
-ca {me} havia dit que no, i li responen que no era una pregunta.
+en {me} had refused to do what the management asked, and is told that it is an order.
+es {me} se había negado a hacer lo que le pedía la dirección, y le dicen que es una orden.
+ca {me} s'havia negat a fer el que li demanava la direcció, i li diuen que és una ordre.
 act cm_obeys_pupil
 tags case
 w 2.5

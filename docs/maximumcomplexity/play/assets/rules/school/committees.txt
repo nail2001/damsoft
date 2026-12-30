@@ -202,13 +202,13 @@ rest 7d
 if me.in_equality
 want 15 : job
 do me.workload+1
-en {me} opens the equality box. Two jokes, a complaint about the changing rooms, and a sheet that has to be looked at today.
-es {me} abre el buzón de igualdad. Dos bromas, una queja sobre los vestuarios y una hoja que hay que mirar hoy mismo.
-ca {me} obre la bústia d'igualtat. Dues bromes, una queixa sobre els vestidors i un full que cal mirar avui mateix.
+en {me} opens the equality box. There is a complaint about sexual comments in the changing rooms, and a note asking for help that has to be dealt with today.
+es {me} abre el buzón de igualdad. Hay una queja por comentarios sexuales en los vestuarios, y una nota que pide ayuda y que hay que atender hoy mismo.
+ca {me} obre la bústia d'igualtat. Hi ha una queixa per comentaris sexuals als vestidors, i una nota que demana ajuda i que s'ha d'atendre avui mateix.
 way
-en {me} counts who takes up the middle of the yard at the break, and who the edges. The drawing goes to the staff meeting.
-es {me} cuenta quién ocupa el centro del patio a la hora del recreo y quién los bordes. El dibujo va al claustro.
-ca {me} compta qui ocupa el centre del pati a l'hora de l'esbarjo i qui les vores. El dibuix va al claustre.
+en {me} counts who uses the yard at the break: the boys who play football take up the middle, and the girls are left at the edges. The drawing goes to the staff meeting.
+es {me} cuenta quién usa el patio en el recreo: los chicos que juegan al fútbol ocupan el centro, y las chicas se quedan en los bordes. El dibujo irá al claustro.
+ca {me} compta qui fa servir el pati a l'esbarjo: els nois que juguen a futbol ocupen el centre, i les noies es queden a les vores. El dibuix anirà al claustre.
 act eq_talks
 w 2
 in committee
@@ -219,9 +219,9 @@ apart 15d
 if me.in_equality
 want 16 : warm
 do you.stress-5 back.trust+6 you.askhelp+1
-en {me} asks {you} for five minutes, without saying why in front of the rest, and listens for forty.
-es {me} le pide a {you} cinco minutos, sin decir por qué delante del resto, y escucha durante cuarenta.
-ca {me} demana a {you} cinc minuts, sense dir per què davant de la resta, i escolta durant quaranta.
+en {me}, of the equality committee, asks {you} in private how {you:he|she} is being treated, and listens for forty minutes.
+es {me}, de la comisión de igualdad, le pregunta a {you} en privado cómo le tratan, y escucha durante cuarenta minutos.
+ca {me}, de la comissió d'igualtat, pregunta a {you} en privat com {you:el|la} tracten, i escolta durant quaranta minuts.
 
 
 act gr_measures

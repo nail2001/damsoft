@@ -2,9 +2,9 @@
 plot phones_elderly
 weight 1.1
 when me.year>2
-en How to make the letters bigger
-es Cómo se agrandan las letras
-ca Com es fan grans les lletres
+en Teaching old people to use the phone
+es Enseñar a usar el móvil a mayores
+ca Ensenyar a fer servir el mòbil a gent gran
 cast a pupil : 60-me.homework
 cast b educator
 cast c friend
@@ -29,9 +29,9 @@ w 2.5
 in milestone
 at school
 do me.stress+10
-en The third time that she asks where the messages are, {me} takes the phone out of her hand and does it {me:himself|herself}. She says "thank you", and puts it away in her bag.
-es A la tercera vez que pregunta dónde están los mensajes, {me} le quita el móvil de la mano y lo hace por ella. Ella dice «gracias», y lo guarda en el bolso.
-ca La tercera vegada que pregunta on són els missatges, {me} li pren el mòbil de la mà i ho fa per ella. Ella diu «gràcies», i el desa a la bossa.
+en {me} loses patience with the lady: takes the phone out of her hand and does it {me:himself|herself}. She is embarrassed, and puts it away.
+es {me} pierde la paciencia con la señora: le quita el móvil de la mano y lo hace por ella. A la señora le da vergüenza, y lo guarda.
+ca {me} perd la paciència amb la senyora: li pren el mòbil de la mà i ho fa per ella. A la senyora li fa vergonya, i el desa.
 act s_phones_elderly_patient
 tags plot
 w 2.5
@@ -56,9 +56,14 @@ w 3
 in milestone
 at school
 do me.mood-8 me.empathy+4
-en Today there is another person in her chair. {you} had been told in the morning, and explains it to {me} outside. {me} asks whether anybody has cancelled the phone.
-es Hoy hay otra persona en su silla. A {you} se lo habían dicho por la mañana, y se lo cuenta a {me} en la calle. {me} pregunta quién va a avisar a la hermana.
-ca Avui hi ha una altra persona a la seva cadira. A {you} l'hi havien dit al matí, i ho explica a {me} al carrer. {me} pregunta qui avisarà la germana.
+words deaths
+en The lady whom {me} was teaching has died. {you} explains it to {me} outside, and {me} is very sad.
+es La señora a quien enseñaba {me} ha muerto. {you} se lo explica fuera, y a {me} le da mucha pena.
+ca La senyora a qui ensenyava {me} ha mort. {you} l'hi explica a fora, i a {me} li fa molta pena.
+way instead
+en The lady whom {me} was teaching has moved to a home far away, and won't come any more. {you} explains it to {me} outside, and {me} is sad.
+es La señora a quien enseñaba {me} se ha ido a una residencia lejos, y ya no vendrá. {you} se lo explica fuera, y a {me} le da mucha pena.
+ca La senyora a qui ensenyava {me} se n'ha anat a una residència lluny, i ja no vindrà. {you} l'hi explica a fora, i a {me} li fa molta pena.
 act s_phones_elderly_drops
 tags plot mixed_end
 w 3
@@ -69,9 +74,9 @@ en {me} asks {you} for a change of project. {you} says yes, on one condition: th
 es {me} le pide a {you} cambiar de proyecto. {you} dice que sí, con una condición: ir a despedirse. {me} va, y se queda la hora entera.
 ca {me} demana a {you} de canviar de projecte. {you} diu que sí, amb una condició: anar a acomiadar-se'n. {me} hi va, i s'hi queda tota l'hora.
 plot market_bag
-en The shopping of the fourth floor
-es La compra del cuarto
-ca La compra del quart pis
+en Shopping for neighbours who can't go out
+es Hacer la compra a vecinos mayores
+ca Fer la compra a veïns grans
 cast a pupil
 cast b elsewhere
 cast c integration
@@ -96,9 +101,9 @@ w 2.5
 in milestone
 at school
 do me.stress+16 you.stress+16
-en The man says that twenty euros are missing from the drawer. There were only two people on the fourth floor, and they are the two of them.
-es El hombre dice que faltan veinte euros del cajón. En el cuarto piso solo han entrado dos personas, y son {me} y {you}.
-ca L'home diu que falten vint euros del calaix. Al quart pis només hi han entrat dues persones, i són {me} i {you}.
+en The man says that twenty euros are missing, and suspects that {me} or {you} has stolen them. It isn't true.
+es El hombre dice que le faltan veinte euros, y sospecha que se los han robado {me} o {you}. No es verdad.
+ca L'home diu que li falten vint euros, i sospita que els hi han robat {me} o {you}. No és veritat.
 act s_market_bag_lift
 tags plot
 w 2.5
@@ -114,9 +119,9 @@ w 3
 in milestone
 at school
 do me.stress-14 you.stress-14 me.mood+4
-en {x} goes up to see him. The twenty euros were in another drawer. He is so ashamed that he doesn't open the door on Friday; on the next one he does.
-es {x} sube a verlo. Los veinte euros estaban en otro cajón. Le da tanta vergüenza que el viernes no abre la puerta; al otro, sí.
-ca {x} hi puja a veure'l. Els vint euros eren en un altre calaix. Li fa tanta vergonya que el divendres no obre la porta; el següent, sí.
+en The twenty euros were in another drawer: nobody had stolen them. The man is so ashamed of having suspected that on Friday he doesn't open the door.
+es Los veinte euros estaban en otro cajón: nadie los había robado. Al hombre le da tanta vergüenza haber sospechado que el viernes no abre la puerta.
+ca Els vint euros eren en un altre calaix: ningú els havia robat. A l'home li fa tanta vergonya haver sospitat que divendres no obre la porta.
 act s_market_bag_notice
 tags plot good_end claim
 w 3
@@ -136,9 +141,9 @@ en The project ended two weeks ago. {me} and {you} still go up on Fridays, with 
 es El proyecto acabó hace dos semanas. {me} y {you} siguen subiendo los viernes, con la excusa de que el hombre hace muy buena tortilla.
 ca El projecte va acabar fa dues setmanes. {me} i {you} encara hi pugen els divendres, amb l'excusa que l'home fa molt bona truita.
 plot ring_behind
-en Behind the lockers
-es Detrás de las taquillas
-ca Darrere les taquilles
+en What was behind the old lockers
+es Lo que había tras las taquillas viejas
+ca El que hi havia darrere les taquilles velles
 cast a concierge
 cast b pupil : 30*me.honest+0.2*me.curiosity
 cast c office
@@ -162,9 +167,9 @@ w 2.5
 in milestone
 at corridor
 do you.stress+6
-en "That's worth two hundred euros", somebody tells {you}. "And you gave it away". {you} thinks about it all through maths.
-es «Eso vale doscientos euros», le dice alguien a {you}. «Y lo has regalado.» {you} le da vueltas toda la clase de matemáticas.
-ca «Això val dos-cents euros», diu algú a {you}. «I ho has regalat.» {you} hi dona voltes tota la classe de matemàtiques.
+en They tell {you} that the ring is worth two hundred euros, and {you:he|she} regrets having handed it in.
+es Le dicen a {you} que el anillo vale doscientos euros, y se arrepiente de haberlo entregado.
+ca Diuen a {you} que l'anell val dos-cents euros, i es penedeix d'haver-lo lliurat.
 act s_ring_behind_asks
 tags plot
 w 2.5
@@ -193,9 +198,9 @@ en Eleven calls, and nothing. {me} keeps it in an envelope with {you}'s name and
 es Once llamadas, y nada. {me} lo guarda en un sobre con el nombre de {you} y la fecha, por si alguien pregunta dentro de otros cuarenta años.
 ca Onze trucades, i res. {me} el desa en un sobre amb el nom de {you} i la data, per si algú pregunta d'aquí a quaranta anys més.
 plot capsule
-en To be opened in ten years
-es Para abrir dentro de diez años
-ca Per obrir d'aquí a deu anys
+en Letters to be opened in ten years
+es Cartas para dentro de diez años
+ca Cartes per d'aquí a deu anys
 cast a pupil : 0.3*me.sensitivity
 cast b tutor
 cast c rival
@@ -220,36 +225,36 @@ w 2.5
 in milestone
 at classroom
 do me.stress+4
-en {me} writes that {me:he|she} is rich, plays in the first division and has two dogs. {me:He|She} reads it over and tears it up.
-es {me} escribe que gana mucho dinero, juega en primera y tiene dos perros. Lo relee, y lo rompe.
-ca {me} escriu que guanya molts diners, juga a primera i té dos gossos. Ho rellegeix, i ho estripa.
+en {me} writes a letter to {me:his|her} future self full of lies: that {me:he|she} is rich and famous. {me:He|She} reads it over, and tears it up.
+es {me} se escribe una carta para el futuro llena de mentiras: que tiene dinero y fama. La relee, y la rompe.
+ca {me} s'escriu una carta per al futur plena de mentides: que té diners i fama. La rellegeix, i l'estripa.
 act s_capsule_true
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.stress+6 me.confidence+2
-en {me} asks for another sheet, and this time turns {me:his|her} chair to the wall. {me:He|She} writes: "I hope you don't live there any more".
-es {me} pide otra hoja, y esta vez gira la silla hacia la pared. Escribe: «Espero que ya no vivas allí».
-ca {me} demana un altre full, i aquesta vegada gira la cadira cap a la paret. Escriu: «Espero que ja no visquis allà».
+en {me} writes the truth in the letter to {me:his|her} future self: that {me:he|she} isn't happy at home, and hopes not to live there any more.
+es {me} escribe la verdad en la carta para el futuro: que no es feliz en casa, y que espera no vivir ya allí.
+ca {me} escriu la veritat a la carta per al futur: que no és feliç a casa, i que espera no viure-hi ja.
 act s_capsule_reads
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.stress+16 me.mood-10
-en {x} has opened {me}'s before the box was closed. {x:He|She} doesn't read it aloud. {x:He|She} looks at {me} in another way, and that is worse.
-es {x} ha abierto la de {me} antes de que cerraran la caja. No la lee en voz alta. Mira a {me} de otra manera, y eso es peor.
-ca {x} ha obert la de {me} abans que tanquessin la capsa. No la llegeix en veu alta. Mira {me} d'una altra manera, i això és pitjor.
+en {x} has read {me}'s letter without permission, and now knows that {me:he|she} isn't happy at home. {me} realises.
+es {x} ha leído la carta de {me} sin permiso, y ahora sabe que no es feliz en casa. {me} se da cuenta.
+ca {x} ha llegit la carta de {me} sense permís, i ara sap que no és feliç a casa. {me} se n'adona.
 act s_capsule_spoken
 tags plot mixed_end
 w 3
 in milestone
 at benches
 do rel.tension-15 me.mood+6
-en {x} sits down on the bench: "Mine says the same, more or less". They had been insulting each other for a year without knowing it.
-es {x} se sienta en el banco: «La mía dice lo mismo, más o menos». Llevaban un año insultándose sin saberlo.
-ca {x} seu al banc: «La meva diu el mateix, més o menys». Feia un any que s'insultaven sense saber-ho.
+en {x} admits to {me} having read the letter, and says that {x:he|she} isn't happy at home either. They had been insulting each other for a year.
+es {x} le reconoce a {me} que leyó su carta, y le dice que tampoco es feliz en casa. Llevaban un año insultándose.
+ca {x} reconeix a {me} que va llegir la seva carta, i li diu que tampoc no és feliç a casa. Feia un any que s'insultaven.
 act s_capsule_buried
 tags plot good_end
 w 3
@@ -260,9 +265,9 @@ en They bury it at a metre and a half from the wall. {you} makes them all promis
 es La entierran a metro y medio de la valla. {you} les hace prometer que vendrán. Alguien le pregunta si seguirá aquí. Dice que traerá la pala.
 ca L'enterren a un metre i mig de la tanca. {you} els fa prometre que vindran. Algú li pregunta si encara hi serà. Diu que portarà la pala.
 plot bus_line
-en The last bus of the 47
-es El último autobús de la 47
-ca L'últim autobús de la 47
+en They cut the bus line
+es Quitan la línea de autobús
+ca Treuen la línia d'autobús
 cast a pupil : me.journey-30+30*me.by_bus
 cast b family
 cast c director
@@ -288,18 +293,18 @@ w 2.5
 in milestone
 at entrance
 do me.energy-12 me.stress+8
-en Fifty minutes on foot, part of them without pavement. {me} arrives with mud up to the ankles and three minutes late.
-es Cincuenta minutos a pie, y un trozo sin acera. {me} llega con barro hasta los tobillos, y tres minutos tarde.
-ca Cinquanta minuts a peu, i un tros sense vorera. {me} arriba amb fang fins als turmells, i tres minuts tard.
+en Without the bus, {me} walks for fifty minutes to school, part of the way without pavement. {me:He|She} arrives covered in mud and late.
+es Sin autobús, {me} camina cincuenta minutos hasta el instituto, un tramo sin acera. Llega con barro y tarde.
+ca Sense autobús, {me} camina cinquanta minuts fins a l'institut, un tram sense vorera. Arriba amb fang i tard.
 act s_bus_line_late_marks
 tags plot rule
 w 2.5
 in milestone
 at reception
 do me.mood-8 me.faith-6
-en Six late arrivals, says the system. The system doesn't know what a road without a bus is. {x} signs a letter to the family and reads the address before putting it in the envelope.
-es Seis retrasos, dice el sistema. El sistema no sabe qué es una carretera sin autobús. {x} firma la carta para la familia, y lee la dirección antes de cerrar el sobre.
-ca Sis retards, diu el sistema. El sistema no sap què és una carretera sense autobús. {x} signa la carta per a la família, i llegeix l'adreça abans de tancar el sobre.
+en {me} has six late arrivals because there is no longer a bus. {x} is about to complain to the family, sees the address, and understands why.
+es {me} lleva seis retrasos porque ya no hay autobús. {x} iba a quejarse a la familia, ve la dirección, y entiende el motivo.
+ca {me} porta sis retards perquè ja no hi ha autobús. {x} anava a queixar-se a la família, veu l'adreça, i n'entén el motiu.
 act s_bus_line_letter
 tags plot claim
 w 2.5
@@ -333,14 +338,14 @@ w 3
 in milestone
 at home
 do me.mood-14 me.attends-8
-en On rainy days {me} no longer goes. Nor on those after a rainy day. {you} leaves for work at five and finds out from a letter.
-es Los días de lluvia {me} ya no va. Los de después, tampoco. {you} sale a trabajar a las cinco, y se entera por una carta.
-ca Els dies de pluja {me} ja no hi va. Els de després, tampoc. {you} surt a treballar a les cinc, i se n'assabenta per una carta.
+en Without the bus, {me} misses school when it rains, and the next day too. {you} leaves for work at five and finds out from a letter from the school.
+es Sin autobús, {me} falta a clase cuando llueve, y al día siguiente también. {you} sale a trabajar a las cinco y se entera por una carta del centro.
+ca Sense autobús, {me} falta a classe quan plou, i l'endemà també. {you} surt a treballar a les cinc i se n'assabenta per una carta del centre.
 plot film_crew
 matter drugs discrimination
-en They are filming here
-es Aquí se rueda
-ca Aquí es roda
+en A series prejudiced against the neighbourhood
+es Una serie con prejuicios sobre el barrio
+ca Una sèrie amb prejudicis sobre el barri
 cast a pupil : 0.4*me.sociability
 cast b director
 cast c friend
@@ -356,36 +361,36 @@ w 3
 in milestone
 at court
 do all.mood+3 me.mood+6
-en A series wants to film at the school for two days: "It has just the right look". {you} asks what look that is.
-es Una serie quiere rodar dos días en el instituto: «Tiene justo el aspecto que buscamos». {you} pregunta qué aspecto es ese.
-ca Una sèrie vol rodar dos dies a l'institut: «Té just l'aspecte que busquem». {you} pregunta quin aspecte és aquest.
+en A series wants to film at the school because, they say, "it has just the right look". {you} understands that they want it to look poor and dangerous.
+es Una serie quiere rodar en el centro porque, dicen, «tiene el aspecto justo». {you} entiende que quieren un sitio que parezca pobre y peligroso.
+ca Una sèrie vol rodar al centre perquè, diuen, «té l'aspecte just». {you} entén que volen un lloc que sembli pobre i perillós.
 act s_film_crew_extras
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.mood+8 me.stress+4
-en They need extras. {me} is chosen at once: "You, for the ones who sell in the corner". {x} is chosen for the same.
-es Buscan figurantes. A {me} {me:lo|la} eligen enseguida: «Tú, para los que venden en la esquina». A {x}, para lo mismo.
-ca Busquen figurants. A {me} l'agafen de seguida: «Tu, per als que venen a la cantonada». A {x}, per al mateix.
+en They choose {me} and {x} as extras to play drug dealers, just because of how they look. {me} is offended.
+es Eligen a {me} y a {x} para hacer de gente que vende droga en la serie, solo por su aspecto. A {me} le ofende.
+ca Trien {me} i {x} per fer de gent que ven droga a la sèrie, només pel seu aspecte. A {me} l'ofèn.
 act s_film_crew_script
 tags plot claim
 w 2.5
 in milestone
 at headroom
 do me.stress+8
-en {me} asks for the script. In the whole episode nobody from the neighbourhood studies, works or reads a book. {me} underlines it and takes it to {you}.
-es {me} pide el guion. En todo el capítulo no hay nadie del barrio que estudie, trabaje o lea un libro. {me} lo subraya y se lo lleva a {you}.
-ca {me} demana el guió. En tot el capítol no hi ha ningú del barri que estudiï, treballi o llegeixi un llibre. {me} ho subratlla i ho porta a {you}.
+en {me} reads the script and tells {you} that it is prejudiced: nobody from the neighbourhood studies, works or reads in it.
+es {me} lee el guion y le dice a {you} que tiene prejuicios: en él, nadie del barrio estudia, trabaja ni lee.
+ca {me} llegeix el guió i diu a {you} que té prejudicis: ningú del barri hi estudia, hi treballa ni hi llegeix.
 act s_film_crew_proud
 tags plot mixed_end
 w 3
 in milestone
 at classroom
 do me.mood+4 me.empathy+2
-en {me} comes out for four seconds, from behind. The whole family watches it. The grandmother asks why they had to dress {me:him|her} like that.
-es {me} sale cuatro segundos, de espaldas. La familia entera lo ve en la tele. La abuela pregunta por qué {me:lo|la} vistieron así.
-ca {me} surt quatre segons, d'esquena. Tota la família ho veu a la tele. L'àvia pregunta per què {me:el|la} van vestir així.
+en {me} comes out in the series for four seconds, as a dealer. The family watches it, and the grandmother is hurt that they had {me:him|her} play that.
+es {me} sale cuatro segundos en la serie, haciendo de quien vende droga. La familia lo ve, y a la abuela le duele que le dieran ese papel.
+ca {me} surt quatre segons a la sèrie, fent de qui ven droga. La família ho mira, i a l'àvia li dol que li donessin aquell paper.
 act s_film_crew_changed
 tags plot good_end
 w 3
@@ -401,13 +406,13 @@ w 3
 in milestone
 at headroom
 do me.confidence+3 you.stress+6
-en {you} says no to the series, and to the three thousand euros. The roof of the gym still leaks. Not everybody in the staff room thinks that {you:he|she} did well.
-es {you} dice que no a la serie, y a los tres mil euros. En el gimnasio siguen las goteras. No todo el mundo en la sala de profesores cree que hizo bien.
-ca {you} diu que no a la sèrie, i als tres mil euros. Al gimnàs hi continua havent goteres. No tothom a la sala de professors creu que ha fet bé.
+en {you} refuses to let them film, because the series is prejudiced against the neighbourhood. The school loses three thousand euros, and part of the staff disagrees.
+es {you} no les deja rodar, porque la serie tiene prejuicios contra el barrio. El centro pierde tres mil euros, y parte del claustro no está de acuerdo.
+ca {you} no els deixa rodar, perquè la sèrie té prejudicis contra el barri. El centre perd tres mil euros, i part del claustre no hi està d'acord.
 plot cat_yard
-en The cat on the roof
-es La gata del tejado
-ca La gata de la teulada
+en A stray cat in the yard
+es Una gata callejera en el patio
+ca Una gata de carrer al pati
 cast a pupil : 30*me.likes_animals+0.2*(60-me.sociability)
 cast b cleaner
 cast c secretary
@@ -482,9 +487,9 @@ en A van from the council came on Saturday. {you} had moved the sack and it was 
 es El sábado vino una furgoneta del ayuntamiento. {you} había escondido el saco, y no sirvió de nada. {me} borra las marcas de tiza.
 ca Dissabte va venir una furgoneta de l'ajuntament. {you} havia amagat el sac, i no va servir de res. {me} esborra les marques de guix.
 plot food_drive
-en Forty kilos of rice
-es Cuarenta kilos de arroz
-ca Quaranta quilos d'arròs
+en Collecting food for poor families
+es Recoger comida para familias pobres
+ca Recollir menjar per a famílies pobres
 cast a pupil : 60-me.means
 cast b pupil : me.means-35
 cast c educator
@@ -499,49 +504,49 @@ w 3
 in milestone
 at classroom
 do me.stress+6
-en The class is collecting food for the neighbourhood's pantry. {you} is in charge and is taking it very seriously. {me}'s family goes to that pantry on Thursdays.
-es La clase recoge comida para la despensa del barrio. {you} lo organiza, y se lo toma muy en serio. La familia de {me} va a esa despensa cada semana.
-ca La classe recull menjar per al rebost del barri. {you} ho organitza, i s'ho pren molt seriosament. La família de {me} va a aquest rebost cada setmana.
+en The class is collecting food for the neighbourhood's poor families, and {you} is in charge. {me}'s family is one of those that receive it, and {me} is ashamed.
+es La clase recoge comida para las familias pobres del barrio, y se encarga {you}. La familia de {me} es una de las que la reciben, y le da vergüenza.
+ca La classe recull menjar per a les famílies pobres del barri, i se n'encarrega {you}. La família de {me} és una de les que en reben, i li fa vergonya.
 act s_food_drive_kilos
 tags plot
 w 2.5
 in milestone
 at classroom
 do me.mood-6 me.stress+8
-en "Whoever doesn't bring anything isn't very generous", says {you}, writing kilos beside each name. Beside {me}'s there is a nought.
-es «Quien no trae nada es que no tiene mucha solidaridad», dice {you}, apuntando kilos al lado de cada nombre. Al lado del de {me} hay un cero.
-ca «Qui no porta res és que no té gaire solidaritat», diu {you}, apuntant quilos al costat de cada nom. Al costat del de {me} hi ha un zero.
+en {you} writes on a list how many kilos each one brings, and says that whoever brings nothing is selfish. {me} has a nought: at home they have no food to spare.
+es {you} apunta cuántos kilos trae cada cual, y dice que quien no trae nada es egoísta. {me} tiene un cero: en su casa no sobra comida.
+ca {you} apunta quants quilos porta cadascú, i diu que qui no porta res és egoista. {me} té un zero: a casa seva no sobra menjar.
 act s_food_drive_recognises
 tags plot
 w 2.5
 in milestone
 at home
 do me.stress+10 me.hunger-10
-en On Thursday {me} takes out of the bag at home a packet of rice with a drawing on it. It is by someone in the class. {me} turns the packet to the wall.
-es En casa {me} saca de la bolsa un paquete de arroz con un dibujo pegado. Es de alguien de clase. {me} pone el paquete de cara a la pared.
-ca A casa {me} treu de la bossa un paquet d'arròs amb un dibuix enganxat. És d'algú de la classe. {me} posa el paquet de cara a la paret.
+en Among the food that {me}'s family receives there is a packet of rice from {me:his|her} own class. {me} turns it round so as not to see it.
+es Entre la comida que recibe la familia de {me} hay un paquete de arroz de su propia clase. {me} le da la vuelta para no verlo.
+ca Entre el menjar que rep la família de {me} hi ha un paquet d'arròs de la seva pròpia classe. {me} el gira per no veure'l.
 act s_food_drive_told
 tags plot good_end confide
 w 3
 in milestone
 at benches
 do rel.trust+12 back.trust+12 me.stress-10 you.empathy+6
-en {me} tells {you}. {you} spends that night rubbing out a list of kilos, and the next day proposes that nobody should write names on anything.
-es {me} se lo cuenta a {you}. Esa noche {you} borra una lista entera de kilos, y al día siguiente propone que no se apunten nombres en ningún sitio.
-ca {me} ho explica a {you}. Aquella nit {you} esborra una llista sencera de quilos, i l'endemà proposa que no s'apuntin noms enlloc.
+en {me} tells {you} that {me:his|her} family receives that food. {you} regrets the list, rubs it out and proposes that nobody should write names.
+es {me} le cuenta a {you} que su familia recibe esa comida. {you} se arrepiente de la lista, la borra y propone que nadie apunte nombres.
+ca {me} explica a {you} que la seva família rep aquest menjar. {you} es penedeix de la llista, l'esborra i proposa que ningú apunti noms.
 act s_food_drive_carries
 tags plot mixed_end
 w 3
 in milestone
 at school
 do me.confidence+4 me.mood+6
-en {x} needs volunteers to unload. {me} puts {me:his|her} name down, and knows where everything goes without asking. {x} notices, and only says: "What luck to have you".
-es {x} necesita gente para descargar. {me} se apunta, y sabe dónde va cada cosa sin preguntar. {x} se da cuenta, y solo dice: «Qué suerte que estés».
-ca {x} necessita gent per descarregar. {me} s'hi apunta, i sap on va cada cosa sense preguntar. {x} se n'adona, i només diu: «Quina sort que hi siguis».
+en {me} helps to unload the food and knows the place very well. {x} understands that {me:his|her} family goes there for food, and doesn't say so.
+es {me} ayuda a descargar la comida y conoce muy bien el local. {x} entiende que su familia va allí a buscar comida, y no lo dice.
+ca {me} ajuda a descarregar el menjar i coneix molt bé el local. {x} entén que la seva família hi va a buscar menjar, i no ho diu.
 plot hot_yard
-en The thermometer on the ground
-es El patio que quema
-ca El pati que crema
+en A yard without shade
+es Un patio sin sombra
+ca Un pati sense ombra
 cast a pupil : 0.3*me.science+0.2*me.curiosity
 cast b teacher
 cast c secretary
@@ -565,9 +570,9 @@ w 2.5
 in milestone
 at classroom
 do me.mood-6
-en "Look, the gardener", they say. {me} goes on with the thermometer, and writes down the time of the joke too.
-es «Mira, el jardín botánico», le dicen. {me} sigue con el termómetro, y apunta también la hora de la broma.
-ca «Mira, el jardí botànic», li diuen. {me} continua amb el termòmetre, i apunta també l'hora de la broma.
+en Somebody makes fun of {me} for measuring the yard and calls {me:him|her} names. {me} goes on measuring.
+es Alguien se burla de {me} porque mide el patio, y le pone un mote. {me} sigue midiendo.
+ca Algú es burla de {me} perquè mesura el pati, i li posa un malnom. {me} continua mesurant.
 act s_hot_yard_plan
 tags plot plan
 w 2.5
@@ -596,9 +601,9 @@ en There is no money for holes. {you} and the class put up two old sails from th
 es No hay dinero para agujeros. {you} y la clase cuelgan dos velas viejas de barco entre la valla y la canasta. El termómetro baja nueve grados.
 ca No hi ha diners per a forats. {you} i la classe pengen dues veles velles de vaixell entre la tanca i la cistella. El termòmetre baixa nou graus.
 plot old_mural
-en The faces on the mural
-es Las caras del mural
-ca Les cares del mural
+en Repainting the mural
+es Repintar el mural
+ca Repintar el mural
 cast a pupil : 0.4*me.arts
 cast b elsewhere
 cast c teacher
@@ -631,9 +636,9 @@ w 2.5
 in milestone
 at court
 do me.mood-10 you.mood-10 me.stress+6
-en On Monday there is a line of black paint across the six faces that were finished. {you} sits down on the ground. {me} begins to clean.
-es Hoy hay una raya de pintura negra sobre las seis caras terminadas. {you} se sienta en el suelo. {me} empieza a limpiar.
-ca Avui hi ha una ratlla de pintura negra damunt de les sis cares acabades. {you} seu a terra. {me} comença a netejar.
+en Somebody has crossed out with black paint the six faces that {me} and {you} had finished. {you} is very discouraged, and {me} begins to clean.
+es Alguien ha tachado con pintura negra las seis caras que {me} y {you} habían terminado. {you} se desanima mucho, y {me} empieza a limpiar.
+ca Algú ha ratllat amb pintura negra les sis cares que {me} i {you} havien acabat. {you} es desanima molt, i {me} comença a netejar.
 act s_old_mural_visitor
 tags plot good_end
 w 3
@@ -653,9 +658,9 @@ en They repaint it again, and this time add a twelfth face, without features, wi
 es Lo vuelven a pintar, y esta vez añaden una duodécima cara, sin rasgos, con un letrero: «Esta puede ser la tuya». De momento nadie la ha tocado.
 ca El tornen a pintar, i aquesta vegada hi afegeixen una dotzena cara, sense trets, amb un rètol: «Aquesta pot ser la teva». De moment ningú no l'ha tocada.
 plot bookshop_closes
-en The shop on the corner
-es La papelería de la esquina
-ca La papereria de la cantonada
+en Owing money to a shop that closes
+es Deber dinero a una tienda que cierra
+ca Deure diners a una botiga que tanca
 cast a pupil : 60-me.means
 cast b family
 cast c friend
@@ -680,9 +685,9 @@ w 2.5
 in milestone
 at home
 do you.stress+10 me.stress+6
-en {you} works out how much they owe: a hundred and twelve euros. "We'll have to go and tell him", says {you}, and doesn't get up.
-es {you} calcula lo que deben: ciento doce euros. «Habrá que ir a decírselo», dice, y no se levanta.
-ca {you} calcula el que deuen: cent dotze euros. «Caldrà anar a dir-l'hi», diu, i no s'aixeca.
+en {you} works out that they owe the stationer's a hundred and twelve euros. They can't pay it now, and {you} is ashamed to go and say so.
+es {you} calcula que deben ciento doce euros en la papelería. Ahora no pueden pagarlos, y le da vergüenza ir a decirlo.
+ca {you} calcula que deuen cent dotze euros a la papereria. Ara no els poden pagar, i li fa vergonya anar-ho a dir.
 act s_bookshop_closes_helps
 tags plot
 w 2.5
@@ -707,9 +712,9 @@ w 3
 in milestone
 at entrance
 do me.mood-6 me.stress+4
-en They were late: the shutter is down, and there is another sign. {me} still crosses the street so as not to pass in front.
-es Han llegado tarde: la persiana está bajada, y hay otro cartel. {me} sigue cruzando la calle para no pasar por delante.
-ca Han fet tard: la persiana està abaixada, i hi ha un altre cartell. {me} encara travessa el carrer per no passar-hi per davant.
+en The stationer's has closed, and {me}'s family never paid what they owed. {me} is ashamed, and crosses the street so as not to pass in front.
+es La papelería ha cerrado, y la familia de {me} no llegó a pagar lo que debía. A {me} le da vergüenza, y cambia de acera para no pasar por delante.
+ca La papereria ha tancat, i la família de {me} no va arribar a pagar el que devia. A {me} li fa vergonya, i canvia de vorera per no passar-hi per davant.
 act s_bookshop_closes_auction
 tags plot mixed_end
 w 3
@@ -720,9 +725,9 @@ en What was left over has ended up in the school: forty boxes of pens, two globe
 es Lo que sobraba ha acabado en el instituto: cuarenta cajas de bolígrafos, y dos globos terráqueos con países que ya no existen. {me} ha pedido la campanilla de la puerta.
 ca El que sobrava ha acabat a l'institut: quaranta capses de bolígrafs, i dos globus terraqüis amb països que ja no existeixen. {me} ha demanat la campaneta de la porta.
 plot two_groups_match
-en The match against the others
-es El partido contra el otro grupo
-ca El partit contra l'altre grup
+en A match between rival classes
+es Un partido entre clases rivales
+ca Un partit entre classes rivals
 cast a pupil : 0.3*me.sport+20*me.hates_losing
 cast b elsewhere
 cast c teacher
@@ -746,9 +751,9 @@ w 2.5
 in milestone
 at court
 do me.stress+8
-en {you}'s team has brought someone's cousin, who already shaves. {me} asks to see his timetable.
-es El equipo de {you} ha traído al primo de alguien, que ya se afeita. {me} pide ver su horario de clases.
-ca L'equip de {you} ha portat el cosí d'algú, que ja s'afaita. {me} demana de veure el seu horari de classes.
+en {you}'s team cheats: they bring a cousin who is much older and isn't from the school. {me} protests.
+es El equipo de {you} hace trampa: trae a un primo mucho mayor que no es del instituto. {me} protesta.
+ca L'equip de {you} fa trampa: porta un cosí molt més gran que no és de l'institut. {me} protesta.
 act s_two_groups_match_foul
 tags plot
 w 2.5
@@ -764,9 +769,9 @@ w 3
 in milestone
 at court
 do me.stress+8 all.stress+4 rel.tension+10 back.tension+10
-en Four reports, a split lip and a month without a ball for either class. The hoop where it all began has been empty since.
-es Cuatro partes, un labio partido, y un mes sin balón para las dos clases. En la canasta donde empezó todo no juega nadie.
-ca Quatre comunicats, un llavi partit, i un mes sense pilota per a totes dues classes. A la cistella on va començar tot no hi juga ningú.
+en The match has ended in a fight between the two classes: a split lip, four reports, and a month without a ball for everybody.
+es El partido ha acabado en pelea entre las dos clases: un labio partido, cuatro partes y un mes sin balón para todo el mundo.
+ca El partit ha acabat en baralla entre les dues classes: un llavi partit, quatre fulls d'incidència i un mes sense pilota per a tothom.
 act s_two_groups_match_draw
 tags plot good_end
 w 3
@@ -780,9 +785,9 @@ plot little_one
 matter bullying
 weight 1.1
 when me.year>2 & day.week<26
-en The first-year at the door
-es Alguien de primero en la puerta
-ca Algú de primer a la porta
+en Looking after a first-year
+es Cuidar de alguien de primero
+ca Cuidar algú de primer
 cast a pupil : 60-me.homework+0.2*me.empathy
 cast b younger : 60-me.belonging
 cast c coordinator
@@ -807,18 +812,18 @@ w 2.5
 in milestone
 at toilets
 do you.stress+12 me.stress+6
-en Two from third have taken {you}'s breakfast for the third time. {me} knows them. {me} used to do it with them.
-es Dos chicos mayores le han quitado el almuerzo a {you} por tercera vez. {me} los conoce. Antes lo hacía con ellos.
-ca Dos nois grans han pres l'esmorzar a {you} per tercera vegada. {me} els coneix. Abans ho feia amb ells.
+en Two from third have robbed {you} of {you:his|her} breakfast for the third time. {me} knows them: {me:he|she} used to rob the small ones with them.
+es Dos de tercero le han robado el desayuno a {you} por tercera vez. {me} les conoce: antes robaba a los pequeños con ellos.
+ca Dos de tercer han robat l'esmorzar a {you} per tercera vegada. {me} els coneix: abans robava als petits amb ells.
 act s_little_one_warns
 tags plot
 w 2.5
 in milestone
 at court
 do me.stress+8 me.confidence+2
-en {me} tells them that it's over. It costs {me:him|her} two friends, if that is what they were.
-es {me} les dice que se acabó. Le cuesta dos amistades, si es que lo eran.
-ca {me} els diu que s'ha acabat. Li costa dues amistats, si és que ho eren.
+en {me} tells the two from third to stop robbing {you}. They stop being {me:his|her} friends for it.
+es {me} les dice a los dos de tercero que dejen de robarle a {you}. Por eso pierde su amistad.
+ca {me} diu als dos de tercer que deixin de robar a {you}. Per això en perd l'amistat.
 act s_little_one_asked
 tags plot
 w 2.5
@@ -834,22 +839,22 @@ w 3
 in milestone
 at court
 do me.homework+4 me.confidence+6 me.mood+10 you.belonging+6
-en {me} hasn't been thrown out for three weeks: on Tuesdays {you} is waiting at eleven, and it wouldn't look right.
-es Hace tres semanas que no echan a {me} de ninguna clase: {you} espera su ayuda en el recreo, y quedaría mal.
-ca Fa tres setmanes que no fan fora {me} de cap classe: {you} espera la seva ajuda al pati, i quedaria malament.
+en Since {me} looks after {you}, {me:he|she} hasn't been thrown out of class for three weeks: {me:he|she} doesn't want to fail {you:him|her}.
+es Desde que {me} cuida de {you}, lleva tres semanas sin que le echen de clase: no quiere fallarle.
+ca Des que {me} cuida {you}, fa tres setmanes que no {me:el|la} fan fora de classe: no li vol fallar.
 act s_little_one_paid
 tags plot bad_end
 w 3
 in milestone
 at corridor
 do me.mood-4 you.confidence+3
-en {x} took {me} off the list after another expulsion. {you} says hello all the same every morning, very loudly, in front of everybody.
-es {x} sacó a {me} de la lista tras otra expulsión. {you} {me:lo|la} saluda igual cada mañana, muy fuerte, delante de quien sea.
-ca {x} va treure {me} de la llista després d'una altra expulsió. {you} {me:el|la} saluda igual cada matí, ben fort, davant de qui sigui.
+en {x} no longer lets {me} look after {you}, because of another expulsion. {you} still says hello to {me:him|her} every morning in front of everybody.
+es {x} ya no deja que {me} cuide de {you}, por otra expulsión. {you} le sigue saludando cada mañana delante de todo el mundo.
+ca {x} ja no deixa que {me} cuidi {you}, per una altra expulsió. {you} {me:el|la} continua saludant cada matí davant de tothom.
 plot old_pupil
-en Somebody comes back
-es Alguien vuelve
-ca Algú torna
+en A former pupil comes back
+es Vuelve alguien que estudió aquí
+ca Torna algú que va estudiar aquí
 cast a teacher : me.experience-30
 cast b pupil : 60-me.homework
 cast c concierge
@@ -914,9 +919,9 @@ en {me} looks through old class photos and tries to put a job to each face. {me:
 es {me} repasa fotos viejas de clase e intenta ponerle un oficio a cada cara. Lo consigue con seis. A {you}, que acaba de salir de matemáticas con un parte, le va a dar tiempo.
 ca {me} repassa fotos velles de classe i mira de posar un ofici a cada cara. Ho aconsegueix amb sis. A {you}, que acaba de sortir de matemàtiques amb un comunicat, li donarà temps.
 plot two_returns
-en One more chair
-es Una silla más
-ca Una cadira més
+en Coming back to finish school
+es Volver para sacarse el título
+ca Tornar per treure's el títol
 cast a head
 cast b tutor
 cast c pupil : 60-me.homework
@@ -941,9 +946,9 @@ w 2.5
 in milestone
 at headroom
 do you.workload+6 you.stress+4
-en {me} finds the way: free exams and three hours a week here, as a guest. {you} makes room for another chair, at the end of the row.
-es {me} encuentra la manera: pruebas libres, y tres horas por semana aquí, de oyente. {you} hace sitio para una silla más, al final de la fila.
-ca {me} troba la manera: proves lliures, i tres hores per setmana aquí, d'oient. {you} fa lloc per a una cadira més, al final de la fila.
+en {me} finds a way for the one who had left to get the certificate: free exams, and three hours a week with {you}'s class.
+es {me} encuentra la manera de que quien se fue se saque el título: exámenes libres, y tres horas a la semana con la clase de {you}.
+ca {me} troba la manera que qui se'n va anar es tregui el títol: exàmens lliures, i tres hores a la setmana amb la classe de {you}.
 act s_two_returns_refuse
 tags plot
 w 2.5
@@ -968,9 +973,9 @@ w 3
 in milestone
 at classroom
 do you.mood-6
-en The chair has been empty since the second week: a job turned up, with mornings. {you} doesn't take the chair away.
-es La silla está vacía desde la segunda semana: salió un trabajo, y es de mañana. {you} no quita la silla.
-ca La cadira és buida des de la segona setmana: va sortir una feina, i és de matins. {you} no treu la cadira.
+en Whoever had come back to study has stopped coming since the second week: they have found a job in the mornings. {you} keeps the chair.
+es Quien había vuelto a estudiar ha dejado de venir a la segunda semana: ha encontrado trabajo por las mañanas. {you} le guarda la silla.
+ca Qui havia tornat a estudiar ha deixat de venir a la segona setmana: ha trobat feina als matins. {you} li guarda la cadira.
 act s_two_returns_other
 tags plot mixed_end plan
 w 3
@@ -981,9 +986,9 @@ en {me} has found an evening school two bus stops away with one place left. {me:
 es {me} ha encontrado una escuela de adultos a dos paradas, con una plaza libre. Llama para decirlo, y se queda al teléfono hasta que rellenan la inscripción.
 ca {me} ha trobat una escola d'adults a dues parades, amb una plaça lliure. Truca per dir-ho, i es queda al telèfon fins que omplen la inscripció.
 plot custom_name
-en A tradition with a strange name
-es Una costumbre con un nombre raro
-ca Un costum amb un nom estrany
+en A festival that sounds frightening
+es Una fiesta que asusta a quien no la conoce
+ca Una festa que espanta qui no la coneix
 cast a tutor
 cast b family : 60-me.language
 cast c pupil : 60-me.language

@@ -32,9 +32,9 @@ en {me} says sorry to {you} so quietly that {me:he|she} has to say it twice.
 es {me} le pide perdón a {you} tan bajito que lo tiene que repetir.
 ca {me} demana perdó a {you} tan baixet que ho ha de repetir.
 way me.selfcontrol<40
-en "All right, I went too far", says {me} to {you}, looking somewhere else.
-es «Vale, me he pasado», le dice {me} a {you}, mirando a otro lado.
-ca «D'acord, m'he passat», diu {me} a {you}, mirant cap a una altra banda.
+en {me} says sorry to {you} without looking at {you:him|her}: "All right, I went too far".
+es {me} le pide perdón a {you} sin mirarle a la cara: «Vale, me he pasado».
+ca {me} demana perdó a {you} sense mirar-li la cara: «D'acord, m'he passat».
 act insults
 talk 38
 tags insult trouble
@@ -52,22 +52,21 @@ en {me} insults {you}.
 es {me} insulta a {you}.
 ca {me} insulta {you}.
 way rel.tension>50
-en {me} says to {you} the one thing that {me:he|she} knew would hurt.
-es {me} le dice a {you} justo lo que sabía que le iba a doler.
-ca {me} diu a {you} just el que sabia que li faria mal.
+en {me} insults {you} with what {me:he|she} knows hurts {you:him|her} most.
+es {me} insulta a {you} con lo que sabe que más le duele.
+ca {me} insulta {you} amb el que sap que li fa més mal.
 way sit.size>12&(room.court>0|room.benches>0|room.corner>0)
-en {me} insults {you} in front of everyone, and the yard goes quiet.
-es {me} insulta a {you} delante de todos, y se hace el silencio.
-ca {me} insulta {you} davant de tothom, i es fa el silenci.
+en {me} insults {you} in front of everyone in the yard, and they all stop talking to look.
+es {me} insulta a {you} delante de todo el patio, y la gente deja de hablar para mirar.
+ca {me} insulta {you} davant de tot el pati, i la gent deixa de parlar per mirar.
 way
-words discrimination
-en {me} calls {you} something that {me:he|she} has only heard at home.
-es {me} le llama a {you} algo que solo ha oído en casa.
-ca {me} diu a {you} una cosa que només ha sentit a casa.
+en {me} insults {you} and tells {you:him|her} to get lost.
+es {me} insulta a {you} y le dice que se largue.
+ca {me} insulta {you} i li diu que foti el camp.
 way
-en {me} says one word to {you}, very low, so that only {you} hears it.
-es {me} le dice a {you} una palabra, muy bajito, para que solo la oiga {you}.
-ca {me} diu a {you} una paraula, molt fluixet, perquè només la senti {you}.
+en {me} insults {you} in a very low voice, so that only {you} hears it.
+es {me} insulta a {you} en voz muy baja, para que solo lo oiga {you}.
+ca {me} insulta {you} en veu molt baixa, perquè només ho senti {you}.
 way
 en {me} insults {you}, and regrets it before getting to the end of the word.
 es {me} insulta a {you}, y se arrepiente antes de acabar la palabra.
@@ -80,38 +79,38 @@ want 0.3*(me.sensitivity-40) : hurt
 want 0.2*(50-me.confidence) : unsure
 do me.mood-6 me.stress+5 rel.closeness-6 rel.trust-6
 thread open grudge mine 18
-en {me} says nothing, but doesn't forget it.
-es {me} no dice nada, pero no se le olvida.
-ca {me} no diu res, però no se n'oblida.
+en {me} is hurt by it and says nothing, but doesn't forget it.
+es A {me} le duele y no dice nada, pero no lo olvida.
+ca A {me} li fa mal i no diu res, però no ho oblida.
 way
-en {me} laughs with the rest, half a second late.
-es {me} se ríe con los demás, medio segundo tarde.
-ca {me} riu amb els altres, mig segon tard.
+en {me} laughs with the rest to hide that it has hurt.
+es {me} se ríe con el resto para que no se note que le ha dolido.
+ca {me} riu amb la resta perquè no es noti que li ha fet mal.
 way
-en {me} looks at a point on the wall until it is over.
-es {me} mira un punto de la pared hasta que pasa.
-ca {me} mira un punt de la paret fins que s'acaba.
+en It has hurt {me}, who says nothing and looks at the wall until they stop.
+es A {me} le ha dolido: no dice nada y mira a la pared hasta que paran.
+ca A {me} li ha fet mal: no diu res i mira la paret fins que paren.
 way
-en {me} says "I don't care", and puts the bag on as if it weighed more.
-es {me} dice «me da igual», y se pone la mochila como si pesara más.
-ca {me} diu «tant me fa», i es posa la motxilla com si pesés més.
+en {me} says "I don't care", but it has hurt.
+es {me} dice «me da igual», pero le ha dolido.
+ca {me} diu «m'és igual», però li ha fet mal.
 act laughs_off
 w 1
 after mock provoke
 to pupil
 want 0.25*(me.confidence-45)+0.15*(me.sociability-40) : sure
 do rel.closeness+2 back.closeness+2 me.confidence+0.2
-en {me} laughs too, and it ends there.
-es {me} también se ríe, y ahí se acaba.
-ca {me} també riu, i aquí s'acaba.
+en {me} takes it as a joke and laughs too, and nothing more happens.
+es {me} se lo toma a broma y también se ríe, y no pasa nada más.
+ca {me} s'ho pren de broma i també riu, i no passa res més.
 way
-en {me} takes a bow, and the joke loses its sting.
-es {me} hace una reverencia, y la broma pierde la gracia.
-ca {me} fa una reverència, i la broma perd la gràcia.
+en {me} answers with another joke and takes a bow, and it stops being funny to laugh at {me:him|her}.
+es {me} contesta con otra broma y hace una reverencia, y reírse de {me:él|ella} deja de tener gracia.
+ca {me} contesta amb una altra broma i fa una reverència, i riure's de {me:ell|ella} deixa de fer gràcia.
 way me.sensitivity>60
-en {me} laughs with the rest. It takes {me:him|her} a while to look up again.
-es {me} se ríe con los demás. Tarda un rato en volver a levantar la vista.
-ca {me} riu amb els altres. Triga una estona a tornar a aixecar la vista.
+en {me} laughs with the rest as if it were a joke, but {me:he|she} feels bad about it for a while.
+es {me} se ríe con el resto como si fuera una broma, pero le deja mal un buen rato.
+ca {me} riu amb la resta com si fos una broma, però li deixa mal cos una bona estona.
 
 act confronts
 talk 45
@@ -135,22 +134,22 @@ en {me} waits until {you} is alone, and asks {you:him|her} what the problem is.
 es {me} espera a que {you} se quede a solas, y le pregunta qué problema tiene.
 ca {me} espera que {you} es quedi a soles, i li pregunta quin problema té.
 way me.selfcontrol<40
-en "Say it to my face", says {me} to {you}.
-es «Dímelo a la cara», le dice {me} a {you}.
-ca «Digues-m'ho a la cara», diu {me} a {you}.
+en {me} wants an argument with {you} and says: "Say it to my face".
+es {me} busca discutir con {you} y le dice: «Dímelo a la cara».
+ca {me} busca brega amb {you} i li diu: «Digue-m'ho a la cara».
 way
-en {me} stands in {you}'s way: "What did you say about me?"
-es {me} le corta el paso a {you}: «¿Qué has dicho de mí?».
-ca {me} barra el pas a {you}: «Què has dit de mi?».
+en {me} doesn't let {you} go past: "What did you say about me?"
+es {me} no deja pasar a {you}: «¿Qué has dicho de mí?»
+ca {me} no deixa passar {you}: «Què has dit de mi?»
 way
-en "You and I have to talk", says {me}. {you} says that there is nothing to talk about.
-es «Tú y yo tenemos que hablar», dice {me}. {you} dice que no hay nada de qué hablar.
-ca «Tu i jo hem de parlar», diu {me}. {you} diu que no hi ha res a parlar.
+en {me} is angry with {you} and wants to talk about it. {you} says that there is nothing to talk about.
+es {me} se ha enfadado con {you} y quiere hablarlo. {you} dice que no hay nada de que hablar.
+ca {me} s'ha enfadat amb {you} i ho vol parlar. {you} diu que no hi ha res de què parlar.
 act takes_side
 talk 38
 tags sides
 w 3
-seeing actor insult confront shove
+seeing actor insult confront shove fight
 to pupil
 rest 3d
 if mx.closeness>50
@@ -163,7 +162,7 @@ es {me} se pone de parte de {x} contra {you}.
 ca {me} es posa de part de {x} contra {you}.
 act watches_fight
 w 0
-seeing actor insult confront shove
+seeing actor insult confront shove fight
 want 20 : curious
 do me.stress+3
 act egg_on
@@ -176,9 +175,9 @@ rest 2d
 want 0.25*(48-me.empathy) : fun
 want 0.2*(45-me.selfcontrol) : impulse
 do sit.tension+12 sit.noise+10
-en {me} eggs them on.
-es {me} los anima a pelearse.
-ca {me} els anima a barallar-se.
+en {me} encourages the others to fight.
+es {me} anima a los demás a pelearse.
+ca {me} anima els altres a barallar-se.
 
 act shouts
 tags shout
@@ -197,9 +196,9 @@ en {me} raises {me:his|her} voice at {you}, and two others turn round.
 es {me} le levanta la voz a {you}, y se giran dos más.
 ca {me} aixeca la veu a {you}, i se'n giren dos més.
 way
-en {me} doesn't let {you} finish a single sentence.
-es {me} no deja que {you} acabe ni una frase.
-ca {me} no deixa que {you} acabi ni una frase.
+en {me} argues with {you} and doesn't let {you:him|her} finish a single sentence.
+es {me} discute con {you} y no le deja acabar ni una frase.
+ca {me} discuteix amb {you} i no li deixa acabar ni una frase.
 act explains
 talk 50
 tags explaining
@@ -212,21 +211,64 @@ do sit.tension-9 back.tension-3
 en {me} tries to explain to {you} what happened.
 es {me} intenta explicarle a {you} qué pasó.
 ca {me} intenta explicar a {you} què va passar.
+
 act shoves
-tags shove trouble fight
-w 7
+tags shove trouble
+w 5
 in argument
 to pupil
 rest 9d
 if sit.tension>42&rel.tension>18
 want 0.4*(sit.tension-46) : angry
 want 0.3*(48-me.selfcontrol) : impulse
-do you.stress+18 you.mood-14 back.tension+22 rel.tension+10 back.closeness-14 back.trust-14 all.stress+6 sit.tension+18
+do you.stress+12 you.mood-9 back.tension+15 rel.tension+7 back.closeness-10 back.trust-10 all.stress+3 sit.tension+14
+thread grow grudge yours 18
+en {me} pushes {you} during the argument.
+es {me} le da un empujón a {you} en plena discusión.
+ca {me} dona una empenta a {you} en plena discussió.
+way
+en {me} pushes {you} against the wall. They don't hit each other.
+es {me} empuja a {you} contra la pared. No llegan a pegarse.
+ca {me} empeny {you} contra la paret. No arriben a pegar-se.
+way
+en {me} pushes {you} hard on the chest so that {you:he|she} moves back.
+es {me} empuja con fuerza a {you} en el pecho para que se aparte.
+ca {me} empeny {you} amb força al pit perquè s'aparti.
+act hits_back
+tags fight trouble
+w 7
+after shove
+to pupil
+rest 20d
+if me.selfcontrol<48
+want 0.5*(48-me.selfcontrol)+5 : impulse
+want 0.3*(rel.tension-20) : angry
+do you.stress+16 you.mood-12 me.stress+16 me.mood-12 back.tension+18 rel.tension+16 back.closeness-14 rel.closeness-14 back.trust-12 rel.trust-12 all.stress+6 sit.tension+18
+thread grow grudge yours 22
+thread grow grudge mine 22
+end
+en {you} has pushed {me}, and {me} hits back. They fight, both hitting each other, until they are pulled apart.
+es {you} ha empujado a {me}, y {me} le pega. Se pelean a golpes hasta que les separan.
+ca {you} ha empès {me}, i {me} s'hi torna. Es barallen a cops fins que els separen.
+way
+en {me} answers {you}'s push with a punch, and the two of them end up fighting on the ground.
+es {me} responde al empujón de {you} con un puñetazo, y acaban peleándose por el suelo.
+ca {me} respon a l'empenta de {you} amb un cop de puny, i acaben barallant-se per terra.
+act starts_fight
+tags fight trouble
+w 7
+in argument
+to pupil
+rest 25d
+if sit.tension>66&rel.tension>32&me.selfcontrol<42
+want 0.4*(sit.tension-60) : angry
+want 0.3*(42-me.selfcontrol) : impulse
+do you.stress+18 you.mood-14 me.stress+14 me.mood-10 back.tension+22 rel.tension+12 back.closeness-14 rel.closeness-12 back.trust-14 all.stress+6 sit.tension+18
 thread grow grudge yours 26
 end
-en {me} shoves {you}, and they have to be pulled apart.
-es {me} empuja a {you}, y tienen que separarlos.
-ca {me} empeny {you}, i els han de separar.
+en The argument between {me} and {you} ends in a fight: {me} hits first, {you} hits back, and they have to be pulled apart.
+es La discusión entre {me} y {you} acaba en pelea: {me} pega primero, {you} se defiende, y tienen que separarles.
+ca La discussió entre {me} i {you} acaba en baralla: {me} pega primer, {you} s'hi torna, i els han de separar.
 act walks_off
 tags leaving
 w 2
@@ -251,17 +293,17 @@ do rel.tension-30 back.tension-28 rel.closeness+6 back.closeness+6 rel.trust+4 b
 thread close grudge mine
 thread close grudge yours
 end
-en {me} and {you} realise it was a misunderstanding.
-es {me} y {you} se dan cuenta de que era un malentendido.
-ca {me} i {you} s'adonen que era un malentès.
+en {me} and {you} stop arguing: they apologise to each other and make peace.
+es {me} y {you} dejan de discutir: se piden perdón y hacen las paces.
+ca {me} i {you} deixen de discutir: es demanen perdó i fan les paus.
 way
-en It turns out that {me} and {you} were each angry about a different thing.
-es Resulta que {me} y {you} estaban cada cual con un enfado distinto.
-ca Resulta que {me} i {you} estaven cadascú amb un enuig diferent.
+en {me} and {you} each say what had made them angry, listen to the other, and make peace.
+es {me} y {you} dicen qué les había molestado, se escuchan y hacen las paces.
+ca {me} i {you} diuen què els havia molestat, s'escolten i fan les paus.
 way
-en "I thought you had said it", says {me}. "And I thought it was you", answers {you}.
-es «Creía que lo habías dicho tú», dice {me}. «Y yo que habías sido tú», contesta {you}.
-ca «Em pensava que ho havies dit tu», diu {me}. «I jo que havies estat tu», respon {you}.
+en {me} admits to {you} that the argument has gone too far. {you} agrees, and they make peace.
+es {me} le reconoce a {you} que la discusión ha ido demasiado lejos. {you} está de acuerdo, y hacen las paces.
+ca {me} reconeix a {you} que la discussió ha anat massa lluny. {you} hi està d'acord, i fan les paus.
 
 act makes_up
 tags makeup apology
@@ -280,25 +322,25 @@ en {me} goes up to {you} and they make up.
 es {me} se acerca a {you} y hacen las paces.
 ca {me} s'acosta a {you} i fan les paus.
 way
-en {me} and {you} are talking again, as if somebody had pressed a button.
-es {me} y {you} vuelven a hablarse, como si alguien hubiera apretado un botón.
-ca {me} i {you} es tornen a parlar, com si algú hagués premut un botó.
+en {me} and {you} are talking again after being angry with each other.
+es {me} y {you} vuelven a hablarse después de su enfado.
+ca {me} i {you} es tornen a parlar després d'haver-se enfadat.
 way me.confidence<45
-en {me} leaves a chocolate on {you}'s table. It is {me:his|her} way of making peace.
-es {me} deja una chocolatina en la mesa de {you}. Es su manera de hacer las paces.
-ca {me} deixa una xocolatina a la taula de {you}. És la seva manera de fer les paus.
+en {me} leaves a chocolate on {you}'s table to make peace.
+es {me} le deja una chocolatina en la mesa a {you} para hacer las paces.
+ca {me} deixa una xocolatina a la taula de {you} per fer les paus.
 way me.confidence>60
-en {me} says it straight out to {you}: "Shall we leave it?" And they leave it.
-es {me} se lo dice a {you} sin rodeos: «¿Lo dejamos?». Y lo dejan.
-ca {me} ho diu a {you} sense embuts: «Ho deixem?». I ho deixen.
+en {me} asks {you} straight out to stop being angry with each other, and they make up.
+es {me} le pide directamente a {you} que dejen el enfado, y hacen las paces.
+ca {me} demana directament a {you} que deixin córrer l'enfadada, i fan les paus.
 way
-en {me} asks {you} for a pen without needing one. {you} lends it, and that settles it.
-es {me} le pide un bolígrafo a {you} sin necesitarlo. {you} se lo deja, y con eso queda arreglado.
-ca {me} demana un bolígraf a {you} sense necessitar-lo. {you} l'hi deixa, i amb això queda arreglat.
+en {me} asks {you} to lend {me:him|her} a pen, just to be able to talk again. {you} lends it, and they make up.
+es {me} le pide un boli a {you} solo para volver a hablarse. {you} se lo deja, y hacen las paces.
+ca {me} demana un boli a {you} només per tornar-se a parlar. {you} l'hi deixa, i fan les paus.
 way
-en {me} saves {you} a place, as before. {you} looks at it for a moment, and sits down.
-es {me} le guarda el sitio a {you}, como antes. {you} lo mira un momento, y se sienta.
-ca {me} guarda el lloc a {you}, com abans. {you} se'l mira un moment, i s'asseu.
+en {me} saves {you} a place, as before they got angry. {you} sits down, and they make up.
+es {me} le guarda sitio a {you}, como antes del enfado. {you} se sienta, y hacen las paces.
+ca {me} guarda lloc a {you}, com abans d'enfadar-se. {you} s'hi asseu, i fan les paus.
 act apologises
 tags apology makeup
 w 3
@@ -361,10 +403,10 @@ en {me} waits until nobody is around and tells {you} what is going on.
 es {me} espera a que no haya nadie y le cuenta a {you} lo que está pasando.
 ca {me} espera que no hi hagi ningú i explica a {you} què està passant.
 way
-en "Have you got a minute?", {me} asks {you}. It takes a good deal more than a minute.
-es «¿Tienes un minuto?», le pregunta {me} a {you}. Hace falta bastante más de un minuto.
-ca «Tens un minut?», pregunta {me} a {you}. En cal força més d'un.
+en {me} asks {you} for a minute and tells {you:him|her} what is going on. They talk for much longer.
+es {me} le pide un minuto a {you} y le cuenta lo que le pasa. Hablan mucho más rato.
+ca {me} demana un minut a {you} i li explica què li passa. Parlen molta més estona.
 way
-en {me} walks past {you}'s door three times. The fourth time {me:he|she} knocks, and tells it all.
-es {me} pasa tres veces por delante de la puerta de {you}. A la cuarta llama, y lo cuenta todo.
-ca {me} passa tres vegades per davant de la porta de {you}. A la quarta truca, i ho explica tot.
+en {me} is afraid to ask {you} for help, and goes past the door three times. In the end {me:he|she} goes in and tells it all.
+es A {me} le da miedo pedirle ayuda a {you}, y pasa tres veces por delante de su puerta. Al final entra y se lo cuenta todo.
+ca A {me} li fa por demanar ajuda a {you}, i passa tres cops per davant de la seva porta. Al final entra i li ho explica tot.

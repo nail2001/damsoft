@@ -22,7 +22,7 @@ plots not_eating
 lasts 30
 shows 10
 sign mood
-real moved.mood<-18|moved.stress>26
+real moved.mood<-18|moved.stress>26|me.wronged>4
 shows 12
 
 act sg_marks
@@ -45,22 +45,22 @@ in case
 at corridor
 by adult
 do you.stress+2
-en "And that?", asks {me}. "I bumped into a door", says {you}, too quickly.
-es «¿Y eso?», pregunta {me}. «Me di con una puerta», dice {you}, demasiado deprisa.
-ca «I això?», pregunta {me}. «Em vaig donar un cop amb una porta», diu {you}, massa de pressa.
+en {me} asks about the bruise. {you} says "I bumped into a door", so quickly that {me:he|she} doesn't believe it.
+es {me} le pregunta por el moratón. {you} dice «Me di con una puerta», tan deprisa que no se lo cree.
+ca {me} li pregunta pel blau. {you} diu «Em vaig donar un cop amb una porta», tan de pressa que no s'ho creu.
 act sg_clothes
 tags noticed
 w 2.5
 in case
 at classroom
 by adult
-en {me} realises that {you} is wearing the same jersey again, with the same stain.
-es {me} se da cuenta de que {you} lleva otra vez el mismo jersey, con la misma mancha.
-ca {me} s'adona que {you} torna a portar el mateix jersei, amb la mateixa taca.
+en {me} realises that {you} has come for days in the same dirty jersey, and wonders if {you:he|she} is being looked after at home.
+es {me} se da cuenta de que {you} lleva días con el mismo jersey sucio, y se pregunta si en casa le cuidan.
+ca {me} s'adona que {you} porta dies amb el mateix jersei brut, i es pregunta si a casa {you:el|la} cuiden.
 way
-en {you} comes in with muddy trousers and hair that nobody has combed. It isn't like {you:him|her}, thinks {me}.
-es {you} llega con los pantalones llenos de barro y sin peinar. No es propio de {you:él|ella}, piensa {me}.
-ca {you} arriba amb els pantalons plens de fang i sense pentinar. No és propi {you:d'ell|d'ella}, pensa {me}.
+en {you} comes in dirty and uncombed, which isn't like {you:him|her}, and {me} wonders if something is wrong at home.
+es {you} llega con la ropa sucia y sin peinar, y no es normal en {you:él|ella}. {me} se pregunta si pasa algo en casa.
+ca {you} arriba amb la roba bruta i sense pentinar, i no és normal en {you:ell|ella}. {me} es pregunta si passa alguna cosa a casa.
 act sg_clothes_shrugs
 tags noticed
 w 2.5
@@ -68,9 +68,9 @@ in case
 at corridor
 by adult
 do you.stress+2 you.mood-2
-en {me} asks {you} on {you:his|her} own if everything is all right at home. "The washing machine is broken", says {you}, and looks at the floor.
-es {me} le pregunta a {you} aparte si en casa va todo bien. «Se ha roto la lavadora», dice {you}, mirando al suelo.
-ca {me} pregunta a {you} a part si a casa va tot bé. «S'ha espatllat la rentadora», diu {you}, mirant a terra.
+en {me} asks {you} alone if everything is all right at home. {you} says that the washing machine is broken, and looks at the floor: there is something {you:he|she} isn't telling.
+es {me} le pregunta a solas a {you} si en casa va todo bien. {you} dice que se ha roto la lavadora, y mira al suelo: hay algo que no cuenta.
+ca {me} pregunta a soles a {you} si a casa tot va bé. {you} diu que s'ha espatllat la rentadora, i mira a terra: hi ha alguna cosa que no explica.
 way
 en "Do you need anything? Clean clothes, anything?", asks {me} in a low voice. {you} says no, and thanks.
 es «¿Necesitas algo? ¿Ropa limpia, lo que sea?», pregunta {me} en voz baja. {you} dice que no, y gracias.
@@ -85,9 +85,9 @@ en {me} notices that {you} spends the break without eating anything.
 es {me} se fija en que {you} pasa el recreo sin comer nada.
 ca {me} es fixa que {you} passa l'esbarjo sense menjar res.
 way
-en Everybody has something in their hands except {you}. {me} sees it from the other side of the yard.
-es Todo el mundo tiene algo en las manos menos {you}. {me} lo ve desde la otra punta del patio.
-ca Tothom té alguna cosa a les mans menys {you}. {me} ho veu des de l'altra punta del pati.
+en {me} sees from the other side of the yard that {you} is the only one who has nothing to eat.
+es {me} ve desde el otro lado del patio que {you} es la única persona que no tiene nada para comer.
+ca {me} veu des de l'altra banda del pati que {you} és l'única persona que no té res per menjar.
 act sg_eating_shrugs
 tags noticed
 w 2.5
@@ -95,9 +95,9 @@ in case
 at court
 by adult
 do you.stress+1
-en "Aren't you having anything?", asks {me}. "I'm not hungry", says {you}, as on the other days.
-es «¿No comes nada?», pregunta {me}. «No tengo hambre», dice {you}, como los otros días.
-ca «No menges res?», pregunta {me}. «No tinc gana», diu {you}, com els altres dies.
+en {me} asks {you} why {you:he|she} isn't eating. {you} says that {you:he|she} isn't hungry, as on the other days, and {me} doesn't believe it.
+es {me} le pregunta a {you} por qué no come. {you} dice que no tiene hambre, como los otros días, y {me} no se lo cree.
+ca {me} pregunta a {you} per què no menja. {you} diu que no té gana, com els altres dies, i {me} no s'ho creu.
 act sg_weight
 matter selfharm
 tags noticed
@@ -105,9 +105,9 @@ w 3
 in case
 at classroom
 by adult
-en {me} looks at {you} at the board and thinks that those clothes used to fit.
-es {me} mira a {you} en la pizarra y piensa que esa ropa antes le iba bien.
-ca {me} mira {you} a la pissarra i pensa que aquella roba abans li anava bé.
+en {me} notices that {you} has lost a lot of weight: {you:his|her} clothes are too big for {you:him|her}.
+es {me} nota que {you} ha adelgazado mucho: la ropa le queda grande.
+ca {me} nota que {you} s'ha aprimat molt: la roba li va gran.
 act sg_weight_shrugs
 matter selfharm
 tags noticed
@@ -135,13 +135,13 @@ in case
 at corridor
 by adult
 do you.stress+1
-en "Is anything wrong?", asks {me}. "No", says {you}, without stopping.
-es «¿Te pasa algo?», pregunta {me}. «No», dice {you}, sin pararse.
-ca «Et passa res?», pregunta {me}. «No», diu {you}, sense aturar-se.
+en {me} asks {you} if anything is wrong. {you} says no without stopping, and doesn't want to talk.
+es {me} le pregunta a {you} si le pasa algo. {you} dice que no sin pararse, y no quiere hablar.
+ca {me} pregunta a {you} si li passa res. {you} diu que no sense aturar-se, i no vol parlar.
 way
-en {me} asks {you} to stay a moment. "It's nothing, I slept badly", says {you}, already by the door.
-es {me} le pide a {you} que se quede un momento. «No es nada, he dormido mal», dice {you}, ya en la puerta.
-ca {me} demana a {you} que es quedi un moment. «No és res, he dormit malament», diu {you}, ja a la porta.
+en {me} asks {you} what is wrong. {you} says {you:he|she} slept badly and leaves: {you:he|she} doesn't want to tell it.
+es {me} le pregunta a {you} qué le pasa. {you} dice que ha dormido mal y se va: no quiere contarlo.
+ca {me} pregunta a {you} què li passa. {you} diu que ha dormit malament i se'n va: no ho vol explicar.
 act sg_told
 tags noticed
 w 4
@@ -159,9 +159,9 @@ in case
 at corridor
 by adult
 do back.trust+1
-en {me} asks {you}, just in case. {you} laughs and explains it: this time there is nothing behind it.
-es {me} le pregunta a {you}, por si acaso. {you} se ríe y se lo explica: esta vez no hay nada detrás.
-ca {me} pregunta a {you}, per si de cas. {you} riu i li ho explica: aquesta vegada no hi ha res al darrere.
+en {me} asks {you} whether something is wrong, and {you} laughs: this time everything is all right.
+es {me} le pregunta a {you} si le pasa algo, y {you} se ríe: esta vez todo va bien.
+ca {me} pregunta a {you} si li passa res, i {you} riu: aquesta vegada tot va bé.
 
 
 act hm_month
@@ -203,9 +203,9 @@ by adult
 do me.stress+4
 flag you at_risk 30d
 flag you beyond_school 60d
-en It is no longer one thing only. {me} puts together what several have seen in {you}, and it is more than a school can solve.
-es Ya no es una sola cosa. {me} junta lo que se ha ido viendo en {you}, y es más de lo que un instituto puede resolver.
-ca Ja no és una sola cosa. {me} ajunta el que s'ha anat veient en {you}, i és més del que un institut pot resoldre.
+en {me} puts together what several people have seen in {you}. It is serious, and the school can't solve it alone.
+es {me} junta lo que han visto varias personas en {you}. Es grave, y el centro no puede resolverlo por su cuenta.
+ca {me} ajunta el que han vist diverses persones en {you}. És greu, i el centre no ho pot resoldre tot sol.
 act sg_fears
 matter home
 tags noticed
@@ -217,9 +217,9 @@ do me.stress+7
 flag you at_risk 30d
 flag you beyond_school 60d
 flag you home_harm 60d
-en {me} shuts the door and tells about the marks on {you}. Where they come from isn't for the school to find out, but it can't keep quiet either.
-es {me} cierra la puerta y cuenta lo de las marcas de {you}. Averiguar de dónde vienen no le toca al centro, pero callárselo tampoco.
-ca {me} tanca la porta i explica això de les marques de {you}. Esbrinar d'on vénen no li toca al centre, però callar-ho tampoc.
+en {me} tells the management in private about the bruises on {you}, and that somebody at home may be hitting {you:him|her}. The school has to report it.
+es {me} cuenta a puerta cerrada lo de los moratones de {you}, y que quizá alguien le pega en casa. El centro tiene que comunicarlo.
+ca {me} explica a porta tancada això dels blaus de {you}, i que potser algú li pega a casa. El centre ho ha de comunicar.
 
 act c_pr_writes
 tags paperwork case
@@ -238,9 +238,9 @@ in case
 at talkroom
 by integration educator tutor
 do x.stress+2 x.faith+6 me.workload+3
-en {me} asks {x} how they are managing, and says first that nobody is there to judge. {x} looks at the coat on {x:his|her} knees, and begins.
-es {me} le pregunta a {x} cómo se apañan, y antes le dice que allí nadie juzga a nadie. {x} se mira el abrigo que tiene en las rodillas, y empieza.
-ca {me} pregunta a {x} com se'n surten, i abans li diu que allà ningú no jutja ningú. {x} es mira l'abric que té als genolls, i comença.
+en {me} asks {x} how they are managing at home, and says that nobody is there to judge. {x} begins to tell {me:him|her} about their problems.
+es {me} le pregunta a {x} cómo se las arreglan en casa, y le dice que nadie está ahí para juzgar. {x} empieza a contarle sus problemas.
+ca {me} pregunta a {x} com se'n surten a casa, i li diu que ningú és allà per jutjar. {x} comença a explicar-li els seus problemes.
 act c_pr_helps
 tags support case
 w 4
@@ -298,9 +298,9 @@ in case
 at corridor
 by integration educator tutor
 do you.stress-4 back.trust+6 you.askhelp+2
-en {me} asks {you} how things are, in passing, so that nobody turns round. {you} says better, and this time it seems true.
-es {me} le pregunta a {you} cómo va todo, de pasada, para que nadie se gire. {you} dice que mejor, y esta vez parece verdad.
-ca {me} pregunta a {you} com va tot, de passada, perquè ningú no es giri. {you} diu que millor, i aquesta vegada sembla veritat.
+en {me} asks {you} discreetly how things are at home. {you} says better, and this time it seems true.
+es {me} le pregunta a {you} con discreción cómo van las cosas en casa. {you} dice que mejor, y esta vez parece verdad.
+ca {me} pregunta a {you} amb discreció com van les coses a casa. {you} diu que millor, i aquesta vegada sembla veritat.
 
 act fl_reads
 tags file_read

@@ -102,9 +102,9 @@ in case
 at staffroom
 by teacher tutor
 do me.stress+2 me.motivation-0.5
-en "Another change?" {me} says aloud in the staff room what several are thinking.
-es «¿Otro cambio?» {me} dice en voz alta en la sala de profesores lo que piensan varios.
-ca «Un altre canvi?» {me} diu en veu alta a la sala de professors el que pensen uns quants.
+en {me} complains aloud in the staff room about yet another change decided by the management. Several others think the same.
+es {me} se queja en voz alta en la sala de profesores de otro cambio más decidido por la dirección. Hay más gente que piensa igual.
+ca {me} es queixa en veu alta a la sala de professors d'un altre canvi més decidit per la direcció. Hi ha més gent que pensa igual.
 act dc_buys
 tags decided purchase
 w 3
@@ -121,9 +121,9 @@ in case
 at entrance
 by pupil
 do me.mood+3 me.belonging+2
-en {me} is going on the visit after all. The school has paid the part that was missing, and nobody has said so aloud.
-es Al final {me} va a la visita. El centro ha puesto lo que faltaba, y nadie lo ha dicho en voz alta.
-ca Al final {me} va a la visita. El centre ha posat el que faltava, i ningú no ho ha dit en veu alta.
+en {me} can go on the visit: the school has paid the part that the family couldn't, and nobody has said it in front of the others.
+es {me} puede ir a la salida: el centro ha pagado la parte que la familia no podía, y nadie lo ha dicho delante del resto.
+ca {me} pot anar a la sortida: el centre ha pagat la part que la família no podia, i ningú ho ha dit davant de la resta.
 act n_drop_asked
 tags rule
 w 2.5
@@ -659,3 +659,382 @@ do you.stress+1
 en What was done for {me} hasn't been enough: {me:he|she} still can't cope. {you} thinks that something else has to be tried.
 es Lo que se hizo por {me} no ha bastado: sigue sin dar abasto. {you} cree que hay que probar otra cosa.
 ca El que es va fer per {me} no ha estat prou: continua sense donar l'abast. {you} creu que cal provar una altra cosa.
+
+
+act insults_hateful
+matter discrimination
+tags insult trouble hateful loud
+w 6
+after insult mock provoke claim reproach left_out
+to pupil
+rest 60d
+seldom 120d
+if me.empathy<38
+want 0.35*(58-me.selfcontrol) : impulse
+want 0.4*(45-me.empathy)-4 : grudge
+want 0.25*rel.tension-4 : grudge
+do you.mood-20 you.stress+20 you.belonging-6 you.confidence-1.5 back.tension+32 back.closeness-20 back.trust-16 all.stress+3 sit.tension+30 rel.tension+5
+mark you belonging-5
+mark you confidence-3
+thread open grudge yours 60
+start
+en {me} insults {you} with a homophobic word, in front of others.
+es {me} insulta a {you} con una palabra homófoba, delante de otras personas.
+ca {me} insulta {you} amb una paraula homòfoba, davant d'altres persones.
+way you.roots_abroad>0
+en {me} insults {you} with a racist word, for where {you:his|her} family comes from.
+es {me} insulta a {you} con una palabra racista, por el origen de su familia.
+ca {me} insulta {you} amb una paraula racista, per l'origen de la seva família.
+way you.roots_abroad>0
+en {me} makes a racist insult about {you}'s family and tells {you:him|her} to go back to "your country".
+es {me} le dice un insulto racista a {you} sobre su familia, y que se vuelva «a tu país».
+ca {me} diu un insult racista a {you} sobre la seva família, i que se'n torni «al teu país».
+way you.girl>0&me.girl<1
+en {me} insults {you} with a sexist word, for being a girl.
+es {me} insulta a {you} con una palabra machista, por ser chica.
+ca {me} insulta {you} amb una paraula masclista, per ser noia.
+way you.support>0
+en {me} insults {you} for needing support in class, with a word that makes fun of people with a disability.
+es {me} insulta a {you} por necesitar apoyo en clase, con una palabra que se burla de las personas con discapacidad.
+ca {me} insulta {you} perquè necessita suport a classe, amb una paraula que es burla de les persones amb discapacitat.
+way you.pupil>0
+en {me} insults {you} with a homophobic word, loud enough for the others to hear.
+es {me} insulta a {you} con una palabra homófoba, para que lo oiga el resto.
+ca {me} insulta {you} amb una paraula homòfoba, perquè ho senti la resta.
+act stops_hateful
+matter discrimination
+tags stopped standup
+w 5
+seeing actor hateful
+by adult
+to pupil
+if me.steps_in
+want 55 : job
+do sit.tension-40 you.stress+10 you.mood-8 x.mood+5 x.stress-6 x.belonging+3 mx.trust+8 me.stress+6 me.workload+5
+end
+en {me} has heard {you} insult {x} in a discriminatory way, and stops everything: says to {you} in front of everyone that it is serious, that it won't be allowed, and that it goes down in writing.
+es {me} ha oído el insulto discriminatorio de {you} a {x}, y lo para todo: le dice a {you} delante de todo el mundo que es grave, que no se va a permitir, y que constará por escrito.
+ca {me} ha sentit l'insult discriminatori de {you} a {x}, i ho atura tot: diu a {you} davant de tothom que és greu, que no es permetrà, i que constarà per escrit.
+act stands_hateful
+matter discrimination
+tags standup kindness
+w 4
+seeing actor hateful
+by pupil
+to pupil
+rest 5d
+want 0.45*(me.empathy-45)+0.2*(me.confidence-40) : kind
+do x.mood+7 x.stress-7 x.belonging+3 mx.closeness+6 you.stress+6 you.mood-4 me.stress+4
+en {me} stands beside {x} and tells {you} that what {you:he|she} has just said is discrimination, and to say sorry.
+es {me} se pone al lado de {x} y le dice a {you} que lo que acaba de decir es discriminación, y que pida perdón.
+ca {me} es posa al costat de {x} i diu a {you} que el que acaba de dir és discriminació, i que demani perdó.
+
+
+
+act slurs
+matter discrimination
+talk 38
+tags insult trouble hateful sly
+w 3
+in break change street
+to pupil
+rest 5d
+if me.unseen&!me.warned
+want 0.3*(52-me.empathy) : fun
+want 0.2*(52-me.selfcontrol) : impulse
+want 0.15*(me.approval-50) : wants_liked
+want 0.3*rel.tension+1 : grudge
+do you.mood-10 you.stress+9 you.belonging-2 you.confidence-0.4 back.tension+8 back.closeness-6 back.trust-6 rel.tension+1
+thread open grudge yours 11
+en {me} insults {you} for {you:his|her} body, making sure that no adult hears.
+es {me} insulta a {you} por su físico, asegurándose de que no le oiga ningún adulto.
+ca {me} insulta {you} pel seu físic, assegurant-se que no ho senti cap adult.
+way
+en {me} makes fun of {you}'s body with an insult, and some of those around laugh.
+es {me} se burla del cuerpo de {you} con un insulto, y hay quien se ríe.
+ca {me} es burla del cos de {you} amb un insult, i hi ha qui riu.
+way
+en {me} calls {you} a homophobic word when no adult is near.
+es {me} le dice a {you} una palabra homófoba cuando no hay adultos cerca.
+ca {me} diu a {you} una paraula homòfoba quan no hi ha adults a prop.
+way you.roots_abroad>0
+en {me} calls {you} a racist word in passing, when no adult is near.
+es {me} le dice a {you} una palabra racista al pasar, cuando no hay adultos cerca.
+ca {me} diu a {you} una paraula racista tot passant, quan no hi ha adults a prop.
+way you.roots_abroad>0
+en {me} makes a joke with a racist insult about where {you}'s family comes from.
+es {me} hace una broma con un insulto racista sobre el origen de la familia de {you}.
+ca {me} fa una broma amb un insult racista sobre l'origen de la família de {you}.
+way you.roots_abroad>0
+en {me} mocks the food and the customs of {you}'s family with a contemptuous insult.
+es {me} se burla con desprecio de la comida y las costumbres de la familia de {you}.
+ca {me} es burla amb menyspreu del menjar i els costums de la família de {you}.
+way you.shows_faith>0
+en {me} insults {you} for {you:his|her} religion.
+es {me} insulta a {you} por su religión.
+ca {me} insulta {you} per la seva religió.
+way you.girl>0&me.girl<1
+en {me} calls {you} a sexist word when no adult is near.
+es {me} le dice a {you} una palabra machista cuando no hay adultos cerca.
+ca {me} diu a {you} una paraula masclista quan no hi ha adults a prop.
+way you.language<50
+en {me} imitates how {you} speaks to make fun of {you:his|her} accent.
+es {me} imita cómo habla {you} para burlarse de su acento.
+ca {me} imita com parla {you} per burlar-se del seu accent.
+way you.means<35
+en {me} insults {you} for having little money at home.
+es {me} insulta a {you} porque en su casa hay poco dinero.
+ca {me} insulta {you} perquè a casa seva hi ha pocs diners.
+way you.support>0
+en {me} insults {you} for needing support in class.
+es {me} insulta a {you} por necesitar apoyo en clase.
+ca {me} insulta {you} perquè necessita suport a classe.
+
+act plays_rough
+tags rough
+w 2
+in break change street
+to pupil
+rest 1d
+if rel.closeness>24&rel.tension<45
+want 0.18*(me.energy-50) : playful
+want 0.18*(58-me.selfcontrol) : impulse
+want 0.12*(me.exercise-45) : playful
+want 0.1*rel.closeness-6 : friendship
+do rel.closeness+1.5 back.closeness+1.5 me.mood+3 you.mood+2 me.energy-2 you.energy-2
+en {me} pushes {you} as a game, and {you} laughs.
+es {me} empuja a {you} jugando, y {you} se ríe.
+ca {me} empeny {you} jugant, i {you} riu.
+way
+en {me} and {you} wrestle as a game, without hurting each other.
+es {me} y {you} juegan a pelearse, sin hacerse daño.
+ca {me} i {you} juguen a barallar-se, sense fer-se mal.
+way
+en {me} gives {you} a friendly shove from behind to surprise {you:him|her}.
+es {me} le da a {you} un empujón amistoso por detrás, para sorprenderle.
+ca {me} dona a {you} una empenta amistosa per darrere, per sorpresa.
+way
+en {me} grabs {you} by the arms as a game, to see who is stronger.
+es {me} agarra a {you} por los brazos jugando, a ver quién tiene más fuerza.
+ca {me} agafa {you} pels braços jugant, a veure qui té més força.
+act rough_enough
+tags limits
+w 2
+after rough
+to pupil
+want 0.25*(me.sensitivity-46) : hurt
+want 0.25*(me.selfrespect-48) : sure
+want 0.12*(me.stress-45) : tired
+do rel.closeness-1 me.stress+2
+en {me} asks {you} to stop the pushing game, because it is beginning to hurt. {you} stops.
+es {me} le pide a {you} que pare el juego de empujones, porque empieza a hacerle daño. {you} para.
+ca {me} demana a {you} que pari el joc d'empentes, perquè li comença a fer mal. {you} para.
+way
+en {me} doesn't feel like playing at fighting today and tells {you} so. {you} leaves it.
+es A {me} hoy no le apetece jugar a pelearse, y se lo dice a {you}. {you} lo deja.
+ca A {me} avui no li ve de gust jugar a barallar-se, i ho diu a {you}. {you} ho deixa.
+act rough_serious
+tags confront rough_wrong
+w 3
+after rough
+to pupil
+rest 12d
+apart 5d
+if me.selfcontrol<52
+want 0.35*(48-me.selfcontrol) : impulse
+want 0.3*(me.stress-48) : angry
+want 0.4*rel.tension-6 : grudge
+do me.stress+10 me.mood-8 rel.tension+20 back.tension+12 rel.closeness-5 sit.tension+36
+thread open grudge mine 9
+start
+en The pushing game gets out of hand: {you} hurts {me}, and {me} gets angry in earnest.
+es El juego de empujones se descontrola: {you} le hace daño a {me}, y {me} se enfada de verdad.
+ca El joc d'empentes es descontrola: {you} fa mal a {me}, i {me} s'enfada de debò.
+way
+en {you} pushes too hard in the game. {me} thinks it was on purpose and faces up to {you:him|her}.
+es {you} empuja demasiado fuerte en el juego. {me} cree que ha sido a propósito y se le encara.
+ca {you} empeny massa fort en el joc. {me} creu que ha estat expressament i se li encara.
+act rough_stopped
+tags limits
+w 2
+seeing actor rough
+by adult
+to pupil
+rest 1h
+if me.steps_in
+want 30 : job
+do sit.tension-20 me.workload+1
+en {me} sees {you} and {x} pushing each other as a game, and has them stop before anybody gets hurt.
+es {me} ve que {you} y {x} se empujan jugando, y les hace parar antes de que alguien se haga daño.
+ca {me} veu que {you} i {x} s'empenyen jugant, i els fa parar abans que algú es faci mal.
+
+act lets_pass
+tags let_pass
+w 2
+seeing actor insult confront shove shout
+by adult
+to pupil
+rest 20m
+if !me.steps_in
+want 26 : lets_be
+do me.stress+0.5
+en {me} notices the trouble between {you} and {x}, but doesn't step in: {me:he|she} thinks they will sort it out by themselves.
+es {me} se da cuenta del problema entre {you} y {x}, pero no interviene: cree que lo arreglarán por su cuenta.
+ca {me} s'adona del problema entre {you} i {x}, però no intervé: creu que ho arreglaran pel seu compte.
+way me.stress>50|me.workload>70
+en {me} notices the trouble between {you} and {x}, but is exhausted and doesn't step in.
+es {me} se da cuenta del problema entre {you} y {x}, pero no puede más y no interviene.
+ca {me} s'adona del problema entre {you} i {x}, però no pot més i no intervé.
+way saw.hateful>0
+words discrimination
+en {me} hears {you}'s discriminatory insult to {x}, and lets it pass as if it were a joke between pupils.
+es {me} oye el insulto discriminatorio de {you} a {x}, y lo deja pasar como si fuera una broma entre alumnos.
+ca {me} sent l'insult discriminatori de {you} a {x}, i el deixa passar com si fos una broma entre alumnes.
+way saw.shove>0
+en {me} sees {you} push {x}, and as {x} doesn't fall nor complain, doesn't step in.
+es {me} ve que {you} empuja a {x}, y como {x} no se cae ni se queja, no interviene.
+ca {me} veu que {you} empeny {x}, i com que {x} no cau ni es queixa, no intervé.
+
+act tells_wrong
+talk 34
+tags asked_for_help wronged
+w 4
+in break change
+to adult
+rest 14d
+if me.wronged>2
+want 0.4*(me.askhelp-50) : habit
+want 0.5*(rel.trust-54) : trusts
+want 0.25*(48-me.confidence) : unsure
+want 1.6*me.wronged-7 : hurt
+do me.stress-10 me.mood+3 rel.trust+4 me.askhelp+1 you.workload+3
+hook tells_wrong
+en {me} tells {you} that a classmate keeps insulting or hurting {me:him|her}, and asks for help.
+es {me} le cuenta a {you} que alguien de clase le insulta o le hace daño una y otra vez, y le pide ayuda.
+ca {me} explica a {you} que algú de la classe l'insulta o li fa mal una vegada i una altra, i li demana ajuda.
+way me.wronged>6
+en {me} has put up with it for weeks, and tells {you} at last that a classmate keeps insulting or hurting {me:him|her}.
+es {me} lleva semanas aguantando, y por fin le cuenta a {you} que alguien de clase le insulta o le hace daño una y otra vez.
+ca {me} fa setmanes que aguanta, i per fi explica a {you} que algú de la classe l'insulta o li fa mal una vegada i una altra.
+act says_stop
+talk 38
+tags asks_stop wronged
+w 3
+in break change street
+to pupil
+rest 9d
+if rel.wronged>1
+want 0.3*(me.confidence-46) : sure
+want 0.25*(me.selfrespect-48) : sure
+want 0.2*(me.courage-48) : sure
+want 1.2*rel.wronged : hurt
+do me.stress-3 me.confidence+0.4
+en {me} tells {you} seriously to stop hurting {me:him|her}. {me:He|She} hasn't told any adult: wants to settle it alone.
+es {me} le dice en serio a {you} que deje de hacerle daño. No se lo ha dicho a ningún adulto: quiere arreglarlo por su cuenta.
+ca {me} diu seriosament a {you} que li deixi de fer mal. No ho ha dit a cap adult: ho vol arreglar pel seu compte.
+act wrong_ends
+tags apology makeup
+w 3
+after asks_stop
+to pupil
+want 0.35*(me.empathy-42) : sorry
+want 0.2*(me.honesty-46) : sorry
+want 6 : sorry
+do rel.tension-20 back.tension-18 you.stress-7 you.mood+5 back.closeness+3
+thread close grudge theirs
+en {me} hadn't realised how much it hurt {you}, says sorry and promises to stop.
+es {me} no se había dado cuenta de cuánto le dolía a {you}, pide perdón y promete parar.
+ca {me} no s'havia adonat de com li dolia a {you}, demana perdó i promet parar.
+act wrong_goes_on
+tags unmoved
+w 3
+after asks_stop
+to pupil
+want 0.35*(50-me.empathy) : fun
+want 0.25*(me.approval-52) : wants_liked
+want 0.2*rel.tension : grudge
+do you.stress+7 you.mood-7 you.confidence-0.5 back.tension+8
+en {me} laughs at {you} for asking {me:him|her} to stop, and has no intention of stopping.
+es {me} se ríe de {you} por pedirle que pare, y no piensa parar.
+ca {me} riu de {you} per demanar-li que pari, i no pensa parar.
+act keeps_quiet
+tags silent wronged
+w 2
+in home
+rest 21d
+if me.wronged>2
+want 0.35*(50-me.askhelp) : private
+want 0.2*(me.shyness-48) : shy
+want 1.5*me.wronged : hurt
+do me.stress+3 me.mood-3
+en {me} doesn't tell anybody at home that a classmate keeps insulting or hurting {me:him|her}.
+es {me} no cuenta en casa que alguien de clase le insulta o le hace daño una y otra vez.
+ca {me} no explica a casa que algú de la classe l'insulta o li fa mal una vegada i una altra.
+way me.confidence>52
+en {me} thinks {me:he|she} can handle by {me:himself|herself} the classmate who keeps hurting {me:him|her}, and doesn't tell anybody at home.
+es {me} cree que puede manejar por su cuenta a quien le hace daño en clase, y no lo cuenta en casa.
+ca {me} creu que pot fer front pel seu compte a qui li fa mal a classe, i no ho explica a casa.
+way me.askhelp<42
+en {me} thinks that telling an adult who is hurting {me:him|her} in class would only make it worse, and keeps quiet.
+es {me} piensa que contarle a un adulto quién le hace daño en clase solo lo empeoraría, y se calla.
+ca {me} pensa que explicar a un adult qui li fa mal a classe només ho empitjoraria, i calla.
+
+act cries_hurt
+tags crying bursts
+w 4
+after insult shove
+to pupil
+rest 20d
+if me.wronged>3&me.stress>52
+want 0.4*(me.sensitivity-42) : hurt
+want 0.4*(me.stress-52) : overload
+want 1.2*me.wronged : hurt
+do me.stress-4 me.mood-6 all.stress+2
+en {me} can't take any more of what {you} does to {me:him|her}, and starts to cry in front of everybody.
+es {me} no aguanta más que {you} le haga daño, y rompe a llorar delante de todo el mundo.
+ca {me} no aguanta més que {you} li faci mal, i esclata a plorar davant de tothom.
+act helps_crying
+tags stopped support
+w 4
+seeing actor bursts
+by adult
+to pupil
+want 40 : job
+do you.stress-10 you.mood+6 back.trust+7 you.askhelp+1.5 me.workload+4 me.stress+3
+hook hears_wrong
+en {me} sees {you} crying, takes {you:him|her} aside, and finds out that {x} has been hurting {you:him|her} for some time.
+es {me} ve llorar a {you}, le acompaña a un sitio tranquilo y se entera de que {x} lleva tiempo haciéndole daño.
+ca {me} veu plorar {you}, {you:el porta|la porta} a un lloc tranquil i s'assabenta que fa temps que {x} li fa mal.
+act sg_told_wrong
+tags noticed
+w 4
+in case
+at talkroom
+by adult
+do you.stress-8 you.mood+4 back.trust+7 you.askhelp+1.5 me.workload+2
+hook hears_wrong
+en {me} has noticed that {you} isn't well, and asks. {you} hadn't dared to tell it: {x} keeps insulting or hurting {you:him|her}.
+es {me} ha notado que {you} no está bien, y le pregunta. {you} no se atrevía a contarlo: {x} le insulta o le hace daño una y otra vez.
+ca {me} ha notat que {you} no està bé, i li ho pregunta. {you} no gosava explicar-ho: {x} l'insulta o li fa mal una vegada i una altra.
+
+act wrong_spoken
+tags adult_talk
+w 4
+in case
+at corridor
+by adult
+do you.stress+7 you.mood-3 yx.tension-14 x.stress-6 x.mood+4 x.askhelp+0.8 me.workload+3
+flag you warned 21d
+en {me} speaks alone with {you} about what {you:he|she} has been doing to {x}, and says that it has to end today.
+es {me} habla a solas con {you} de lo que le ha estado haciendo a {x}, y le dice que se tiene que acabar hoy.
+ca {me} parla a soles amb {you} del que ha estat fent a {x}, i li diu que s'ha d'acabar avui.
+act wrong_played_down
+tags let_down
+w 4
+in case
+at corridor
+by adult
+do yx.tension+2 x.askhelp-1.5 x.mood-6 x.stress+6
+en {me} knows what {you} does to {x}, but tells {x} not to pay attention, and does nothing else.
+es {me} sabe lo que {you} le hace a {x}, pero le dice a {x} que no le haga caso, y no hace nada más.
+ca {me} sap què fa {you} a {x}, però diu a {x} que no en faci cas, i no fa res més.

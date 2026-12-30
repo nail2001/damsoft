@@ -181,9 +181,9 @@ apart 9d
 if sit.maths&me.k_maths<42
 want 13+0.25*(48-me.numbers) : hard
 do me.stress+5 me.attention-6 me.confidence-0.4
-en {me} got lost with the minus sign on Tuesday, and since then copies the board as if it were a drawing.
-es {me} se perdió el martes con el signo menos, y desde entonces copia la pizarra como quien copia un dibujo.
-ca {me} es va perdre dimarts amb el signe menys, i des de llavors copia la pissarra com qui copia un dibuix.
+en {me} stopped understanding maths on Tuesday, with the minus sign, and since then copies the board without understanding anything.
+es {me} dejó de entender las matemáticas el martes, con el signo menos, y desde entonces copia la pizarra sin entender nada.
+ca {me} va deixar d'entendre les matemàtiques dimarts, amb el signe menys, i des de llavors copia la pissarra sense entendre res.
 way
 en "Letters too, now?", says {me} at the first x.
 es «¿Ahora también letras?», dice {me} ante la primera equis.
@@ -353,9 +353,9 @@ en {me} and {you} argue about whether the king should have run away. They are st
 es {me} y {you} discuten si el rey tenía que haber huido. Siguen con ello en el pasillo.
 ca {me} i {you} discuteixen si el rei havia d'haver fugit. Encara hi són al passadís.
 way
-en {me} says that whoever is poor is poor because they want to be. {you} asks {me:him|her} whom {me:he|she} means.
-es {me} dice que quien es pobre lo es porque quiere. {you} le pregunta por quién lo dice.
-ca {me} diu que qui és pobre ho és perquè vol. {you} li pregunta per qui ho diu.
+en {me} says that whoever is poor is poor because they want to be. {you} answers that this isn't true, and that there are people in the class with money problems.
+es {me} dice que quien es pobre lo es porque quiere. {you} le contesta que no es verdad, y que en clase hay gente con problemas de dinero.
+ca {me} diu que qui és pobre ho és perquè vol. {you} li contesta que no és veritat, i que a classe hi ha gent amb problemes de diners.
 act sb_values
 w 2
 in lesson groupwork
@@ -413,9 +413,9 @@ apart 9d
 if sit.economy
 want 15+0.2*(me.numbers-45) : curious
 do me.k_economy+0.9
-en They make the budget of an imaginary family. {me} doesn't need to imagine it.
-es Hacen el presupuesto de una familia imaginaria. A {me} no le hace falta imaginársela.
-ca Fan el pressupost d'una família imaginària. A {me} no li cal imaginar-se-la.
+en They make the budget of a family with little money. {me} knows very well how it is done: at home they have to do it every month.
+es Hacen el presupuesto de una familia con poco dinero. {me} sabe muy bien cómo se hace: en su casa hay que hacerlo cada mes.
+ca Fan el pressupost d'una família amb pocs diners. {me} sap molt bé com es fa: a casa seva s'ha de fer cada mes.
 way
 en {me} discovers what "interest" means on the phone that is being paid for at home in twenty-four months.
 es {me} descubre qué quiere decir «interés» en el móvil que están pagando en casa en veinticuatro meses.
@@ -505,9 +505,9 @@ en {me} teaches the class a rhythm from home, clapping. By the third round they 
 es {me} le enseña a la clase un ritmo de su casa, con palmas. A la tercera vuelta les sale.
 ca {me} ensenya a la classe un ritme de casa seva, picant de mans. A la tercera volta els surt.
 way
-en {me} moves {me:his|her} lips in the choir. {me:He|She} has been doing it since October.
-es {me} mueve los labios en el coro. Lo hace desde octubre.
-ca {me} mou els llavis al cor. Ho fa des de l'octubre.
+en {me} is embarrassed to sing in the choir, and has only been moving {me:his|her} lips since October.
+es A {me} le da vergüenza cantar en el coro, y desde octubre solo mueve los labios.
+ca A {me} li fa vergonya cantar al cor, i des de l'octubre només mou els llavis.
 act sb_drama
 w 2
 in lesson groupwork
@@ -551,13 +551,13 @@ apart 9d
 if sit.sport
 want 5+0.25*(45-me.sport)+0.1*(me.sensitivity-50) : unsure
 do me.stress-3 me.k_sport-0.2
-en {me} has a note from home so as not to do PE. It is the third, and the handwriting is {me:his|her} own.
-es {me} trae un justificante para no hacer Educación Física. Es el tercero, y la letra es suya.
-ca {me} porta un justificant per no fer Educació Física. És el tercer, i la lletra és seva.
+en {me} brings a note from home so as not to do PE. It is the third, and {me:he|she} has written it {me:himself|herself}.
+es {me} trae un justificante de casa para no hacer Educación Física. Es el tercero, y lo ha falsificado.
+ca {me} porta un justificant de casa per no fer Educació Física. És el tercer, i l'ha falsificat.
 way
-en {me} asks to change in the toilets, not in the changing room. {me:He|She} is always the last to come out.
-es {me} pide cambiarse en los baños, y no en el vestuario. Siempre tarda más que nadie en salir.
-ca {me} demana de canviar-se als lavabos, i no al vestidor. Sempre triga més que ningú a sortir.
+en {me} is ashamed of {me:his|her} body and asks to change in the toilets, not in the changing room with the others.
+es A {me} le da vergüenza su cuerpo y pide cambiarse en el baño, y no en el vestuario con el resto.
+ca A {me} li fa vergonya el seu cos i demana canviar-se al lavabo, i no al vestidor amb la resta.
 
 act sb_project
 w 1.5
