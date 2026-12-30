@@ -1,0 +1,1094 @@
+
+
+premise under_sleeves
+en {me} has been hurting {me:himself|herself} for some time, and nobody knows.
+es Hace tiempo que {me} se hace daño, y nadie lo sabe.
+ca Fa temps que {me} es fa mal, i ningú no ho sap.
+premise not_be_here
+en {me} has been feeling very bad for weeks and hasn't told anybody.
+es {me} lleva semanas muy mal y no se lo ha dicho a nadie.
+ca Fa setmanes que {me} està molt malament i no ho ha dit a ningú.
+premise vanished
+en One evening {me} doesn't come home, and nobody knows where {me:he|she} is.
+es Una noche {me} no vuelve a casa, y nadie sabe dónde está.
+ca Un vespre {me} no torna a casa, i ningú no sap on és.
+premise the_road
+en {me}'s parents were travelling by car, and {me} was in class as on any other day.
+es Los padres de {me} viajaban en coche, y {me} estaba en clase como cualquier otro día.
+ca Els pares de {me} viatjaven en cotxe, i {me} era a classe com qualsevol altre dia.
+premise the_river
+en {me}'s group goes away for three days with an outdoor company, to a house by a river.
+es El grupo de {me} se va tres días con una empresa de actividades, a una casa junto a un río.
+ca El grup de {me} se'n va tres dies amb una empresa d'activitats, a una casa vora un riu.
+premise long_illness
+en {me} has been getting tired and bruised for weeks, and there is a reason that nobody knows yet.
+es {me} lleva semanas con cansancio y moratones, y hay un motivo que aún no sabe nadie.
+ca Fa setmanes que {me} té cansament i blaus, i hi ha un motiu que encara no sap ningú.
+premise second_hour
+en {me} teaches here, and today seemed a day like the others.
+es {me} da clase aquí, y hoy parecía un día como los demás.
+ca {me} fa classe aquí, i avui semblava un dia com els altres.
+premise crossing
+en In front of the school there is a crossing where cars often don't stop, and {me} uses it every day.
+es Delante del centro hay un paso de peatones donde muchos coches no paran, y {me} lo cruza cada día.
+ca Davant del centre hi ha un pas de vianants on molts cotxes no paren, i {me} el travessa cada dia.
+premise the_fire
+en {me} lives with {me:his|her} family on a sixth floor, in an old building.
+es {me} vive con su familia en un sexto piso, en un edificio viejo.
+ca {me} viu amb la família en un sisè pis, en un edifici vell.
+premise the_door
+en At {me}'s home there has been violence for a long time. {x}, from the social team, knows it.
+es En casa de {me} hay violencia desde hace tiempo. {x}, del equipo social, lo sabe.
+ca A casa de {me} hi ha violència des de fa temps. {x}, de l'equip social, ho sap.
+premise the_arrest
+en The police have been investigating {me}'s father, and {me} knows nothing about it.
+es La policía investiga al padre de {me}, y {me} no sabe nada.
+ca La policia investiga el pare de {me}, i {me} no en sap res.
+premise the_flight
+en {me}'s parents are separated and are in court over who {me:he|she} should live with.
+es Los padres de {me} se han separado y están en los tribunales por con quién tiene que vivir.
+ca Els pares de {me} s'han separat i són als tribunals per amb qui ha de viure.
+premise the_sea
+en One Sunday {me} goes to the beach with some classmates. {you} is one of them.
+es Un domingo {me} va a la playa con gente de su clase. {you} también va.
+ca Un diumenge {me} va a la platja amb gent de la classe. {you} també hi va.
+premise the_party
+en {me} and {you} have arranged to meet some others in a park on Saturday night, and there will be alcohol.
+es {me} y {you} han quedado con más gente en un parque el sábado por la noche, y habrá alcohol.
+ca {me} i {you} han quedat amb més gent en un parc dissabte a la nit, i hi haurà alcohol.
+premise the_storm
+en {me} lives in the low part of the neighbourhood, beside a dry riverbed, and very heavy rain is forecast.
+es {me} vive en la parte baja del barrio, junto a una riera seca, y se anuncian lluvias muy fuertes.
+ca {me} viu a la part baixa del barri, al costat d'una riera seca, i s'anuncien pluges molt fortes.
+premise the_attack
+en {me} comes home from training in the evening, always by the same way.
+es {me} vuelve de entrenar por la noche, siempre por el mismo camino.
+ca {me} torna d'entrenar al vespre, sempre pel mateix camí.
+premise the_knife
+en {me} has been frightened of somebody for some days, and hasn't told {you} nor anybody else.
+es {me} tiene miedo de alguien desde hace días, y no se lo ha dicho ni a {you} ni a nadie.
+ca Fa dies que {me} té por d'algú, i no ho ha dit ni a {you} ni a ningú.
+premise the_ceiling
+en In {me}'s classroom there has been damp in the ceiling for a long time. The management has asked in writing for it to be repaired.
+es En el aula de {me} hay humedad en el techo desde hace tiempo. La dirección ha pedido por escrito que se arregle.
+ca A l'aula de {me} hi ha humitat al sostre des de fa temps. La direcció ha demanat per escrit que s'arregli.
+premise the_fever
+en {me} and {you} are friends and share everything, even the water bottle.
+es {me} y {you} tienen amistad y lo comparten todo, hasta la botella de agua.
+ca {me} i {you} tenen amistat i ho comparteixen tot, fins i tot l'ampolla d'aigua.
+premise the_scaffold
+en {me}'s father works on building sites. Today {me} is in class and he is at work.
+es El padre de {me} trabaja en la construcción. Hoy {me} está en clase y él, en la obra.
+ca El pare de {me} treballa a la construcció. Avui {me} és a classe i ell, a l'obra.
+premise the_whistle
+en {me} has a heart problem from birth that nobody has ever found, and is running in {x}'s class.
+es {me} tiene de nacimiento un problema de corazón que nadie ha detectado, y está corriendo en la clase de {x}.
+ca {me} té de naixement un problema de cor que ningú no ha detectat, i està corrent a la classe de {x}.
+premise the_attempt
+en {me} has been suffering a great deal, and those near {me:him|her} hadn't realised how much.
+es {me} lo está pasando muy mal, y quienes están cerca no se habían dado cuenta de cuánto.
+ca {me} ho està passant molt malament, i els que té a prop no s'havien adonat de fins a quin punt.
+premise the_absence
+en {me} had been suffering for a long time, and those near {me:him|her} hadn't realised how much.
+es {me} llevaba mucho tiempo sufriendo, y quienes estaban cerca no se habían dado cuenta de cuánto.
+ca {me} feia molt de temps que patia, i els que tenia a prop no s'havien adonat de fins a quin punt.
+premise mother_ill
+en {me} teaches here and is the only one who can look after {me:his|her} mother.
+es {me} da clase aquí y es la única persona que puede cuidar de su madre.
+ca {me} fa classe aquí i és l'única persona que pot cuidar la seva mare.
+premise public_exam
+en {me} has a temporary post: to keep it for good {me:he|she} has to pass a state exam.
+es {me} tiene una plaza temporal: para que sea fija tiene que aprobar unas oposiciones.
+ca {me} té una plaça temporal: perquè sigui fixa ha d'aprovar unes oposicions.
+premise separation
+en {me} is separating from {me:his|her} partner and hasn't said so at school.
+es {me} se está separando de su pareja y no lo ha dicho en el centro.
+ca {me} s'està separant de la seva parella i no ho ha dit al centre.
+premise far_away
+en {me} was given a post at this school and lives very far from it.
+es A {me} le dieron plaza en este centro y vive muy lejos.
+ca A {me} li van donar plaça en aquest centre i viu molt lluny.
+premise expecting
+en {me} is expecting a baby and hasn't told anybody at school yet.
+es {me} espera una criatura y aún no lo ha dicho en el centro.
+ca {me} espera una criatura i encara no ho ha dit al centre.
+premise match_bets
+en {me} has begun to bet on football matches on the phone, which is forbidden at {me:his|her} age.
+es {me} ha empezado a apostar en partidos de fútbol con el móvil, algo prohibido a su edad.
+ca {me} ha començat a apostar en partits de futbol amb el mòbil, cosa prohibida a la seva edat.
+premise older_friends
+en Some older boys from the neighbourhood have taken an interest in {me}.
+es Unos chicos mayores del barrio se han fijado en {me}.
+ca Uns nois més grans del barri s'han fixat en {me}.
+premise not_eating
+en {me} has been eating less and less for some time. {you}, who eats with {me:him|her}, is beginning to notice.
+es {me} come cada vez menos desde hace tiempo. {you}, que se sienta en la misma mesa, empieza a notarlo.
+ca {me} menja cada cop menys des de fa temps. {you}, que seu a la mateixa taula, comença a notar-ho.
+premise best_friends
+en {me} and {you} have always gone everywhere together, just the two of them. {x} is beginning to join them.
+es {me} y {you} siempre han ido a todas partes, sin nadie más. {x} empieza a unirse.
+ca {me} i {you} sempre han anat a tot arreu sense ningú més. {x} s'hi comença a afegir.
+premise eviction
+en {me}'s family can't pay the rent of the flat where they live.
+es La familia de {me} no puede pagar el alquiler del piso donde vive.
+ca La família de {me} no pot pagar el lloguer del pis on viu.
+premise glasses
+en {me} doesn't see the board well and hasn't told anybody. {you} takes it for lack of interest.
+es {me} no ve bien la pizarra y no lo ha dicho. {you} cree que es falta de interés.
+ca {me} no veu bé la pissarra i no ho ha dit. {you} es pensa que és falta d'interès.
+premise carer
+en {you}, who runs {me}'s home, has fallen ill, and there is no other adult to take over.
+es {you}, que lleva la casa de {me}, ha caído enferm{you:o|a}, y no hay otra persona adulta que se encargue.
+ca {you}, que porta la casa de {me}, s'ha posat {you:malalt|malalta}, i no hi ha cap altra persona adulta que se n'encarregui.
+premise music
+en {me} has never studied music. In {you}'s storeroom there is an old keyboard that nobody uses.
+es {me} nunca ha estudiado música. En el almacén de {you} hay un teclado viejo que nadie usa.
+ca {me} no ha estudiat mai música. Al magatzem de {you} hi ha un teclat vell que ningú no fa servir.
+premise leaving
+en {me}'s parents have been offered work in another city.
+es A los padres de {me} les han ofrecido trabajo en otra ciudad.
+ca Als pares de {me} els han ofert feina en una altra ciutat.
+premise burnout
+en {me} has been taking on more work than anybody can do for months.
+es {me} lleva meses cargando con más trabajo del que nadie puede hacer.
+ca Fa mesos que {me} carrega més feina de la que ningú pot fer.
+premise two_homes
+en {me}'s parents aren't getting on, and one of them has begun to take things away from home.
+es Los padres de {me} no se llevan bien, y uno de los dos ha empezado a llevarse cosas de casa.
+ca Els pares de {me} no s'avenen, i un dels dos ha començat a endur-se coses de casa.
+premise letters
+en {me} finds reading very hard and has always managed to hide it.
+es A {me} le cuesta mucho leer y siempre ha conseguido que no se note.
+ca A {me} li costa molt llegir i sempre ha aconseguit que no es noti.
+premise trial
+en {me} plays football very well, and somebody from a club has seen it.
+es {me} juega muy bien al fútbol, y alguien de un club lo ha visto.
+ca {me} juga molt bé a futbol, i algú d'un club ho ha vist.
+premise neighbour_school
+en There are fewer pupils in the area each year, and the administration is thinking of joining this school with another.
+es Cada año hay menos alumnado en la zona, y la administración piensa en unir este centro con otro.
+ca Cada any hi ha menys alumnat a la zona, i l'administració pensa a unir aquest centre amb un altre.
+premise keys
+en {me} has been the concierge here for thirty years.
+es {me} lleva treinta años en la conserjería de este centro.
+ca Fa trenta anys que {me} és a la consergeria d'aquest centre.
+premise rivals
+en {me} and {you} haven't been able to stand each other for some time, and {x} has a project to do in pairs.
+es {me} y {you} no se soportan desde hace tiempo, y {x} va a hacer un trabajo por parejas.
+ca Fa temps que {me} i {you} no se suporten, i {x} farà un treball per parelles.
+premise bike
+en {me} comes to school by bicycle and leaves it tied to the railing.
+es {me} viene al centro en bicicleta y la deja atada a la valla.
+ca {me} ve al centre amb bicicleta i la deixa lligada a la barana.
+premise radio
+en {x} wants to start a school radio and is looking for pupils to make it.
+es {x} quiere montar una radio del centro y busca alumnado para hacerla.
+ca {x} vol muntar una ràdio del centre i busca alumnat per fer-la.
+premise wrong_number
+en Somebody has got hold of {me}'s phone number.
+es Alguien ha conseguido el número de teléfono de {me}.
+ca Algú ha aconseguit el número de telèfon de {me}.
+premise interpreter
+en {me} speaks a language that nobody on the staff speaks, and there is no money for interpreters.
+es {me} habla una lengua que no habla nadie del personal, y no hay dinero para intérpretes.
+ca {me} parla una llengua que no parla ningú del personal, i no hi ha diners per a intèrprets.
+premise garden
+en {x} is making a vegetable garden behind the school with pupils who often get told off, {me} among them.
+es {x} está haciendo un huerto detrás del centro con alumnado que se lleva muchas broncas, y {me} también va.
+ca {x} està fent un hort darrere del centre amb alumnat que rep moltes esbroncades, i {me} també hi va.
+premise first_year_teacher
+en It is the first year that {me} teaches, and nobody has taught {me:him|her} how to manage a class like this one.
+es Es el primer año que {me} da clase, y nadie le ha enseñado a llevar un grupo como este.
+ca És el primer any que {me} fa classe, i ningú no li ha ensenyat a portar un grup com aquest.
+premise medal
+en {me}'s older brother studied here with very good marks, and everybody compares them.
+es El hermano mayor de {me} estudió aquí con muy buenas notas, y todo el mundo les compara.
+ca El germà gran de {me} va estudiar aquí amb molt bones notes, i tothom els compara.
+premise canteen_company
+en The school canteen is run by a company, and another one has won the contract.
+es El comedor lo lleva una empresa, y otra ha ganado el contrato.
+ca El menjador el porta una empresa, i una altra n'ha guanyat el contracte.
+premise wheelchair
+en {me} has had an accident, and this building was made without thinking of anybody who can't climb stairs.
+es {me} ha tenido un accidente, y este edificio se hizo sin pensar en quien no puede subir escaleras.
+ca {me} ha tingut un accident, i aquest edifici es va fer sense pensar en qui no pot pujar escales.
+premise lie
+en {me} wants to be liked by the class, and has begun to make things up.
+es {me} quiere caer bien en clase y ha empezado a inventarse cosas.
+ca {me} vol caure bé a la classe i ha començat a inventar-se coses.
+premise chess
+en {me} is often sent out of class to wait at {you}'s lodge, where there is always a chessboard.
+es A {me} le mandan a menudo a esperar a la conserjería de {you}, donde siempre hay un tablero de ajedrez.
+ca A {me} l'envien sovint a esperar a la consergeria de {you}, on sempre hi ha un tauler d'escacs.
+premise papers
+en {me}'s family needs to renew their residence papers, and there are no appointments.
+es La familia de {me} tiene que renovar los papeles de residencia, y no hay citas.
+ca La família de {me} ha de renovar els papers de residència, i no hi ha cites.
+premise baby
+en There is a baby on the way at {me}'s home, and the flat is small.
+es En casa de {me} viene un bebé en camino, y el piso es pequeño.
+ca A casa de {me} ve una criatura en camí, i el pis és petit.
+premise swim
+en {me} has never learnt to swim, and hasn't told anybody.
+es {me} nunca ha aprendido a nadar, y no se lo ha dicho a nadie.
+ca {me} no ha après mai a nedar, i no ho ha dit a ningú.
+premise substitute
+en {me} has to be away for weeks, and somebody has to be found for {me:his|her} classes.
+es {me} tiene que faltar varias semanas, y hay que encontrar a alguien para sus clases.
+ca {me} ha de faltar unes quantes setmanes, i cal trobar algú per a les seves classes.
+premise retires
+en {me} has been cleaning this school for twenty-six years and is about to retire.
+es {me} lleva veintiséis años limpiando este centro y está a punto de jubilarse.
+ca Fa vint-i-sis anys que {me} neteja aquest centre i està a punt de jubilar-se.
+premise song
+en {me} writes songs and doesn't show them to anybody.
+es {me} escribe canciones y no se las enseña a nadie.
+ca {me} escriu cançons i no les ensenya a ningú.
+premise wall
+en The toilets have just been painted. {me} carries a marker in {me:his|her} pocket.
+es Acaban de pintar los lavabos. {me} lleva un rotulador en el bolsillo.
+ca Acaben de pintar els lavabos. {me} porta un retolador a la butxaca.
+premise grandfather
+en {me} is very close to {me:his|her} grandfather, who isn't well.
+es {me} quiere mucho a su abuelo, que no está bien de salud.
+ca {me} s'estima molt el seu avi, que no està bé de salut.
+premise vaper
+en Some older pupils vape at school, out of sight, and have noticed {me}.
+es Parte del alumnado mayor vapea en el centro a escondidas, y se ha fijado en {me}.
+ca Part de l'alumnat més gran fa vapor al centre d'amagat, i s'ha fixat en {me}.
+premise cigarette
+en {me} and {you} are friends, and {me} is curious to know what smoking is like.
+es {me} y {you} tienen amistad, y a {me} le da curiosidad saber cómo es fumar.
+ca {me} i {you} tenen amistat, i {me} té curiositat per saber com és fumar.
+premise gang
+en {me} has begun to spend the afternoons with a group from the neighbourhood that is a gang. {you}, a friend from class, doesn't know.
+es {me} ha empezado a pasar las tardes con un grupo del barrio que es una banda. {you}, de su clase, no lo sabe.
+ca {me} ha començat a passar les tardes amb un grup del barri que és una banda. {you}, de la seva classe, no ho sap.
+premise gang_brother
+en {me}'s older brother was a pupil here and is in a gang. Some people judge {me} by it.
+es El hermano mayor de {me} estudió aquí y está en una banda. Hay quien juzga a {me} por eso.
+ca El germà gran de {me} va estudiar aquí i és en una banda. Hi ha qui jutja {me} per això.
+premise photo
+en {me} has something against {you}, and has a phone in the changing room.
+es {me} se la tiene guardada a {you}, y lleva el móvil en el vestuario.
+ca {me} la té guardada a {you}, i porta el mòbil al vestidor.
+premise teacher_clip
+en {you} has a hard time with {me}'s group. {me} has the phone out in class.
+es A {you} le cuesta llevar el grupo de {me}. En clase, {me} tiene el móvil en la mano.
+ca A {you} li costa portar el grup de {me}. A classe, {me} té el mòbil a la mà.
+premise one_workshop
+en There is only one workshop, and both {me} and {you} need it.
+es Solo hay un taller, y tanto {me} como {you} lo necesitan.
+ca Només hi ha un taller, i tant {me} com {you} el necessiten.
+premise behind_the_boxes
+en {me} hasn't got a room for working with a small group, and there are none free.
+es {me} no tiene un aula para trabajar con un grupo pequeño, y no queda ninguna libre.
+ca {me} no té cap aula per treballar amb un grup petit, i no en queda cap de lliure.
+premise letter_for_a_room
+en {me} thinks that {me:his|her} group is hardly ever taken to the school's special rooms.
+es {me} cree que a su grupo casi nunca le llevan a las aulas especiales del centro.
+ca {me} creu que al seu grup gairebé mai no el porten a les aules especials del centre.
+premise workbook
+en At {me}'s home there is no money for the workbook that {you} has asked for.
+es En casa de {me} no hay dinero para el cuaderno de ejercicios que ha pedido {you}.
+ca A casa de {me} no hi ha diners per al quadern d'exercicis que ha demanat {you}.
+premise puddle
+en {me} has a project to hand in to {you} today and hasn't done it.
+es {me} tiene que entregarle hoy un trabajo a {you} y no lo ha hecho.
+ca {me} ha de lliurar avui un treball a {you} i no l'ha fet.
+premise translated
+en {x} wants to talk with {me}'s family about how {me} is doing, and they don't share a language.
+es {x} quiere hablar con la familia de {me} de cómo va en clase, y no tienen ninguna lengua en común.
+ca {x} vol parlar amb la família de {me} de com va a classe, i no tenen cap llengua en comú.
+premise new_partner
+en {you} has a new partner, and {me} hardly knows them.
+es {you} tiene una pareja nueva, y {me} apenas la conoce.
+ca {you} té una parella nova, i {me} gairebé no la coneix.
+premise power_cut
+en {me}'s family has some electricity bills to pay and can't.
+es La familia de {me} debe recibos de la luz y no puede pagarlos.
+ca La família de {me} deu rebuts de la llum i no els pot pagar.
+premise grandma_room
+en {me} has had a room to {me:himself|herself} until now, and {me:his|her} grandmother is coming to live with them.
+es {me} tenía hasta ahora una habitación para sí, y su abuela viene a vivir a casa.
+ca {me} tenia fins ara una habitació per a si, i la seva àvia ve a viure a casa.
+premise seizure
+en {me} has never had a seizure, and nobody in the class has ever seen one.
+es {me} nunca ha tenido un ataque, y en clase nadie ha visto ninguno.
+ca {me} no ha tingut mai un atac, i a classe ningú no n'ha vist mai cap.
+premise father_back
+en {me}'s father left six years ago and they haven't heard from him since.
+es El padre de {me} se fue hace seis años y no han vuelto a saber de él.
+ca El pare de {me} se'n va anar fa sis anys i no n'han sabut res més.
+premise long_trip
+en {me}'s family has to travel to the country they came from, in the middle of the school year.
+es La familia de {me} tiene que viajar al país del que vino, en pleno curso.
+ca La família de {me} ha de viatjar al país d'on va venir, en ple curs.
+premise old_dog
+en {me} has grown up with a dog, who was already very old.
+es {me} ha crecido con una perra, que ya era muy vieja.
+ca {me} ha crescut amb una gossa, que ja era molt vella.
+premise ten_early
+en {me}'s family works in the afternoon, and {me} is the one who fetches {me:his|her} little brother from primary school.
+es La familia de {me} trabaja por la tarde, y es {me} quien recoge a su hermano pequeño del colegio.
+ca La família de {me} treballa a la tarda, i és {me} qui recull el seu germà petit de l'escola.
+premise mother_works_here
+en At {me}'s home they were looking for work, and there is a vacancy in the school canteen.
+es En casa de {me} buscaban trabajo, y hay un puesto libre en el comedor del centro.
+ca A casa de {me} buscaven feina, i hi ha una plaça lliure al menjador del centre.
+premise retainer
+en {me} wears a dental brace that comes off, and takes it off for lunch.
+es {me} lleva un aparato dental que se quita, y se lo quita para comer.
+ca {me} porta un aparell dental que es treu, i se'l treu per dinar.
+premise own_haircut
+en {me} is tired of how {me:he|she} looks and wants a change.
+es {me} se ha cansado de cómo se ve y quiere un cambio.
+ca {me} s'ha cansat de com es veu i vol un canvi.
+premise families_chat
+en {me}, the tutor, has been away for some days, and the families haven't been told why.
+es {me}, que lleva la tutoría, ha faltado unos días, y a las familias no se les ha dicho por qué.
+ca {me}, que porta la tutoria, ha faltat uns dies, i a les famílies no se'ls ha dit per què.
+premise drums
+en {me} wants to be a drummer, lives in a flat and has no drums.
+es {me} quiere tocar la batería, vive en un piso y no tiene batería.
+ca {me} vol tocar la bateria, viu en un pis i no té bateria.
+premise stolen_phone
+en {me} has been saving for a phone, and has been offered a very cheap one.
+es {me} ahorraba para un móvil, y le han ofrecido uno muy barato.
+ca {me} estalviava per a un mòbil, i n'hi han ofert un de molt barat.
+premise ghosted
+en {me} and {you} were close friends until a few weeks ago.
+es {me} y {you} tenían mucha amistad hasta hace unas semanas.
+ca {me} i {you} tenien molta amistat fins fa unes setmanes.
+premise saved_seat
+en {me} hasn't got a group of {me:his|her} own, and {you} doesn't want {me:him|her} at the table.
+es {me} no tiene un grupo fijo, y {you} no le quiere en su mesa.
+ca {me} no té un grup fix, i {you} no {me:el|la} vol a la seva taula.
+premise party_photos
+en {me} believes that {you} is one of {me:his|her} best friends.
+es {me} cree que {you} es de sus mejores amistades.
+ca {me} creu que {you} és de les seves millors amistats.
+premise chat_without
+en {me}'s class has a group chat, and {me} believes that everybody is in it.
+es La clase de {me} tiene un chat, y {me} cree que está todo el mundo.
+ca La classe de {me} té un xat, i {me} es pensa que hi és tothom.
+premise picked_last
+en In {you}'s lessons the pupils choose the teams, and nobody ever chooses {me}.
+es En las clases de {you} los equipos los elige el alumnado, y a {me} nunca le elige nadie.
+ca A les classes de {you} els equips els tria l'alumnat, i a {me} no {me:el|la} tria mai ningú.
+premise bad_friend
+en {you} is {me}'s only friend, and doesn't treat {me:him|her} well.
+es {you} es la única amistad de {me}, y no le trata bien.
+ca {you} és l'única amistat de {me}, i no {me:el|la} tracta bé.
+premise same_place
+en {me} and {you} are friends and both want to be in the town's team.
+es {me} y {you} tienen amistad y quieren entrar en el equipo de la ciudad.
+ca {me} i {you} tenen amistat i volen entrar a l'equip de la ciutat.
+premise jacket
+en {me} has a party and nothing to wear. {you} has a very good jacket.
+es {me} tiene una fiesta y nada que ponerse. {you} tiene una chaqueta muy buena.
+ca {me} té una festa i res per posar-se. {you} té una jaqueta molt bona.
+premise fountain
+en {me} has liked {you} for some time and hasn't dared to say anything.
+es A {me} le gusta {you} desde hace tiempo y no se ha atrevido a decir nada.
+ca A {me} li agrada {you} des de fa temps i no s'ha atrevit a dir res.
+premise after_us
+en {me} and {you} are going out together.
+es {me} y {you} son pareja.
+ca {me} i {you} són parella.
+premise wrong_desk
+en {me} likes {x} and has written a letter to say so.
+es A {me} le gusta {x} y ha escrito una carta para decírselo.
+ca A {me} li agrada {x} i ha escrit una carta per dir-ho.
+premise same_person
+en {me} and {you} are friends, and both like {x} without the other knowing.
+es {me} y {you} tienen amistad, y {x} le gusta a cada cual sin que la otra persona lo sepa.
+ca {me} i {you} tenen amistat, i {x} agrada a cadascú sense que l'altra persona ho sàpiga.
+premise game_partner
+en {me} and {you} don't get on in class. At night {me} plays online with people whose names {me:he|she} doesn't know.
+es {me} y {you} no se llevan bien en clase. Por la noche, {me} juega en línea con gente cuyo nombre no conoce.
+ca {me} i {you} no s'avenen a classe. A la nit, {me} juga en línia amb gent de qui no sap el nom.
+premise cover_story
+en {you} is going somewhere that {you:his|her} family wouldn't allow, and needs an excuse.
+es {you} quiere ir a un sitio al que en casa no le dejarían, y necesita una excusa.
+ca {you} vol anar a un lloc on a casa no {you:el|la} deixarien, i necessita una excusa.
+premise collection
+en The class is buying a present for {x}, and at {me}'s home there is very little money.
+es La clase quiere comprarle un regalo a {x}, y en casa de {me} hay muy poco dinero.
+ca La classe vol comprar un regal a {x}, i a casa de {me} hi ha molt pocs diners.
+premise nobody_came
+en It is {me}'s birthday soon, and for the first time {me:he|she} is inviting people from the class.
+es Pronto es el cumpleaños de {me}, y por primera vez invita a gente de clase.
+ca Aviat és l'aniversari de {me}, i per primer cop convida gent de la classe.
+premise only_the_tutor
+en {me} arrived not long ago, is still learning the language and hardly talks with anybody.
+es {me} llegó hace poco, aún está aprendiendo la lengua y apenas habla con nadie.
+ca {me} va arribar fa poc, encara aprèn la llengua i gairebé no parla amb ningú.
+premise h_night_shift
+en {me} is in batxillerat, and at home another wage is needed.
+es {me} estudia bachillerato, y en casa hace falta otro sueldo.
+ca {me} estudia batxillerat, i a casa cal un altre sou.
+premise h_first_one
+en {me} is the first in the family to study batxillerat.
+es {me} es la primera persona de su familia que estudia bachillerato.
+ca {me} és la primera persona de la família que estudia batxillerat.
+premise h_other_degree
+en {me}'s family wants {me:him|her} to study one degree, and {me} would like another.
+es La familia de {me} quiere que estudie una carrera, y a {me} le gustaría otra.
+ca La família de {me} vol que estudiï una carrera, i a {me} n'hi agradaria una altra.
+premise h_blank_page
+en {me} studies a lot, but exams make {me:him|her} very nervous.
+es {me} estudia mucho, pero los exámenes le ponen muy mal cuerpo.
+ca {me} estudia molt, però els exàmens {me:el|la} fan patir molt.
+premise h_grant
+en {me} needs a grant in order to go on studying, and has never asked for one.
+es {me} necesita una beca para seguir estudiando, y nunca ha pedido ninguna.
+ca {me} necessita una beca per continuar estudiant, i no n'ha demanat mai cap.
+premise h_no_place_here
+en {me} began batxillerat because it was what everybody did, and isn't sure of it.
+es {me} empezó bachillerato porque es lo que hacía todo el mundo, y no lo tiene claro.
+ca {me} va començar batxillerat perquè és el que feia tothom, i no ho té clar.
+premise h_research_guide
+en In batxillerat everybody does a research project. {you} guides {me}'s.
+es En bachillerato hay que hacer un trabajo de investigación. El de {me} lo guía {you}.
+ca A batxillerat cal fer un treball de recerca. El de {me} el guia {you}.
+premise h_far_away
+en {me} knows what {me:he|she} wants to study, and it isn't taught near here.
+es {me} sabe qué quiere estudiar, y cerca de aquí no se enseña.
+ca {me} sap què vol estudiar, i a prop d'aquí no s'ensenya.
+premise h_split_class
+en {me} has always studied here. {you} came this year from another school.
+es {me} ha estudiado siempre aquí. {you} ha llegado este año de otro centro.
+ca {me} ha estudiat sempre aquí. {you} ha arribat enguany d'un altre centre.
+premise h_carer
+en {me} lives with {me:his|her} grandmother, and is already old enough to be asked to look after her.
+es {me} vive con su abuela, y ya tiene edad para que le pidan que la cuide.
+ca {me} viu amb la seva àvia, i ja té edat perquè li demanin que la cuidi.
+premise h_eighteen
+en {me} has just turned eighteen, and can sign {me:his|her} own notes.
+es {me} acaba de cumplir dieciocho años, y puede firmar sus propios justificantes.
+ca {me} acaba de fer divuit anys, i es pot signar els seus propis justificants.
+premise h_top_mark
+en {me} wants to get into a degree that asks for very high marks.
+es {me} quiere entrar en una carrera que pide una nota muy alta.
+ca {me} vol entrar en una carrera que demana una nota molt alta.
+premise h_language_exam
+en {me} knows the subjects well, but has been learning the language of the exams for a short time.
+es {me} se sabe bien las materias, pero lleva poco tiempo aprendiendo la lengua de los exámenes.
+ca {me} se sap bé les matèries, però fa poc temps que aprèn la llengua dels exàmens.
+premise h_changing_branch
+en {me} chose a branch of batxillerat and begins to think that it was the wrong one.
+es {me} eligió una modalidad de bachillerato y empieza a pensar que se equivocó.
+ca {me} va triar una modalitat de batxillerat i comença a pensar que es va equivocar.
+premise h_pair_studies
+en {x} is organising help with homework: older pupils with younger ones.
+es {x} organiza una ayuda con los deberes: alumnado mayor con el más joven.
+ca {x} organitza una ajuda amb els deures: alumnat gran amb el més jove.
+premise h_contract
+en {me} studies and works some hours a week in a shop.
+es {me} estudia y trabaja unas horas a la semana en una tienda.
+ca {me} estudia i treballa unes hores a la setmana en una botiga.
+premise h_farewell_letter
+en {me} finishes batxillerat this year, after a long time in this school.
+es {me} acaba bachillerato este año, después de mucho tiempo en este centro.
+ca {me} acaba batxillerat enguany, després de molt de temps en aquest centre.
+premise h_group_chat
+en {me} and {you} don't get on, and the class has a chat that {you} isn't in.
+es {me} y {you} no se llevan bien, y la clase tiene un chat en el que no está {you}.
+ca {me} i {you} no s'avenen, i la classe té un xat on no hi ha {you}.
+premise h_late_bloomer
+en {me} is repeating the first year of batxillerat.
+es {me} repite primero de bachillerato.
+ca {me} repeteix primer de batxillerat.
+premise h_tutor_of_second
+en {me} is the tutor of a second-year batxillerat group, who have to decide what to do next year.
+es {me} lleva la tutoría de un segundo de bachillerato, que tiene que decidir qué hará el año que viene.
+ca {me} porta la tutoria d'un segon de batxillerat, que ha de decidir què farà l'any vinent.
+premise delivery
+en {you} delivers parcels by motorbike, and {me} hasn't told anybody at school.
+es {you} reparte paquetes en moto, y {me} no lo ha contado en el centro.
+ca {you} reparteix paquets amb moto, i {me} no ho ha explicat al centre.
+premise sundays
+en {me}'s father is in prison, and at school nobody knows.
+es El padre de {me} está en la cárcel, y en el centro nadie lo sabe.
+ca El pare de {me} és a la presó, i al centre no ho sap ningú.
+premise tuesday_table
+en {you} arrived not long ago and doesn't know anybody here who speaks {you:his|her} language.
+es {you} llegó hace poco y no conoce aquí a nadie que hable su lengua.
+ca {you} va arribar fa poc i no coneix aquí ningú que parli la seva llengua.
+premise sister
+en {me}'s sister stayed in another country when the family came here, and they have been trying to bring her for years.
+es La hermana de {me} se quedó en otro país cuando la familia vino, y llevan años intentando traerla.
+ca La germana de {me} es va quedar en un altre país quan la família va venir, i fa anys que intenten portar-la.
+premise slip
+en {me}'s group is going on an outing, and a signed slip has to be brought from home.
+es El grupo de {me} se va de salida, y hay que traer una autorización firmada de casa.
+ca El grup de {me} se'n va de sortida, i cal portar una autorització signada de casa.
+premise shutter
+en {me}'s family has a shop, and fewer and fewer people go in.
+es La familia de {me} tiene una tienda, y cada vez entra menos gente.
+ca La família de {me} té una botiga, i cada cop hi entra menys gent.
+premise dog
+en A stray dog has been around the school for some days.
+es Hace días que un perro sin dueño ronda por el centro.
+ca Fa dies que un gos sense amo volta pel centre.
+premise word_p
+en {me} has a stammer, and works hard so that nobody notices.
+es {me} tartamudea, y se esfuerza mucho para que no se note.
+ca {me} quequeja, i s'esforça molt perquè no es noti.
+premise cap
+en {me} is losing {me:his|her} hair because of an illness, and hides it under a cap. {you} doesn't know.
+es A {me} se le cae el pelo por una enfermedad, y lo tapa con una gorra. {you} no lo sabe.
+ca A {me} li cau el cabell per una malaltia, i ho tapa amb una gorra. {you} no ho sap.
+premise missing_phone
+en {me} and {you} don't get on, and that weighs when something goes missing.
+es {me} y {you} no se llevan bien, y eso pesa cuando desaparece algo.
+ca {me} i {you} no s'avenen, i això pesa quan desapareix alguna cosa.
+premise closed_door
+en Coming to school makes {me} so anxious that {me:he|she} becomes ill.
+es A {me} venir al centro le da tanta angustia que se pone mal.
+ca A {me} venir al centre li fa tanta angoixa que es troba malament.
+premise delegate
+en The group is choosing its representative. {me} and {you} are both standing.
+es El grupo elige delegado o delegada. Se presentan {me} y {you}.
+ca El grup tria delegat o delegada. S'hi presenten {me} i {you}.
+premise question_four
+en {x} gives an exam tomorrow, and {you} has got hold of it.
+es {x} pone un examen mañana, y {you} lo ha conseguido.
+ca {x} posa un examen demà, i {you} l'ha aconseguit.
+premise account
+en Somebody has opened an anonymous account where people of the school are talked about.
+es Alguien ha abierto una cuenta anónima donde se habla de gente del centro.
+ca Algú ha obert un compte anònim on es parla de gent del centre.
+premise shaker
+en {me} doesn't like {me:his|her} body and has begun to train every day.
+es A {me} no le gusta su cuerpo y ha empezado a entrenar todos los días.
+ca A {me} no li agrada el seu cos i ha començat a entrenar cada dia.
+premise too_good
+en {you} expects little of {me}, who writes better than anybody knows.
+es {you} espera poco de {me}, que escribe mejor de lo que nadie sabe.
+ca {you} espera poc de {me}, que escriu millor del que ningú no sap.
+premise same_essay
+en {me} and {you} are friends. {x} always gives {you} better marks than {me}.
+es {me} y {you} tienen amistad. {x} siempre le pone mejor nota a {you} que a {me}.
+ca {me} i {you} tenen amistat. {x} sempre posa més bona nota a {you} que a {me}.
+premise stage_fright
+en {me} is terrified of speaking in front of the class, and today there are presentations.
+es A {me} le da pánico hablar delante de la clase, y hoy tocan exposiciones.
+ca A {me} li fa pànic parlar davant de la classe, i avui toquen exposicions.
+premise four_names
+en {x} has asked for a project in groups of four. {me} and {you}, who don't get on, are in the same one.
+es {x} ha pedido un trabajo en grupos de cuatro. {me} y {you}, que no se llevan bien, están en el mismo.
+ca {x} ha demanat un treball en grups de quatre. {me} i {you}, que no s'avenen, són al mateix.
+premise borrowed_book
+en {me}'s class is reading a book, and nobody seemed interested in it.
+es La clase de {me} está leyendo un libro, y no parecía interesarle a nadie.
+ca La classe de {me} llegeix un llibre, i no semblava que interessés a ningú.
+premise teacher_wrong
+en {you} is writing on the board, and {me} follows it line by line.
+es {you} escribe en la pizarra, y {me} lo sigue línea a línea.
+ca {you} escriu a la pissarra, i {me} ho segueix línia a línia.
+premise drawing_sells
+en {me} draws very well and does it in every lesson, {you}'s included.
+es {me} dibuja muy bien y lo hace en todas las clases, también en la de {you}.
+ca {me} dibuixa molt bé i ho fa a totes les classes, també a la de {you}.
+premise machine_wrote
+en {you} has asked for a page written at home. {me} would rather have a program write it.
+es {you} ha pedido una página escrita en casa. {me} prefiere que se la escriba un programa.
+ca {you} ha demanat una pàgina escrita a casa. {me} s'estima més que l'escrigui un programa.
+premise lab_flood
+en On Friday {me} was one of the last to leave the laboratory.
+es El viernes, {me} fue de las últimas personas en salir del laboratorio.
+ca Divendres, {me} va ser de les últimes persones a sortir del laboratori.
+premise handwriting
+en {me} knows more than {me:his|her} exams show, because writing by hand costs {me:him|her} a great deal.
+es {me} sabe más de lo que dicen sus exámenes, porque escribir a mano le cuesta muchísimo.
+ca {me} sap més del que diuen els seus exàmens, perquè escriure a mà li costa moltíssim.
+premise football_language
+en {me} is learning the language with {x}, and plays football with {you} at the breaks.
+es {me} aprende la lengua con {x}, y juega al fútbol con {you} en los recreos.
+ca {me} aprèn la llengua amb {x}, i juga a futbol amb {you} als esbarjos.
+premise prize_maths
+en {me} is very good at maths and prefers nobody to know.
+es A {me} se le dan muy bien las matemáticas y prefiere que no se sepa.
+ca A {me} se li donen molt bé les matemàtiques i s'estima més que no se sàpiga.
+premise future_mechanic
+en {you} has to write in a report what each pupil would like to do later.
+es {you} tiene que escribir en un informe qué querría hacer cada cual más adelante.
+ca {you} ha d'escriure en un informe què voldria fer cadascú més endavant.
+premise debate
+en {me} and {you} argue about everything, and {x} wants the class to learn to do it well.
+es {me} y {you} discuten por todo, y {x} quiere que la clase aprenda a hacerlo bien.
+ca {me} i {you} discuteixen per tot, i {x} vol que la classe n'aprengui.
+premise three_exams
+en The teachers of {me}'s group haven't agreed on the dates of the exams.
+es El profesorado del grupo de {me} no se ha puesto de acuerdo con las fechas de los exámenes.
+ca El professorat del grup de {me} no s'ha posat d'acord amb les dates dels exàmens.
+premise recorder_solo
+en {me} sings and plays well, and hides it so as not to be laughed at.
+es {me} canta y toca bien, y lo esconde para que no se rían.
+ca {me} canta i toca bé, i ho amaga perquè no se'n riguin.
+premise seven_minutes
+en {me} teaches many groups and has to see many families in a single afternoon.
+es {me} da clase a muchos grupos y tiene que atender a muchas familias en una sola tarde.
+ca {me} fa classe a molts grups i ha d'atendre moltes famílies en una sola tarda.
+premise substitute_history
+en {me}'s physics teacher is on leave and nobody has come to cover for them.
+es Quien da física en el grupo de {me} está de baja, y no ha venido nadie a cubrir las clases.
+ca Qui fa física al grup de {me} és de baixa, i no ha vingut ningú a cobrir les classes.
+premise thermometer
+en In {me}'s classroom it gets very hot and there is no way of cooling it.
+es En el aula de {me} hace muchísimo calor y no hay manera de refrescarla.
+ca A l'aula de {me} fa moltíssima calor i no hi ha manera de refrescar-la.
+premise agency
+en {me}'s group has been raising money for months for the end-of-year trip.
+es El grupo de {me} lleva meses reuniendo dinero para el viaje de fin de curso.
+ca El grup de {me} fa mesos que recull diners per al viatge de fi de curs.
+premise signatures
+en {me} doesn't live with {me:his|her} parents but with a foster family, and {x} follows the case.
+es {me} no vive con sus padres sino con una familia de acogida, y {x} lleva el caso.
+ca {me} no viu amb els seus pares sinó amb una família d'acollida, i {x} porta el cas.
+premise mass_grave
+en {you}'s class is studying the civil war through people from this town.
+es La clase de {you} estudia la guerra civil a través de gente de este lugar.
+ca La classe de {you} estudia la guerra civil a través de gent d'aquest lloc.
+premise zebra
+en Many cars don't stop at the crossing in front of the school. {me} and {you} use it every day.
+es En el paso de peatones de delante del centro muchos coches no paran. {me} y {you} lo cruzan cada día.
+ca Al pas de vianants de davant del centre molts cotxes no paren. {me} i {you} el travessen cada dia.
+premise secret_keeper
+en {x} is looking for pupils who could help others to settle their arguments.
+es {x} busca alumnado que pueda ayudar a otros a resolver sus conflictos.
+ca {x} busca alumnat que pugui ajudar els altres a resoldre els seus conflictes.
+premise carme
+en {you} takes some pupils to keep the people of an old people's home company.
+es {you} lleva a parte del alumnado a hacer compañía a la gente de una residencia.
+ca {you} porta part de l'alumnat a fer companyia a la gent d'una residència.
+premise understudy
+en {x} is preparing a play with the pupils. {you} has the main part, and {me} would have liked it.
+es {x} prepara una obra de teatro con el alumnado. {you} tiene el papel principal, y a {me} le habría gustado.
+ca {x} prepara una obra de teatre amb l'alumnat. {you} té el paper principal, i a {me} li hauria agradat.
+premise contest
+en {me} is very good at maths, and on Saturdays helps {me:his|her} family at a market stall.
+es A {me} se le dan muy bien las matemáticas, y los sábados ayuda a su familia en un puesto del mercado.
+ca A {me} se li donen molt bé les matemàtiques, i els dissabtes ajuda la família en una parada del mercat.
+premise screens
+en {me} knows how to mend phones, and {you}'s has a broken screen.
+es {me} sabe arreglar móviles, y {you} tiene la pantalla rota.
+ca {me} sap arreglar mòbils, i {you} té la pantalla trencada.
+premise sweets
+en Sweets aren't sold at school, and {me} has seen a business in it.
+es En el centro no se venden chucherías, y {me} ha visto un negocio.
+ca Al centre no es venen llaminadures, i {me} hi ha vist un negoci.
+premise page94
+en {me} is feeling lonely and has borrowed a book from the library.
+es {me} siente soledad y ha sacado un libro de la biblioteca.
+ca {me} sent solitud i ha tret un llibre de la biblioteca.
+premise different_letters
+en {me} and {you} have been friends since they were small, and this year they have been put in different groups.
+es {me} y {you} tienen amistad desde la infancia, y este año les han puesto en grupos distintos.
+ca {me} i {you} tenen amistat des de la infància, i enguany els han posat en grups diferents.
+premise reading_pair
+en {x} organises reading in pairs: an older pupil with a younger one who finds it hard.
+es {x} organiza lecturas por parejas: alguien mayor con alguien más joven a quien le cuesta.
+ca {x} organitza lectures per parelles: algú més gran amb algú més jove a qui li costa.
+premise bus_stop
+en {me} likes {you}, from another group, and they take the bus at the same stop.
+es A {me} le gusta {you}, de otro grupo, y cogen el autobús en la misma parada.
+ca A {me} li agrada {you}, d'un altre grup, i agafen l'autobús a la mateixa parada.
+premise wednesdays
+en There is only one court for all the groups at the break, and {me}'s and {you}'s both want it.
+es En el recreo solo hay una pista para todos los grupos, y el de {me} y el de {you} la quieren.
+ca A l'esbarjo només hi ha una pista per a tots els grups, i el de {me} i el de {you} la volen.
+premise comic
+en {me} draws the teachers in secret, {you} among them.
+es {me} dibuja al profesorado a escondidas, también a {you}.
+ca {me} dibuixa el professorat d'amagat, també {you}.
+premise first_list
+en {me} is new at the school this year.
+es {me} es {me:nuevo|nueva} en el centro este año.
+ca {me} és {me:nou|nova} al centre enguany.
+premise summer_changed
+en {me} has grown a lot over the summer and isn't used to it yet.
+es {me} ha crecido mucho en verano y aún no se ha acostumbrado.
+ca {me} ha crescut molt a l'estiu i encara no s'hi ha acostumat.
+premise split_up
+en {me} and {you} were always in the same class, and this year the groups have been changed.
+es {me} y {you} siempre habían ido a la misma clase, y este año han cambiado los grupos.
+ca {me} i {you} sempre havien anat a la mateixa classe, i enguany han canviat els grups.
+premise second_hand
+en At {me}'s home new textbooks can't be bought.
+es En casa de {me} no se pueden comprar libros de texto nuevos.
+ca A casa de {me} no es poden comprar llibres de text nous.
+premise secret_gift
+en {me} and {you} have never got on. The class is drawing lots for who gives a present to whom.
+es {me} y {you} nunca se han llevado bien. La clase sortea quién le hace un regalo a quién.
+ca {me} i {you} no s'han avingut mai. La classe sorteja qui fa un regal a qui.
+premise first_christmas
+en {me}'s grandfather died this year, and the Christmas holidays are coming.
+es El abuelo de {me} murió este año, y llegan las fiestas de Navidad.
+ca L'avi de {me} va morir aquest any, i arriben les festes de Nadal.
+premise holidays_worst
+en At {me}'s home there isn't enough for food or heating, and at school there are both.
+es En casa de {me} no llega para comida ni calefacción, y en el centro hay las dos cosas.
+ca A casa de {me} no arriba per a menjar ni calefacció, i al centre hi ha totes dues coses.
+premise winter_play
+en {you} is preparing the end-of-term play, and {me} would rather not be in it.
+es {you} prepara la obra de final de trimestre, y {me} preferiría no salir.
+ca {you} prepara l'obra de final de trimestre, i {me} s'estimaria més no sortir-hi.
+premise january_shoes
+en At {me}'s home there was no money for presents this Christmas.
+es En casa de {me} no ha habido dinero para regalos esta Navidad.
+ca A casa de {me} no hi ha hagut diners per a regals aquest Nadal.
+premise fog_sale
+en {me}'s group is raising money for the end-of-year trip, and {me} looks after it.
+es El grupo de {me} reúne dinero para el viaje de fin de curso, y {me} lo guarda.
+ca El grup de {me} recull diners per al viatge de fi de curs, i {me} els guarda.
+premise spring_shirt
+en The school has a rule about clothes, and nobody knows exactly what it forbids.
+es El centro tiene una norma sobre la ropa, y nadie sabe bien qué prohíbe.
+ca El centre té una norma sobre la roba, i ningú no sap ben bé què prohibeix.
+premise yearbook
+en The year is ending. {me} hasn't got many friends in the class.
+es Se acaba el curso. {me} no tiene muchas amistades en clase.
+ca S'acaba el curs. {me} no té gaires amistats a la classe.
+premise goodbye_suit
+en {me} finishes compulsory school this year, and at home there is no money for new clothes.
+es {me} termina la ESO este año, y en casa no hay dinero para ropa nueva.
+ca {me} acaba l'ESO enguany, i a casa no hi ha diners per a roba nova.
+premise last_exam
+en The year is ending and {me} has failed several subjects.
+es Se acaba el curso y {me} tiene varias materias suspendidas.
+ca S'acaba el curs i {me} té unes quantes matèries suspeses.
+premise summer_plans
+en The holidays are near, and {me} won't be going anywhere.
+es Se acercan las vacaciones, y {me} no se irá a ningún sitio.
+ca S'acosten les vacances, i {me} no anirà enlloc.
+premise overdue
+en The year is ending, and {me} has to get back everything that the school has lent.
+es Se acaba el curso, y {me} tiene que recuperar todo lo que ha prestado el centro.
+ca S'acaba el curs, i {me} ha de recuperar tot el que ha deixat el centre.
+premise stain
+en {me}'s period has come in the middle of a lesson, without warning.
+es A {me} le ha bajado la regla en plena clase, sin avisar.
+ca A {me} li ha baixat la regla en plena classe, sense avisar.
+premise washing_machine
+en At {me}'s home the washing machine is broken and there is no hot water.
+es En casa de {me} la lavadora no funciona y no hay agua caliente.
+ca A casa de {me} la rentadora no funciona i no hi ha aigua calenta.
+premise present_please
+en {me} has a stammer. {you} calls the register aloud and doesn't know what it costs {me:him|her}.
+es {me} tartamudea. {you} pasa lista en voz alta y no sabe lo que le cuesta responder.
+ca {me} quequeja. {you} passa llista en veu alta i no sap què li costa respondre.
+premise like_that
+en {me} is attracted to people of {me:his|her} own sex, and hasn't told anybody.
+es A {me} le atrae la gente de su mismo sexo, y no se lo ha dicho a nadie.
+ca A {me} l'atrau la gent del seu mateix sexe, i no ho ha dit a ningú.
+premise name_on_list
+en A friend of {me}'s, in another class, is trans and has just told people {me:his|her} new name.
+es Una amistad de {me}, de otra clase, es trans y acaba de decir cómo se llama ahora.
+ca Una amistat de {me}, d'una altra classe, és trans i acaba de dir com es diu ara.
+premise family_tree
+en {me} doesn't know much about where {me:he|she} comes from, and {you} has set a family tree as homework.
+es {me} no sabe mucho de sus orígenes, y {you} ha puesto como deberes un árbol familiar.
+ca {me} no sap gaire dels seus orígens, i {you} ha posat com a deures un arbre familiar.
+premise brother_of
+en {you} taught {me}'s brother, who had a bad time here and gave others one.
+es {you} le dio clase al hermano de {me}, que aquí lo pasó mal y se lo hizo pasar a otros.
+ca {you} va fer classe al germà de {me}, que aquí ho va passar malament i ho va fer passar als altres.
+premise knee
+en {me} plays in a team and trains almost every day.
+es {me} juega en un equipo y entrena casi todos los días.
+ca {me} juga en un equip i entrena gairebé cada dia.
+premise four_in_morning
+en {me} plays online every night until very late, and at home nobody knows.
+es {me} juega en línea cada noche hasta muy tarde, y en casa no lo saben.
+ca {me} juga en línia cada nit fins molt tard, i a casa no ho saben.
+premise grandmas_words
+en {me} no longer speaks {me:his|her} family's language well.
+es {me} ya no habla bien la lengua de su familia.
+ca {me} ja no parla bé la llengua de la seva família.
+premise bedbugs
+en There are bedbugs in the building where {me} lives.
+es Hay chinches en el edificio donde vive {me}.
+ca Hi ha xinxes a l'edifici on viu {me}.
+premise bottle
+en {you} drinks too much, and {me} has been hiding it for a long time.
+es {you} bebe demasiado, y {me} lleva mucho tiempo ocultándolo.
+ca {you} beu massa, i fa molt de temps que {me} ho amaga.
+premise fridge_notes
+en {me} lives with {you}, who has changed timetable at work.
+es {me} vive con {you}, que ha cambiado de horario en el trabajo.
+ca {me} viu amb {you}, que ha canviat d'horari a la feina.
+premise green_sky
+en {me} can't tell some colours apart, and nobody has realised, not even {me}.
+es {me} no distingue algunos colores, y nadie se ha dado cuenta, tampoco {me}.
+ca {me} no distingeix alguns colors, i ningú no se n'ha adonat, tampoc {me}.
+premise bread
+en {me} works in the school canteen and sees what each one eats.
+es {me} trabaja en el comedor del centro y ve lo que come cada cual.
+ca {me} treballa al menjador del centre i veu què menja cadascú.
+premise evening
+en {me} cleans the classrooms, and had to leave school very young.
+es {me} limpia las aulas, y tuvo que dejar los estudios muy pronto.
+ca {me} neteja les aules, i va haver de deixar els estudis molt aviat.
+premise envelope
+en At {me}'s home money is short, and somebody has lost some at school.
+es En casa de {me} falta dinero, y alguien ha perdido un sobre en el centro.
+ca A casa de {me} falten diners, i algú ha perdut un sobre al centre.
+premise deadline
+en {me} handles the grant applications of the pupils who most need them.
+es {me} tramita las becas del alumnado que más las necesita.
+ca {me} tramita les beques de l'alumnat que més les necessita.
+premise boiler
+en The school's heating is old, and {me} has been asking for a new boiler for a long time.
+es La calefacción del centro es vieja, y {me} lleva tiempo pidiendo una caldera nueva.
+ca La calefacció del centre és vella, i fa temps que {me} demana una caldera nova.
+premise half_staff
+en {me} wants to change how some subjects are taught, and a part of the staff doesn't.
+es {me} quiere cambiar cómo se dan algunas materias, y una parte del claustro no.
+ca {me} vol canviar com es fan algunes matèries, i una part del claustre no.
+premise left_ear
+en {me} hears badly with one ear, and nobody knows. It looks as if {me:he|she} doesn't pay attention.
+es {me} oye mal de un oído, y nadie lo sabe. Parece que no atiende.
+ca {me} hi sent malament d'una orella, i ningú no ho sap. Sembla que no estigui atent.
+premise numbers_ten
+en {me} has been thirsty and tired for weeks, and nobody knows why.
+es {me} lleva semanas con sed y cansancio, y nadie sabe por qué.
+ca Fa setmanes que {me} té set i cansament, i ningú no sap per què.
+premise came_back
+en {me} has been teaching for many years and is thinking of giving it up.
+es {me} lleva muchos años dando clase y piensa en dejarlo.
+ca Fa molts anys que {me} fa classe i pensa a deixar-ho.
+premise same_exam
+en {me} and {you} teach the same subject to two groups of the same year.
+es {me} y {you} dan la misma materia a dos grupos del mismo curso.
+ca {me} i {you} fan la mateixa matèria a dos grups del mateix curs.
+premise four_half
+en {x} has just given back the marked exams, and {me} was hoping to pass.
+es {x} acaba de devolver los exámenes corregidos, y {me} esperaba aprobar.
+ca {x} acaba de tornar els exàmens corregits, i {me} esperava aprovar.
+premise voice
+en {me} talks for many hours a day over the noise, and {me:his|her} throat can't take any more.
+es {me} habla muchas horas al día por encima del ruido, y su garganta no puede más.
+ca {me} parla moltes hores al dia per sobre del soroll, i la seva gola no pot més.
+premise chair
+en {me} has been the headteacher for some years, and this year the post has to be voted on again.
+es {me} lleva unos años en la dirección, y este año toca renovarla.
+ca Fa uns anys que {me} és a la direcció, i enguany toca renovar-la.
+premise van
+en {me} has a post here, and rents in the area are too high for a teacher's wage.
+es {me} tiene plaza aquí, y los alquileres de la zona son demasiado altos para un sueldo de docente.
+ca {me} té plaça aquí, i els lloguers de la zona són massa alts per a un sou de docent.
+premise nobody_wrote
+en {you} has asked for a page about something personal, and {me} hasn't dared to write it.
+es {you} ha pedido una página sobre algo personal, y {me} no se ha atrevido a escribirla.
+ca {you} ha demanat una pàgina sobre una cosa personal, i {me} no s'ha atrevit a escriure-la.
+premise phones_elderly
+en {you} takes some pupils to help at the old people's centre, and {me} has to go.
+es {you} lleva a parte del alumnado a ayudar en el centro de mayores, y a {me} le toca ir.
+ca {you} porta part de l'alumnat a ajudar al casal de gent gran, i a {me} li toca anar-hi.
+premise market_bag
+en {x} organises help for neighbours who can't leave home, with pupils from different groups.
+es {x} organiza la ayuda a gente del barrio que no puede salir de casa, con alumnado de distintos grupos.
+ca {x} organitza l'ajuda a gent del barri que no pot sortir de casa, amb alumnat de diferents grups.
+premise ring_behind
+en The school is changing its old lockers, and {me} is looking after it.
+es El centro cambia las taquillas viejas, y {me} se encarga.
+ca El centre canvia les taquilles velles, i {me} se n'encarrega.
+premise capsule
+en {you} wants the group to think about where they will be in some years.
+es {you} quiere que el grupo piense dónde estará dentro de unos años.
+ca {you} vol que el grup pensi on serà d'aquí a uns anys.
+premise bus_line
+en {me} lives far from the school and comes on a bus that few people take.
+es {me} vive lejos del centro y viene en un autobús que coge poca gente.
+ca {me} viu lluny del centre i ve en un autobús que agafa poca gent.
+premise film_crew
+en A television company is looking for a school in this kind of neighbourhood.
+es Una productora de televisión busca un centro en un barrio como este.
+ca Una productora de televisió busca un centre en un barri com aquest.
+premise cat_yard
+en {me} has seen a stray cat in the school yard.
+es {me} ha visto un gato sin dueño en el patio del centro.
+ca {me} ha vist un gat sense amo al pati del centre.
+premise food_drive
+en {me}'s family gets food from a pantry in the neighbourhood, and in class nobody knows.
+es La familia de {me} recoge comida en una despensa del barrio, y en clase nadie lo sabe.
+ca La família de {me} recull menjar en un rebost del barri, i a classe no ho sap ningú.
+premise hot_yard
+en The school yard is concrete, without any shade.
+es El patio del centro es de cemento, sin ninguna sombra.
+ca El pati del centre és de ciment, sense cap ombra.
+premise old_mural
+en In the yard there is a mural that pupils painted many years ago.
+es En el patio hay un mural que pintó el alumnado hace muchos años.
+ca Al pati hi ha un mural que va pintar l'alumnat fa molts anys.
+premise bookshop_closes
+en {me}'s family has always bought school things on credit from a shop in the neighbourhood.
+es La familia de {me} siempre ha comprado el material a cuenta en una papelería del barrio.
+ca La família de {me} sempre ha comprat el material a compte en una papereria del barri.
+premise two_groups_match
+en {me}'s group and {you}'s don't get on, and they share the court.
+es El grupo de {me} y el de {you} no se llevan bien, y comparten la pista.
+ca El grup de {me} i el de {you} no s'avenen, i comparteixen la pista.
+premise little_one
+en {you} is in first year and gets lost in the building. {me} is older and is often thrown out of class.
+es {you} va a primero y se pierde por el edificio. {me} es mayor y a menudo acaba fuera de clase.
+ca {you} va a primer i es perd per l'edifici. {me} és més gran i sovint acaba fora de classe.
+premise old_pupil
+en {me} has been teaching here for many years, and has had hundreds of pupils.
+es {me} lleva muchos años dando clase aquí, y ha tenido a cientos de alumnos.
+ca Fa molts anys que {me} fa classe aquí, i ha tingut centenars d'alumnes.
+premise two_returns
+en Every year some pupils leave without finishing, and {me} remembers them all.
+es Cada año hay quien se va sin terminar, y {me} se acuerda de todo el mundo.
+ca Cada any hi ha qui se'n va sense acabar, i {me} es recorda de tothom.
+premise custom_name
+en {you} and {x} arrived not long ago and don't know the festivals of this place. {me} is {x}'s tutor.
+es {you} y {x} llegaron hace poco y no conocen las fiestas de aquí. {me} lleva la tutoría de {x}.
+ca {you} i {x} van arribar fa poc i no coneixen les festes d'aquí. {me} porta la tutoria de {x}.
+premise false_alarm
+en {me} and {you} are friends, and {me} never says no to a dare.
+es {me} y {you} tienen amistad, y {me} nunca dice que no a un reto.
+ca {me} i {you} tenen amistat, i {me} mai no diu que no a un repte.
+premise leaked_exam
+en {x} has photocopied tomorrow's exam and has left a sheet behind.
+es {x} ha fotocopiado el examen de mañana y se ha dejado una hoja.
+ca {x} ha fotocopiat l'examen de demà i s'hi ha deixat un full.
+premise nits
+en There are lice in {me}'s class, as happens every year in some.
+es En la clase de {me} hay piojos, como cada año en alguna.
+ca A la classe de {me} hi ha polls, com cada any en alguna.
+premise stuck_lift
+en {me} and {you} have just had an argument in class.
+es {me} y {you} acaban de tener una bronca en clase.
+ca {me} i {you} acaben de tenir una bronca a classe.
+premise wet_mattress
+en {me} still wets the bed some nights, and nobody at school knows.
+es {me} aún moja la cama algunas noches, y en el centro no lo sabe nadie.
+ca {me} encara mulla el llit algunes nits, i al centre no ho sap ningú.
+premise class_plant
+en {me} has a name for forgetting everything, and {you} wants to trust {me:him|her} with something.
+es {me} tiene fama de olvidarlo todo, y {you} quiere confiarle algo.
+ca {me} té fama d'oblidar-ho tot, i {you} li vol confiar alguna cosa.
+premise toilet_petition
+en The pupils' toilets have been in a bad state for years.
+es Los lavabos del alumnado llevan años en mal estado.
+ca Fa anys que els lavabos de l'alumnat estan en mal estat.
+premise candidate_lies
+en The pupils are choosing who will speak for them on the school council. {me} and {you} are standing.
+es El alumnado elige a quien le represente en el consejo escolar. Se presentan {me} y {you}.
+ca L'alumnat tria qui el representarà al consell escolar. S'hi presenten {me} i {you}.
+premise stolen_bike_teacher
+en {me} comes to work by bicycle and leaves it outside the school.
+es {me} viene a trabajar en bicicleta y la deja fuera del centro.
+ca {me} ve a treballar amb bicicleta i la deixa fora del centre.
+premise peru_night
+en {me} came here with part of {me:his|her} family. {me:His|Her} older brother couldn't come.
+es {me} vino aquí con parte de su familia. Su hermano mayor no pudo venir.
+ca {me} va venir aquí amb part de la família. El seu germà gran no va poder venir.
+premise factory
+en {you} has worked in the same factory for nineteen years, and there are rumours that it will close.
+es {you} lleva diecinueve años en la misma fábrica, y se rumorea que va a cerrar.
+ca Fa dinou anys que {you} treballa a la mateixa fàbrica, i es diu que tancarà.
+premise school_paper
+en {me} writes for the school magazine and thinks that it never says anything important.
+es {me} escribe en la revista del centro y cree que nunca cuenta nada importante.
+ca {me} escriu a la revista del centre i creu que mai no explica res important.
+premise mentor_letters
+en {me} knows that many pupils would ask for help if they didn't have to show their face.
+es {me} sabe que mucha gente pediría ayuda si no tuviera que dar la cara.
+ca {me} sap que molta gent demanaria ajuda si no hagués de donar la cara.
+premise guide_tour
+en The school is showing itself to the families of next year's pupils.
+es El centro se enseña a las familias que llegarán el año que viene.
+ca El centre s'ensenya a les famílies que arribaran l'any vinent.
+premise lost_cat_poster
+en {me} has a cat, and is very fond of her.
+es {me} tiene una gata, y la quiere mucho.
+ca {me} té una gata, i se l'estima molt.
+premise not_on_list
+en The school has put up a poster with the names of everybody who works there.
+es El centro ha colgado un cartel con los nombres de quienes trabajan en él.
+ca El centre ha penjat un cartell amb els noms de qui hi treballa.
+premise studying_at_night
+en {me} cleans the school and never got the certificate that the pupils here study for.
+es {me} limpia el centro y nunca llegó a sacarse el título que estudia el alumnado.
+ca {me} neteja el centre i no va arribar a treure's mai el títol que estudia l'alumnat.
+premise same_house
+en {me} teaches here, and somebody from {me:his|her} family has just become a pupil.
+es {me} da clase aquí, y alguien de su familia acaba de entrar como alumna.
+ca {me} fa classe aquí, i algú de la seva família hi acaba d'entrar com a alumna.
+premise personal_number
+en {me} is worried about {you}, who has nobody to ring.
+es A {me} le preocupa {you}, que no tiene a quién llamar.
+ca A {me} li preocupa {you}, que no té a qui trucar.
+premise contract_ends
+en {me} works on the social team with a temporary contract, and {you} has learnt to trust {me:him|her}.
+es {me} trabaja en el equipo social con un contrato temporal, y {you} ha aprendido a confiar en su ayuda.
+ca {me} treballa a l'equip social amb un contracte temporal, i {you} ha après a confiar en la seva ajuda.
+premise waiting_list
+en {me} is the only psychologist for the whole school, and {you} is waiting to be seen.
+es {me} atiende la psicología de todo el centro, y {you} espera su turno.
+ca {me} porta la psicologia de tot el centre, i {you} espera el seu torn.
+premise coffee_machine
+en The staff pay for the coffee machine between them, or that is what everybody thought.
+es La cafetera de la sala de profesores se paga entre todo el mundo, o eso se creía.
+ca La cafetera de la sala de professors es paga entre tothom, o això es pensaven.
+premise train_teacher
+en {me} has a post here until June and lives several hours away.
+es {me} tiene plaza aquí hasta junio y vive a varias horas.
+ca {me} té plaça aquí fins al juny i viu a unes quantes hores.
+premise teacher_debt
+en {me} has a second job that nobody at school knows about.
+es {me} tiene un segundo trabajo que en el centro no conoce nadie.
+ca {me} té una segona feina que al centre no coneix ningú.
+premise birthday_fight
+en {me} and {you} want to prepare a surprise for {x}, their tutor.
+es {me} y {you} quieren prepararle una sorpresa a {x}, que lleva su tutoría.
+ca {me} i {you} volen preparar una sorpresa a {x}, que porta la seva tutoria.
+premise new_principal
+en {me} runs the school and wants people to tell {me:him|her} what isn't working.
+es {me} dirige el centro y quiere que la gente le diga lo que no funciona.
+ca {me} dirigeix el centre i vol que la gent li digui què no funciona.
+premise new_father
+en {me} is back at work after having a baby.
+es {me} vuelve al trabajo después de tener una criatura.
+ca {me} torna a la feina després de tenir una criatura.
+premise head_lost_vote
+en {me} thinks that the bell makes everybody nervous and wants to do without it.
+es {me} cree que el timbre pone nervioso a todo el mundo y quiere quitarlo.
+ca {me} creu que el timbre posa nerviós tothom i el vol treure.
+premise weekends
+en At {me}'s home money is short, and {me} wants to help.
+es En casa de {me} falta dinero, y {me} quiere ayudar.
+ca A casa de {me} falten diners, i {me} vol ajudar.
+premise two_boxes
+en {me} finishes compulsory school this year and has to choose what comes next.
+es {me} termina la ESO este año y tiene que elegir qué hará después.
+ca {me} acaba l'ESO enguany i ha de triar què farà després.
+premise portfolio
+en {me} draws very well and doesn't think much of it. {you} does.
+es {me} dibuja muy bien y no le da importancia. {you} sí.
+ca {me} dibuixa molt bé i no hi dona importància. {you} sí.
+premise sixteen
+en School is compulsory until sixteen. {me} is about to turn sixteen and wants to leave.
+es Ir a clase es obligatorio hasta los dieciséis. {me} está a punto de cumplirlos y quiere dejarlo.
+ca Anar a classe és obligatori fins als setze. {me} està a punt de fer-los i ho vol deixar.
+premise welding
+en {me} is bored in class and good with {me:his|her} hands. {you} is looking for another way for {me:him|her}.
+es {me} se aburre en clase y tiene buena mano para los oficios. {you} busca otro camino.
+ca {me} s'avorreix a classe i té bona mà per als oficis. {you} busca un altre camí.
+premise placement
+en The fourth-years are going to spend some days in a workplace.
+es El alumnado de cuarto va a pasar unos días en un lugar de trabajo.
+ca L'alumnat de quart passarà uns dies en un lloc de treball.
+premise speech
+en {me}'s group finishes school this year, and somebody has to speak at the farewell.
+es El grupo de {me} termina este año, y alguien tiene que hablar en la despedida.
+ca El grup de {me} acaba enguany, i algú ha de parlar al comiat.
+premise letters_june
+en {you} wants the group to be able to see in June how much they have changed.
+es {you} quiere que en junio el grupo pueda ver cuánto ha cambiado.
+ca {you} vol que al juny el grup pugui veure com ha canviat.

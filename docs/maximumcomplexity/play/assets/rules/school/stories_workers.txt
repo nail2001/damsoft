@@ -68,14 +68,14 @@ en The poster stays the same: there were a hundred copies. {x} has started bring
 es El cartel sigue igual: había cien copias. {x} ha empezado a traer dos cafés a la hora en que coinciden sus turnos.
 ca El cartell continua igual: n'hi havia cent còpies. {x} ha començat a portar dos cafès a l'hora en què coincideixen els seus torns.
 act s_not_on_list_same
-tags plot bad_end staff_leave
+tags plot bad_end goes_in_june
 w 3
 in milestone
 at corridor
 do me.motivation-6
-en {me} has asked for a transfer to a school that is nearer home. At the farewell somebody asks who it is who's leaving.
-es {me} ha pedido el traslado a un centro más cerca de su casa. En la despedida alguien pregunta quién se va.
-ca {me} ha demanat el trasllat a un centre més a prop de casa. Al comiat algú pregunta qui se'n va.
+en {me} has asked to work in a school that is nearer home from September on. When {me:he|she} says so in the staffroom, somebody asks {me:him|her} what {me:his|her} name was.
+es {me} ha pedido trabajar a partir de septiembre en un centro más cerca de su casa. Cuando lo cuenta en la sala de profesorado, alguien le pregunta cómo se llamaba.
+ca {me} ha demanat treballar a partir del setembre en un centre més a prop de casa. Quan ho explica a la sala de professorat, algú li pregunta com es deia.
 plot studying_at_night
 en The exam is on Saturday
 es El examen es el sábado
@@ -517,14 +517,14 @@ en {me} has rented the room of {you}'s son, who is abroad. {me:He|She} sleeps tw
 es {me} ha alquilado la habitación del hijo de {you}, que está fuera. Duerme dos horas más, y corrige en una mesa llena de pegatinas de fútbol.
 ca {me} ha llogat l'habitació del fill de {you}, que és fora. Dorm dues hores més, i corregeix en una taula plena d'adhesius de futbol.
 act s_train_teacher_resigns
-tags plot bad_end staff_leave
+tags plot bad_end goes_in_june
 w 3
 in milestone
 at staffroom
 do me.mood-6 all.mood-3
-en {me} has accepted a post half an hour from home. {x} asks if it is because of the class. {me} says that it's because of the trains, and it sounds like an excuse.
-es {me} ha aceptado una plaza a media hora de su casa. {x} pregunta si es por la clase. {me} dice que es por los trenes, y suena a excusa.
-ca {me} ha acceptat una plaça a mitja hora de casa seva. {x} pregunta si és per la classe. {me} diu que és pels trens, i sona a excusa.
+en {me} has accepted a post for September half an hour from home, and will leave when the year ends. {x} asks if it is because of the class. {me} says that it's because of the trains, and it sounds like an excuse.
+es {me} ha aceptado para septiembre una plaza a media hora de su casa, y se irá al acabar el curso. {x} pregunta si es por la clase. {me} dice que es por los trenes, y suena a excusa.
+ca {me} ha acceptat per al setembre una plaça a mitja hora de casa seva, i se n'anirà en acabar el curs. {x} pregunta si és per la classe. {me} diu que és pels trens, i sona a excusa.
 plot teacher_debt
 en Every afternoon until ten
 es Cada tarde hasta las diez

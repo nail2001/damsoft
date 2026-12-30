@@ -124,9 +124,9 @@ by teacher
 to pupil
 want 16 : job
 do me.stress+7 me.workload+3
-en {me} can't leave the other pupils alone. From the door, {me:he|she} calls the lodge: {you} is out.
-es {me} no puede dejar solo al resto de la clase. Desde la puerta llama a conserjería: {you} está fuera.
-ca {me} no pot deixar sola la resta de la classe. Des de la porta truca a consergeria: {you} és fora.
+en {you} has just walked out in the middle of the lesson. {me} looks out of the door, but can't leave the other pupils alone to go after {you:him|her}.
+es {you} acaba de irse en plena clase. {me} se asoma a la puerta, pero no puede dejar solo al resto del grupo para ir detrás.
+ca {you} se n'acaba d'anar en plena classe. {me} treu el cap per la porta, però no pot deixar sola la resta del grup per anar-hi al darrere.
 act door_calls
 tags second_chance
 w 2.5

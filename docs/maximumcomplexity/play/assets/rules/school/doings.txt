@@ -1822,6 +1822,20 @@ rest 40
 at door
 pose walk
 says goes out to see how things are | sale a ver cómo está todo | surt a veure com està tot
+doing goes_to_see
+in lesson exam groupwork change break out lunch argument meeting feast reading pau panel tutoring charge staffroom corridor yard support families desk closing opening cafeteria bar waits
+by adult
+want -90
+lasts 1-10
+pose walk
+says goes to see what is happening | va a ver qué pasa | va a veure què passa
+doing on_round
+in lesson exam groupwork change break out lunch argument meeting feast reading pau panel tutoring charge staffroom corridor yard support families desk closing opening cafeteria bar waits
+by adult
+want -90
+lasts 1-10
+pose walk
+says goes round the corridors | recorre los pasillos | recorre els passadissos
 doing cleans_floor
 in desk closing
 by cleaner

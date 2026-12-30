@@ -2096,6 +2096,7 @@ w 3.5
 in milestone
 at lodge
 do me.mood-4 me.stress-10 you.mood-8 x.mood-6
+hook year_leave
 en The last day has come sooner than expected, by doctor's orders. {x} takes the sheet to {me}'s house, and has to climb four floors.
 es El último día ha llegado antes de lo previsto, por orden médica. {x} le lleva la hoja a casa, y tiene que subir cuatro pisos.
 ca L'últim dia ha arribat abans del previst, per ordre mèdica. {x} li porta el full a casa, i ha de pujar quatre pisos.
@@ -2369,7 +2370,7 @@ w 3.5
 in milestone
 at school
 do me.mood+4
-hook long_leave
+hook year_leave
 en {me} won't be back this year. The doctor says so, and so does {me}.
 es {me} no volverá este curso. Lo dice el médico, y lo dice también {me}.
 ca {me} no tornarà aquest curs. Ho diu el metge, i ho diu també {me}.
@@ -2420,15 +2421,14 @@ en There is a water restriction, and the garden dries up. {me} proposes planting
 es Hay restricciones de agua, y el huerto se seca. {me} propone plantar en otoño cosas que necesiten menos.
 ca Hi ha restriccions d'aigua, i l'hort s'asseca. {me} proposa plantar a la tardor coses que en necessitin menys.
 act p_fi_quits
-tags plot bad_end staff_leave
+tags plot bad_end goes_in_june
 w 4
 in milestone
 at staffroom
 do me.mood-10 all.mood-4
-hook long_leave
-en {me} hands in {me:his|her} resignation. "It isn't them", {me:he|she} says to {you}. {x} asks if it was because of the chair.
-es {me} presenta la renuncia. «No son ellos», le dice a {you}. {x} pregunta si ha sido por lo de la silla.
-ca {me} presenta la renúncia. «No són ells», diu a {you}. {x} pregunta si ha estat per allò de la cadira.
+en {me}, who is teaching for the first time this year, tells {you} that {me:he|she} will finish it, but won't teach again in September. "It isn't them", {me:he|she} says. {x} asks if it is because of how the class has behaved.
+es {me}, que da clase por primera vez este año, le dice a {you} que acabará el curso, pero que en septiembre no seguirá. «No son ellos», dice. {x} pregunta si es por cómo se ha portado la clase.
+ca {me}, que fa classe per primera vegada aquest any, diu a {you} que acabarà el curs, però que al setembre no continuarà. «No són ells», diu. {x} pregunta si és per com s'ha portat la classe.
 act p_br_lets
 tags plot bad_end
 w 3.5
